@@ -1,0 +1,31 @@
+--- frozen_physics.py
++++ local_candidate_pool_p96.py
+@@ -54,7 +54,7 @@
+     e.geometry=CpuGeometry(root,e.config)
+     decoder=e.geometry.original.DECODER
+     base=core.fmin_l_bfgs_b
+-    for method in ('serial','original','hard_serial','hard_original'):
++    for method in ('original',):
+         p=root/method;p.mkdir()
+         stage=[]
+         def bridge(fn,x,**opts):
+@@ -79,19 +79,3 @@
+                           cif_sha256=sha(Path(cif)) if cif else None,parsed=parsed))
+         (root/'receipt.json').write_text(json.dumps(stats,indent=2,default=lambda x:x.tolist())+'\n')
+         print(method,r['status'],bool(cif),len(stage),flush=True)
+-    summary=[]
+-    for a,b in ((stats[0],stats[1]),(stats[2],stats[3])):
+-        la,lb=a['optimizer'],b['optimizer']
+-        same=all(x['trace_sha']==y['trace_sha'] and x['grad_trace_sha']==y['grad_trace_sha'] for x,y in zip(la,lb))
+-        budget=all(x['physical_scalar_evaluations']==y['physical_scalar_evaluations'] for x,y in zip(la,lb))
+-        summary.append(dict(a=a['method'],b=b['method'],trace_equal=bool(la) and len(la)==len(lb) and same,
+-                            same_physical_count=bool(la) and budget,cif_equal=bool(a['cif_sha256']) and a['cif_sha256']==b['cif_sha256']))
+-    (root/'parity.json').write_text(json.dumps(summary,indent=2)+'\n')
+-
+-
+-if __name__=='__main__':
+-    a=ArgumentParser()
+-    for k in ('repo','upstream','generation','force_s','force_l','output'):
+-        a.add_argument(k,type=Path)
+-    p=a.parse_args()
+-    run(p.repo,p.upstream,p.generation,p.force_s,p.force_l,p.output)

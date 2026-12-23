@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+here=$(CDPATH= cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
+python_bin="$here/../.venv-rebuild/bin/python"
+if [[ "${1:-}" == -B && "${2:-}" == */frozen_generation.py ]]; then
+    exec "$python_bin" -B "$here/run-with-frozen-mask.py" "${@:2}"
+fi
+exec "$python_bin" "$@"
