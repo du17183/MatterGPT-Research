@@ -1,0 +1,277 @@
+{
+  "current": "P116 seed9301 conditional e-form, reference gap only",
+  "f_panel": "5114617a2fcb711ee29e399c9c4974fef55cbd1ba5de2cc76348b9d54664f68d",
+  "init": {
+    "seed": 42,
+    "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/baseline.pt",
+    "sha256": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+    "params": {
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7,
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2
+    },
+    "parameters": 51371008,
+    "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+    "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+    "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+  },
+  "candidate_mle": {
+    "C_128": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/C_MLE/step_00128.pt",
+      "sha256": "d01a5411f134b83104b4d4c88cc5c46df1073bac24110abb97e8f031c549db6b",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 128
+    },
+    "C_512": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/C_MLE/step_00512.pt",
+      "sha256": "52d122b67ab45c75da769d898cc7ed13fbbdac2b2b945f7618f7fb24e197148a",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 512
+    },
+    "C_2048": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/C_MLE/step_02048.pt",
+      "sha256": "ba865b5705f9463b703d341a068dbeb7a9e41408dd65cd21ffe3e2e83251f694",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 2048
+    },
+    "C_5000": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/C_MLE/step_05000.pt",
+      "sha256": "65daa3af166937935463e534ff2a9167fb51ea994874b0485d59afe72a723f86",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 5000
+    }
+  },
+  "nll_selected_pending_validation": "C_5000",
+  "equal_exposure_step": 512,
+  "rank": {
+    "T01_MLE": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_MLE/step_00512.pt",
+      "sha256": "d25d4513a0fdacb4ad939b7171df9b398de7c8ab8fb23a7211c73134bb575c14",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 512
+    },
+    "T01_NCE": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_NCE/step_00512.pt",
+      "sha256": "1cc47da8c6c6fc3e372f3b049302819fa6933f59ac0c844f71d7008e8dad1ce4",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 512
+    },
+    "T01_Fixed": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_Fixed/step_00512.pt",
+      "sha256": "1d502c847debd597fa8160628027f3df8a9548945cdab4d7c280186be2036ece",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 512
+    },
+    "T01_Continuous": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_Continuous/step_00512.pt",
+      "sha256": "e3812138503880cc647097a224566b58c59c7659935eb0739b8ef016335aded9",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 512
+    }
+  },
+  "rank_low": {
+    "T01_Continuous_LOW": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_Continuous/step_00128.pt",
+      "sha256": "be3a6410c6d2229ef885ce8b7f18ee096a3da05faca33121647f03007f56ce2d",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 128
+    },
+    "T01_NCE_LOW": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_NCE/step_00128.pt",
+      "sha256": "d9de1a935da8811ef2c777bbda2288ba145ab96531b0d692dfcbd44ff3ddc1e9",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 128
+    },
+    "T01_Fixed_LOW": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_Fixed/step_00128.pt",
+      "sha256": "1ec31323edfe37a0c8d8846fdde97035fd2488bd3ff895cd3c54e07a5b6ae08d",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 128
+    },
+    "T01_MLE_LOW": {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_MLE/step_00128.pt",
+      "sha256": "c9d09dea5aa9a831e4338b3c8fb9b966514b66d30c070d95c7ad45264de0e018",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+      "step": 128
+    }
+  },
+  "rank_single_matched_to_low": {
+    "seed": 42,
+    "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/T01_MLE_single/step_00384.pt",
+    "sha256": "cf2bfe60be57d396a54dfb789e53733aff7f63c546883eed98ab13399fd2eccd",
+    "params": {
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7,
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2
+    },
+    "parameters": 51371008,
+    "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+    "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+    "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd",
+    "step": 384
+  }
+}

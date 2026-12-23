@@ -1,0 +1,9 @@
+metric,value,source,scope
+check,"""重读真实逐 Token 干预端点，不从注意力推出因果""",I08_token_credit_assignment/cpu_check.json,P38 分支
+unit,"""P38 分支""",I08_token_credit_assignment/cpu_check.json,P38 分支
+source,"""P38_token_level_diversity_attribution/data/counterfactual_per_branch.csv""",I08_token_credit_assignment/cpu_check.json,P38 分支
+n,442,I08_token_credit_assignment/cpu_check.json,P38 分支
+prefixes,90,I08_token_credit_assignment/cpu_check.json,P38 分支
+branches_with_joint_independent_labels,0,I08_token_credit_assignment/cpu_check.json,P38 分支
+per_stage_status,"{""Node / F0 / False"": 9, ""Node / F1 / False"": 11, ""Node / F0 / True"": 27, ""Node / F1 / True"": 25, ""Node / F2 / False"": 4, ""Node / F2 / True"": 14, ""U / F0 / True"": 23, ""U / F1 / True"": 21, ""U / F2 / True"": 4, ""V / F0 / True"": 30, ""V / F1 / True"": 33, ""V / F2 / True"": 17, ""Periodic / F0 / True"": 23, ""Periodic / F1 / True"": 22, ""Periodic / F2 / True"": 9, ""EOS / F0 / True"": 36, ""EOS / F1 / True"": 34, ""U / F0 / False"": 13, ""U / F1 / False"": 15, ""V / F0 / False"": 6, ""Periodic / F0 / False"": 13, ""Periodic / F1 / False"": 14, ""Periodic / F2 / False"": 9, ""EOS / F2 / True"": 18, ""U / F2 / False"": 6, ""V / F1 / False"": 3, ""EOS / F1 / False"": 2, ""V / F2 / False"": 1}",I08_token_credit_assignment/cpu_check.json,P38 分支
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/reports/P38_decision.md,本轮

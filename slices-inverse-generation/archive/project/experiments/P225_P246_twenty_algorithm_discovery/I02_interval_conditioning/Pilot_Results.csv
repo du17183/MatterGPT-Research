@@ -1,0 +1,11 @@
+metric,value,source,scope
+check,"""实目标区间几何""",I02_interval_conditioning/cpu_check.json,真实参考目标
+unit,"""真实参考目标""",I02_interval_conditioning/cpu_check.json,真实参考目标
+targets,96,I02_interval_conditioning/cpu_check.json,真实参考目标
+fixed_width_midpoint_error,4.440892098500626e-16,I02_interval_conditioning/cpu_check.json,真实参考目标
+fixed_halfwidth_median_support,3725.0,I02_interval_conditioning/cpu_check.json,真实参考目标
+half_width_median_support,1331.5,I02_interval_conditioning/cpu_check.json,真实参考目标
+targets_support_changed,96,I02_interval_conditioning/cpu_check.json,真实参考目标
+below_eight_support_full,0,I02_interval_conditioning/cpu_check.json,真实参考目标
+below_eight_support_half,1,I02_interval_conditioning/cpu_check.json,真实参考目标
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P195_P199_property_conditioned_diffusion/reports/P199_GO_STOP_Decision.md,本轮

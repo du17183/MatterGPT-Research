@@ -1,0 +1,36 @@
+# 历史范围
+
+逐卡引用实际报告和源路径。历史总账从 P220–P224 复用。GF-Diff、PMD、NCD-Diff、DCSG、DDCG、旧 PARL 与 AR-Fixed-K2 保留冻结。P146 只读可见方法裁决与公开源码，未读 Final。P211–P215 未找到按编号独立设立的顶层目录，不能将别的复用轨迹算作旧版本复现。
+
+- P115_c2_d4_integrated_validation
+- P116_independent_target_generalization
+- P117_independent_physical_quality
+- P118_ablation_complexity
+- P119_thesis_evidence_consolidation
+- P120_periodic_geometry_feasibility
+- P121_periodic_geometry_pilots
+- P122_20_algorithm_discovery
+- P123_periodic_multi_edge_audit
+- P124_gauge_consistent_multi_edge_geometry
+- P125_i02_multiedge_neural_learning
+- P126_i03_cycle_space_token_transformer
+- P127_i04_topology_sparse_attention
+- P128_P133_remaining_algorithm_discovery
+- P135_P140_d4_algorithm_enhancement
+- P141_P145_transformer_property_learning
+- P146_mattergpt_learning_capacity_diagnosis
+- P147_P153_next_generation_algorithm_discovery
+- P154_P158_high_potential_refinement
+- P159_periodic_event_transformer_confirmation
+- P159_supplementary_validation
+- P160_P166_graph_algorithm_discovery
+- P167_P173_computer_science_repositioning
+- P174_P179_periodic_gain_graph_diffusion
+- P180_P184_gauge_feasible_discrete_diffusion
+- P185_P189_periodic_multiedge_diffusion
+- P190_P194_node_coverage_constrained_diffusion
+- P195_P199_property_conditioned_diffusion
+- P200_P205_downstream_aware_composition_generation
+- P206_P210_downstream_distribution_guidance
+- P216_P220_ar_fixed_k2
+- P220_P224_thesis_convergence

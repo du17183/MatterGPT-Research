@@ -1,0 +1,25 @@
+metric,value,source,scope
+check,"""真实目标前缀特征追踪""",I12_c2_state_transformer/cpu_check.json,真实参考材料
+unit,"""真实参考材料""",I12_c2_state_transformer/cpu_check.json,真实参考材料
+rows,96,I12_c2_state_transformer/cpu_check.json,真实参考材料
+phases,"{""0"": 96, ""1"": 973, ""3"": 3851, ""4"": 3851, ""2"": 3851}",I12_c2_state_transformer/cpu_check.json,真实参考材料
+illegal_reference_tokens,0,I12_c2_state_transformer/cpu_check.json,真实参考材料
+paired_c2,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_native,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_parsed,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_reasonable,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_unique,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0, ""holm_p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_duplicates,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_novel,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_joint_unique,"{""diff"": 0.0, ""ci"": [-0.03125, 0.03125], ""n"": 12, ""wtl"": [1, 10, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_relaxed,"{""diff"": -0.010416666666666666, ""ci"": [-0.03125, 0.0], ""n"": 12, ""wtl"": [0, 11, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_eform_hit,"{""diff"": 0.0, ""ci"": [-0.03125, 0.03125], ""n"": 12, ""wtl"": [1, 10, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_gap_hit,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_joint,"{""diff"": 0.0, ""ci"": [-0.03125, 0.03125], ""n"": 12, ""wtl"": [1, 10, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+paired_geometry,"{""diff"": -0.00197984396631636, ""ci"": [-0.013965047518629023, 0.0094466633389196], ""n"": 12, ""wtl"": [3, 5, 4], ""p"": 0.734375}",data/discovery/statistics.json,12 目标自由生成
+paired_samecomp_geometry,"{""diff"": null, ""ci"": [null, null], ""n"": 0, ""wtl"": [0, 0, 0], ""p"": null}",data/discovery/statistics.json,12 目标自由生成
+paired_eform_mae,"{""diff"": -0.007667357247263321, ""ci"": [-0.02218281232078912, 0.0037292938976150624], ""n"": 12, ""wtl"": [4, 5, 3], ""p"": 0.390625}",data/discovery/statistics.json,12 目标自由生成
+paired_gap_mae,"{""diff"": 0.006465550240439673, ""ci"": [-0.007416037532190482, 0.029119758071222426], ""n"": 12, ""wtl"": [3, 5, 4], ""p"": 0.953125}",data/discovery/statistics.json,12 目标自由生成
+paired_mean_tokens,"{""diff"": 0.4270833333333333, ""ci"": [-4.427083333333333, 4.291666666666667], ""n"": 12, ""wtl"": [4, 6, 2], ""p"": 0.90625}",data/discovery/statistics.json,12 目标自由生成
+paired_clusters,"{""diff"": 0.08333333333333333, ""ci"": [-0.16666666666666666, 0.3333333333333333], ""n"": 12, ""wtl"": [2, 9, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+train/new generation,CPU_PILOT/CPU_PILOT,@PROJECT_ROOT@/experiments/P100_node_identity_reference_query/reports/P100_final_decision.md,本轮

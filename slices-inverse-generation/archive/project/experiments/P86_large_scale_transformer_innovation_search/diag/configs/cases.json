@@ -1,0 +1,23 @@
+{
+  "without-module": {
+    "method": "SATFormer",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SATFormer/step_2000.pt",
+    "sha256": "5ca69e066cefe9635f8d3c074e1cb5bd15fd642c67de243230f50c17b602ca11",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 136.38654446792611,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7782915677865682,
+      "wrong_nll": 0.8509578244639773,
+      "condition_delta": 0.07266625667740909,
+      "valid_tokens": 34152
+    },
+    "disabled": true
+  }
+}

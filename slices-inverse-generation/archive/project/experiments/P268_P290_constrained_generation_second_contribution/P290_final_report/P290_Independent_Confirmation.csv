@@ -1,0 +1,4 @@
+id,test,n_requests,n_targets,n_seeds,outcome,evidence
+I18,P259 留出 B1，目标/条件重叠断言通过,96,12,8 注入随机流；0 独立训练 Seed,原显著对照复现；最强模板追平,../P289_strong_baseline_confirmation/I18_independent_mutants.csv; I18_strong_template_effects.csv
+I16,等 token Discovery 诊断，没有启动 P259,96,12,12 排序重复；0 独立训练 Seed,与 UCB 不满足原启动门,../P284_I16_dynamic_budget/equal_token_replay.csv
+I14,CPU 开发/Discovery，未进 P289,,12,8 CPU 计时轮,系统计时门未过,../P282_I14_state_transition_cache/pilot.csv

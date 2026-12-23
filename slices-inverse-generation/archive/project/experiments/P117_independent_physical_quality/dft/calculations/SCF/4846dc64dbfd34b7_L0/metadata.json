@@ -1,0 +1,53 @@
+{
+  "id": "4846dc64dbfd34b7_L0",
+  "formula": "4846dc64dbfd34b7",
+  "mode": "scf",
+  "grid": [
+    4,
+    4,
+    7
+  ],
+  "input_no_symmetry_nk": 112,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    3,
+    6,
+    8,
+    11,
+    13,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 66,
+  "cutoff_rho_Ry": 480,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@PROJECT_ROOT@/experiments/P117_independent_physical_quality/dft/calculations/SCF/4846dc64dbfd34b7_L0/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,3,6,8,11,13,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@PROJECT_ROOT@/experiments/P117_independent_physical_quality/dft/calculations/SCF/4846dc64dbfd34b7_L0/input.in"
+  ],
+  "input_sha256": "a368ccda2fc844ea6f2eed31cc30c0200500b51d9e71bc9a69a4893b21ea6292",
+  "pseudopotentials": "@PROJECT_ROOT@/experiments/P117_independent_physical_quality/dft/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1796113085.7563212
+}

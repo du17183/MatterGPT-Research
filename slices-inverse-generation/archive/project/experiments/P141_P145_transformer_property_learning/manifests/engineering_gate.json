@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+  "native_mle_exact": true,
+  "future_token_causality": true,
+  "proto_T01": {
+    "T01_MLE": {
+      "loss": 1.8576112985610962,
+      "property_gradient": 1.5488969087600708,
+      "tokens": 135
+    },
+    "T01_NCE": {
+      "loss": 1.9552700519561768,
+      "property_gradient": 1.6790229082107544,
+      "tokens": 135
+    },
+    "T01_Fixed": {
+      "loss": 1.8759455680847168,
+      "property_gradient": 1.568282127380371,
+      "tokens": 135
+    },
+    "T01_Continuous": {
+      "loss": 1.8766955137252808,
+      "property_gradient": 1.5689274072647095,
+      "tokens": 135
+    }
+  },
+  "proto_T02": {
+    "T02_MLE": {
+      "loss": 1.8576112985610962,
+      "grad_backbone": 1.8667997121810913,
+      "grad_aux": null,
+      "labels": 0
+    },
+    "T02_K2": {
+      "loss": 4.402760028839111,
+      "grad_backbone": 2.1262528896331787,
+      "grad_aux": 0.13484905660152435,
+      "labels": 44
+    },
+    "T02_Fixed": {
+      "loss": 3.2160234451293945,
+      "grad_backbone": 1.8677209615707397,
+      "grad_aux": 0.5099453926086426,
+      "labels": 126
+    },
+    "T02_Event": {
+      "loss": 3.1808815002441406,
+      "grad_backbone": 1.860829472541809,
+      "grad_aux": 0.7579798698425293,
+      "labels": 126
+    }
+  },
+  "proto_T03": {
+    "T03_MLE": {
+      "loss": 0.3511388897895813,
+      "prefix_removed": 18,
+      "legal_suffix_tokens": 36
+    },
+    "T03_SFT": {
+      "loss": 0.3110783100128174,
+      "prefix_removed": 18,
+      "legal_suffix_tokens": 36
+    },
+    "T03_RWSFT": {
+      "loss": 0.3110783100128174,
+      "prefix_removed": 18,
+      "legal_suffix_tokens": 36
+    },
+    "T03_DPO": {
+      "loss": 0.6931471824645996,
+      "prefix_removed": 18,
+      "legal_suffix_tokens": 36
+    },
+    "T03_Weighted": {
+      "loss": 0.6931471824645996,
+      "prefix_removed": 18,
+      "legal_suffix_tokens": 36
+    },
+    "gradient": 0.8893544673919678
+  },
+  "events": {
+    "structures": 2048,
+    "positions": 295081,
+    "ambiguous_next_token": 287335,
+    "label_positions": 288937,
+    "event_fields_vs_fixed_differ": 204846,
+    "span=20": 1294,
+    "span=19": 1396,
+    "span=18": 1558,
+    "span=17": 1647,
+    "span=16": 1829,
+    "span=15": 1874,
+    "span=14": 1982,
+    "span=13": 2021,
+    "span=12": 2042,
+    "span=11": 2044,
+    "span=10": 2044,
+    "span=9": 2046,
+    "span=8": 2048,
+    "span=7": 2048,
+    "span=6": 2048,
+    "span=5": 2048,
+    "span=4": 2048,
+    "span=3": 84091,
+    "span=2": 84091,
+    "span=1": 84091,
+    "phase=header": 21879,
+    "phase=atoms": 20929,
+    "phase=second": 84091,
+    "phase=image": 84091,
+    "phase=edge": 84091,
+    "span=25": 477,
+    "span=24": 624,
+    "span=23": 685,
+    "span=22": 835,
+    "span=21": 883,
+    "span=28": 229,
+    "span=27": 246,
+    "span=26": 423,
+    "span=30": 72,
+    "span=29": 99,
+    "span=31": 31,
+    "span=33": 17,
+    "span=32": 20,
+    "span=34": 5,
+    "span=35": 1
+  },
+  "wall_s": 12.801033451221883,
+  "model_source_sha": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+  "cuda_initialized": false
+}

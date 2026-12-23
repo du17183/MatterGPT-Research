@@ -1,0 +1,132 @@
+{
+  "rows": 576,
+  "sources": [
+    {
+      "arm": "CURRENT_C2",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/CURRENT_C2_outputs.json",
+      "sha256": "6638c8978171e5c2f4386481137b5bd5feb9e35cafe37cd845f0744286c44d56",
+      "receipt": {
+        "arm": "CURRENT_C2",
+        "weight": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "device": "cpu",
+        "counts": {
+          "suffix_batch_forward": 1272,
+          "suffix_active_rows": 10905,
+          "prefill_token_rows": 1680,
+          "prefill_batch_forward": 122
+        },
+        "requests": 96,
+        "wall_s": 67.06413952959701,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "DUAL_CENTER",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/DUAL_CENTER_outputs.json",
+      "sha256": "4e903ed0dc6bb502cc6bd6e5bcf5d161b5806e31c922f4a2bf4ce21a758209b5",
+      "receipt": {
+        "arm": "DUAL_CENTER",
+        "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "device": "cpu",
+        "counts": {
+          "suffix_batch_forward": 933,
+          "suffix_active_rows": 9828,
+          "prefill_token_rows": 1680,
+          "prefill_batch_forward": 122
+        },
+        "requests": 96,
+        "wall_s": 54.62848082045093,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "HH",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/HH_outputs.json",
+      "sha256": "4a0df9ab1bfc769070ea9ebc1a9a61a5fca537a50358d496e5db1def30347aa6",
+      "receipt": {
+        "arm": "HH",
+        "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "device": "cpu",
+        "counts": {
+          "suffix_batch_forward": 924,
+          "suffix_active_rows": 9861,
+          "prefill_token_rows": 1680,
+          "prefill_batch_forward": 122
+        },
+        "requests": 96,
+        "wall_s": 55.08319669775665,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "HL",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/HL_outputs.json",
+      "sha256": "95d48a6c33edafa4f3d65bbd6ba78089d063af21f7b7581acf926e601fb448a8",
+      "receipt": {
+        "arm": "HL",
+        "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "device": "cpu",
+        "counts": {
+          "suffix_batch_forward": 954,
+          "suffix_active_rows": 10035,
+          "prefill_token_rows": 1680,
+          "prefill_batch_forward": 122
+        },
+        "requests": 96,
+        "wall_s": 54.751088039018214,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "LH",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/LH_outputs.json",
+      "sha256": "29f949ab8ad00fc197172324956108d4b0528d60562231f568f34064bfb1999a",
+      "receipt": {
+        "arm": "LH",
+        "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "device": "cpu",
+        "counts": {
+          "suffix_batch_forward": 909,
+          "suffix_active_rows": 9633,
+          "prefill_token_rows": 1680,
+          "prefill_batch_forward": 122
+        },
+        "requests": 96,
+        "wall_s": 51.086617975030094,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "LL",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/LL_outputs.json",
+      "sha256": "e4d2c551f069ac7de0efe6714702c9a2e0082bf1b7d644e5a67c9102d13d53e4",
+      "receipt": {
+        "arm": "LL",
+        "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "device": "cpu",
+        "counts": {
+          "suffix_batch_forward": 924,
+          "suffix_active_rows": 9723,
+          "prefill_token_rows": 1680,
+          "prefill_batch_forward": 122
+        },
+        "requests": 96,
+        "wall_s": 52.32756426325068,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    }
+  ],
+  "paired": true
+}

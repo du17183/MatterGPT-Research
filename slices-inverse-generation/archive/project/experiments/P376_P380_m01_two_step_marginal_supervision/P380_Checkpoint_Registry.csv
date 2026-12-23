@@ -1,0 +1,7 @@
+role,status,path,sha256,reason
+Teacher,CPU_STRICT_LOADED,@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/runs/M3K2/step_2000/model.pt,9c165e3e1e0310295fcb7071995a2b81483b0a3a0eb6423397daeffbb8a284e7,P376/P377
+Student base,IDENTITY_CHECKED,@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt,ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e,frozen common initialization
+B0_MLE,NOT_RUN,,,冻结 P376 金标签或概率准入未通过。header -10.21 pp。
+B1_K2,NOT_RUN,,,冻结 P376 金标签或概率准入未通过。header -10.21 pp。
+B2_Gold_Legal_Hard,NOT_RUN,,,冻结 P376 金标签或概率准入未通过。header -10.21 pp。
+B3_M01,NOT_RUN,,,冻结 P376 金标签或概率准入未通过。header -10.21 pp。

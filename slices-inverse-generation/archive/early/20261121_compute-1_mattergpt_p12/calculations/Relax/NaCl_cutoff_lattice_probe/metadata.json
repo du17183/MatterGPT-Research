@@ -1,0 +1,53 @@
+{
+  "id": "NaCl_cutoff_lattice_probe",
+  "formula": "NaCl",
+  "mode": "vc-relax",
+  "grid": [
+    12,
+    12,
+    12
+  ],
+  "input_no_symmetry_nk": 1728,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 100,
+  "cutoff_rho_Ry": 800,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/NaCl_cutoff_lattice_probe/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/NaCl_cutoff_lattice_probe/input.in"
+  ],
+  "input_sha256": "199e371f19473731d6df00c6841976adda0110f54a5daa7702ddeba76fb3015c",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795257685.3668017
+}

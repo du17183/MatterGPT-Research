@@ -1,0 +1,21 @@
+graph,label,adjustment,status,split,n_low,n_high,effect,ci_low,ci_high,cliffs_delta,distribution_overlap_pairwise,p_exploratory,interval,n_groups
+official,formation_energy_per_atom,all,UNIDENTIFIABLE_CONSTANT_RANK,,,,,,,,,,,
+mininn,formation_energy_per_atom,raw low(0–2) vs 3,estimated,train,81,1822,-0.18843799606003886,-0.4269108562007566,0.05717134599714089,-0.08442764022712801,0.915572359772872,0.19797541244208472,independent structure bootstrap,
+mininn,formation_energy_per_atom,raw low(0–2) vs 3,estimated,val,6,232,-0.42667077077522486,-1.2966072563199638,0.4600356707647346,-0.23132183908045978,0.7686781609195402,0.3350792471836781,independent structure bootstrap,
+mininn,formation_energy_per_atom,raw low(0–2) vs 3,estimated,test,8,230,0.5576161297786687,-0.1777229686064087,1.0517285460682797,0.3999999999999999,0.6000000000000001,0.054892039205472205,independent structure bootstrap,
+mininn,formation_energy_per_atom,element fractions,estimated exploratory,train,81,1822,0.18878140863736081,0.07179793063826917,0.30425163270111505,,,,"five-fold chemical-system crossfit residual slopes, cluster bootstrap conditional on residuals",
+mininn,formation_energy_per_atom,elements + size + transition-metal fraction,estimated exploratory,train,81,1822,0.18920313582482462,0.08608269742800204,0.30328298848117435,,,,"five-fold chemical-system crossfit residual slopes, cluster bootstrap conditional on residuals",
+mininn,formation_energy_per_atom,elements + size + transition-metal fraction + prototype/system proxy,estimated exploratory,train,81,1822,0.15816521158682575,0.043365669072883216,0.280151180263987,,,,"five-fold chemical-system crossfit residual slopes, cluster bootstrap conditional on residuals",
+mininn,formation_energy_per_atom,within chem_system,exploratory,train,13,18,0.024909994238406296,-0.06709267243959965,0.11559935635296559,,,,equal-stratum bootstrap,12
+mininn,formation_energy_per_atom,within reduced_formula,exploratory,train,1,1,-0.0048617433333317805,,,,,,equal-stratum bootstrap,1
+mininn,formation_energy_per_atom,within prototype_proxy,exploratory,train,22,112,0.2249623115625304,-0.22112168309340272,0.6945932480609686,,,,equal-stratum bootstrap,18
+official,band_gap,all,UNIDENTIFIABLE_CONSTANT_RANK,,,,,,,,,,,
+mininn,band_gap,raw low(0–2) vs 3,estimated,train,81,1822,0.3896298017373392,0.09263267969671078,0.7002544957887814,0.21956607174316645,0.7804339282568336,9.3665028984128e-05,independent structure bootstrap,
+mininn,band_gap,raw low(0–2) vs 3,estimated,val,6,232,1.3812228448275863,0.3015098706896553,2.484508444683908,0.625,0.375,0.004077114190903937,independent structure bootstrap,
+mininn,band_gap,raw low(0–2) vs 3,estimated,test,8,230,-0.3445779347826088,-0.8292713043478261,0.45178743478260847,-0.23206521739130437,0.7679347826086956,0.19876412153214662,independent structure bootstrap,
+mininn,band_gap,element fractions,estimated exploratory,train,81,1822,-0.018096524727802817,-0.24275385642686495,0.20030415446694103,,,,"five-fold chemical-system crossfit residual slopes, cluster bootstrap conditional on residuals",
+mininn,band_gap,elements + size + transition-metal fraction,estimated exploratory,train,81,1822,-0.019881237531490036,-0.24529488381044032,0.22409823479560215,,,,"five-fold chemical-system crossfit residual slopes, cluster bootstrap conditional on residuals",
+mininn,band_gap,elements + size + transition-metal fraction + prototype/system proxy,estimated exploratory,train,81,1822,-0.26279089751687007,-0.5529140963512892,0.0047754140383789185,,,,"five-fold chemical-system crossfit residual slopes, cluster bootstrap conditional on residuals",
+mininn,band_gap,within chem_system,exploratory,train,13,18,0.4530283333333333,-0.04146550000000007,1.0526686666666658,,,,equal-stratum bootstrap,12
+mininn,band_gap,within reduced_formula,exploratory,train,1,1,0.0,,,,,,equal-stratum bootstrap,1
+mininn,band_gap,within prototype_proxy,exploratory,train,22,112,-0.35750646604938274,-1.2318997256944446,0.3690257986111107,,,,equal-stratum bootstrap,18

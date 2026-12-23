@@ -1,0 +1,5 @@
+source,path,sha256,compositions,target_composition_overlap,claim
+B0 P93 via P82 D20000 rows,@PROJECT_ROOT@/experiments/P81_supervised_data_scaling/manifests/D20000_rows.json,2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2,18318,0,same grouped composition broader than exact structural exposure
+SLICES project v4 main data/train,@PROJECT_ROOT@/data/splits/train.csv,e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77,1874,0,"project exposure audit, not necessarily B0 training"
+SLICES project v4 main data/val,@PROJECT_ROOT@/data/splits/val.csv,e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880,238,0,"project exposure audit, not necessarily B0 training"
+SLICES project v4 main data/test,@PROJECT_ROOT@/data/splits/test.csv,8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502,238,0,"project exposure audit, not necessarily B0 training"

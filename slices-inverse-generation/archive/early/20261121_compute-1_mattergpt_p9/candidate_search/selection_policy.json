@@ -1,0 +1,78 @@
+{
+  "selected_beta": 0.05,
+  "beta_candidates": [
+    0.05,
+    0.15,
+    0.35
+  ],
+  "targets_ef_eg": [
+    [
+      -2.0,
+      1.0
+    ],
+    [
+      -1.0,
+      1.0
+    ],
+    [
+      -2.0,
+      0.0
+    ],
+    [
+      -1.0,
+      2.0
+    ]
+  ],
+  "tolerances_ef_eg": [
+    0.35,
+    0.35
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "budgets": [
+    8,
+    16,
+    32
+  ],
+  "random_seeds": [
+    91130,
+    91131,
+    91132,
+    91133,
+    91134,
+    91135,
+    91136,
+    91137,
+    91138,
+    91139,
+    91140,
+    91141,
+    91142,
+    91143,
+    91144,
+    91145,
+    91146,
+    91147,
+    91148,
+    91149
+  ],
+  "gp_mc_samples": 96,
+  "methods": [
+    "A1_point",
+    "A2_eform_proxy",
+    "A3_LCB",
+    "A3_UCB",
+    "A3_uncertainty_only",
+    "A3_joint_PoI",
+    "A3_EI",
+    "A4_diversity",
+    "A5_Pareto",
+    "A5_risk",
+    "A5_diversity",
+    "A6_qEI"
+  ],
+  "A2_status": "BLOCKED missing independent stability. A2_eform_proxy is only a heuristic",
+  "heldout_labels": "one frozen policy evaluation; no acquisition feedback"
+}

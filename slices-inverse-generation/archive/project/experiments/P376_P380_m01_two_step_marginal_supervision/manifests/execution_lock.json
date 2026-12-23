@@ -1,0 +1,23 @@
+{
+  "teacher_path": "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/runs/M3K2/step_2000/model.pt",
+  "teacher_sha256": "9c165e3e1e0310295fcb7071995a2b81483b0a3a0eb6423397daeffbb8a284e7",
+  "student_base_path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+  "student_base_sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+  "tokenizer_id_sha256": "68b449afb8afb26b96908edcb86c0040927d50bc6eafec3725e0c6fc1a6fc4b1",
+  "temperature": 1.0,
+  "forward_dtype": "float32",
+  "softmax_dtype": "float64",
+  "end_policy": "absorbing EOS",
+  "window": 415,
+  "source_hashes": {
+    "@PROJECT_ROOT@/experiments/P27_pretrain_transfer/data_manifest/A_train.csv": "aac01c61f3da4fe0421f2811df29b57dcfcda0232c387c9a08b213b8de14852d",
+    "@PROJECT_ROOT@/p15_20261122/src/constraints.py": "693fdfac638fea279b60f8d90c558d20a54cf6fd817f2458e080cee3f42e301f",
+    "@PROJECT_ROOT@/experiments/P30_constrained_curriculum/src/mask30.py": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+    "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/src/data45.py": "4892a87cfd355f534f80e9986ec69841fc98fe61e104b53d6574c39af0de9245",
+    "@PROJECT_ROOT@/experiments/P45_advanced_sequence_architecture/src/mtp45.py": "b673b0e380f032e615f124ff42103af63212f53a05b821eefa39c8cd1cda2b9e",
+    "@PROJECT_ROOT@/experiments/P46_mtp_k2_replication/src/arch46.py": "af9a5c41f3ade68490dd5a549e756fa16ecb897200caa3e569a50c4ac28b41a9",
+    "@PROJECT_ROOT@/experiments/P46_mtp_k2_replication/src/train46.py": "b3190f21adc3f01272c1a28016fef84ce8954da6f80cee6eb5ad09acfcd2c654",
+    "@PROJECT_ROOT@/experiments/P376_P380_m01_two_step_marginal_supervision/manifests/prereg.md": "0ec4232c668e821f2c1c00265122d42921927606892837248e84bb4370c3c0e1",
+    "@PROJECT_ROOT@/experiments/P376_P380_m01_two_step_marginal_supervision/src/probability_audit.py": "080a2b773d8dfb511f11925a1a7fe64cc6f66e58caf2930d7f6cae365956dabc"
+  }
+}

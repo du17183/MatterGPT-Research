@@ -1,0 +1,49 @@
+{
+  "go": true,
+  "parts": {
+    "Train": {
+      "eligible": 768,
+      "planned": 768,
+      "coverage": 1.0,
+      "ess_ge_12": 302,
+      "share_ess_ge_12": 0.3932291666666667,
+      "ess_median": 1.0468722757128326,
+      "mean_logmass_minus_best": 0.19118248974380062,
+      "n_can_wins": 633,
+      "min_len": 15,
+      "max_len": 375
+    },
+    "Validation": {
+      "eligible": 384,
+      "planned": 384,
+      "coverage": 1.0,
+      "ess_ge_12": 151,
+      "share_ess_ge_12": 0.3932291666666667,
+      "ess_median": 1.0511649450690368,
+      "mean_logmass_minus_best": 0.18250047862476163,
+      "n_can_wins": 319,
+      "min_len": 22,
+      "max_len": 392
+    }
+  },
+  "numerical": {
+    "gradients": [
+      -0.6652409557748217,
+      -0.24472847105479759,
+      -0.09003057317038043
+    ],
+    "full": 0.07484065425568358,
+    "mean_is": 0.07484065425568358,
+    "log_bias": -0.0574647220772011,
+    "support": 3,
+    "q": [
+      0.4,
+      0.35,
+      0.25
+    ]
+  },
+  "seconds": 100.56854166742414,
+  "failures": {},
+  "model_sha": "11b05527f4438ef111a6754b725e60a7fab49f664ee66de55364b838281aab2f",
+  "no_full_class": true
+}

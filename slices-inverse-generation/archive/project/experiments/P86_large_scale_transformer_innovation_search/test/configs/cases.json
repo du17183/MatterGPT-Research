@@ -1,0 +1,1628 @@
+{
+  "F0": {
+    "method": "Frozen",
+    "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+    "step": 0,
+    "n": 0,
+    "training_seed": 0,
+    "temperature": 0.9,
+    "tokens": 0,
+    "gpu_event_s": 0.0,
+    "exposures": 0,
+    "card": 0
+  },
+  "FT": {
+    "method": "Frozen",
+    "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+    "step": 0,
+    "n": 0,
+    "training_seed": 0,
+    "temperature": 1.08,
+    "tokens": 0,
+    "gpu_event_s": 0.0,
+    "exposures": 0,
+    "card": 6
+  },
+  "MLE-s2000": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MLE/step_2000.pt",
+    "sha256": "c60f0986036e7d4728725c3ef27bd0679aea3c86b139d1e3b1b181dfe6f490f6",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 156.2500784339906,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.787176615182676,
+      "wrong_nll": 0.8603664960255805,
+      "condition_delta": 0.07318988084290451,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-tokens": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MLE/tokens.pt",
+    "sha256": "ddff81a87d058b6b41600902ff6363e50b3e79b6c44e43c13352bf45c9a78b27",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 33.87568084335328,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9270007021116077,
+      "wrong_nll": 0.9775058427329476,
+      "condition_delta": 0.05050514062133989,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-clock": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MLE/clock.pt",
+    "sha256": "98f43b385eb6c8f3c77f0f26027116529ad715f7a443d6ae896ab0e5c4166810",
+    "step": 775,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3559432,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.011235229492215,
+    "exposures": 24800,
+    "card": 0,
+    "validation": {
+      "nll": 0.8808678389991801,
+      "wrong_nll": 0.9427043551107457,
+      "condition_delta": 0.06183651611156558,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-clock120": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MLE/clock120.pt",
+    "sha256": "f2fd065758a8de3d8985be31b6ac4e5ec5718f1299626d7e92568f029f3dcc93",
+    "step": 1543,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 7099341,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.05061798095718,
+    "exposures": 49376,
+    "card": 0,
+    "validation": {
+      "nll": 0.8172474171077097,
+      "wrong_nll": 0.8777312839246237,
+      "condition_delta": 0.06048386681691409,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s2000": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/K2/step_2000.pt",
+    "sha256": "34dc0a7a3c49151a7662b07211fb9c5633bd281574047c9c51a1714b76da5e61",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 9142727,
+    "gpu_event_s": 160.67503901290908,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8174576338238335,
+      "wrong_nll": 0.8972052804031425,
+      "condition_delta": 0.07974764657930905,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-tokens": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/K2/tokens.pt",
+    "sha256": "65127f0fd9f3d86a2ac9b291bb3d1d0832c6235825e3881fc90a24330f35b0c4",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 1986112,
+    "gpu_event_s": 36.632455150604216,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9730621538052768,
+      "wrong_nll": 1.0365818155038047,
+      "condition_delta": 0.06351966169852791,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-clock": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/K2/clock.pt",
+    "sha256": "199764e3d96d12dd9029b07d9d4cba7393b0a0f3858f8e677aaf294a11035331",
+    "step": 713,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3279705,
+    "auxiliary_tokens": 3256889,
+    "gpu_event_s": 60.050395736694355,
+    "exposures": 22816,
+    "card": 6,
+    "validation": {
+      "nll": 0.9318638486810802,
+      "wrong_nll": 0.9873952966128448,
+      "condition_delta": 0.055531447931764615,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-clock120": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/K2/clock120.pt",
+    "sha256": "05dfc2d6bd16263738b805e7ead3cfc7d437249b77f696fadf461e7a5218297b",
+    "step": 1429,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6573278,
+    "auxiliary_tokens": 6527550,
+    "gpu_event_s": 120.0459042625428,
+    "exposures": 45728,
+    "card": 6,
+    "validation": {
+      "nll": 0.8540099397088751,
+      "wrong_nll": 0.9286267907649076,
+      "condition_delta": 0.0746168510560326,
+      "valid_tokens": 34152
+    }
+  },
+  "DepthAttention-s2000": {
+    "method": "DepthAttention",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DepthAttention/step_2000.pt",
+    "sha256": "de91171e2bd9175beb68b2de4f4af2c6eb4d9b3c8a0afb0838ea2fdb2d64c50b",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 195.2036006660462,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.787215943469407,
+      "wrong_nll": 0.8604837445750341,
+      "condition_delta": 0.07326780110562706,
+      "valid_tokens": 34152
+    }
+  },
+  "DepthAttention-tokens": {
+    "method": "DepthAttention",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DepthAttention/tokens.pt",
+    "sha256": "a9b2784ea996b5e6006a3598097866ded29f1f7610186317f30bb1ea78bf905a",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 42.22863015365601,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9269542287512444,
+      "wrong_nll": 0.9772897462538798,
+      "condition_delta": 0.05033551750263528,
+      "valid_tokens": 34152
+    }
+  },
+  "DepthAttention-clock": {
+    "method": "DepthAttention",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DepthAttention/clock.pt",
+    "sha256": "e53c764e69180024eaefcd5628d104f7a9077dbf02f536d53638a4705a3c5b72",
+    "step": 617,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2838600,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.067215431213356,
+    "exposures": 19744,
+    "card": 0,
+    "validation": {
+      "nll": 0.8995291056915591,
+      "wrong_nll": 0.9547826892515903,
+      "condition_delta": 0.05525358356003126,
+      "valid_tokens": 34152
+    }
+  },
+  "DepthAttention-clock120": {
+    "method": "DepthAttention",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DepthAttention/clock120.pt",
+    "sha256": "f1be57c74ee1a10a103bd117370ec6227cd138b2efff923aef0952f8a6e163ae",
+    "step": 1244,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 5725572,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.02709376907339,
+    "exposures": 39808,
+    "card": 0,
+    "validation": {
+      "nll": 0.8330825802089739,
+      "wrong_nll": 0.8946131020190985,
+      "condition_delta": 0.06153052181012459,
+      "valid_tokens": 34152
+    }
+  },
+  "M3Former-s2000": {
+    "method": "M3Former",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/M3Former/step_2000.pt",
+    "sha256": "3104241a3eaf508807fd6c204660bbdc571440d1d4a1a907c7477a5d4d6a48b3",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 355.18208364105254,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7798766339235714,
+      "wrong_nll": 0.8536715513092206,
+      "condition_delta": 0.07379491738564908,
+      "valid_tokens": 34152
+    }
+  },
+  "M3Former-tokens": {
+    "method": "M3Former",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/M3Former/tokens.pt",
+    "sha256": "11e2651cf0813ee3aa1f85cf1090ce986221cbd697281a537a12aee0a75ad73c",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 86.28272963714602,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9242842730774369,
+      "wrong_nll": 0.9757808453865257,
+      "condition_delta": 0.05149657230908878,
+      "valid_tokens": 34152
+    }
+  },
+  "M3Former-clock": {
+    "method": "M3Former",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/M3Former/clock.pt",
+    "sha256": "27b572082bf0b2091eb1caa515447e4c338c5f6fe2a23a84e1371490f4a1cdd4",
+    "step": 300,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1387076,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.07014847564694,
+    "exposures": 9600,
+    "card": 6,
+    "validation": {
+      "nll": 0.9507377554812401,
+      "wrong_nll": 1.0085825380605455,
+      "condition_delta": 0.057844782579305386,
+      "valid_tokens": 34152
+    }
+  },
+  "M3Former-clock120": {
+    "method": "M3Former",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/M3Former/clock120.pt",
+    "sha256": "31299f34db1456a893bc953779129316aab8e1657a073ab350af862922b3e946",
+    "step": 606,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2784813,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.02082294464117,
+    "exposures": 19392,
+    "card": 6,
+    "validation": {
+      "nll": 0.8959102778056098,
+      "wrong_nll": 0.9560257211784815,
+      "condition_delta": 0.06011544337287165,
+      "valid_tokens": 34152
+    }
+  },
+  "DCA-s2000": {
+    "method": "DCA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DCA/step_2000.pt",
+    "sha256": "f9a3c34756d1192490fe081036f00e8903f01ad7a96d589395727f4e38104c7f",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 394.2072134780881,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.78348871348585,
+      "wrong_nll": 0.8574267360806103,
+      "condition_delta": 0.07393802259476019,
+      "valid_tokens": 34152
+    }
+  },
+  "DCA-tokens": {
+    "method": "DCA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DCA/tokens.pt",
+    "sha256": "4e435235c65a8dfa34c5e23eb8a787842dd3f157ae9b2c2a344ddd20e4e57c84",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 84.98084246826173,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9263768574760903,
+      "wrong_nll": 0.976778735877703,
+      "condition_delta": 0.05040187840161264,
+      "valid_tokens": 34152
+    }
+  },
+  "DCA-clock": {
+    "method": "DCA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DCA/clock.pt",
+    "sha256": "4af0483634737a7685e85cd0c6a486d71169dc1f31db1c237940642a13d27369",
+    "step": 309,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1428608,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.10629738616943,
+    "exposures": 9888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9513686522579662,
+      "wrong_nll": 1.0096456063494634,
+      "condition_delta": 0.058276954091497205,
+      "valid_tokens": 34152
+    }
+  },
+  "DCA-clock120": {
+    "method": "DCA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DCA/clock120.pt",
+    "sha256": "3cb3acc474cbe3dc1ca2a62462f36dc8709e6c08dfe976818cd8e053832d1c12",
+    "step": 615,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2827902,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.13073326110838,
+    "exposures": 19680,
+    "card": 0,
+    "validation": {
+      "nll": 0.9007694640241146,
+      "wrong_nll": 0.9541559279677069,
+      "condition_delta": 0.05338646394359225,
+      "valid_tokens": 34152
+    }
+  },
+  "mHC-tokens": {
+    "method": "mHC",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/mHC/tokens.pt",
+    "sha256": "f4af644d47c23a54c9fc6ced2c1c61cc68ee3123151910ca7b3819630e5cf0fa",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 78.03594619750974,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9234206449178489,
+      "wrong_nll": 0.972800674134659,
+      "condition_delta": 0.049380029216810145,
+      "valid_tokens": 34152
+    }
+  },
+  "mHC-clock": {
+    "method": "mHC",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/mHC/clock.pt",
+    "sha256": "c72d01be5a6eca2187a36ef3987ecf0a276a015050ac626dad736a89202390bc",
+    "step": 333,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1537731,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.005238815307614,
+    "exposures": 10656,
+    "card": 6,
+    "validation": {
+      "nll": 0.9476146219932214,
+      "wrong_nll": 1.0019261817458531,
+      "condition_delta": 0.05431155975263162,
+      "valid_tokens": 34152
+    }
+  },
+  "mHC-clock120": {
+    "method": "mHC",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/mHC/clock120.pt",
+    "sha256": "cde6f71bc0eb9d8a0ccf524d2b7ef2cab9b9fcd8e194ab71bac57988bb96695b",
+    "step": 672,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3091374,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.09566259002676,
+    "exposures": 21504,
+    "card": 6,
+    "validation": {
+      "nll": 0.8889417579062903,
+      "wrong_nll": 0.9454838173482703,
+      "condition_delta": 0.05654205944197997,
+      "valid_tokens": 34152
+    }
+  },
+  "HiRes-tokens": {
+    "method": "HiRes",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/HiRes/tokens.pt",
+    "sha256": "91d18f6edd954853412bce33170186a28e74fea3f1b74fd23b9f72e926d53e30",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 39.12878092575074,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9280808914123807,
+      "wrong_nll": 0.9784430805205405,
+      "condition_delta": 0.050362189108159844,
+      "valid_tokens": 34152
+    }
+  },
+  "HiRes-clock": {
+    "method": "HiRes",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/HiRes/clock.pt",
+    "sha256": "bf7142167938468d09aac6721c9e701b43372b16a6f681884fe657feb9e07457",
+    "step": 668,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3071643,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.00921409606938,
+    "exposures": 21376,
+    "card": 0,
+    "validation": {
+      "nll": 0.8913269829320025,
+      "wrong_nll": 0.9462766810417399,
+      "condition_delta": 0.05494969810973735,
+      "valid_tokens": 34152
+    }
+  },
+  "HiRes-clock120": {
+    "method": "HiRes",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/HiRes/clock120.pt",
+    "sha256": "03d2463fb718aeae3b346b6c91774df4e5760c916e703afbbf07830fbd760427",
+    "step": 1336,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6145573,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.01356612777717,
+    "exposures": 42752,
+    "card": 0,
+    "validation": {
+      "nll": 0.8279122455138517,
+      "wrong_nll": 0.8981182413822763,
+      "condition_delta": 0.07020599586842462,
+      "valid_tokens": 34152
+    }
+  },
+  "VWN-s2000": {
+    "method": "VWN",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/VWN/step_2000.pt",
+    "sha256": "226ff958d6841a934094dbac1c18a8bf8821a0e17be320a8a9e96bacf812ce33",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 345.70234619140655,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7851917358884546,
+      "wrong_nll": 0.8594764822063862,
+      "condition_delta": 0.0742847463179316,
+      "valid_tokens": 34152
+    }
+  },
+  "VWN-tokens": {
+    "method": "VWN",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/VWN/tokens.pt",
+    "sha256": "94f141a25779ffed7e39e52464be74a0896fe77c4b8898496caeec665d706372",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 85.21608587646489,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9265389816630889,
+      "wrong_nll": 0.9772805102007203,
+      "condition_delta": 0.0507415285376314,
+      "valid_tokens": 34152
+    }
+  },
+  "VWN-clock": {
+    "method": "VWN",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/VWN/clock.pt",
+    "sha256": "d25c8add3d0f6906146bf8dc1f479504356be9b4e4d9cbb3a505b10a45aaff87",
+    "step": 306,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1414201,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.10092358398439,
+    "exposures": 9792,
+    "card": 6,
+    "validation": {
+      "nll": 0.9475436144730726,
+      "wrong_nll": 1.0076710425542428,
+      "condition_delta": 0.06012742808117021,
+      "valid_tokens": 34152
+    }
+  },
+  "VWN-clock120": {
+    "method": "VWN",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/VWN/clock120.pt",
+    "sha256": "9d56acb78a70810be6199657b5d07a8fa7ce670198f48bcdf23896f4d6615483",
+    "step": 617,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2838600,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.02626757812509,
+    "exposures": 19744,
+    "card": 6,
+    "validation": {
+      "nll": 0.8991513890051736,
+      "wrong_nll": 0.9546433478056281,
+      "condition_delta": 0.055491958800454586,
+      "valid_tokens": 34152
+    }
+  },
+  "AttnRes-tokens": {
+    "method": "AttnRes",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AttnRes/tokens.pt",
+    "sha256": "44c536904cfd0dc11ea4984a3fcb4d88bee37b3d860d5ced69819704d00c396e",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 89.6538251190185,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9217673485104276,
+      "wrong_nll": 0.971686539479066,
+      "condition_delta": 0.049919190968638366,
+      "valid_tokens": 34152
+    }
+  },
+  "AttnRes-clock": {
+    "method": "AttnRes",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AttnRes/clock.pt",
+    "sha256": "bee0af819f319a53dc511e84c1ea77b41d1d730955b95cc679759a917e5af369",
+    "step": 284,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1315864,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.007113250732395,
+    "exposures": 9088,
+    "card": 0,
+    "validation": {
+      "nll": 0.9522312867554883,
+      "wrong_nll": 1.0044042748571642,
+      "condition_delta": 0.05217298810167596,
+      "valid_tokens": 34152
+    }
+  },
+  "AttnRes-clock120": {
+    "method": "AttnRes",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AttnRes/clock120.pt",
+    "sha256": "42717a9a3500ad08ffef6fc5ebb258fb92a7b2fe7d1eba0d640363aec42eaca4",
+    "step": 580,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2665188,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.14225020599358,
+    "exposures": 18560,
+    "card": 0,
+    "validation": {
+      "nll": 0.8945921922238266,
+      "wrong_nll": 0.9515857102301841,
+      "condition_delta": 0.05699351800635761,
+      "valid_tokens": 34152
+    }
+  },
+  "SATFormer-s2000": {
+    "method": "SATFormer",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SATFormer/step_2000.pt",
+    "sha256": "5ca69e066cefe9635f8d3c074e1cb5bd15fd642c67de243230f50c17b602ca11",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 136.38654446792611,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7782915677865682,
+      "wrong_nll": 0.8509578244639773,
+      "condition_delta": 0.07266625667740909,
+      "valid_tokens": 34152
+    }
+  },
+  "SATFormer-tokens": {
+    "method": "SATFormer",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SATFormer/tokens.pt",
+    "sha256": "b1be2d1f504effda977b7cf865f6745b6e48ff5e4a5abacea6b73b3bef47f118",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 29.245219287872313,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9263922735354079,
+      "wrong_nll": 0.976858525511866,
+      "condition_delta": 0.05046625197645819,
+      "valid_tokens": 34152
+    }
+  },
+  "SATFormer-clock": {
+    "method": "SATFormer",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SATFormer/clock.pt",
+    "sha256": "b0a2c741a9aa07c0fc06b69e6be056d04cf3db8f9f425e94f0b36d96ea2d38b0",
+    "step": 901,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 4135233,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.02260658645628,
+    "exposures": 28832,
+    "card": 6,
+    "validation": {
+      "nll": 0.8637477064277898,
+      "wrong_nll": 0.9253778017552962,
+      "condition_delta": 0.06163009532750644,
+      "valid_tokens": 34152
+    }
+  },
+  "SATFormer-clock120": {
+    "method": "SATFormer",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SATFormer/clock120.pt",
+    "sha256": "ee9cf8ed124e342d5ba67a7807e4236ce44ce79e36fa650df15beac5425a05a2",
+    "step": 1786,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 8220261,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.02246229934696,
+    "exposures": 57152,
+    "card": 6,
+    "validation": {
+      "nll": 0.7882375210055872,
+      "wrong_nll": 0.859346280306836,
+      "condition_delta": 0.07110875930124883,
+      "valid_tokens": 34152
+    }
+  },
+  "Differential-s2000": {
+    "method": "Differential",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Differential/step_2000.pt",
+    "sha256": "4297c56349f6e1483e11e5486e8c173596f670e2f6e0e30d89a10a89930111f7",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 227.73348896408086,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.7809146104581631,
+      "wrong_nll": 0.8581747670284225,
+      "condition_delta": 0.07726015657025943,
+      "valid_tokens": 34152
+    }
+  },
+  "Differential-tokens": {
+    "method": "Differential",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Differential/tokens.pt",
+    "sha256": "1df7a002ac5d9f19a9892adfc8a0ddbe3f09ad6d7dc973308faa509d201b4c06",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 50.05465138244625,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9297796139032396,
+      "wrong_nll": 0.9845596209821167,
+      "condition_delta": 0.05478000707887715,
+      "valid_tokens": 34152
+    }
+  },
+  "Differential-clock": {
+    "method": "Differential",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Differential/clock.pt",
+    "sha256": "4f42e0b3cc420047649f6be28fd8f72ebb50945abd980350183c5e1b69a30ea5",
+    "step": 523,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2409966,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.025636516571026,
+    "exposures": 16736,
+    "card": 0,
+    "validation": {
+      "nll": 0.9142668083585881,
+      "wrong_nll": 0.9674454825520376,
+      "condition_delta": 0.05317867419344951,
+      "valid_tokens": 34152
+    }
+  },
+  "Differential-clock120": {
+    "method": "Differential",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Differential/clock120.pt",
+    "sha256": "d493bb1de4165f535441ecf22bf67b2ff17656d7e8e0ce373c59720dcdd0b0d6",
+    "step": 1065,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 4894882,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.07914612197878,
+    "exposures": 34080,
+    "card": 0,
+    "validation": {
+      "nll": 0.8482715198322939,
+      "wrong_nll": 0.9121251163227996,
+      "condition_delta": 0.06385359649050568,
+      "valid_tokens": 34152
+    }
+  },
+  "AdaMTP-s1950": {
+    "method": "AdaMTP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AdaMTP/step_1950.pt",
+    "sha256": "1f5bb21bb6f5f0868cc68d5ae02e41148c3fbcd9d8d6b42518c51640a84e465c",
+    "step": 1950,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 8974111,
+    "auxiliary_tokens": 9773865,
+    "gpu_event_s": 170.9229580574036,
+    "exposures": 62400,
+    "card": 6,
+    "validation": {
+      "nll": 0.8187463885030525,
+      "wrong_nll": 0.8997136730588161,
+      "condition_delta": 0.08096728455576357,
+      "valid_tokens": 34152
+    }
+  },
+  "AdaMTP-tokens": {
+    "method": "AdaMTP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AdaMTP/tokens.pt",
+    "sha256": "6c99144327faa517b65c81cc62d53e1b2a109e801cdd78e466207fad22097d4a",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 2533702,
+    "gpu_event_s": 34.755577026367156,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9577588679835735,
+      "wrong_nll": 1.012599538489007,
+      "condition_delta": 0.05484067050543343,
+      "valid_tokens": 34152
+    }
+  },
+  "AdaMTP-clock": {
+    "method": "AdaMTP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AdaMTP/clock.pt",
+    "sha256": "16e620bd63c4ed3d36abeb0dcb9be851ca13dfa6e1869d84b238a5890d50bd65",
+    "step": 752,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3456888,
+    "auxiliary_tokens": 4049087,
+    "gpu_event_s": 60.08474338912957,
+    "exposures": 24064,
+    "card": 6,
+    "validation": {
+      "nll": 0.914007669870176,
+      "wrong_nll": 0.9865883286369576,
+      "condition_delta": 0.07258065876678159,
+      "valid_tokens": 34152
+    }
+  },
+  "AdaMTP-clock120": {
+    "method": "AdaMTP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/AdaMTP/clock120.pt",
+    "sha256": "0d1c0372eb27ed2309840fc8971ae93a9dd1fb846afc89adde46886cda833850",
+    "step": 1375,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6319182,
+    "auxiliary_tokens": 7022799,
+    "gpu_event_s": 120.0764248390197,
+    "exposures": 44000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8541129016853881,
+      "wrong_nll": 0.926298100821557,
+      "condition_delta": 0.07218519913616882,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumForward-tokens": {
+    "method": "MTPCurriculumForward",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumForward/tokens.pt",
+    "sha256": "e7d8d0975f14a610a41d7d878ee6e8c4898ef550d7c0944ea18cd5616a4c0dc9",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 35.21047235107422,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9271065271216272,
+      "wrong_nll": 0.9775077514219519,
+      "condition_delta": 0.05040122430032465,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumForward-clock": {
+    "method": "MTPCurriculumForward",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumForward/clock.pt",
+    "sha256": "7f47cc925f1c3c8d7467a0fa97ac30202ebd19c4fbcf1974fd9af4fb0ac87228",
+    "step": 744,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3422921,
+    "auxiliary_tokens": 352928,
+    "gpu_event_s": 60.041643348693896,
+    "exposures": 23808,
+    "card": 0,
+    "validation": {
+      "nll": 0.9311644607082857,
+      "wrong_nll": 0.979720511741397,
+      "condition_delta": 0.04855605103311116,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumForward-clock120": {
+    "method": "MTPCurriculumForward",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumForward/clock120.pt",
+    "sha256": "8b03eff574da3e56ceb6f89c46e677a3c5941f4014af8f6a43ce9332777242c5",
+    "step": 1521,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6999651,
+    "auxiliary_tokens": 4755787,
+    "gpu_event_s": 120.12482134628314,
+    "exposures": 48672,
+    "card": 0,
+    "validation": {
+      "nll": 0.8691593544576453,
+      "wrong_nll": 0.9294249694781327,
+      "condition_delta": 0.060265615020487454,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumReverse-s2000": {
+    "method": "MTPCurriculumReverse",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumReverse/step_2000.pt",
+    "sha256": "1d265bd15c7c2cac32772ae0308a36c4ca30cf4f5638d0487f062f3cc1bb15b4",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 9118843,
+    "gpu_event_s": 132.11975626373328,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8077361374276671,
+      "wrong_nll": 0.8793443977818832,
+      "condition_delta": 0.07160826035421608,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumReverse-tokens": {
+    "method": "MTPCurriculumReverse",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumReverse/tokens.pt",
+    "sha256": "b2ebf7f9ed515d50b2c39317ffe719e40f1eeb69ecd8942d327dd19d16c5ec00",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 3958336,
+    "gpu_event_s": 31.756796432495143,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9793290160360758,
+      "wrong_nll": 1.0345549057339247,
+      "condition_delta": 0.05522588969784895,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumReverse-clock": {
+    "method": "MTPCurriculumReverse",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumReverse/clock.pt",
+    "sha256": "330193e828bdce5732bcbe76b914dea623dc64f7619c7783e17d608b7445ae7d",
+    "step": 874,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 4008471,
+    "auxiliary_tokens": 7005344,
+    "gpu_event_s": 60.02046786117562,
+    "exposures": 27968,
+    "card": 6,
+    "validation": {
+      "nll": 0.9216399345835804,
+      "wrong_nll": 0.9762642619815914,
+      "condition_delta": 0.0546243273980111,
+      "valid_tokens": 34152
+    }
+  },
+  "MTPCurriculumReverse-clock120": {
+    "method": "MTPCurriculumReverse",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MTPCurriculumReverse/clock120.pt",
+    "sha256": "73743996941f8c014f5578c8c4d5a2a07b8d785c4e261e741cd7d7a0d16e9fd9",
+    "step": 1812,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 8336899,
+    "auxiliary_tokens": 9118843,
+    "gpu_event_s": 120.04108096694969,
+    "exposures": 57984,
+    "card": 6,
+    "validation": {
+      "nll": 0.8168554424429755,
+      "wrong_nll": 0.8920152404599292,
+      "condition_delta": 0.07515979801695362,
+      "valid_tokens": 34152
+    }
+  },
+  "FSP-tokens": {
+    "method": "FSP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/FSP/tokens.pt",
+    "sha256": "f06d868ebfb0c3f4869cc6188a7d7f566151f70b28a4779a79b196a32eaf6969",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 1986112,
+    "gpu_event_s": 35.34889658737182,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9284735094554308,
+      "wrong_nll": 0.9791738760781304,
+      "condition_delta": 0.050700366622699625,
+      "valid_tokens": 34152
+    }
+  },
+  "FSP-clock": {
+    "method": "FSP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/FSP/clock.pt",
+    "sha256": "d11dd23def38496e3d3a7760e8b8a63dcfe478fce1128e7ffc9cbcc4d229ffe6",
+    "step": 744,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3422921,
+    "auxiliary_tokens": 3399113,
+    "gpu_event_s": 60.11353990936283,
+    "exposures": 23808,
+    "card": 0,
+    "validation": {
+      "nll": 0.8759624331973146,
+      "wrong_nll": 0.9344117519140076,
+      "condition_delta": 0.05844931871669302,
+      "valid_tokens": 34152
+    }
+  },
+  "FSP-clock120": {
+    "method": "FSP",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/FSP/clock120.pt",
+    "sha256": "d9dc5a29443af685e91aa58284a73bfb0e110f7e2ed7b744e44d2436833b6bb2",
+    "step": 1497,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6887424,
+    "auxiliary_tokens": 6839520,
+    "gpu_event_s": 120.03702988052359,
+    "exposures": 47904,
+    "card": 0,
+    "validation": {
+      "nll": 0.8132149720253389,
+      "wrong_nll": 0.881954748029032,
+      "condition_delta": 0.06873977600369305,
+      "valid_tokens": 34152
+    }
+  },
+  "MBF-s2000": {
+    "method": "MBF",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MBF/step_2000.pt",
+    "sha256": "9dff277a141246713c643d5497d8b04fee990e285bda3da4b8ca788a66592615",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 218.0945320739748,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7871725654736088,
+      "wrong_nll": 0.8604968444724138,
+      "condition_delta": 0.07332427899880498,
+      "valid_tokens": 34152
+    }
+  },
+  "MBF-tokens": {
+    "method": "MBF",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MBF/tokens.pt",
+    "sha256": "1ac31e6356265490a2293ebf59f71aa4b5a54cca1a64ae2d555991449c1c0106",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 42.54521002960205,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9270613405178961,
+      "wrong_nll": 0.9774330694967535,
+      "condition_delta": 0.05037172897885739,
+      "valid_tokens": 34152
+    }
+  },
+  "MBF-clock": {
+    "method": "MBF",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MBF/clock.pt",
+    "sha256": "f734b1a4e77bbcb52810bb98a233cf9c86b4dc7d994109359fb3399fb272447a",
+    "step": 590,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2713066,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.07149422836302,
+    "exposures": 18880,
+    "card": 6,
+    "validation": {
+      "nll": 0.8970479315129788,
+      "wrong_nll": 0.9512683102609291,
+      "condition_delta": 0.05422037874795034,
+      "valid_tokens": 34152
+    }
+  },
+  "MBF-clock120": {
+    "method": "MBF",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MBF/clock120.pt",
+    "sha256": "0db57dd7803495e3d24a898bc4621d7d830b92d186588964222ef2b6517781e7",
+    "step": 1126,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 5178038,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.00925699996962,
+    "exposures": 36032,
+    "card": 6,
+    "validation": {
+      "nll": 0.8415374541399936,
+      "wrong_nll": 0.9045727377503057,
+      "condition_delta": 0.06303528361031199,
+      "valid_tokens": 34152
+    }
+  },
+  "DyT-tokens": {
+    "method": "DyT",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DyT/tokens.pt",
+    "sha256": "d8a2254868b78dcae8e51a1e0e56c34a77b119c4f519a79dbc7129c305937c30",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 30.09060267639158,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9266109471020639,
+      "wrong_nll": 0.9770757121597472,
+      "condition_delta": 0.0504647650576833,
+      "valid_tokens": 34152
+    }
+  },
+  "DyT-clock": {
+    "method": "DyT",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DyT/clock.pt",
+    "sha256": "c284b7cf896b49d2aba2ca4da95cc49e491c0e60b3aa0a9212ad6f2dba3fdcc1",
+    "step": 786,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3608140,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.04470201873779,
+    "exposures": 25152,
+    "card": 0,
+    "validation": {
+      "nll": 0.873231949921262,
+      "wrong_nll": 0.9387589376685938,
+      "condition_delta": 0.06552698774733177,
+      "valid_tokens": 34152
+    }
+  },
+  "DyT-clock120": {
+    "method": "DyT",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/DyT/clock120.pt",
+    "sha256": "a9c1590013a7fa535203453c5d21cf7714fb0b9a994c6ece2bb08e3f5b9d08dd",
+    "step": 1417,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6517520,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.00722397994986,
+    "exposures": 45344,
+    "card": 0,
+    "validation": {
+      "nll": 0.8210326583694312,
+      "wrong_nll": 0.8896078617742006,
+      "condition_delta": 0.06857520340476948,
+      "valid_tokens": 34152
+    }
+  },
+  "xIELU-tokens": {
+    "method": "xIELU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/xIELU/tokens.pt",
+    "sha256": "794527587f86bd9085d1a6cb480f40f763c1bc55ae4ca98757002addde818ab8",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 66.10383801269533,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.9270186523666257,
+      "wrong_nll": 0.9775573523157959,
+      "condition_delta": 0.050538699949170256,
+      "valid_tokens": 34152
+    }
+  },
+  "xIELU-clock": {
+    "method": "xIELU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/xIELU/clock.pt",
+    "sha256": "beb82948f97111867fde687a19033aecd29e5139c4084b3b19581a5fd0f2d44f",
+    "step": 394,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1816260,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.08533029937745,
+    "exposures": 12608,
+    "card": 6,
+    "validation": {
+      "nll": 0.9314995035406968,
+      "wrong_nll": 0.9859089354324966,
+      "condition_delta": 0.05440943189179989,
+      "valid_tokens": 34152
+    }
+  },
+  "xIELU-clock120": {
+    "method": "xIELU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/xIELU/clock120.pt",
+    "sha256": "9df8424c3550643d98acb0b145f485c9f00ef39ef1b5e08ce4f5113264d91ede",
+    "step": 795,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3649761,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.03766211700434,
+    "exposures": 25440,
+    "card": 6,
+    "validation": {
+      "nll": 0.8775812266553752,
+      "wrong_nll": 0.939684537457314,
+      "condition_delta": 0.06210331080193876,
+      "valid_tokens": 34152
+    }
+  },
+  "Engram-s2000": {
+    "method": "Engram",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Engram/step_2000.pt",
+    "sha256": "0788a0710f96204a9a0c1ad3db543afe12ecc2f186ab9f8abd93e47b87258321",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 180.12304881668112,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.7859602763072532,
+      "wrong_nll": 0.8593348317471341,
+      "condition_delta": 0.0733745554398809,
+      "valid_tokens": 34152
+    }
+  },
+  "Engram-tokens": {
+    "method": "Engram",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Engram/tokens.pt",
+    "sha256": "d833c122e4f35b9f3c0c00b5759059aee99a31cdaff5afc14bee191b1ee0d09f",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 39.571944835662826,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9270035722937621,
+      "wrong_nll": 0.9774565528052895,
+      "condition_delta": 0.05045298051152751,
+      "valid_tokens": 34152
+    }
+  },
+  "Engram-clock": {
+    "method": "Engram",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Engram/clock.pt",
+    "sha256": "76397acad7f049261b13eeb2a0140be8d3473b46abc3d862dd7ca0a4aeb29b06",
+    "step": 661,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3039865,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.06116035461424,
+    "exposures": 21152,
+    "card": 0,
+    "validation": {
+      "nll": 0.8948699743861084,
+      "wrong_nll": 0.9602300161833952,
+      "condition_delta": 0.06536004179728676,
+      "valid_tokens": 34152
+    }
+  },
+  "Engram-clock120": {
+    "method": "Engram",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/Engram/clock120.pt",
+    "sha256": "1aee177487d585b54cf243b0da395df0a1e82c8647256ce43bf2580489215c05",
+    "step": 1326,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6100958,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.05662306976322,
+    "exposures": 42432,
+    "card": 0,
+    "validation": {
+      "nll": 0.8281258542634308,
+      "wrong_nll": 0.8953176799103091,
+      "condition_delta": 0.0671918256468783,
+      "valid_tokens": 34152
+    }
+  },
+  "HyperConnections-tokens": {
+    "method": "HyperConnections",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/HyperConnections/tokens.pt",
+    "sha256": "71f89b4b6f58e6b920442b65e7a3aa2a84d6c7df15ceeaf61dccf30c61bdd742",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 82.74417427062988,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.922724591789326,
+      "wrong_nll": 0.9761992486027539,
+      "condition_delta": 0.053474656813427834,
+      "valid_tokens": 34152
+    }
+  },
+  "HyperConnections-clock": {
+    "method": "HyperConnections",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/HyperConnections/clock.pt",
+    "sha256": "9d9633abd9812589d57ec1e767f6eec364d4f200f3a47dc8f61419a8dc2cc689",
+    "step": 330,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 1524026,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.07614736938477,
+    "exposures": 10560,
+    "card": 6,
+    "validation": {
+      "nll": 0.9405048090670477,
+      "wrong_nll": 0.996749298889203,
+      "condition_delta": 0.056244489822155366,
+      "valid_tokens": 34152
+    }
+  },
+  "HyperConnections-clock120": {
+    "method": "HyperConnections",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/HyperConnections/clock120.pt",
+    "sha256": "144de77bee88bd0c562620cdfa1348cb38026623f11abc88425a9e88cfe2c268",
+    "step": 586,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2694375,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.04871426391605,
+    "exposures": 18752,
+    "card": 6,
+    "validation": {
+      "nll": 0.8959002411038793,
+      "wrong_nll": 0.9496721315506779,
+      "condition_delta": 0.053771890446798504,
+      "valid_tokens": 34152
+    }
+  },
+  "MegaEMA-s2000": {
+    "method": "MegaEMA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MegaEMA/step_2000.pt",
+    "sha256": "b0fe0ea32b071767d2434585661bd175b49438e8bb0a172e122fc71af3ee5bba",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 171.73153121948235,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.7865414721090639,
+      "wrong_nll": 0.8602804513244557,
+      "condition_delta": 0.07373897921539185,
+      "valid_tokens": 34152
+    }
+  },
+  "MegaEMA-tokens": {
+    "method": "MegaEMA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MegaEMA/tokens.pt",
+    "sha256": "c2c42b05e3466e88baae9137b0470fd9947914094e79ebdf23987f66bb21ec28",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 44.023164566040045,
+    "exposures": 13888,
+    "card": 0,
+    "validation": {
+      "nll": 0.9267646716277139,
+      "wrong_nll": 0.9771855439869462,
+      "condition_delta": 0.050420872359232254,
+      "valid_tokens": 34152
+    }
+  },
+  "MegaEMA-clock": {
+    "method": "MegaEMA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MegaEMA/clock.pt",
+    "sha256": "a77e411d6f0f2911ce39d6adfbeb516055590190d35b9b0a71a15d633a281247",
+    "step": 596,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2739693,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.09809564971923,
+    "exposures": 19072,
+    "card": 0,
+    "validation": {
+      "nll": 0.9014925426162359,
+      "wrong_nll": 0.958153716404786,
+      "condition_delta": 0.05666117378855008,
+      "valid_tokens": 34152
+    }
+  },
+  "MegaEMA-clock120": {
+    "method": "MegaEMA",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/MegaEMA/clock120.pt",
+    "sha256": "46a693153b8f63b01dd570fef6ecf79ef03976369e78f2ab66734b590571526f",
+    "step": 1265,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 5819474,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.02339696884134,
+    "exposures": 40480,
+    "card": 0,
+    "validation": {
+      "nll": 0.8380880885281701,
+      "wrong_nll": 0.900584331913669,
+      "condition_delta": 0.06249624338549902,
+      "valid_tokens": 34152
+    }
+  },
+  "SquaredReLU-s2000": {
+    "method": "SquaredReLU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SquaredReLU/step_2000.pt",
+    "sha256": "30dce5d73d42f98d652104aa8145193eaeaf603e80c87938d21ad5a48988f53d",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 9206727,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 179.6697369079591,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7870257250959406,
+      "wrong_nll": 0.8601488840331459,
+      "condition_delta": 0.07312315893720536,
+      "valid_tokens": 34152
+    }
+  },
+  "SquaredReLU-tokens": {
+    "method": "SquaredReLU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SquaredReLU/tokens.pt",
+    "sha256": "8b2355eec2cccaa7ab0a88a6225ef548048a6c005a7aa753634f2b61a7f5a3dc",
+    "step": 434,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 2000000,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 39.34743761444096,
+    "exposures": 13888,
+    "card": 6,
+    "validation": {
+      "nll": 0.926914321424029,
+      "wrong_nll": 0.9772931776048986,
+      "condition_delta": 0.050378856180869715,
+      "valid_tokens": 34152
+    }
+  },
+  "SquaredReLU-clock": {
+    "method": "SquaredReLU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SquaredReLU/clock.pt",
+    "sha256": "541a22e96c45838c266b69fc679dc95e8e0c3b2c49e85889f53174b3a5864d0b",
+    "step": 667,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 3067529,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 60.01705310440072,
+    "exposures": 21344,
+    "card": 6,
+    "validation": {
+      "nll": 0.8885499691064029,
+      "wrong_nll": 0.9443710337871409,
+      "condition_delta": 0.05582106468073795,
+      "valid_tokens": 34152
+    }
+  },
+  "SquaredReLU-clock120": {
+    "method": "SquaredReLU",
+    "path": "@PROJECT_ROOT@/experiments/P86_large_scale_transformer_innovation_search/training/SquaredReLU/clock120.pt",
+    "sha256": "af3b96ca72e5515b3f867caea9e19f6c59e0fcef2f00383eb7a82884e1e4bc7d",
+    "step": 1338,
+    "n": 20000,
+    "training_seed": 8600,
+    "temperature": 0.9,
+    "tokens": 6154155,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 120.00370428848287,
+    "exposures": 42816,
+    "card": 6,
+    "validation": {
+      "nll": 0.8260929217576478,
+      "wrong_nll": 0.8955220025661931,
+      "condition_delta": 0.06942908080854525,
+      "valid_tokens": 34152
+    }
+  }
+}

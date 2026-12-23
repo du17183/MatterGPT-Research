@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "directions": 10,
+  "states": {
+    "DATA_BLOCKED": 3,
+    "STOP": 4,
+    "INCONCLUSIVE": 1,
+    "CONDITIONAL_GO": 1,
+    "DEPENDENCY_BLOCKED": 1
+  },
+  "n_reports": 16,
+  "gpu_h": 0.06356686585479313,
+  "leases": 3,
+  "current_gpu_released": true,
+  "confirmations": 0,
+  "final_sealed": 160,
+  "requests": {
+    "codec_pilot": {
+      "CURRENT__C2__center": 256,
+      "bpe": 256,
+      "event": 256,
+      "native": 256
+    },
+    "edit_pilot": {
+      "CURRENT__C2__center": 128,
+      "ordinary_infill": 128,
+      "periodic_neighborhood": 128,
+      "random_edit": 128
+    }
+  }
+}

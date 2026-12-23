@@ -1,0 +1,8 @@
+metric,value,source,scope
+check,"""真实冻结 logits 上接条件低秩残差并反传""",I06_conditional_adapter/cpu_check.json,CPU真实前缀
+unit,"""CPU真实前缀""",I06_conditional_adapter/cpu_check.json,CPU真实前缀
+queries,4,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+zero_anchor_bitwise,true,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+first_step_condition_gradient_zero,true,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+after_nonzero_readout_condition_grad_norm,0.001701215747743845,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P80_lora_k2_low_resource_replication/README.md,本轮

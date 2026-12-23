@@ -1,0 +1,53 @@
+{
+  "id": "AgS_cutoff_base",
+  "formula": "AgS",
+  "mode": "scf",
+  "grid": [
+    9,
+    9,
+    9
+  ],
+  "input_no_symmetry_nk": 729,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "staggered",
+  "cutoff_wfc_Ry": 55,
+  "cutoff_rho_Ry": 280,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/AgS_cutoff_base/input.in"
+  ],
+  "input_sha256": "2e8884d4a647a97a97be1d857618014129ed26c7dc52aaed96d76d7db90ed1c6",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795255595.679605
+}

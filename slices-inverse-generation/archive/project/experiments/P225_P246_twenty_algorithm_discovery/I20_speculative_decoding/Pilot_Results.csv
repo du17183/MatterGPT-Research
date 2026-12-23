@@ -1,0 +1,8 @@
+metric,value,source,scope
+check,"""枚举接受与回退后分布并读取 P33 实际端点""",I20_speculative_decoding/cpu_check.json,离散状态
+unit,"""离散状态""",I20_speculative_decoding/cpu_check.json,离散状态
+source,"""P33_exact_speculative_decoding/data/endpoint.json""",I20_speculative_decoding/cpu_check.json,离散状态
+exact_n,500,I20_speculative_decoding/cpu_check.json,离散状态
+max_total_variation,1.6089560239684886e-16,I20_speculative_decoding/cpu_check.json,离散状态
+historical_endpoint_top_level,"[""results"", ""worker_startup_s""]",I20_speculative_decoding/cpu_check.json,离散状态
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P33_exact_speculative_decoding/reports/P33_decision.md,本轮

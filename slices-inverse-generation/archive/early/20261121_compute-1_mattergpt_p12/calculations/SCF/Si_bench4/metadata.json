@@ -1,0 +1,49 @@
+{
+  "id": "Si_bench4",
+  "formula": "Si",
+  "mode": "scf",
+  "grid": [
+    7,
+    7,
+    7
+  ],
+  "input_no_symmetry_nk": 343,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "mpi": 4,
+  "spin": "none",
+  "cutoff_wfc_Ry": 30,
+  "cutoff_rho_Ry": 240,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_bench4/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8",
+    "mpirun",
+    "-np",
+    "4",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/Si_bench4/input.in"
+  ],
+  "input_sha256": "d178aba28593168dfaf4a318f49f593c503956ea1960ffc5f664102d762e198e",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795252016.2342508
+}

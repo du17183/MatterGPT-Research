@@ -1,0 +1,7 @@
+# Compression and measured trade-offs
+
+The x axis is the mean ratio of encoded to raw units over the same 512 validation structures. The three arms share the comparison against E2's approximate training FLOPs. The nearest BPE failed the joint compression tolerance, chiefly on the long-sequence tail. The points show the three frozen codecs and no fitted response to compression.
+
+**a**, Independent Seed 159501 screening in 128 composition groups of eight attempts, original P96 reasonable-CIF status and 20,000 within-stratum composition bootstrap draws (95% marginal interval). **b**, Five paired H20 FP32 repetitions after each arm replays its own exact support cache, using the same static batch-8 implementation. Centers are the median of each repetition's target-group median. Cold-support and original mixed-cache timing are part of the full performance tables. Bounds are the minimum and maximum of those five medians. **c**, Five other same-host paired development blocks. Qualified unique CIFs per minute uses the fixed K=8/R=3 rule and a blocked bootstrap 95% interval on count divided by wall time. Only complete five-block arms are plotted. A qualified CIF satisfies the frozen geometry and two proxy-property criteria, plus the P0 error cutoff and fingerprint requirement.
+
+The three y axes arise from different data panels. All comparison and failure rows are retained in the CSV and study archive. Numbers and policy decisions use the paired tables and the simultaneous quality bounds. No graphical elements were interpolated.

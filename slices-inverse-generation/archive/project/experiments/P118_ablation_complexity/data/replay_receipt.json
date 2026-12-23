@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "cohort": "P115",
+      "decode": "C0",
+      "pools": 312,
+      "path": "@PROJECT_ROOT@/experiments/P115_c2_d4_integrated_validation/data/test/pools.json",
+      "sha256": "85032c1db83026959241fa9ad795013e732ed3bc62bd97b1849abf9e12439b90"
+    },
+    {
+      "cohort": "P115",
+      "decode": "C2",
+      "pools": 312,
+      "path": "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/pools.json",
+      "sha256": "8ab670835fde8ddc66ffca1a7965d0cc0ae4db0fb05b7f931a411b1b5405def9"
+    },
+    {
+      "cohort": "P116",
+      "decode": "C0",
+      "pools": 384,
+      "path": "@PROJECT_ROOT@/experiments/P116_independent_target_generalization/data/test/pools.json",
+      "sha256": "d1d62aae467329e8257586384bed57dee50a2f9d3ccc3cf5b2ea2f28f264e220"
+    },
+    {
+      "cohort": "P116",
+      "decode": "C2",
+      "pools": 384,
+      "path": "@PROJECT_ROOT@/experiments/P116_independent_target_generalization/data/test/pools.json",
+      "sha256": "d1d62aae467329e8257586384bed57dee50a2f9d3ccc3cf5b2ea2f28f264e220"
+    }
+  ],
+  "CPU_s": 31.163465873338282,
+  "gpu_h": 0,
+  "K": 8,
+  "R": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "random_permutations": 16,
+  "bootstrap_reps": 20000,
+  "statistic": "target blocked paired percentile CI, exploratory"
+}

@@ -1,0 +1,58 @@
+{
+  "sha": "6d527bff51a806b3545e5dd6f74cbc756ad8d45cc3178199d5d4b96af52434aa",
+  "parent_proofs": {
+    "src/ar.py": "abbd24cabaf9704901189fe6be5c127f99531818dbbab4768c0c075613deb7d6",
+    "src/conditional.py": "01db7a48903446ba72eca13ff2da21ffbcfbe072fee85675793aa92bb26b28ee",
+    "src/generation.py": "c1df07a271492348b7e3c66deb4a6cd9a12b15727fe18ecf658dccd00f8cddc8",
+    "src/evaluation.py": "62677e5620ad88e9fa14963a7d3ab7cd4cbb258fb1029fc5795fde9539429702",
+    "src/analyze.py": "ce982b48bea56d705262833394acb9211e039c9a2e2add76dcf592429de3c92f",
+    "data/generation_checkpoint_lock.json": "6a605cdba1d0c6fbe04c58a5db7c79d47652731c9f0814bb6344b7c3e6576e89",
+    "data/generation_panels.json": "d806081894b5b4550f022e0074b52f0e72fecb32d443f1d3f2e75c60d280c002",
+    "data/data_receipt.json": "052642149f1fd2287477af0bfb9a7eacfa9016329d0f0d40dc36bcd78d0d79a3",
+    "data/labels.npz": "3a512b1146f39b01cecd5f1fd3802f6395b5ff5b7d29ddcb73423943ee373790",
+    "data/p197_ar/raw.jsonl": "a29d2d29151ea386166cfccb1efa5645b0d67642293d03a4c89f874e216bbb05",
+    "data/p197_diff/raw.jsonl": "44692ddfe4cae87e6c252dda8dcd0a8b600abaecbfa630a1313bb0cd6ffe254e",
+    "data/p197_ar/evaluation/work/endpoint_records.json": "7b19ee0ecf39013205d174a9a312bdb3c17a90dea3d15512aeee3e4d3382b4b3",
+    "data/p197_diff/evaluation/work/endpoint_records.json": "43e3a31ee8dc71ccc0deb68cb011ee9cb903aa71b0f8ffa97d4783f3c0e34f20",
+    "data/P197_MatterGPT_Fair_Comparison_pool_stats.json": "75b826bac126805938861d7c73fe038923b95f747f940a00b253f57161d1aa6d",
+    "reports/P197_Comparison_Readout.md": "2aa2c0fc4ad4706ea195a1d81e1816c9bbe60dbbc2b72b6ff29a3f4f9cce9cd2",
+    "reports/P199_GO_STOP_Decision.md": "3d875d7732d9586baa24613d73b5f61b6abb022c51e71782cb53016d402c65aa",
+    "reports/P199_Property_Response_Analysis.md": "b54a3572716ba78f11e7baddbbdacaebeeeb4fc3bd8aaf485594d3e0fa01e5db",
+    "reports/P199_Compute_Cost_Summary.md": "4ba9ff21294963943a7766d7777b0cd325564955a89258f7ea1f722b3e31f36f",
+    "reports/P199_Claim_Evidence_Matrix.md": "652c0c47c71aa5eb578313f84db7f63314b244757ec6a7a15a2f71897746bb08",
+    "data/training/D1/step12000.pt": "82e61ee4179580629c786c9cf11de9836cfc2c5db8995d0d6d28818ac3a3eb52",
+    "data/training/composition/step6000.pt": "a4c034d890034cf27b21bf5d8bc074e9592c2ddec2ec827f229db67b3b941fc9",
+    "data/training/AR/step3000.pt": "11b05527f4438ef111a6754b725e60a7fab49f664ee66de55364b838281aab2f",
+    "data/training/AR/learning.jsonl": "96dde3b8725825cb20d30e8f86d615ddbdabe848a775740e0cf4e0a9a2448a36",
+    "data/training/D1/learning.jsonl": "0da3279e877de6d96c89ff91880910454c863a2cb91ea4a2b4b808db0c907de4",
+    "data/training/composition/learning.jsonl": "c61b301926b32de86f40034ed48b950ea62cd36c99a345232f2597737c91b390",
+    "data/historical_assets.json": "f8de7151ba73b66a9e60e1fb4f7c6a82c9ebd6363f554f8231cdfbfb2ebbcc79"
+  },
+  "historical_exclusion_sources": {
+    "@PROJECT_ROOT@/experiments/P180_P184_gauge_feasible_discrete_diffusion/P184_independent_generation/P184_Discovery_Targets.csv": "cb0d4994cfd90459bb122303f584af0b2a805014e9a02789caca9a856161a5bf",
+    "@PROJECT_ROOT@/experiments/P185_P189_periodic_multiedge_diffusion/data/panel_manifest.csv": "9ab8a432481c9d12ac7884055812395fa6e761cb06cdd017626641b5227f17b9",
+    "@PROJECT_ROOT@/experiments/P190_P194_node_coverage_constrained_diffusion/data/P190_All_Request_Join.csv": "8d002ba4b25a8a6c901e65aae6de0886ffb9c19b9fb785a0d2412d8873df5af1",
+    "@PROJECT_ROOT@/experiments/P190_P194_node_coverage_constrained_diffusion/P190_failure_attribution/P190_B1_Calibration_Per_Structure.csv": "79e7d1c48b4058f1ab2108ba6ff35c8e9e91a418da784d5592cd493c93a7a6af"
+  },
+  "used_historical_compositions": 404,
+  "used_historical_exact_y": 648,
+  "factorial_n": 32,
+  "response_n": 24,
+  "composition_fields_visible_to_model": false,
+  "training_count": 19508,
+  "support_policy": "Train z-score property space, radius .25; exterior=d64>1 or axis beyond train extrema; sparse=<8 neighbors; boundary=<32 or beyond P1-P99; else interpolation.",
+  "strata": {
+    "factorial": {
+      "interpolation": 30,
+      "sparse": 1,
+      "boundary": 1
+    },
+    "response": {
+      "interpolation": 22,
+      "boundary": 2
+    },
+    "historical_replay": {
+      "historic": 16
+    }
+  }
+}

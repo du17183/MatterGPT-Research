@@ -1,0 +1,980 @@
+[
+ {
+  "case": "single",
+  "raw": "LOCAL_SHA256_d70cc410dd73b8c962b74bb59076bb8591d75ac5dfeafe6710ed4d6218a7b83d",
+  "stats": {
+   "nodes": 3,
+   "raw_edges": 1,
+   "raw_distinct_labels": 1,
+   "exact_duplicate_excess": 0,
+   "reverse_duplicate_excess": 0,
+   "explicit_reverse_arcs": 0,
+   "explicit_reverse_den": 1,
+   "native_fixed_edges": 1,
+   "canonical_edges": 1,
+   "native_signed_self_excess": 0,
+   "raw_nonzero": 1,
+   "nonzero": 1,
+   "distinct_labels": 1,
+   "pairs": 1,
+   "nonself_pairs": 1,
+   "multi_pairs": 0,
+   "multi_nonself_pairs": 0,
+   "max_mult": 1,
+   "edge_count_in_multi": 0,
+   "self_images": 0,
+   "zero_self_raw": 0,
+   "zero_self_canonical": 0,
+   "B4_directed_rows": 2,
+   "B3_populated_pairs": 2,
+   "B3_populated_valid_pairs": 2,
+   "GNN_mask_pairs": 5,
+   "T_attention_slots": 9
+  },
+  "raw_edges": [
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "canonical": [
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "endpoint_only": [
+   [
+    0,
+    1
+   ]
+  ],
+  "coalesced": [
+   [
+    0,
+    1
+   ]
+  ],
+  "B4_attr": [
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "vectors": [
+   [
+    4.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "reflected_vectors": [
+   [
+    -4.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "geometry_distances": [
+   4.123105625617661
+  ],
+  "equivalent_reverse": true,
+  "equivalent_switch_and_GL": true
+ },
+ {
+  "case": "two",
+  "raw": "LOCAL_SHA256_b1e44211177eef9d31dda574038c55acd422c3d3b96a11f5aab159faed52ec58",
+  "stats": {
+   "nodes": 3,
+   "raw_edges": 2,
+   "raw_distinct_labels": 2,
+   "exact_duplicate_excess": 0,
+   "reverse_duplicate_excess": 0,
+   "explicit_reverse_arcs": 0,
+   "explicit_reverse_den": 2,
+   "native_fixed_edges": 2,
+   "canonical_edges": 2,
+   "native_signed_self_excess": 0,
+   "raw_nonzero": 2,
+   "nonzero": 2,
+   "distinct_labels": 2,
+   "pairs": 1,
+   "nonself_pairs": 1,
+   "multi_pairs": 1,
+   "multi_nonself_pairs": 1,
+   "max_mult": 2,
+   "edge_count_in_multi": 2,
+   "self_images": 0,
+   "zero_self_raw": 0,
+   "zero_self_canonical": 0,
+   "B4_directed_rows": 4,
+   "B3_populated_pairs": 2,
+   "B3_populated_valid_pairs": 2,
+   "GNN_mask_pairs": 5,
+   "T_attention_slots": 9
+  },
+  "raw_edges": [
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     -1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "canonical": [
+   [
+    0,
+    1,
+    [
+     -1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "endpoint_only": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coalesced": [
+   [
+    0,
+    1
+   ]
+  ],
+  "B4_attr": [
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "vectors": [
+   [
+    -4.0,
+    0.0,
+    1.0
+   ],
+   [
+    4.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "reflected_vectors": [
+   [
+    4.0,
+    0.0,
+    -1.0
+   ],
+   [
+    -4.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "geometry_distances": [
+   4.123105625617661,
+   4.123105625617661
+  ],
+  "equivalent_reverse": true,
+  "equivalent_switch_and_GL": true
+ },
+ {
+  "case": "multi",
+  "raw": "LOCAL_SHA256_d983b149febaa402f8cd5cd4705f9e74d7c5202322cc0636d4375febae833734",
+  "stats": {
+   "nodes": 3,
+   "raw_edges": 5,
+   "raw_distinct_labels": 5,
+   "exact_duplicate_excess": 0,
+   "reverse_duplicate_excess": 0,
+   "explicit_reverse_arcs": 0,
+   "explicit_reverse_den": 5,
+   "native_fixed_edges": 5,
+   "canonical_edges": 5,
+   "native_signed_self_excess": 0,
+   "raw_nonzero": 4,
+   "nonzero": 4,
+   "distinct_labels": 5,
+   "pairs": 1,
+   "nonself_pairs": 1,
+   "multi_pairs": 1,
+   "multi_nonself_pairs": 1,
+   "max_mult": 5,
+   "edge_count_in_multi": 5,
+   "self_images": 0,
+   "zero_self_raw": 0,
+   "zero_self_canonical": 0,
+   "B4_directed_rows": 10,
+   "B3_populated_pairs": 2,
+   "B3_populated_valid_pairs": 2,
+   "GNN_mask_pairs": 5,
+   "T_attention_slots": 9
+  },
+  "raw_edges": [
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     -1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "canonical": [
+   [
+    0,
+    1,
+    [
+     -1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "endpoint_only": [
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coalesced": [
+   [
+    0,
+    1
+   ]
+  ],
+  "B4_attr": [
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    1
+   ],
+   [
+    0,
+    0,
+    -1
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    -1,
+    0,
+    0
+   ]
+  ],
+  "vectors": [
+   [
+    -4.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ],
+   [
+    0.0,
+    0.0,
+    5.0
+   ],
+   [
+    0.0,
+    4.0,
+    1.0
+   ],
+   [
+    4.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "reflected_vectors": [
+   [
+    4.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   [
+    0.0,
+    0.0,
+    -5.0
+   ],
+   [
+    0.0,
+    -4.0,
+    -1.0
+   ],
+   [
+    -4.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "geometry_distances": [
+   4.123105625617661,
+   1.0,
+   5.0,
+   4.123105625617661,
+   4.123105625617661
+  ],
+  "equivalent_reverse": true,
+  "equivalent_switch_and_GL": true
+ },
+ {
+  "case": "self",
+  "raw": "LOCAL_SHA256_c7624853febfa426ae16d01c9cc4c924af0c69bf0dc6a3b0f72ceebb56945ef7",
+  "stats": {
+   "nodes": 3,
+   "raw_edges": 7,
+   "raw_distinct_labels": 4,
+   "exact_duplicate_excess": 1,
+   "reverse_duplicate_excess": 2,
+   "explicit_reverse_arcs": 4,
+   "explicit_reverse_den": 5,
+   "native_fixed_edges": 5,
+   "canonical_edges": 3,
+   "native_signed_self_excess": 1,
+   "raw_nonzero": 4,
+   "nonzero": 2,
+   "distinct_labels": 3,
+   "pairs": 2,
+   "nonself_pairs": 1,
+   "multi_pairs": 1,
+   "multi_nonself_pairs": 0,
+   "max_mult": 2,
+   "edge_count_in_multi": 2,
+   "self_images": 2,
+   "zero_self_raw": 1,
+   "zero_self_canonical": 1,
+   "B4_directed_rows": 6,
+   "B3_populated_pairs": 3,
+   "B3_populated_valid_pairs": 3,
+   "GNN_mask_pairs": 5,
+   "T_attention_slots": 9
+  },
+  "raw_edges": [
+   [
+    0,
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    0,
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    0,
+    [
+     -1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    0,
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    0,
+    0,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    0,
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    1,
+    0,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "canonical": [
+   [
+    0,
+    0,
+    [
+     -1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    0,
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  ],
+  "endpoint_only": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "coalesced": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "B4_attr": [
+   [
+    -1,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    -1,
+    0
+   ],
+   [
+    0,
+    1,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0
+   ]
+  ],
+  "vectors": [
+   [
+    -4.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    -4.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "reflected_vectors": [
+   [
+    4.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    4.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    -1.0
+   ]
+  ],
+  "geometry_distances": [
+   4.0,
+   4.0,
+   1.0
+  ],
+  "equivalent_reverse": true,
+  "equivalent_switch_and_GL": true
+ },
+ {
+  "case": "controlled_B3_collision",
+  "raw_edges_A": [
+   [
+    0,
+    0,
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    1,
+    1,
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    2,
+    2,
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    0,
+    2,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     -1,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     1,
+     0,
+     0
+    ]
+   ]
+  ],
+  "raw_edges_B": [
+   [
+    0,
+    0,
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   [
+    1,
+    1,
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   [
+    2,
+    2,
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   [
+    0,
+    2,
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     -1,
+     0
+    ]
+   ],
+   [
+    0,
+    1,
+    [
+     0,
+     1,
+     0
+    ]
+   ]
+  ],
+  "full_distinguishes": true,
+  "B1_equal": true,
+  "B2_equal": true,
+  "endpoint_counts_equal": true,
+  "actual_I01_inputs_equal": {
+   "z": true,
+   "mask": true,
+   "f": true,
+   "cell": true,
+   "pair": true
+  },
+  "exact_graph_result": "DIFFERENT",
+  "initial_H": [
+   [
+    4.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    4.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    4.0
+   ]
+  ],
+  "strained_H": [
+   [
+    5.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    7.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    6.0
+   ]
+  ],
+  "F": [
+   [
+    0.0,
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0,
+    0.25
+   ],
+   [
+    0.21,
+    0.36,
+    0.46
+   ]
+  ],
+  "target_edge_vectors_initial_A": [
+   [
+    -4.0,
+    0.0,
+    1.0
+   ],
+   [
+    4.0,
+    0.0,
+    1.0
+   ]
+  ],
+  "target_edge_vectors_initial_B": [
+   [
+    0.0,
+    -4.0,
+    1.0
+   ],
+   [
+    0.0,
+    4.0,
+    1.0
+   ]
+  ],
+  "target_edge_vectors_strained_A": [
+   [
+    -5.0,
+    0.0,
+    1.5
+   ],
+   [
+    5.0,
+    0.0,
+    1.5
+   ]
+  ],
+  "target_edge_vectors_strained_B": [
+   [
+    0.0,
+    -7.0,
+    1.5
+   ],
+   [
+    0.0,
+    7.0,
+    1.5
+   ]
+  ],
+  "target_strained_lengths_A": [
+   5.220153254455275,
+   5.220153254455275
+  ],
+  "target_strained_lengths_B": [
+   7.158910531638177,
+   7.158910531638177
+  ],
+  "max_length_gap_A": 1.9387572771829014,
+  "I01_pair_01": [
+   1.0986123085021973,
+   0.0,
+   0.0,
+   0.25,
+   1.0307763814926147,
+   1.0625,
+   0.5
+  ],
+  "I01_inputs_bitwise_equal": true
+ }
+]

@@ -1,0 +1,13 @@
+{
+  "seed": 20261121,
+  "requested_counts": {"high_disagreement":16,"low_disagreement":16,"complex":12,"rare":8,"valuable":8,"random":4},
+  "identity": "P11 strict structure ID after SHA audit. Prefer complete historical paired proxy labels then lexicographic request ID and SHA. Exclude the two historical P13 pilot clusters and all P13 cases from the sample.",
+  "prescreen": "Same-state CPU E/F/S 1M and OAM-S once per eligible canonical structure if certified historical pairs insufficient. EFS only for sampling, no optimization.",
+  "disagreement": "Force vector RMSE and stress component RMSE, score hypot(force/0.10,stress/0.50). Top and bottom 20% of successfully scored inputs.",
+  "complex": "Top third of remaining candidates by mean rank across atom count, species count, edge density, mean coordination and lattice condition. Archived iteration counts unavailable individually are reported; historical optimizer wall kept separately. Draw four in each atom-count rank tercile within the complex pool (ties by ID).",
+  "rare": "After earlier strata, any element in at most 25 eligible independent structures, any Ag, or any f-block element.",
+  "valuable": "After earlier strata, best half by Euclidean distance normalized by 0.35 eV/channel among structures with both historical proxies and targets finite.",
+  "random": "All remaining independent structures.",
+  "fallback": "Report primary pool shortfall, allocate missing quota to the mutually exclusive random pool, no criterion relaxation. Stop if 64 cannot be selected. No post-evaluation replacements.",
+  "weighting": "SRS without replacement in disjoint pools, with three complex tiers. Probability n/N and source request multiplicities. Preserve excluded, missing and failed rows."
+}

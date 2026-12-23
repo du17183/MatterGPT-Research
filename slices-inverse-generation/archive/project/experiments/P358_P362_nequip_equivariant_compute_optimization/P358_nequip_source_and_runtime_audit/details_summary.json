@@ -1,0 +1,28 @@
+{
+  "forward_ns": 2999297.5,
+  "backward_ns": 4571985.5,
+  "joint_ns": 7847706.0,
+  "bwd_fraction": 0.6038587515484496,
+  "part": {
+    "total_wall_s": 1.0,
+    "joint_ase_s": 0.06886253906251075,
+    "relax_s": 0.14365765804776498,
+    "gfn_s": 0.3471908201918904,
+    "stage2_s": 0.4634596884521163
+  },
+  "tp": [
+    {
+      "layer": "layer0_convnet",
+      "n": 8,
+      "forward_median_ns": 172587.5,
+      "vjp_median_ns": 393306.5
+    },
+    {
+      "layer": "layer1_convnet",
+      "n": 8,
+      "forward_median_ns": 258640.5,
+      "vjp_median_ns": 510343.5
+    }
+  ],
+  "all_timing_pass": true
+}

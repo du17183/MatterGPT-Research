@@ -1,0 +1,9 @@
+metric,value,source,scope
+check,"""因果阶段路由与真实标签分布""",I17_semantic_phase/cpu_check.json,真实参考序列
+unit,"""真实参考序列""",I17_semantic_phase/cpu_check.json,真实参考序列
+phase_tokens,"{""0"": 96, ""1"": 973, ""3"": 3851, ""4"": 3851, ""2"": 3851}",I17_semantic_phase/cpu_check.json,真实参考序列
+n,96,I17_semantic_phase/cpu_check.json,真实参考序列
+corr_bandgap_atoms,0.34483851708411273,I17_semantic_phase/cpu_check.json,真实参考序列
+condition_by_phase_grad_trained,false,I17_semantic_phase/cpu_check.json,真实参考序列
+scope,"""阶段是从 Prefix 得到；同一局部改变是否改善双属性未检验。""",I17_semantic_phase/cpu_check.json,真实参考序列
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/P145_GO_STOP_Decision.md,本轮

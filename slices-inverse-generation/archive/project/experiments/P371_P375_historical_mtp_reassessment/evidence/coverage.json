@@ -1,0 +1,41 @@
+{
+  "files": {
+    "full": 861970,
+    "preview": 2950,
+    "metadata": 262138,
+    "opaque_dependency_or_link": 679,
+    "sealed": 7,
+    "symlink_metadata": 103,
+    "path_only": 1502044
+  },
+  "types": {
+    "text": 603107,
+    "structured_text": 1464075,
+    "source": 13575,
+    "other": 23203,
+    "data_binary": 4449,
+    "checkpoint": 3421,
+    "directory": 680,
+    "structure": 517381
+  },
+  "directories": 707,
+  "raw_verdict_rows": 1129,
+  "untested_rows": 144,
+  "categories": {
+    "D": 64,
+    "待核": 753,
+    "F": 63,
+    "E": 95,
+    "A": 3,
+    "C": 111,
+    "G": 4,
+    "B": 19,
+    "H": 13,
+    "I": 4
+  },
+  "scoped_G": [
+    "P125 I02-B，配对坐标 RMS 在本验证集的效应上限低于 5% 放行门。",
+    "P190 冻结基线、失败集合和终端覆盖修复定义下，即使零开销完全修复也不足以通过既定收益门。",
+    "P47 固定训练预算及 C0 的已注册门，普通 MTP 对照的区间上界低于 +3 pp。"
+  ]
+}

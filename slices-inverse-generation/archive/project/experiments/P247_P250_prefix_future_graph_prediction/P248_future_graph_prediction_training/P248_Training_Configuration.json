@@ -1,0 +1,35 @@
+{
+  "status": "NOT_RUN",
+  "blocker": "P247 P4 vs P6 gate failed for all pre-specified indicators",
+  "frozen_initial_sha": "11b05527f4438ef111a6754b725e60a7fab49f664ee66de55364b838281aab2f",
+  "planned_arms": [
+    "M0",
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "planned_updates": 384,
+  "planned_snapshots": [
+    64,
+    128,
+    384
+  ],
+  "planned_optimizer": "AdamW",
+  "planned_lr": 0.0002,
+  "planned_batch": 8,
+  "planned_aux_lambda": 0.1,
+  "actual_updates": 0,
+  "actual_new_training_seeds": 0,
+  "actual_pfgp_requests": 0,
+  "historical_reproduction_audit": {
+    "arms": 2,
+    "steps_per_arm": 128,
+    "exposure_per_arm": 136362,
+    "device": "CPU",
+    "new_generation": 0
+  },
+  "prereg_sha": "46731047e554246c634dc0c3b5a00ad7ca2ca273e19e571f86b0d315e85d9cd3"
+}

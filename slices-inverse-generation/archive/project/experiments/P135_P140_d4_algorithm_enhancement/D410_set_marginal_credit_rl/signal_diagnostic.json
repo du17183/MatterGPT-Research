@@ -1,0 +1,17 @@
+{
+  "direction": 410,
+  "passed": true,
+  "observed": {
+    "all_slots": 3072,
+    "pools": 384,
+    "nonzero_fraction": 0.3580729166666667,
+    "pools_with_two_or_more": 0.9557291666666666,
+    "ap_against_oracle": {
+      "independent_quality": 0.03231531280955086,
+      "leave_one_out": 0.6975141890637825,
+      "shapley": 0.27467906190268615
+    },
+    "marginal_vs_quality_spearman": 0.47690021152770024
+  },
+  "reason": "代理边际有可辨识信号；预注册系统唯一率绝对增量仍需在非饱和独立目标和真实策略采样验证"
+}

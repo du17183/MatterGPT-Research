@@ -1,0 +1,53 @@
+{
+  "id": "Si_cutoff_lattice_probe",
+  "formula": "Si",
+  "mode": "vc-relax",
+  "grid": [
+    13,
+    13,
+    13
+  ],
+  "input_no_symmetry_nk": 2197,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 30,
+  "cutoff_rho_Ry": 240,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/Si_cutoff_lattice_probe/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/Si_cutoff_lattice_probe/input.in"
+  ],
+  "input_sha256": "40652649a92a930cd26bd18d96fcb82c71b232f901772be2e3922345aa1d302e",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795257626.3969207
+}

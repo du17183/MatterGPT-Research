@@ -1,0 +1,13 @@
+node,function,inputs,outputs,invalidation,depends,external_side_effect,determinism
+validate,validated_edges/check_SLICES,raw tokens and graph_strategy,ordered periodic edges,parse policy,none,no,conditional on exact operands and frozen backend
+forest,matrix_solver.solve,"labelled graph, component policy, basis","voltage certificate, cycle/cocycle inverse",graph or basis version,validate,no,conditional on exact operands and frozen backend
+nbf,SLICES.get_nbf_blist,"ordered graph, cap and 27-image policy",NBF bytes and center slots,ordered composition or cap,validate,no,conditional on exact operands and frozen backend
+vendor,GFNFFTopology.from_nbf,"Z/NBF, parameter blob, ABI, defaults",bond/angle target table,Z/NBF or parameter identity,nbf,native allocation and config files,conditional on exact operands and frozen backend
+central_target,SLICES.get_inner_p_target,"force-field lists, centre slot ordering, weights",target Gram and slots,vendor output or map,vendor + nbf,no,conditional on exact operands and frozen backend
+lift,SLICES.get_coordinates,"arc bits, tree path and orientation",fractional coordinates,"changed arc, path or operation order",forest + optimizer_x,no,conditional on exact operands and frozen backend
+metric,SLICES.convert_params,"metric x[:k], lattice_type, initial metric",metric and cell,metric coordinates or context,forest + optimizer_x,no,conditional on exact operands and frozen backend
+repulsion,SLICES.func,"cocycle, fixed scaled cell, pair set and cutoff",distance operands,coordinate/cell/pairs,lift + initial_metric,no,conditional on exact operands and frozen backend
+optimizer,SciPy L-BFGS-B,"objective,x0,bounds,FP policy,BFGS memory","x,f,task,gradient","all objective,bounds,state",target+metric+repulsion,mutable reverse communication,conditional on exact operands and frozen backend
+neighbor,OAM-S NeighborListTransform,"atom/cell bits and cutoff,gauge order",integer-shift graph,"geometry, representation, cutoff",geometry,no,conditional on exact operands and frozen backend
+relax,ASE BFGS/ExpCellFilter/NequIP,"neighbors,FP,weights,Hessian and state","force,stress,final geometry",any force state or version change,optimizer+neighbor,ASE mutable Hessian and result cache,conditional on exact operands and frozen backend
+cif,P96 guards/pymatgen,geometry and fixed file/quality policy,CIF and receipt,geometry and format,relax,filesystem write,conditional on exact operands and frozen backend

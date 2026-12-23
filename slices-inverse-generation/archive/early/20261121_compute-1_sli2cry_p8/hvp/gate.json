@@ -1,0 +1,88 @@
+{
+  "status": "PASS",
+  "rows": {
+    "PASS": 164,
+    "UNVERIFIED_BRANCH": 8
+  },
+  "synthetic": [
+    {
+      "diagonal": [
+        -2.0,
+        4.0,
+        7.0
+      ],
+      "ritz": -2.0000000000000004,
+      "residual": 4.599218689597343e-16,
+      "ordinary_power_quotient": 6.999999407279488
+    },
+    {
+      "diagonal": [
+        -1.0,
+        -1.0,
+        3.0
+      ],
+      "ritz": -1.0,
+      "residual": 1.0313798914046841e-16,
+      "ordinary_power_quotient": 2.999999999999838
+    },
+    {
+      "diagonal": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "ritz": 0.0,
+      "residual": 3.578900080839254e-17,
+      "ordinary_power_quotient": 1.0
+    },
+    {
+      "diagonal": [
+        1.0,
+        3.0,
+        5.0
+      ],
+      "ritz": 1.0000000000000004,
+      "residual": 8.004289269521589e-16,
+      "ordinary_power_quotient": 4.99999829219853
+    }
+  ],
+  "known_saddle_dense": {
+    "case": "mp-998786:analytic_saddle",
+    "method": "dense",
+    "status": "OK",
+    "lam": -5.033044055691655,
+    "residual": 0.0,
+    "error": 0.0,
+    "wall_s": 0.003725153859704733,
+    "dim": 9,
+    "HVP": 9,
+    "iterations": 9,
+    "explicit_negative": true
+  },
+  "known_saddle_lanczos": {
+    "case": "mp-998786:analytic_saddle",
+    "method": "lanczos",
+    "status": "OK",
+    "lam": -5.033044053018465,
+    "residual": 1.5875993113227604e-09,
+    "residual_dense": 5.200875320003623e-09,
+    "error": 2.6731905578003534e-09,
+    "wall_s": 0.004085369873791933,
+    "dim": 9,
+    "HVP": 9,
+    "iterations": 9,
+    "explicit_negative": true,
+    "prediction_negative": true,
+    "vector": [
+      0.3307891824930559,
+      -0.330789182456888,
+      1.872559882274361e-12,
+      0.43969694501630213,
+      -0.43969694496160183,
+      0.3790966662461259,
+      0.23136730752663512,
+      -0.2313673075006942,
+      -0.3790966661930346
+    ]
+  }
+}

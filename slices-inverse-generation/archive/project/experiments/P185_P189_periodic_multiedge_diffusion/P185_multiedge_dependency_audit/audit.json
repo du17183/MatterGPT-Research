@@ -1,0 +1,33 @@
+{
+  "failures": {
+    "failure_stages": {
+      "F11": 42,
+      "F12": 7,
+      "F02": 5,
+      "F13": 3
+    },
+    "count": 57
+  },
+  "dependence": {
+    "train_graphs": 8000,
+    "val_graphs": 2368,
+    "composition_clusters": 2161,
+    "train_probes": 323800,
+    "hold_probes": 95124,
+    "positive_rate": 0.07115974937975694,
+    "unconditional_nll": 0.2143286266390861,
+    "conditional_nll": 0.21420767339989788,
+    "cluster_mean_nll_gain": -0.00018039862068694665,
+    "cluster_nll_gain_CI": [
+      -0.0003984943886556095,
+      3.4131803693755416e-05
+    ],
+    "train_group_sets": 563,
+    "train_pairs": 1411514,
+    "validation_set_coverage": {
+      "total": 63564,
+      "unseen": 17,
+      "lt2": 23
+    }
+  }
+}

@@ -1,0 +1,9 @@
+metric,value,source,scope
+check,"""条件干预的近窗兼容与远窗拒绝""",I07_counterfactual_consistency/cpu_check.json,真实参考目标
+unit,"""真实参考目标""",I07_counterfactual_consistency/cpu_check.json,真实参考目标
+targets,96,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+near_compatible,96,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+far_compatible,0,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+support_below_eight_after_shift,0,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+definition,"""只检查定义的真实标签兼容性，未复开 PARL 或填入假标签。""",I07_counterfactual_consistency/cpu_check.json,真实参考目标
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/P146_GO_STOP_Decision.md,本轮

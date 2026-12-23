@@ -1,0 +1,65 @@
+{
+  "requested_root_reports": 21,
+  "validated_raw_requests": 8192,
+  "validated_cif_identities": 6356,
+  "validated_rejected_raw_cif_identities": 19,
+  "historical_frozen_baseline_weights": 4,
+  "dependencies": [
+    {
+      "path": "@PROJECT_ROOT@/experiments/P147_P153_next_generation_algorithm_discovery/SHA256SUMS",
+      "bytes": 1368742,
+      "sha256": "4428d61989f0cf8a2559e670c8998a8a7462b1587b299ee705efddec9764811d"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P154_P158_high_potential_refinement/SHA256SUMS",
+      "bytes": 1879628,
+      "sha256": "c646f2afd1d618eeeb36c658e75e716f8caac4c6211fda145835c9b91b4d5479"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P147_P153_next_generation_algorithm_discovery/src/train_codec153.py",
+      "bytes": 10281,
+      "sha256": "7f450904859736b544e7f25eb6cb1053178bba27d7a112a3257887d81ef72674"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P147_P153_next_generation_algorithm_discovery/src/codecs153.py",
+      "bytes": 6469,
+      "sha256": "49b166fb64182f5270099464d56529ff2302f17515eba3a449f28e466d98470f"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/manifests/final_scope.md",
+      "bytes": 1027,
+      "sha256": "b433c8d05173e992e142e8f956132408975162d6186feb920e3d2403a40ab9ee"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+      "bytes": 216661707,
+      "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P154_P158_high_potential_refinement/data/extended_codec/bpe_plus_16.pt",
+      "bytes": 23584327,
+      "sha256": "2f8e0b9f7e0b3a8ab457020c46c7d3e60d9eb4fd559b37a4d546ab5dfad03f8f"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P147_P153_next_generation_algorithm_discovery/data/codec_training/event/epoch_08.pt",
+      "bytes": 7858557,
+      "sha256": "b54e42e8e60bfcd2e80fc3ec497373e1e7e436ffc6267288bfccbab5209b1e8e"
+    },
+    {
+      "path": "@PROJECT_ROOT@/experiments/P154_P158_high_potential_refinement/data/extended_codec/event_plus_16.pt",
+      "bytes": 23584771,
+      "sha256": "e78e0bca2c14e50d51e359be279f0edc72acf3c38cf53b28772759a610feafc1"
+    }
+  ],
+  "final_read": false,
+  "version": {
+    "torch": "2.9.0+cu128",
+    "scikit-learn": "1.7.2",
+    "tokenizers": "0.22.2",
+    "numpy": "2.2.6",
+    "pymatgen": "2025.6.14"
+  },
+  "user_host": "compute-1",
+  "status": "PASS",
+  "hash_algorithm": "SHA256"
+}

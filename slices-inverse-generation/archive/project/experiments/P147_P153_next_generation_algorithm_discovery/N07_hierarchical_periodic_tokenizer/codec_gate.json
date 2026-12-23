@@ -1,0 +1,53 @@
+{
+  "total": 24324,
+  "c2_replay": 24324,
+  "rejected": 0,
+  "transformation_checks": 1024,
+  "roundtrips_per_codec": 24324,
+  "n_splits": {
+    "Validation": 2368,
+    "Train": 19508,
+    "Calibration": 2448
+  },
+  "native_vocab": 183,
+  "bpe_vocab": 384,
+  "format": "exact original EOS/order preserved",
+  "one_backbone_step_per_event_definition": true,
+  "stats": {
+    "avg": [
+      143.95658608781451,
+      86.98310310804145,
+      61.936194704818284,
+      41.01019569149811
+    ],
+    "p50": [
+      128.0,
+      71.0,
+      56.0,
+      36.0
+    ],
+    "p95": [
+      291.84999999999854,
+      199.0,
+      114.0,
+      88.0
+    ],
+    "p99": [
+      370.0,
+      265.0,
+      142.0,
+      114.0
+    ],
+    "cols": [
+      "raw",
+      "bpe",
+      "event",
+      "edges"
+    ]
+  },
+  "main_raw_saved": 0.5697578249942883,
+  "main_vs_bpe_saved": 0.28795142399222606,
+  "node_declaration_and_header_count": 484680,
+  "endpoint_raw_tokens": 1995064,
+  "image_raw_tokens": 997532
+}

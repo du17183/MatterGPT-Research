@@ -1,0 +1,23 @@
+graph,task,target,model,status,val_MAE,alpha,test_n,test_MAE,test_RMSE,test_R2,test_MAE_minus_M2,delta_lo,delta_hi,observed_class,C,val_Brier,balanced_accuracy,macro_F1_present,multiclass_Brier,ECE_top_label_10bins,recalls,confusion
+official,predict_property,formation_energy_per_atom,M0,no incremental-rank estimand,,,,,,,,,,,,,,,,,,
+official,predict_property,formation_energy_per_atom,M1,no incremental-rank estimand,,,,,,,,,,,,,,,,,,
+official,predict_property,formation_energy_per_atom,M2,no incremental-rank estimand,,,,,,,,,,,,,,,,,,
+official,predict_property,formation_energy_per_atom,M3,rank constant; M3≡M2,,,,,,,,,,,,,,,,,,
+mininn,predict_property,formation_energy_per_atom,M0,estimated,0.616779189228318,0.1,238,0.619873942692484,0.7954149385162008,0.3770872662146564,,,,,,,,,,,,
+mininn,predict_property,formation_energy_per_atom,M1,estimated,0.26984407526333815,100.0,238,0.30314817482033296,0.41579417877899744,0.8297855082591362,,,,,,,,,,,,
+mininn,predict_property,formation_energy_per_atom,M2,estimated,0.2669506541469138,100.0,238,0.30458542493852897,0.41456914300220027,0.830787021401326,,,,,,,,,,,,
+mininn,predict_property,formation_energy_per_atom,M3,estimated,0.26581072614824836,100.0,238,0.30218903852039153,0.41206589072650346,0.832824336245824,-0.002396386418137437,-0.00626635524699688,0.001181388054522619,,,,,,,,,
+official,predict_property,band_gap,M0,no incremental-rank estimand,,,,,,,,,,,,,,,,,,
+official,predict_property,band_gap,M1,no incremental-rank estimand,,,,,,,,,,,,,,,,,,
+official,predict_property,band_gap,M2,no incremental-rank estimand,,,,,,,,,,,,,,,,,,
+official,predict_property,band_gap,M3,rank constant; M3≡M2,,,,,,,,,,,,,,,,,,
+mininn,predict_property,band_gap,M0,estimated,0.716636356546309,0.1,238,0.693559142959845,1.0006581210583962,0.3812421781461699,,,,,,,,,,,,
+mininn,predict_property,band_gap,M1,estimated,0.7356919751042955,100.0,238,0.6612704062944568,0.9433269998640884,0.4501125812575114,,,,,,,,,,,,
+mininn,predict_property,band_gap,M2,estimated,0.7372275551155977,100.0,238,0.6606012019156606,0.9426236013750172,0.4509323304499089,,,,,,,,,,,,
+mininn,predict_property,band_gap,M3,estimated,0.735957810791448,100.0,238,0.6610709861047778,0.9412168289652533,0.45256996581642517,0.0004697841891171341,-0.001430890362600263,0.002652977243184413,,,,,,,,,
+official,predict_rank,,all,UNIDENTIFIABLE_FOUR_CLASS,,,238,,,,,,,3 only,,,,,,,,
+mininn,predict_rank,rank_max_component,train_distribution,estimated; only held-out ranks with positive support enter macro,,,238,,,,,,,,,,0.5,0.49145299145299143,0.06508522469773367,0.008950926665989178,"[null, null, 0.0, 1.0]","[[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 8], [0, 0, 0, 230]]"
+mininn,predict_rank,rank_max_component,M0,estimated; only held-out ranks with positive support enter macro,,,238,,,,,,,,0.1,0.04920768285024124,0.5,0.49145299145299143,0.0655568790247976,0.008374423144177578,"[null, null, 0.0, 1.0]","[[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 8], [0, 0, 0, 230]]"
+mininn,predict_rank,rank_max_component,M1,estimated; only held-out ranks with positive support enter macro,,,238,,,,,,,,0.01,0.0510918805984485,0.49782608695652175,0.49036402569593146,0.07027294344767498,0.014953652093582646,"[null, null, 0.0, 0.9956521739130435]","[[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 8], [0, 0, 1, 229]]"
+mininn,predict_rank,rank_max_component,M2,estimated; only held-out ranks with positive support enter macro,,,238,,,,,,,,0.01,0.051452999399485624,0.49782608695652175,0.49036402569593146,0.0700262649369786,0.014937148225536509,"[null, null, 0.0, 0.9956521739130435]","[[0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 8], [0, 0, 1, 229]]"
+mininn,predict_rank,,M3,not run; rank would be the target feature,,,,,,,,,,,,,,,,,,

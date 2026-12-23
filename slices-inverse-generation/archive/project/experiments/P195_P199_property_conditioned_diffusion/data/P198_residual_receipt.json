@@ -1,0 +1,31 @@
+{
+  "metrics": {
+    "energy": {
+      "composition_validation_explained": 0.905369379996133,
+      "paired_observed_mean_absolute": 0.020767356748407254,
+      "pair_count": 147,
+      "within_pair_r2": -16.56467039919792,
+      "mse_reduction_ci": [
+        -0.017075961569596235,
+        -0.009534149692251153
+      ],
+      "within_pair_spearman": -0.025251513995427598,
+      "within_pair_spearman_p": 0.7614378888592795
+    },
+    "bandgap": {
+      "composition_validation_explained": 0.5670460613252639,
+      "paired_observed_mean_absolute": 0.177891156462585,
+      "pair_count": 147,
+      "within_pair_r2": -0.8743429951653952,
+      "mse_reduction_ci": [
+        -0.2619580070634979,
+        -0.03877305375531965
+      ],
+      "within_pair_spearman": -0.1108098653723007,
+      "within_pair_spearman_p": 0.18150101790217563
+    }
+  },
+  "fit": "composition fractions quadratic ridge grouped 5-fold; topology linear ridge on OOF residual",
+  "features": "degree, growth gain-count histogram, chemically attributed incident edge gains",
+  "gate": false
+}

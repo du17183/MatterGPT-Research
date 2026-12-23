@@ -1,0 +1,39 @@
+{
+  "go": true,
+  "eligible_pools": 24,
+  "all_pools": 24,
+  "raw_requests": 192,
+  "eligible_rows": 182,
+  "pilot_trainage": 182,
+  "source_SHA": {
+    "@PROJECT_ROOT@/experiments/P225_P246_twenty_algorithm_discovery/data/discovery/raw.jsonl": "c61fb83ef7eb78fb014a257bc523eef2c008688faba47d72a6f59633b3359917",
+    "@PROJECT_ROOT@/experiments/P225_P246_twenty_algorithm_discovery/data/discovery/pools_with_novelty.json": "ea63cdb73f86c9f6f9afdb46e3127d60beab12cc0a123c517cd05889939817c8",
+    "@PROJECT_ROOT@/experiments/P225_P246_twenty_algorithm_discovery/data/discovery/generation_receipt.json": "4c9e576099553538209c62887d465c7aea609c14fa2d533d3252b7938648b248",
+    "@PROJECT_ROOT@/experiments/P225_P246_twenty_algorithm_discovery/data/discovery/evaluation/work/endpoint_records.json": "d97362fe8bc060ab5c1426c36dbc903a0b70aa64078e485c652c88f0cba28a2e",
+    "@PROJECT_ROOT@/experiments/P251_P255_eaml_gco_discovery/data/eaml/discovery/raw.jsonl": "30b3f1158e7caa12edc7c3b80078102212d0962f9b589d3f6bf3b18fd0334d53",
+    "@PROJECT_ROOT@/experiments/P251_P255_eaml_gco_discovery/data/eaml/discovery/pools_with_novelty.json": "ffbbd45dc8bd49b1962dbee23bffdcd6226e7e1ea466af88f60537f523ee590a",
+    "@PROJECT_ROOT@/experiments/P251_P255_eaml_gco_discovery/data/eaml/discovery/generation_receipt.json": "96dad10db5d520a4af23de4fcabe8a40ff9a366b5969485f9589f92e43ee4884",
+    "@PROJECT_ROOT@/experiments/P251_P255_eaml_gco_discovery/data/eaml/discovery/evaluation/work/endpoint_records.json": "58e4870c14f697a678dff135e2cbf9298018a4ee4a670e7328f5013527257a5b"
+  },
+  "teacher_cost": [
+    {
+      "source": "P225",
+      "requests": 96,
+      "gen_s": 28.205429413821548,
+      "recon_incremental_s": 25.62344021582976,
+      "recon_jobs": 82,
+      "nominal_alignn_alloc_s": 2.8406986913080523
+    },
+    {
+      "source": "P252",
+      "requests": 96,
+      "gen_s": 7.339098776225001,
+      "recon_incremental_s": 38.24510712036863,
+      "recon_jobs": 94,
+      "nominal_alignn_alloc_s": 3.2671404788349743
+    }
+  ],
+  "same_eval_warning": true,
+  "seconds": 2.749160694424063,
+  "no_generated_teacher_requests": 0
+}

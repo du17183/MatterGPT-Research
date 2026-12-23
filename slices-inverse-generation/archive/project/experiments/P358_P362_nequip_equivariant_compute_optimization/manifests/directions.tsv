@@ -1,0 +1,21 @@
+id	category	title	formula_or_rule	baseline	scope
+K01	TP	标量和三维内积的收缩次序	标量 (xw)y0，收缩向量 (x·(y1/√3))w；比较直接乘积和 bmm	实际序列化 e3nn TP	CPU路径和VJP
+K02	TP	可达常数通道的微分消元	实际球谐 Y0=1 且 dY0/dv=0，只在保证该输入合同下省去两个标量乘法	完全同形状张量积 e3nn	实际坐标流和模型力
+K03	TP	运行态径向权重块支撑的精确筛查	找 w_path 全零的端点和通道，零阈值，核对扰动下结构性	原生同路径与逐元素非零	实际边权与对流
+K04	TP	对角 CG 的符号与指数表示	三维 scalar contraction C_ij=δ_ij/√3，以三项对角和与实际生成核对照	原 e3nn 编译的 CG 路径	CPU真实向量及链式对偶
+K05	TP	共享径向范数的切空间 VJP	用同一 r,n 作 Y1=√3 n，原始 r；VJP d_r n+√3/r(I−nnᵀ)d_Y1	冻结图 SH/边长的原生反向	CPU完整模型调用
+K06	TP	消息收缩分块接续聚合	固定原边顺序按块算 TP，再按原 destination 顺序 scatter_add_，计反向临时量	当前同时物化 E×通道的 tp_scatter	CPU同图前向和VJP
+K07	反向	力的端点发生矩阵稀疏转置	常数 B_{ei}=−1,B_{ej}=+1；以 CSR / 稠密 matmul 对真实边梯度转置	原生边导数+index_add	CPU Torch参考，CUDA核不可见
+K08	GPU	实际Irrep路径的Warp占用上界	按每条path 1或3个输出及32线程分组，对实测shape做储存需求和空lane计数	同源码OpenEquivariance、cuEquivariance	解析参考；GPU warp kernel不可见
+K09	编译	逐位可逆保存张量压缩	仅当 fp16 往返相等且 signed-zero 不变，才打包 FP32 保存张量	同原生计算图与保存钩子计数	CPU实际保存和恢复
+K10	编译	按实际路径规模选择收缩实现	以实际 Irrep/path 的工作维度预测 direct 与 bmm，按小图拟合留出预测	恒定 e3nn 和逐形状时间oracle	CPU成本模型；GPU autotune不可见
+K11	反向	边变量 VJP 的力与应力拉回	单次原生 edge_force 求导；F=-Bᵀa，σ=sym(eᵀa)/V	冻结 ForceStressOutput 位置与对称应变支路	CPU完整模型和端点诊断
+K12	反向	位置与应变的精确AD模式对照	单原生反向 vs 方向 JVP 逐轴，用同能量图核对 dE	原生一次 energy→autograd.grad	CPU实测
+K13	数值	从同权重标量能量取矩阵自由曲率	∇(vᵀ∇E)；用成对力差和不同步长核对同邻居图	同坐标结构的中央差分梯度	CPU真实HVP
+K14	数值	曲率候选步的原势接受判定	HVP给沿力方向的 Rayleigh 曲率，gclip 是相同范数预算；比较一轮 BFGS 和试探步	同初值原生ASE BFGS和冻结停止条件	CPU一步局部；不放行替换优化器
+K15	数值	可逆性审计的角向路径精度分配	只舍入实际角特征 l=1 的值，检查相同能量图的力与等变误差	全FP32角特征、FP64输出	CPU精度扰动，GPU数值不可推断
+K16	压缩	实际径向权重矩阵条件秩检查	实际 W_e 按块奇异值截断，记录相对误差及实际TP偏差	完整 radial MLP 已计算边权	CPU代数上界和实际TP输出
+K17	压缩	带Frobenius误差上界的径向权重稀疏门	用 |Δz|≤‖Δw‖∞×‖坐标对应线性项‖2 的当前态上界；导数审查单列	保留全部真实径向路径	CPU实际权重及力风险
+K18	压缩	保守形式的径向力蒸馏首检	独立极小 Student 学 E=元素偏置+不变径向基线性组合，F=-∇E	冻结双层NequIP Teacher	CPU拟合留出开发结构
+K19	压缩	双层模型删除末层的可辨识性筛查	用第一层已可测标量作线性重建头，分别核对余层与昂贵计算的保留必要性	第二层原始读出与同一教师	CPU结构留出诊断
+K20	数值	力代理的信赖域覆盖与查询记账	割线投影 F̂(x)；接受仍需同固定目标精确值和真 fmax，区分候选与接受步	每步完整 NequIP / 常力和 HVP 代理	真实相邻优化态；剩余查询不计假加速

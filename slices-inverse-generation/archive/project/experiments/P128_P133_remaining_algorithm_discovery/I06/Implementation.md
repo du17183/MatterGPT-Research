@@ -1,0 +1,7 @@
+# I06 实现和验证
+
+【已直接核查】CPU 执行。设计和运行代码入口放在本轮独立目录。数值前置见
+
+    {"equivariance_suite": "PASS"}
+
+[入口](../src/campaign.py) · [统一评价](../src/fit.py) · [逐方向机器回执](result.json)。

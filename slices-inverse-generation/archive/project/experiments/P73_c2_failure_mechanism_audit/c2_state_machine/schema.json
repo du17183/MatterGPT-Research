@@ -1,0 +1,13 @@
+{
+  "position": "Zero-based sampled token index after BOS. State is before token consumption.",
+  "r": "415 minus position, EOS included in feasibility cost.",
+  "snapshot": "Sorted legal ids, phase, header, active endpoints, coverage bitset and incidence counts.",
+  "reconstruction": "Within request accumulate node_declaration and committed_directed_edge. Edge keeps direction and all three integer label components as -o+.",
+  "file": "prefix_replay/C2_states.jsonl.gz",
+  "terminal_rule": "C2 first allowed EOS from a covered completed-edge phase. Ended padding is outside the stored replay.",
+  "separate_domains": [
+    "original_C2_EOS",
+    "original_native_graph_checker",
+    "historical_reconstruction_backend"
+  ]
+}

@@ -1,0 +1,21 @@
+id,asset,identity,limitation,independent
+I01,P76_bidirectional_structure_property_mattergpt/evaluators/cif_keyed_predictions.csv,I01_umfar/cpu_check.json,参考结构能做校准。生成域同结构的独立双标签和概率训练尚无本轮证据。,NOT_RUN
+I02,P195 认证语料和冻结模型,I02_interval_conditioning/cpu_check.json,支持跨度和采样偏差在机制层，尚未验证变量宽度的条件响应和固定窗生成。,NOT_RUN
+I03,P195 认证语料和冻结模型,I03_gradient_conflict/cpu_check.json,真实标签存在，需构造带缺失条件训练的两个真实任务或额外属性头，组成线性探针不可外推。,NOT_RUN
+I04,P76_bidirectional_structure_property_mattergpt/evaluators/cif_keyed_predictions.csv,I04_robust_pseudo/cpu_check.json,现有正样本校准不构成生成域跨折权重证据。需避免模型预测自己标签造成闭环。,NOT_RUN
+I05,P195 认证语料和冻结模型,I05_support_curriculum/cpu_check.json,真实支持与带隙严重相关。逆频率有效样本量偏小。区分两种混杂后才有训练问题。,NOT_RUN
+I06,P195 认证语料和冻结模型,I06_conditional_adapter/cpu_check.json,真实冻结 logits 上测试四个输入，尚无权重调制版本的自由生成和性能评估。,NOT_RUN
+I07,P195 认证语料和冻结模型,I07_counterfactual_consistency/cpu_check.json,窗口代数正确与真实条件敏感是不同命题。缺独立自由生成标签，P146 原线保留。,NOT_RUN
+I08,P38_token_level_diversity_attribution/data/counterfactual_per_branch.csv,I08_token_credit_assignment/cpu_check.json,实际历史动作数据没有独立双属性反事实标签，不能从结构成功反推性质信号。,NOT_RUN
+I09,P195 认证语料和冻结模型,I09_equivalence_marginal/cpu_check.json,有限两视图重放也出现单视图独占权重。未实现完整轨道提议或重复训练。,NOT_RUN
+I10,P195 认证语料和冻结模型,I10_multiview_consistency/cpu_check.json,非 EOS 新脉冲只确认分布漂移。无需从新 logits 再宣布边际似然或一致性生成收益。,NOT_RUN
+I11,P195 认证语料和冻结模型,I11_self_supervised_pretraining/cpu_check.json,无需按新名称重复同事件目标。训练数据不漏标签也不代表预训练增强自由生成。,NOT_RUN
+I12,P195 认证语料和冻结模型,I12_c2_state_transformer/cpu_check.json,本轮只实现主头残差，未试更宽深层状态 Transformer。只允许按端点门给结论。,NOT_RUN
+I13,P195 认证语料和冻结模型,I13_constraint_normalized_likelihood/cpu_check.json,只要目标不合法必须停，不允许漏算。观察 legal NLL 和完整 NLL 不能取代自由生成。,NOT_RUN
+I14,P195 认证语料和冻结模型,I14_constraint_curriculum/cpu_check.json,仅证明当前特征与长度非完全重合，未证明新调度能优于旧课程。,NOT_RUN
+I15,@PROJECT_ROOT@/experiments/P216_P220_ar_fixed_k2/data/discovery/raw.jsonl,I15_onpolicy_prefix/cpu_check.json,当前能核查的同 Token 见证极稀疏，完整图轨道后缀搜索及足够合格双属性监督未建立。,NOT_RUN
+I16,P195 认证语料和冻结模型,I16_graph_invariant/cpu_check.json,图标注稳定且资产可用，未来标签绝不进入采样输入。尚缺等计算自由生成。,NOT_RUN
+I17,P195 认证语料和冻结模型,I17_semantic_phase/cpu_check.json,真实阶段因果可计算，属性阶段路由与普通位置调制尚未做端点比较。,NOT_RUN
+I18,P115_c2_d4_integrated_validation/reports/P115_GO_STOP_Decision.md,I18_teacher_distillation/cpu_check.json,有 D4 教师池，无所选与未选的同结构独立双标签，以及无重叠的教师与评价队列。,NOT_RUN
+I19,P32_mrt_graph_dbs/data/mixed_pools.json,I19_sequence_risk/cpu_check.json,历史证据覆盖冻结风险和预算。新属性风险如无独立端点监督需另有依据。,NOT_RUN
+I20,P33_exact_speculative_decoding/data/endpoint.json,I20_speculative_decoding/cpu_check.json,新 CPU 只能验证概率等价。旧端到端不通过，未重复 GPU 基准。,NOT_RUN

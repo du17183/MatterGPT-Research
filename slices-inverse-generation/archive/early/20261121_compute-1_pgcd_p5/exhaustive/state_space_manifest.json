@@ -1,0 +1,49 @@
+{
+  "horizons": [
+    10,
+    11,
+    12
+  ],
+  "n_atoms": [
+    1,
+    2
+  ],
+  "atom_type": "Si",
+  "header": "empty",
+  "voltage_tokens": [
+    "ooo",
+    "+oo",
+    "o+o",
+    "oo+"
+  ],
+  "native_endpoint": "official strict + B1–B3",
+  "pruning_grammar": "full v4.0.2 183 tokens, more permissive than enumeration",
+  "oracle_cache_count": 3572,
+  "elapsed_s": 7.733539025764912,
+  "counts": {
+    "states": 20009,
+    "oracle_reachable": 493,
+    "grammar_already_blocks": 9254,
+    "false_prune_shared_grammar": 0,
+    "A0_prune": 0,
+    "A0_false": 0,
+    "A1_prune": 120,
+    "A1_false": 0,
+    "A2_prune": 9737,
+    "A2_false": 0,
+    "A3_prune": 9737,
+    "A3_false": 0,
+    "syntax_prune": 0,
+    "syntax_false": 0,
+    "node_prune": 0,
+    "node_false": 0,
+    "edge_prune": 0,
+    "edge_false": 0,
+    "RAPG_true_prune": 9737,
+    "M1_not_pruned": 10635,
+    "RAPG_only": 9617,
+    "M1_only": 0,
+    "both": 120,
+    "neither_unreachable_in_restricted_domain": 525
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "all": {
+    "n": 128,
+    "counts": {
+      "serializer_outputs": 640,
+      "serializer_duplicates": 0,
+      "canonical_views": 154,
+      "input_graph_nonunit_images": 0,
+      "all_official": 640,
+      "native_valid": 640,
+      "usable_tokens_and_graph": 640,
+      "explicit_witness": 640,
+      "source_same_text": 126,
+      "edge_order_changed": 512,
+      "node_order_changed": 490,
+      "sum_reindexed_atoms": 4749,
+      "nonzero_length_change": 0,
+      "complete_final": 639,
+      "positive_source": 606,
+      "last_stage_match_if_incomplete": 0,
+      "source_mismatch_of_complete": 33,
+      "decode_attempts": 640,
+      "frozen_source_3d_matches": 122,
+      "official_matched_pairs_tested": 1199,
+      "official_matched_pairs_but_different": 0,
+      "official_positive_excluded_by_pair_check": 0
+    },
+    "rng_unneeded_after_init": true,
+    "source_valid_k": {
+      "5": 118,
+      "2": 1,
+      "4": 2,
+      "0": 5,
+      "3": 2
+    },
+    "mutually_valid_k": {
+      "5": 118,
+      "2": 1,
+      "4": 2,
+      "0": 5,
+      "3": 2
+    },
+    "proposed_k": {
+      "5": 128
+    },
+    "failure_status": {
+      "CERTIFIED_SOURCE_MATCH": 606,
+      "SOURCE_MISMATCH": 33,
+      "RECONSTRUCTION_ERROR": 1
+    },
+    "canonical_distinct_k": {
+      "1": 116,
+      "2": 5,
+      "3": 3,
+      "5": 3,
+      "4": 1
+    },
+    "official_views_with_exact_strings_shared_by_group": [],
+    "body_token_edit_distance_vs_reencoding": {
+      "n": 640,
+      "mean": 86.45625,
+      "min": 0.0,
+      "p05": 0.0,
+      "median": 68.0,
+      "p95": 213.04999999999995,
+      "max": 287.0
+    },
+    "body_token_edit_distance_official_pairs": {
+      "n": 1280,
+      "mean": 106.66640625,
+      "min": 7.0,
+      "p05": 29.0,
+      "median": 92.0,
+      "p95": 216.04999999999995,
+      "max": 287.0
+    },
+    "reconstruction_wall_s_per_view": {
+      "n": 640,
+      "mean": 3.837101868836908,
+      "min": 0.06596331857144833,
+      "p05": 0.490621353010647,
+      "median": 2.8878571400418878,
+      "p95": 10.357050868635977,
+      "max": 16.412986691109836
+    },
+    "avg_valid": 4.734375,
+    "coverage": {
+      "2": 123,
+      "3": 122,
+      "5": 118
+    }
+  },
+  "train": {
+    "n": 96,
+    "counts": {
+      "serializer_outputs": 480,
+      "serializer_duplicates": 0,
+      "canonical_views": 108,
+      "input_graph_nonunit_images": 0,
+      "all_official": 480,
+      "native_valid": 480,
+      "usable_tokens_and_graph": 480,
+      "explicit_witness": 480,
+      "source_same_text": 96,
+      "edge_order_changed": 384,
+      "node_order_changed": 368,
+      "sum_reindexed_atoms": 3544,
+      "nonzero_length_change": 0,
+      "complete_final": 480,
+      "positive_source": 449,
+      "last_stage_match_if_incomplete": 0,
+      "source_mismatch_of_complete": 31,
+      "decode_attempts": 480,
+      "frozen_source_3d_matches": 90,
+      "official_matched_pairs_tested": 890,
+      "official_matched_pairs_but_different": 0,
+      "official_positive_excluded_by_pair_check": 0
+    },
+    "rng_unneeded_after_init": true,
+    "source_valid_k": {
+      "5": 88,
+      "2": 1,
+      "4": 1,
+      "0": 5,
+      "3": 1
+    },
+    "mutually_valid_k": {
+      "5": 88,
+      "2": 1,
+      "4": 1,
+      "0": 5,
+      "3": 1
+    },
+    "proposed_k": {
+      "5": 96
+    },
+    "failure_status": {
+      "CERTIFIED_SOURCE_MATCH": 449,
+      "SOURCE_MISMATCH": 31
+    },
+    "canonical_distinct_k": {
+      "1": 91,
+      "2": 2,
+      "3": 1,
+      "5": 2
+    },
+    "official_views_with_exact_strings_shared_by_group": [],
+    "body_token_edit_distance_vs_reencoding": {
+      "n": 480,
+      "mean": 85.80416666666666,
+      "min": 0.0,
+      "p05": 0.0,
+      "median": 67.0,
+      "p95": 218.0,
+      "max": 287.0
+    },
+    "body_token_edit_distance_official_pairs": {
+      "n": 960,
+      "mean": 105.80729166666667,
+      "min": 7.0,
+      "p05": 30.0,
+      "median": 89.0,
+      "p95": 220.04999999999995,
+      "max": 287.0
+    },
+    "reconstruction_wall_s_per_view": {
+      "n": 480,
+      "mean": 3.7454915655718652,
+      "min": 0.06596331857144833,
+      "p05": 0.5325594770722092,
+      "median": 2.8640105170197785,
+      "p95": 10.284450887981802,
+      "max": 16.412986691109836
+    },
+    "avg_valid": 4.677083333333333,
+    "coverage": {
+      "2": 91,
+      "3": 90,
+      "5": 88
+    }
+  },
+  "val": {
+    "n": 32,
+    "counts": {
+      "serializer_outputs": 160,
+      "serializer_duplicates": 0,
+      "canonical_views": 46,
+      "input_graph_nonunit_images": 0,
+      "all_official": 160,
+      "native_valid": 160,
+      "usable_tokens_and_graph": 160,
+      "explicit_witness": 160,
+      "source_same_text": 30,
+      "edge_order_changed": 128,
+      "node_order_changed": 122,
+      "sum_reindexed_atoms": 1205,
+      "nonzero_length_change": 0,
+      "complete_final": 159,
+      "positive_source": 157,
+      "last_stage_match_if_incomplete": 0,
+      "source_mismatch_of_complete": 2,
+      "decode_attempts": 160,
+      "frozen_source_3d_matches": 32,
+      "official_matched_pairs_tested": 309,
+      "official_matched_pairs_but_different": 0,
+      "official_positive_excluded_by_pair_check": 0
+    },
+    "rng_unneeded_after_init": true,
+    "source_valid_k": {
+      "5": 30,
+      "4": 1,
+      "3": 1
+    },
+    "mutually_valid_k": {
+      "5": 30,
+      "4": 1,
+      "3": 1
+    },
+    "proposed_k": {
+      "5": 32
+    },
+    "failure_status": {
+      "CERTIFIED_SOURCE_MATCH": 157,
+      "RECONSTRUCTION_ERROR": 1,
+      "SOURCE_MISMATCH": 2
+    },
+    "canonical_distinct_k": {
+      "1": 25,
+      "3": 2,
+      "2": 3,
+      "5": 1,
+      "4": 1
+    },
+    "official_views_with_exact_strings_shared_by_group": [],
+    "body_token_edit_distance_vs_reencoding": {
+      "n": 160,
+      "mean": 88.4125,
+      "min": 0.0,
+      "p05": 0.0,
+      "median": 81.5,
+      "p95": 206.0,
+      "max": 229.0
+    },
+    "body_token_edit_distance_official_pairs": {
+      "n": 320,
+      "mean": 109.24375,
+      "min": 19.0,
+      "p05": 27.950000000000003,
+      "median": 107.0,
+      "p95": 206.05,
+      "max": 229.0
+    },
+    "reconstruction_wall_s_per_view": {
+      "n": 160,
+      "mean": 4.111932778632036,
+      "min": 0.29970418103039265,
+      "p05": 0.45334921206813306,
+      "median": 3.2578226584009826,
+      "p95": 11.210579027188938,
+      "max": 12.876367297023535
+    },
+    "avg_valid": 4.90625,
+    "coverage": {
+      "2": 32,
+      "3": 32,
+      "5": 30
+    }
+  }
+}

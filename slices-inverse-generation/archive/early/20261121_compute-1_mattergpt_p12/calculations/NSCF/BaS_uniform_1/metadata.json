@@ -1,0 +1,53 @@
+{
+  "id": "BaS_uniform_1",
+  "formula": "BaS",
+  "mode": "nscf",
+  "grid": [
+    13,
+    13,
+    13
+  ],
+  "input_no_symmetry_nk": 2197,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 42,
+  "cutoff_rho_Ry": 336,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/BaS_uniform_1/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/BaS_uniform_1/input.in"
+  ],
+  "input_sha256": "2df609cce520bcbcff86e4469b8986d4fad686198c66d83e42d2a51f4fbe2399",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": "BaS_final",
+  "start_utc_epoch": 1795254295.4984775
+}

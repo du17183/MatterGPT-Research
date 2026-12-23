@@ -1,0 +1,29 @@
+{
+  "training_folds": {
+    "train": 1903,
+    "val": 238,
+    "test": 238
+  },
+  "seed": 2601121,
+  "n_bootstrap": 2000,
+  "secondary_method": "preselected mininn",
+  "rank_class_support": {
+    "train": {
+      "3": 1822,
+      "2": 70,
+      "1": 10,
+      "0": 1
+    },
+    "val": {
+      "3": 232,
+      "2": 6
+    },
+    "test": {
+      "3": 230,
+      "2": 8
+    }
+  },
+  "property_features": "the other property only in M0, plus element fractions in M1, size in M2, rank indicators in M3",
+  "classification_features": "both requested property conditions in M0, plus element fractions then size; M3 forbidden as label leakage",
+  "multiple_tests": "secondary descriptive exploratory, no multiplicity-adjusted confirmatory decisions"
+}

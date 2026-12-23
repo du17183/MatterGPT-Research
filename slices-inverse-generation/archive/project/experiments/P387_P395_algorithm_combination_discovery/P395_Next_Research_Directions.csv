@@ -1,0 +1,7 @@
+rank,combination,status,new_mechanism,payoff,control,quality,cost,independent,next
+1,C+D4,INCONCLUSIVE,选择时可观测的失败价值与剩余预算,"+0.000 [+0.000, +0.000]",A3 and repair-order controls,"P96 accepted endpoints, D4 and ALIGNN proxy",23.052665313378288,NOT_RUN,仅在新自然失败队列扩大支持后，与完整重抽+D4 复核
+2,B+C,STOP_CURRENT,最大化局部恢复的预估新增合格 CIF/CPU 秒,"+0.000 [+0.000, +0.000]",A1 and three repair controls,new solver-evaluation-limit counterexample,23.807462456640785,NOT_RUN,先保持原生标量 maxfun 停止语义并确认
+3,B+D4,ENGINEERING_ONLY,前置轻量候选优先级,"+0.000 [+0.000, +0.000]","A3, A1, random and BD_gate",quality guard or B equality not established,23.231014209298106,NOT_RUN,保留 D4 原贡献与旧有序 B 结果
+4,B+C+D4,STOP_CURRENT,三因素动作预算和选择目标联合,"+0.000 [+0.000, +0.000]",A4,fails B strict receipt and strongest pair gate,23.807470985033238,NOT_RUN,先证明两模块有价值
+5,C2-State-Adaptive-K2/M01,STOP_CURRENT,C2-state reweighted teacher target,3.9816822178551464e-05,"frozen gold path, marginal and fixed anchor",branch TV gate fails,,NOT_RUN,新教师分支有可信信号才重开
+6,B+S01,NOT_RUN,no newly verified scheduling feature,archived B+S01 vs B+LPT −2.15%,archived B+LPT,same historical exact backend,,NOT_RUN,保留旧调度结论，不复做

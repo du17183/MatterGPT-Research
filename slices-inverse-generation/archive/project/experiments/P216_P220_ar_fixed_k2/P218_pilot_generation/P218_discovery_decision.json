@@ -1,0 +1,52 @@
+{
+  "status": "INCONCLUSIVE",
+  "reason": "Component-work replay only; a live equal-end-to-end-budget control is not established",
+  "strength": "discovery",
+  "effects": [
+    {
+      "reference": "M0",
+      "mean_difference_pp": 3.125,
+      "lower": 0.0,
+      "upper": 9.375,
+      "reasonable_pp": 0.0,
+      "n": 32,
+      "win": 1,
+      "tie": 31,
+      "loss": 0
+    },
+    {
+      "reference": "M1",
+      "mean_difference_pp": -6.25,
+      "lower": -15.625,
+      "upper": 0.0,
+      "reasonable_pp": -6.25,
+      "n": 32,
+      "win": 0,
+      "tie": 30,
+      "loss": 2
+    },
+    {
+      "reference": "M2",
+      "mean_difference_pp": -21.875,
+      "lower": -37.5,
+      "upper": -9.375,
+      "reasonable_pp": -6.25,
+      "n": 32,
+      "win": 0,
+      "tie": 25,
+      "loss": 7
+    },
+    {
+      "reference": "E2E_replay",
+      "mean_difference_pp": -6.25,
+      "lower": -18.75,
+      "upper": 6.25,
+      "reasonable_pp": -3.125,
+      "n": 32,
+      "win": 1,
+      "tie": 28,
+      "loss": 3
+    }
+  ],
+  "DFT_VERIFIED": false
+}

@@ -1,0 +1,219 @@
+id,metric,value,source,scope
+I01,check,"""真实 CIF SHA 连接审计""",I01_umfar/cpu_check.json,CIF
+I01,unit,"""CIF""",I01_umfar/cpu_check.json,CIF
+I01,source,"""P76_bidirectional_structure_property_mattergpt/evaluators/cif_keyed_predictions.csv""",I01_umfar/cpu_check.json,CIF
+I01,p76_rows,3033,I01_umfar/cpu_check.json,CIF
+I01,exact_hash_join_rows,0,I01_umfar/cpu_check.json,CIF
+I01,exact_hash_join_unique,0,I01_umfar/cpu_check.json,CIF
+I01,exact_reference_value_not_disagreeing,0,I01_umfar/cpu_check.json,CIF
+I01,matched_dual_independent_alignment,0,I01_umfar/cpu_check.json,CIF
+I01,reason,"""P76 此表只有 P0 形成能预测，没有 ALIGNN 独立带隙或冻结的自变量。""",I01_umfar/cpu_check.json,CIF
+I01,calibration_raw,"{""mae"": [0.06900171554685991, 0.162092497233736], ""improvement"": [0.0, 0.0], ""ci"": [[0.0, 0.0], [0.0, 0.0]], ""relative_improvement"": [0.0, 0.0], ""near_window"": 0.875}",data/reference_calibration/calibration.json,真实参考 CIF
+I01,calibration_linear,"{""mae"": [0.08461883289084561, 0.19216727047618778], ""improvement"": [-0.015617117343985682, -0.030074773242451707], ""ci"": [[-0.024354756237458423, -0.006445860584577604], [-0.045884749124537605, -0.014401695963543418]], ""relative_improvement"": [-0.22632940674322663, -0.18554081006651493], ""near_window"": 0.8541666666666666}",data/reference_calibration/calibration.json,真实参考 CIF
+I01,calibration_huber,"{""mae"": [0.0678007204093638, 0.16208504158027814], ""improvement"": [0.001200995137496122, 7.455653457908694e-06], ""ci"": [[-0.00041323239651880534, 0.0028477683951021486], [-0.0006093056832540471, 0.0006227754964949816]], ""relative_improvement"": [0.017405293882592113, 4.599628968117941e-05], ""near_window"": 0.875}",data/reference_calibration/calibration.json,真实参考 CIF
+I01,calibration_mlp,"{""mae"": [0.0684704127562503, 0.19453214655608894], ""improvement"": [0.0005313027906096354, -0.03243964932235299], ""ci"": [[-0.011160640813885377, 0.011820110159754885], [-0.06139044595824396, -0.003690567686484279]], ""relative_improvement"": [0.007699849002287793, -0.20013048028728495], ""near_window"": 0.8541666666666666}",data/reference_calibration/calibration.json,真实参考 CIF
+I01,calibration_weighted_linear,"{""mae"": [0.08284331749456675, 0.2206111111917248], ""improvement"": [-0.013841601947706818, -0.058518613957988776], ""ci"": [[-0.02195189369997046, -0.005341351172485355], [-0.08453208282463882, -0.03345003211553153]], ""relative_improvement"": [-0.20059793931220182, -0.36101988035637106], ""near_window"": 0.8541666666666666}",data/reference_calibration/calibration.json,真实参考 CIF
+I01,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P76R_bsp_evaluation_and_training/reports/P76R_final_decision.md,本轮
+I02,check,"""实目标区间几何""",I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,unit,"""真实参考目标""",I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,targets,96,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,fixed_width_midpoint_error,4.440892098500626e-16,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,fixed_halfwidth_median_support,3725.0,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,half_width_median_support,1331.5,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,targets_support_changed,96,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,below_eight_support_full,0,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,below_eight_support_half,1,I02_interval_conditioning/cpu_check.json,真实参考目标
+I02,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P195_P199_property_conditioned_diffusion/reports/P199_GO_STOP_Decision.md,本轮
+I03,check,"""真实两目标监督的线性梯度诊断""",I03_gradient_conflict/cpu_check.json,同批8结构
+I03,unit,"""同批8结构""",I03_gradient_conflict/cpu_check.json,同批8结构
+I03,batches,12,I03_gradient_conflict/cpu_check.json,同批8结构
+I03,conflicting,11,I03_gradient_conflict/cpu_check.json,同批8结构
+I03,mean_cosine,-0.5071961654863523,I03_gradient_conflict/cpu_check.json,同批8结构
+I03,minimum_postprojection_dot,-2.42861286636753e-17,I03_gradient_conflict/cpu_check.json,同批8结构
+I03,scope,"""组成线性代理任务的梯度，联合语言模型没有该梯度分解。""",I03_gradient_conflict/cpu_check.json,同批8结构
+I03,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P76R_bsp_evaluation_and_training/reports/P76R_final_decision.md,本轮
+I04,check,"""清点真实误差与缺失掩码, 不拟合伪标签权重""",I04_robust_pseudo/cpu_check.json,真实 CIF
+I04,unit,"""真实 CIF""",I04_robust_pseudo/cpu_check.json,真实 CIF
+I04,source,"""P76_bidirectional_structure_property_mattergpt/evaluators/cif_keyed_predictions.csv""",I04_robust_pseudo/cpu_check.json,真实 CIF
+I04,eligible_p0_e_pairs,0,I04_robust_pseudo/cpu_check.json,真实 CIF
+I04,no_independent_b_pseudo,true,I04_robust_pseudo/cpu_check.json,真实 CIF
+I04,n_p76_without_exact_calibration,3033,I04_robust_pseudo/cpu_check.json,真实 CIF
+I04,calibration_raw,"{""mae"": [0.06900171554685991, 0.162092497233736], ""improvement"": [0.0, 0.0], ""ci"": [[0.0, 0.0], [0.0, 0.0]], ""relative_improvement"": [0.0, 0.0], ""near_window"": 0.875}",data/reference_calibration/calibration.json,真实参考 CIF
+I04,calibration_linear,"{""mae"": [0.08461883289084561, 0.19216727047618778], ""improvement"": [-0.015617117343985682, -0.030074773242451707], ""ci"": [[-0.024354756237458423, -0.006445860584577604], [-0.045884749124537605, -0.014401695963543418]], ""relative_improvement"": [-0.22632940674322663, -0.18554081006651493], ""near_window"": 0.8541666666666666}",data/reference_calibration/calibration.json,真实参考 CIF
+I04,calibration_huber,"{""mae"": [0.0678007204093638, 0.16208504158027814], ""improvement"": [0.001200995137496122, 7.455653457908694e-06], ""ci"": [[-0.00041323239651880534, 0.0028477683951021486], [-0.0006093056832540471, 0.0006227754964949816]], ""relative_improvement"": [0.017405293882592113, 4.599628968117941e-05], ""near_window"": 0.875}",data/reference_calibration/calibration.json,真实参考 CIF
+I04,calibration_mlp,"{""mae"": [0.0684704127562503, 0.19453214655608894], ""improvement"": [0.0005313027906096354, -0.03243964932235299], ""ci"": [[-0.011160640813885377, 0.011820110159754885], [-0.06139044595824396, -0.003690567686484279]], ""relative_improvement"": [0.007699849002287793, -0.20013048028728495], ""near_window"": 0.8541666666666666}",data/reference_calibration/calibration.json,真实参考 CIF
+I04,calibration_weighted_linear,"{""mae"": [0.08284331749456675, 0.2206111111917248], ""improvement"": [-0.013841601947706818, -0.058518613957988776], ""ci"": [[-0.02195189369997046, -0.005341351172485355], [-0.08453208282463882, -0.03345003211553153]], ""relative_improvement"": [-0.20059793931220182, -0.36101988035637106], ""near_window"": 0.8541666666666666}",data/reference_calibration/calibration.json,真实参考 CIF
+I04,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P65_evaluation_reliability_audit/reports/P65_research_decision.md,本轮
+I05,check,"""二维支持度与普通长度课程对照""",I05_support_curriculum/cpu_check.json,参考目标
+I05,unit,"""参考目标""",I05_support_curriculum/cpu_check.json,参考目标
+I05,targets,96,I05_support_curriculum/cpu_check.json,参考目标
+I05,support_p10_med_p90,"[229.0, 3725.0, 7981.5]",I05_support_curriculum/cpu_check.json,参考目标
+I05,corr_support_len,0.09305730602627198,I05_support_curriculum/cpu_check.json,参考目标
+I05,corr_support_gap,-0.7722580595117433,I05_support_curriculum/cpu_check.json,参考目标
+I05,inverse_weight_ess,11.4960825097999,I05_support_curriculum/cpu_check.json,参考目标
+I05,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P21_condition_curriculum/reports/P21_decision.md,本轮
+I06,check,"""真实冻结 logits 上接条件低秩残差并反传""",I06_conditional_adapter/cpu_check.json,CPU真实前缀
+I06,unit,"""CPU真实前缀""",I06_conditional_adapter/cpu_check.json,CPU真实前缀
+I06,queries,4,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+I06,zero_anchor_bitwise,true,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+I06,first_step_condition_gradient_zero,true,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+I06,after_nonzero_readout_condition_grad_norm,0.001701215747743845,I06_conditional_adapter/cpu_check.json,CPU真实前缀
+I06,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P80_lora_k2_low_resource_replication/README.md,本轮
+I07,check,"""条件干预的近窗兼容与远窗拒绝""",I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,unit,"""真实参考目标""",I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,targets,96,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,near_compatible,96,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,far_compatible,0,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,support_below_eight_after_shift,0,I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,definition,"""只检查定义的真实标签兼容性，未复开 PARL 或填入假标签。""",I07_counterfactual_consistency/cpu_check.json,真实参考目标
+I07,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/P146_GO_STOP_Decision.md,本轮
+I08,check,"""重读真实逐 Token 干预端点，不从注意力推出因果""",I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,unit,"""P38 分支""",I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,source,"""P38_token_level_diversity_attribution/data/counterfactual_per_branch.csv""",I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,n,442,I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,prefixes,90,I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,branches_with_joint_independent_labels,0,I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,per_stage_status,"{""Node / F0 / False"": 9, ""Node / F1 / False"": 11, ""Node / F0 / True"": 27, ""Node / F1 / True"": 25, ""Node / F2 / False"": 4, ""Node / F2 / True"": 14, ""U / F0 / True"": 23, ""U / F1 / True"": 21, ""U / F2 / True"": 4, ""V / F0 / True"": 30, ""V / F1 / True"": 33, ""V / F2 / True"": 17, ""Periodic / F0 / True"": 23, ""Periodic / F1 / True"": 22, ""Periodic / F2 / True"": 9, ""EOS / F0 / True"": 36, ""EOS / F1 / True"": 34, ""U / F0 / False"": 13, ""U / F1 / False"": 15, ""V / F0 / False"": 6, ""Periodic / F0 / False"": 13, ""Periodic / F1 / False"": 14, ""Periodic / F2 / False"": 9, ""EOS / F2 / True"": 18, ""U / F2 / False"": 6, ""V / F1 / False"": 3, ""EOS / F1 / False"": 2, ""V / F2 / False"": 1}",I08_token_credit_assignment/cpu_check.json,P38 分支
+I08,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P38_token_level_diversity_attribution/reports/P38_decision.md,本轮
+I09,check,"""两种合法边序冻结序列真似然""",I09_equivalence_marginal/cpu_check.json,严格视图对
+I09,unit,"""严格视图对""",I09_equivalence_marginal/cpu_check.json,严格视图对
+I09,pairs,40,I09_equivalence_marginal/cpu_check.json,严格视图对
+I09,mean_jensen_gap,63.88594517891762,I09_equivalence_marginal/cpu_check.json,严格视图对
+I09,mean_ess,1.000000014616314,I09_equivalence_marginal/cpu_check.json,严格视图对
+I09,scope,"""有限两视图；未计完整等价轨道。""",I09_equivalence_marginal/cpu_check.json,严格视图对
+I09,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P63_eml_multiseed_mechanism_attribution/reports/P63_final_decision.md,本轮
+I10,check,"""非 EOS 同状态合法支持冻结推理""",I10_multiview_consistency/cpu_check.json,严格前缀
+I10,unit,"""严格前缀""",I10_multiview_consistency/cpu_check.json,严格前缀
+I10,pairs,40,I10_multiview_consistency/cpu_check.json,严格前缀
+I10,js_mean,0.48286690025256657,I10_multiview_consistency/cpu_check.json,严格前缀
+I10,identical_support,40,I10_multiview_consistency/cpu_check.json,严格前缀
+I10,scope,"""同结构边顺序试验，未执行视图一致性训练。""",I10_multiview_consistency/cpu_check.json,严格前缀
+I10,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P110_paired_free_completion/reports/P110_GO_STOP_Decision.md,本轮
+I11,check,"""真实事件边界及组成阻断""",I11_self_supervised_pretraining/cpu_check.json,参考材料
+I11,unit,"""参考材料""",I11_self_supervised_pretraining/cpu_check.json,参考材料
+I11,n,96,I11_self_supervised_pretraining/cpu_check.json,参考材料
+I11,complete_events,3851,I11_self_supervised_pretraining/cpu_check.json,参考材料
+I11,atoms_eos_tokens,1069,I11_self_supervised_pretraining/cpu_check.json,参考材料
+I11,validation_composition_intersections,0,I11_self_supervised_pretraining/cpu_check.json,参考材料
+I11,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P44_grammar_aware_event_denoising/reports/P44_decision.md,本轮
+I12,check,"""真实目标前缀特征追踪""",I12_c2_state_transformer/cpu_check.json,真实参考材料
+I12,unit,"""真实参考材料""",I12_c2_state_transformer/cpu_check.json,真实参考材料
+I12,rows,96,I12_c2_state_transformer/cpu_check.json,真实参考材料
+I12,phases,"{""0"": 96, ""1"": 973, ""3"": 3851, ""4"": 3851, ""2"": 3851}",I12_c2_state_transformer/cpu_check.json,真实参考材料
+I12,illegal_reference_tokens,0,I12_c2_state_transformer/cpu_check.json,真实参考材料
+I12,paired_c2,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_native,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_parsed,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_reasonable,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_unique,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0, ""holm_p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_duplicates,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_novel,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_joint_unique,"{""diff"": 0.0, ""ci"": [-0.03125, 0.03125], ""n"": 12, ""wtl"": [1, 10, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_relaxed,"{""diff"": -0.010416666666666666, ""ci"": [-0.03125, 0.0], ""n"": 12, ""wtl"": [0, 11, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_eform_hit,"{""diff"": 0.0, ""ci"": [-0.03125, 0.03125], ""n"": 12, ""wtl"": [1, 10, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_gap_hit,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_joint,"{""diff"": 0.0, ""ci"": [-0.03125, 0.03125], ""n"": 12, ""wtl"": [1, 10, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_geometry,"{""diff"": -0.00197984396631636, ""ci"": [-0.013965047518629023, 0.0094466633389196], ""n"": 12, ""wtl"": [3, 5, 4], ""p"": 0.734375}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_samecomp_geometry,"{""diff"": null, ""ci"": [null, null], ""n"": 0, ""wtl"": [0, 0, 0], ""p"": null}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_eform_mae,"{""diff"": -0.007667357247263321, ""ci"": [-0.02218281232078912, 0.0037292938976150624], ""n"": 12, ""wtl"": [4, 5, 3], ""p"": 0.390625}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_gap_mae,"{""diff"": 0.006465550240439673, ""ci"": [-0.007416037532190482, 0.029119758071222426], ""n"": 12, ""wtl"": [3, 5, 4], ""p"": 0.953125}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_mean_tokens,"{""diff"": 0.4270833333333333, ""ci"": [-4.427083333333333, 4.291666666666667], ""n"": 12, ""wtl"": [4, 6, 2], ""p"": 0.90625}",data/discovery/statistics.json,12 目标自由生成
+I12,paired_clusters,"{""diff"": 0.08333333333333333, ""ci"": [-0.16666666666666666, 0.3333333333333333], ""n"": 12, ""wtl"": [2, 9, 1], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I12,train/new generation,CPU_PILOT/CPU_PILOT,@PROJECT_ROOT@/experiments/P100_node_identity_reference_query/reports/P100_final_decision.md,本轮
+I13,check,"""原生 C2 mask 真实 logits 归一化""",I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,unit,"""真实参考材料""",I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,rows_replayed,96,I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,rows_with_logits,24,I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,illegal_reference_tokens,0,I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,invalid_events,[],I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,algebra_max_error,3.552713678800501e-15,I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,mean_illegal_mass_penalty_nats,0.012338339839284021,I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,mean_vocabulary_fraction_allowed,0.12818488845946088,I13_constraint_normalized_likelihood/cpu_check.json,真实参考材料
+I13,paired_c2,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_native,"{""diff"": 0.020833333333333332, ""ci"": [0.0, 0.052083333333333336], ""n"": 12, ""wtl"": [2, 10, 0], ""p"": 0.5}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_parsed,"{""diff"": 0.03125, ""ci"": [0.0, 0.0625], ""n"": 12, ""wtl"": [3, 9, 0], ""p"": 0.25}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_reasonable,"{""diff"": 0.03125, ""ci"": [0.0, 0.0625], ""n"": 12, ""wtl"": [3, 9, 0], ""p"": 0.25}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_unique,"{""diff"": 0.03125, ""ci"": [0.0, 0.0625], ""n"": 12, ""wtl"": [3, 9, 0], ""p"": 0.25, ""holm_p"": 0.5}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_duplicates,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_novel,"{""diff"": 0.052083333333333336, ""ci"": [0.0, 0.10416666666666667], ""n"": 12, ""wtl"": [5, 6, 1], ""p"": 0.1875}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_joint_unique,"{""diff"": -0.03125, ""ci"": [-0.09375, 0.020833333333333332], ""n"": 12, ""wtl"": [2, 6, 4], ""p"": 0.53125}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_relaxed,"{""diff"": 0.0, ""ci"": [-0.09375, 0.08333333333333333], ""n"": 12, ""wtl"": [4, 5, 3], ""p"": 1.0}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_eform_hit,"{""diff"": -0.10416666666666667, ""ci"": [-0.23958333333333334, 0.020833333333333332], ""n"": 12, ""wtl"": [3, 3, 6], ""p"": 0.21484375}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_gap_hit,"{""diff"": 0.03125, ""ci"": [-0.020833333333333332, 0.08333333333333333], ""n"": 12, ""wtl"": [5, 5, 2], ""p"": 0.453125}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_joint,"{""diff"": -0.03125, ""ci"": [-0.09375, 0.020833333333333332], ""n"": 12, ""wtl"": [2, 6, 4], ""p"": 0.53125}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_geometry,"{""diff"": 0.02278755595306654, ""ci"": [-0.018067099630940164, 0.057329595702690236], ""n"": 12, ""wtl"": [8, 0, 4], ""p"": 0.28955078125}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_samecomp_geometry,"{""diff"": null, ""ci"": [null, null], ""n"": 0, ""wtl"": [0, 0, 0], ""p"": null}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_eform_mae,"{""diff"": 0.08489105087709524, ""ci"": [-0.009966228993008216, 0.17544279636618476], ""n"": 12, ""wtl"": [9, 0, 3], ""p"": 0.10986328125}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_gap_mae,"{""diff"": -0.0026406067119956003, ""ci"": [-0.1547641843214676, 0.14466477118105617], ""n"": 12, ""wtl"": [7, 0, 5], ""p"": 0.97265625}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_mean_tokens,"{""diff"": 2.3958333333333335, ""ci"": [-12.781510416666666, 16.375260416666645], ""n"": 12, ""wtl"": [6, 0, 6], ""p"": 0.7666015625}",data/discovery/statistics.json,12 目标自由生成
+I13,paired_clusters,"{""diff"": 0.4166666666666667, ""ci"": [0.08333333333333333, 0.8333333333333334], ""n"": 12, ""wtl"": [4, 8, 0], ""p"": 0.125}",data/discovery/statistics.json,12 目标自由生成
+I13,train/new generation,CPU_PILOT/CPU_PILOT,@PROJECT_ROOT@/experiments/P19_legal_endpoint_loss/reports/P19_decision.md,本轮
+I14,check,"""半程未覆盖难度与长度基线""",I14_constraint_curriculum/cpu_check.json,真实参考材料
+I14,unit,"""真实参考材料""",I14_constraint_curriculum/cpu_check.json,真实参考材料
+I14,n,96,I14_constraint_curriculum/cpu_check.json,真实参考材料
+I14,median_uncovered_atoms,1.0,I14_constraint_curriculum/cpu_check.json,真实参考材料
+I14,spearman_uncovered_length,0.02770447987551336,I14_constraint_curriculum/cpu_check.json,真实参考材料
+I14,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P30_constrained_curriculum/reports/P30_decision.md,本轮
+I15,check,"""旧自然生成前缀重放与真实同 Token 后缀连接""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,unit,"""真实生成前缀""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,source,"""@PROJECT_ROOT@/experiments/P216_P220_ar_fixed_k2/data/discovery/raw.jsonl""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,historical_requests,384,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,c2_first_edge,322,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,train_suffix_same_prefix,4,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,train_suffix_also_in_property_window,4,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,scope,"""固定原训练序列的一个见证子集，未把未匹配视为不合法。""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+I15,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P37_on_policy_distillation/reports/P37_decision.md,本轮
+I16,check,"""真实图重编号、反向、重排和 switching 不变量""",I16_graph_invariant/cpu_check.json,真实周期图
+I16,unit,"""真实周期图""",I16_graph_invariant/cpu_check.json,真实周期图
+I16,tested,96,I16_graph_invariant/cpu_check.json,真实周期图
+I16,failures,0,I16_graph_invariant/cpu_check.json,真实周期图
+I16,paired_c2,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_native,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_parsed,"{""diff"": 0.052083333333333336, ""ci"": [0.0, 0.10416666666666667], ""n"": 12, ""wtl"": [5, 6, 1], ""p"": 0.1875}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_reasonable,"{""diff"": 0.052083333333333336, ""ci"": [0.0, 0.10416666666666667], ""n"": 12, ""wtl"": [5, 6, 1], ""p"": 0.1875}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_unique,"{""diff"": 0.052083333333333336, ""ci"": [0.0, 0.10416666666666667], ""n"": 12, ""wtl"": [5, 6, 1], ""p"": 0.1875}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_duplicates,"{""diff"": 0.0, ""ci"": [0.0, 0.0], ""n"": 12, ""wtl"": [0, 12, 0], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_novel,"{""diff"": 0.041666666666666664, ""ci"": [-0.020833333333333332, 0.10416666666666667], ""n"": 12, ""wtl"": [5, 5, 2], ""p"": 0.359375}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_joint_unique,"{""diff"": 0.010416666666666666, ""ci"": [-0.0625, 0.07291666666666667], ""n"": 12, ""wtl"": [3, 7, 2], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_relaxed,"{""diff"": 0.08333333333333333, ""ci"": [-0.052083333333333336, 0.1875], ""n"": 12, ""wtl"": [7, 4, 1], ""p"": 0.2890625}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_eform_hit,"{""diff"": 0.0, ""ci"": [-0.125, 0.10416666666666667], ""n"": 12, ""wtl"": [4, 6, 2], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_gap_hit,"{""diff"": 0.0, ""ci"": [-0.08333333333333333, 0.0625], ""n"": 12, ""wtl"": [4, 6, 2], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_joint,"{""diff"": 0.010416666666666666, ""ci"": [-0.0625, 0.07291666666666667], ""n"": 12, ""wtl"": [3, 7, 2], ""p"": 1.0}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_geometry,"{""diff"": 0.05270366423617931, ""ci"": [0.01681935432352578, 0.08624747312600586], ""n"": 12, ""wtl"": [10, 0, 2], ""p"": 0.0185546875}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_samecomp_geometry,"{""diff"": null, ""ci"": [null, null], ""n"": 0, ""wtl"": [0, 0, 0], ""p"": null}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_eform_mae,"{""diff"": -0.005917442505423374, ""ci"": [-0.08918674234862241, 0.08957541129559489], ""n"": 12, ""wtl"": [4, 0, 8], ""p"": 0.90869140625}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_gap_mae,"{""diff"": 0.01760857109581343, ""ci"": [-0.10765678030801894, 0.1340676698549565], ""n"": 12, ""wtl"": [6, 0, 6], ""p"": 0.75927734375}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_mean_tokens,"{""diff"": -9.541666666666666, ""ci"": [-24.010416666666668, 4.521093749999977], ""n"": 12, ""wtl"": [5, 0, 7], ""p"": 0.23828125}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,paired_clusters,"{""diff"": 0.25, ""ci"": [-0.08333333333333333, 0.5833333333333334], ""n"": 12, ""wtl"": [4, 7, 1], ""p"": 0.375}",data/i16/discovery/statistics.json,12 目标自由生成
+I16,train/new generation,CPU_PILOT/CPU_PILOT,@PROJECT_ROOT@/experiments/P53_periodic_graph_relation_prediction/reports/P53_decision.md,本轮
+I17,check,"""因果阶段路由与真实标签分布""",I17_semantic_phase/cpu_check.json,真实参考序列
+I17,unit,"""真实参考序列""",I17_semantic_phase/cpu_check.json,真实参考序列
+I17,phase_tokens,"{""0"": 96, ""1"": 973, ""3"": 3851, ""4"": 3851, ""2"": 3851}",I17_semantic_phase/cpu_check.json,真实参考序列
+I17,n,96,I17_semantic_phase/cpu_check.json,真实参考序列
+I17,corr_bandgap_atoms,0.34483851708411273,I17_semantic_phase/cpu_check.json,真实参考序列
+I17,condition_by_phase_grad_trained,false,I17_semantic_phase/cpu_check.json,真实参考序列
+I17,scope,"""阶段是从 Prefix 得到；同一局部改变是否改善双属性未检验。""",I17_semantic_phase/cpu_check.json,真实参考序列
+I17,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/P145_GO_STOP_Decision.md,本轮
+I18,check,"""教师候选的真实历史属性资产核验""",I18_teacher_distillation/cpu_check.json,归档池
+I18,unit,"""归档池""",I18_teacher_distillation/cpu_check.json,归档池
+I18,source,"""P115_c2_d4_integrated_validation/reports/P115_GO_STOP_Decision.md""",I18_teacher_distillation/cpu_check.json,归档池
+I18,archived_report_sha,"""f86d375b5d315ee042f575fb5b5eb326f022a796b693311c5b0625d0e7dfb34d""",I18_teacher_distillation/cpu_check.json,归档池
+I18,historical_P197_choices_top_level,2016,I18_teacher_distillation/cpu_check.json,归档池
+I18,generated_dual_reference_labels,0,I18_teacher_distillation/cpu_check.json,归档池
+I18,scope,"""D4/MatterGPT 只读；未用代理选中样本充当真实目标。""",I18_teacher_distillation/cpu_check.json,归档池
+I18,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P36_constrained_decoding_distillation/reports/P36_decision.md,本轮
+I19,check,"""历史训练风险支持重算""",I19_sequence_risk/cpu_check.json,混合候选池
+I19,unit,"""混合候选池""",I19_sequence_risk/cpu_check.json,混合候选池
+I19,source,"""P32_mrt_graph_dbs/data/mixed_pools.json""",I19_sequence_risk/cpu_check.json,混合候选池
+I19,pools,226,I19_sequence_risk/cpu_check.json,混合候选池
+I19,label_counts,"{""0"": 758, ""1"": 936}",I19_sequence_risk/cpu_check.json,混合候选池
+I19,size_counts,"{""8"": 143, ""6"": 17, ""7"": 59, ""5"": 7}",I19_sequence_risk/cpu_check.json,混合候选池
+I19,scope,"""监督来自最终 C2/重建结果，只能检验已探索的 MRT 风险。""",I19_sequence_risk/cpu_check.json,混合候选池
+I19,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P32_mrt_graph_dbs/reports/P32_decision.md,本轮
+I20,check,"""枚举接受与回退后分布并读取 P33 实际端点""",I20_speculative_decoding/cpu_check.json,离散状态
+I20,unit,"""离散状态""",I20_speculative_decoding/cpu_check.json,离散状态
+I20,source,"""P33_exact_speculative_decoding/data/endpoint.json""",I20_speculative_decoding/cpu_check.json,离散状态
+I20,exact_n,500,I20_speculative_decoding/cpu_check.json,离散状态
+I20,max_total_variation,1.6089560239684886e-16,I20_speculative_decoding/cpu_check.json,离散状态
+I20,historical_endpoint_top_level,"[""results"", ""worker_startup_s""]",I20_speculative_decoding/cpu_check.json,离散状态
+I20,train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P33_exact_speculative_decoding/reports/P33_decision.md,本轮

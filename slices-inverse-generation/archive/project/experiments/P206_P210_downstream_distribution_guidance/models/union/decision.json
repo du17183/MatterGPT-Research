@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "mode": "union",
+  "candidate": "MLP_V5",
+  "baseline": "V1_ridge",
+  "best_neural_validation_logloss": 0.32246994972229004,
+  "best_baseline_validation_logloss": 0.521974970247757,
+  "logloss": {
+    "candidate": "MLP_V5",
+    "baseline": "V1_ridge",
+    "split": "unseen_target_pooled",
+    "metric": "log_loss",
+    "improvement": 0.11760529300872044,
+    "lo": -0.04981143258002385,
+    "hi": 0.2897887387039011,
+    "targets": 8
+  },
+  "brier": {
+    "candidate": "MLP_V5",
+    "baseline": "V1_ridge",
+    "split": "unseen_target_pooled",
+    "metric": "brier",
+    "improvement": 0.055106118244330315,
+    "lo": -0.013908268142419364,
+    "hi": 0.12800167904264279,
+    "targets": 8
+  },
+  "released": false,
+  "joint_mechanism_gate": false,
+  "history_tests_govern_release": false
+}

@@ -1,0 +1,53 @@
+{
+  "id": "NaCl_cutoff_120",
+  "formula": "NaCl",
+  "mode": "scf",
+  "grid": [
+    9,
+    9,
+    9
+  ],
+  "input_no_symmetry_nk": 729,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 120,
+  "cutoff_rho_Ry": 960,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_cutoff_120/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_cutoff_120/input.in"
+  ],
+  "input_sha256": "3a63591f0a463ddbef7fd757575398bf3daaba421d4393d773e16e8966c94f37",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795252502.0132172
+}

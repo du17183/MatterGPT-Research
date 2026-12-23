@@ -1,0 +1,21 @@
+checkpoint,step,rows,compatible,mean_mismatch,reverse_positive,train_positive,status,final_D1_selected,reason
+3000,1,64,5,42.34375,30.28125,37.34375,DIAGNOSTIC,False,
+3000,4,64,5,34.40625,24.546875,30.140625,DIAGNOSTIC,False,
+3000,7,64,6,25.96875,18.421875,22.484375,DIAGNOSTIC,False,
+3000,10,64,7,17.71875,12.375,15.1875,DIAGNOSTIC,False,
+3000,13,64,10,9.1875,6.65625,7.65625,DIAGNOSTIC,False,
+3000,16,64,64,0.0,0.0,0.0,DIAGNOSTIC,False,
+6000,1,64,7,45.109375,35.046875,37.34375,DIAGNOSTIC,False,
+6000,4,64,7,36.546875,28.375,30.140625,DIAGNOSTIC,False,
+6000,7,64,8,27.75,21.328125,22.484375,DIAGNOSTIC,False,
+6000,10,64,8,18.546875,14.203125,15.1875,DIAGNOSTIC,False,
+6000,13,64,9,9.640625,7.390625,7.65625,DIAGNOSTIC,False,
+6000,16,64,64,0.0,0.0,0.0,DIAGNOSTIC,False,
+12000,1,64,7,46.59375,32.65625,37.34375,DIAGNOSTIC,True,
+12000,4,64,7,38.015625,26.71875,30.140625,DIAGNOSTIC,True,
+12000,7,64,7,28.75,20.203125,22.484375,DIAGNOSTIC,True,
+12000,10,64,7,19.34375,13.5,15.1875,DIAGNOSTIC,True,
+12000,13,64,7,9.828125,7.296875,7.65625,DIAGNOSTIC,True,
+12000,16,64,64,0.0,0.0,0.0,DIAGNOSTIC,True,
+,,,,,,,DATA_BLOCKED,,Paired exact-reference compatible states are rare after reveal. Frozen absorbing sampler cannot correct a wrongly committed observed bit. No certified alternative clean target on those real reverse states.
+,,,,,,,NOT_RUN,,No defensible rollout target for training full model

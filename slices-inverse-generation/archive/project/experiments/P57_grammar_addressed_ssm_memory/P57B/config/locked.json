@@ -1,0 +1,12 @@
+{
+  "seed":42, "rng":45042, "adapter_seed":560042, "updates":2000, "milestones":[0,500,1000,1500,2000],
+  "batch":32, "accumulation":1, "learning_rate":0.0001, "weight_decay":0.1, "betas":[0.9,0.95],
+  "clip_norm":1.0, "precision":"BF16 autocast with FP32 SSD state and parameters", "k":2, "k2_reduction":"mean_of_two_cross_entropies",
+  "generation_count":500, "generation_batch":20, "target":-1.0, "temperature":0.9,"top_k":50,"top_p":0.9,"window":415,
+  "cpu_workers":24, "ci_replicates":5000, "ci_seed":570042, "alpha":0.05,
+  "long_V_top1_improvement_pp":3.0, "long_V_nll_improvement":0.05,
+  "short_V_nll_noninferiority":0.02, "very_long_and_all_V_top1_noninferiority_pp":2.0,
+  "C2_unique_min_pp":5.0,"C0_unique_noninferiority_pp":2.0,"novel_noninferiority_pp":5.0,
+  "geometry_ratio":0.90,"proxy_mae_max":0.05,"proxy_cover_ratio":0.90,"throughput_ratio":0.90,
+  "gpu_max_seconds":2700, "active_match_tolerance":0.05, "gpu_idx_allowed":[0,5], "min_free_mib":10240
+}

@@ -1,0 +1,95 @@
+{
+  "F0": {
+    "method": "Frozen",
+    "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+    "step": 0,
+    "n": 0,
+    "training_seed": 0,
+    "temperature": 0.9,
+    "tokens": 0,
+    "gpu_event_s": 0.0,
+    "exposures": 0,
+    "card": 0
+  },
+  "MLE-s1000": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/MLE/step_1000.pt",
+    "sha256": "1675aef213ff8767b6f93ae51927702c9b0456dfea648a6eb6331a1161768924",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 54.74162990188603,
+    "exposures": 32000,
+    "card": 0,
+    "validation": {
+      "nll": 0.854706475371135,
+      "wrong_nll": 0.9140495716701712,
+      "condition_delta": 0.059343096299036294,
+      "valid_tokens": 34152
+    }
+  },
+  "ResFormer-s1000": {
+    "method": "ResFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/ResFormer/step_1000.pt",
+    "sha256": "1ef06cf434488b68912d2713c203a3a338d51a03ffe9c33035ccf308b50a9929",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 57.228710002899085,
+    "exposures": 32000,
+    "card": 0,
+    "validation": {
+      "nll": 0.8546700065435864,
+      "wrong_nll": 0.913994116033651,
+      "condition_delta": 0.059324109490064635,
+      "valid_tokens": 34152
+    }
+  },
+  "Canon-s1000": {
+    "method": "Canon",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/Canon/step_1000.pt",
+    "sha256": "7fed617decb06871b6951f68895ccf9a271eb7298eea9ffa49787dbdc72e392d",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 78.63850346374511,
+    "exposures": 32000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8520211822731374,
+      "wrong_nll": 0.911244120523002,
+      "condition_delta": 0.059222938249864576,
+      "valid_tokens": 34152
+    }
+  },
+  "GatedAttention-s2000": {
+    "method": "GatedAttention",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/GatedAttention/step_2000.pt",
+    "sha256": "ffe85a022bd0a6d8ad8c12aaa61e5ee3497efc982843a919f60f7134ef122013",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 119.82028258514414,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7803482481008616,
+      "wrong_nll": 0.8515797210929265,
+      "condition_delta": 0.07123147299206489,
+      "valid_tokens": 34152
+    }
+  }
+}

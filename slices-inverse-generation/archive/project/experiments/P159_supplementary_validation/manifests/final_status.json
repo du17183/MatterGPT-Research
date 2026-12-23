@@ -1,0 +1,64 @@
+{
+  "status": "INCONCLUSIVE",
+  "gates": {
+    "0": "PASS（冻结支持域与本轮适配测试）",
+    "1": "按预注册 FLOPs 模型匹配，真实算子总量与训练时间不同",
+    "2": "未通过，严格近压缩对照缺失，字段证据见 S3",
+    "3": "INCONCLUSIVE（确认样本量不足）",
+    "4": "已测模型与流水线，统一效率门未确认"
+  },
+  "p160_allowed": false,
+  "gpu_hours": 1.3882166528039508,
+  "states": "| 自由生成队列 | BPE 对照 | 组成数 | 非劣通过 | 同时上界也低于非劣线 |\n| --- | --- | --- | --- | --- |\n| screen159501 | E1C | 128 | 0/7 | 无区间确认的劣化 |\n| screen159501 | BWC | 128 | 0/7 | 无区间确认的劣化 |\n| screen159502 | E1C | 64 | 0/7 | 无区间确认的劣化 |\n| screen159502 | BWC | 64 | 0/7 | 无区间确认的劣化 |",
+  "heldout_final_opened": false,
+  "hardware": {
+    "status": "PASS",
+    "arms": [
+      "E1C",
+      "E2",
+      "BWC"
+    ],
+    "device": "_CudaDeviceProperties(name='NVIDIA H20', major=9, minor=0, total_memory=97621MB, multi_processor_count=78, uuid=9b99fa2d-bc96-4546-4cd4-afbd62e1250b, pci_bus_id=101, pci_device_id=3, pci_domain_id=0, L2_cache_size=60MB)",
+    "host": "compute-1",
+    "cuda": "12.8",
+    "torch": "2.9.0+cu128",
+    "active_row_token_parity": true,
+    "normal_measurements": 960
+  },
+  "model_efficiency_threshold": false,
+  "pareto": {
+    "E1C": {
+      "compression": "0.5805696206897378",
+      "quality": "0.9287109375",
+      "quality_groups": "128",
+      "model_p50": "0.751640424830839",
+      "model_p95": "1.067252962128259",
+      "throughput": "6.820785403363741",
+      "pairs": "5",
+      "compression_cohort": 512,
+      "hardware_reps": 5
+    },
+    "BWC": {
+      "compression": 0.39666904977653517,
+      "quality": "0.916015625",
+      "quality_groups": "128",
+      "model_p50": "1.2211907259188592",
+      "model_p95": "1.6460614128969606",
+      "throughput": "6.621668811667475",
+      "pairs": "5",
+      "compression_cohort": 512,
+      "hardware_reps": 5
+    },
+    "E2": {
+      "compression": 0.4484102221247635,
+      "quality": "0.8935546875",
+      "quality_groups": "128",
+      "model_p50": "0.28663076809607446",
+      "model_p95": "0.37445468716323377",
+      "throughput": "8.39815142757343",
+      "pairs": "5",
+      "compression_cohort": 512,
+      "hardware_reps": 5
+    }
+  }
+}

@@ -1,0 +1,6 @@
+rank,direction,evidence_level,status,strong_reference,result,limitation,decision
+1,B 保序 FP64 批量差分,已直接核查,ENGINEERING_CONFIRMED_SECOND_INCONCLUSIVE,D01; 原生; NumPy batch; P6 稠密路径,64 结构对 D01 全 P96 降时 7.51% [1.76%;12.57%]; 64 严格收据一致; 49 CIF 字节一致,普通 NumPy 快但 33/64 严格不等价; 有界分块端到端限界未过,冻结 B6 工程候选保留
+2,C 反例回退,已直接核查,INCONCLUSIVE,固定最新; 随机位置; 原 I04; 完整重抽,四个旧失败上 P96 合理 CIF 为 3/4 对 2/4 与 1/4,选中的四种历史失败非独立; 等端到端成本和代理标签缺失,保留窄问题不扩算
+3,A C2 打包状态 SIMD,已直接核查,ENGINEERING_ONLY,原 C2; 单项 SIMD; F03 规约; 原位缓存,26299 历史前缀和 591918 后继零分歧; 组合慢于 SIMD,未在生成采样口验证排序或 CIF 端到端,只保留正确性和单项 SIMD
+4,D 周期事件分流,已直接核查,INCONCLUSIVE,PEAR; 同估算 FLOPs E1C; 近压缩 BWC,16 条 frozen CPU 请求全部 EOS; 128/64 组分流相对 E1C raw valid -3.32/-2.34pp,真实训练预算和压缩率仍未同步; 未训新的机制,暂停扩训且保留表示贡献
+5,E 在线 Pareto 搜索,已直接核查,INCONCLUSIVE,D4; IID; 真实 Beam; 同池预言机,两组成 Pareto Beam 与普通 Beam 的终点相同; 同池 P115 Pareto/D4/Oracle 为 430/439/440,新在线没有属性代理评价; 实现同上限而实际用量不同,固定池结论限同池; 不扩在线实验

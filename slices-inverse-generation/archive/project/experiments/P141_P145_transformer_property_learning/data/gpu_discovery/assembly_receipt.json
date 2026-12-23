@@ -1,0 +1,363 @@
+{
+  "rows": 1632,
+  "sources": [
+    {
+      "arm": "CURRENT_C2",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/CURRENT_C2_outputs.json",
+      "sha256": "e2467abd3bb0e7543c125910197007e6463201b6ce5b50856717f46532f15f8d",
+      "receipt": {
+        "arm": "CURRENT_C2",
+        "weight": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 1299,
+          "suffix_active_rows": 9879,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 7.929516782052815,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "DUAL_CENTER",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/DUAL_CENTER_outputs.json",
+      "sha256": "4c75b3cf1552d401a6546528b8983391b78a3f6025514cf028b6ddee600349f0",
+      "receipt": {
+        "arm": "DUAL_CENTER",
+        "weight": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 765,
+          "suffix_active_rows": 9342,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 10.84339472092688,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T01_Continuous",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T01_Continuous_outputs.json",
+      "sha256": "ac673686dca433613c8e4ecc65448238f14f429929864c4f3363a57605468e0f",
+      "receipt": {
+        "arm": "T01_Continuous",
+        "weight": "7b9b78154e01d457e5ec23f59a0ae12c0beae2462d54b3c99d8057d8bc3e6ed0",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 747,
+          "suffix_active_rows": 9372,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.405378947034478,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T01_Fixed",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T01_Fixed_outputs.json",
+      "sha256": "7337e134c850aea2751675e67f92726dfe56beac75cece4463fa157cdccfea97",
+      "receipt": {
+        "arm": "T01_Fixed",
+        "weight": "9b1a4483f72994759b4dfdfa6016e097f2e43e384e5c8a38d4c7416228090b8b",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 744,
+          "suffix_active_rows": 9351,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.751657226122916,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T01_MLE",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T01_MLE_outputs.json",
+      "sha256": "5cc7ba1b32008988df32ae770c12e516b4078e309d5f21b3099e3af6842a33ba",
+      "receipt": {
+        "arm": "T01_MLE",
+        "weight": "6c960947b1dd02aee550b55465578300c11f7932817f92e52a55966233216bac",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 753,
+          "suffix_active_rows": 9378,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.542290036100894,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T01_NCE",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T01_NCE_outputs.json",
+      "sha256": "60dad0b7f173bc53e84d48bf492da32d8c6a3bc60e3b584f4125635092c3d179",
+      "receipt": {
+        "arm": "T01_NCE",
+        "weight": "4a54f3e142fbfd26a42dd4f159d12b412322aeb10a0c657da694e7bfdd06873b",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 756,
+          "suffix_active_rows": 9333,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.4501477759331465,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T02_Event",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T02_Event_outputs.json",
+      "sha256": "aafe6705e6c8e5d8b77a1b1ee7b2855416dfb63db4a7703efb9bb68a25fa5f11",
+      "receipt": {
+        "arm": "T02_Event",
+        "weight": "a2ad0e29e9a0d15b8850cc902572829473b2bb26c71ea051315393968cc9b573",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 843,
+          "suffix_active_rows": 9537,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.937837359961122,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T02_Fixed",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T02_Fixed_outputs.json",
+      "sha256": "1924a027b9f4ee9370a4bdf84258d9715cb8770b040e2136b8f59462af867afb",
+      "receipt": {
+        "arm": "T02_Fixed",
+        "weight": "653290a6328428a9c0544cb278b63e33e48f7770751f2ef130214e097127ddc2",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 750,
+          "suffix_active_rows": 9423,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.6897483938373625,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T02_K2",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T02_K2_outputs.json",
+      "sha256": "a5b4b4212d7f02609675251ddb1673bc48836c6120c28325cd64621836c0ba31",
+      "receipt": {
+        "arm": "T02_K2",
+        "weight": "ff19d4f7be366751ec99e8df1f902ecc7e53d6957495dd1f3f8af79bf2ad7ad9",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 795,
+          "suffix_active_rows": 9585,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.819901389069855,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T02_MLE",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T02_MLE_outputs.json",
+      "sha256": "dca6865a0bde4fdce366bdbf16eb86d80753b9fbe7bad32fa62ffca8ad8c993c",
+      "receipt": {
+        "arm": "T02_MLE",
+        "weight": "2301edc5af04481cc0d0bc6a34626c0430519e7049a84b9befe29f84bf06d5f0",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 789,
+          "suffix_active_rows": 9426,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.52232107007876,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_DPO",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_DPO_outputs.json",
+      "sha256": "7c5dd547d24d43826d61072251f82d309dc404340f1d0e9f1993c442ac3528cd",
+      "receipt": {
+        "arm": "T03_DPO",
+        "weight": "dcc361348e1289c1fa00211d65750bd4dc749ddf984b9b306fb8cbe6b832b296",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 822,
+          "suffix_active_rows": 10044,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 6.542815265245736,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_DPO_pool",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_DPO_pool_outputs.json",
+      "sha256": "b40728cafcb541df5e50eb607995a33edaddc908c3ddd2d9efe07e3e94a47505",
+      "receipt": {
+        "arm": "T03_DPO_pool",
+        "weight": "cebb985552dd8bba3974aac6999cb2a1389149841efc092a647902e6fd13d805",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 984,
+          "suffix_active_rows": 10350,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 6.920413219835609,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_MLE",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_MLE_outputs.json",
+      "sha256": "a623b86f5598aecd078ede1a9fa7d608705a4a8126bf10465a04fdedcd5dda15",
+      "receipt": {
+        "arm": "T03_MLE",
+        "weight": "b530b6ac7b961315e2a4b5e044dd0742d100b1e5c161acf4e7f8b2acda4a3e56",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 729,
+          "suffix_active_rows": 9162,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.192869294900447,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_RWSFT",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_RWSFT_outputs.json",
+      "sha256": "e1151d48fee2bd298c63a7ec754481b49a6941cd069a99aa49cf85fd12934e8a",
+      "receipt": {
+        "arm": "T03_RWSFT",
+        "weight": "ce9926f7c740ecc233b92bd764147479052a040e016084b059b97cc509281150",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 765,
+          "suffix_active_rows": 9162,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.42270418908447,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_SFT",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_SFT_outputs.json",
+      "sha256": "116d7cf2eb7e4c12b2ff767f5ea92de4bfcedae69df364370c03586dcc08e31a",
+      "receipt": {
+        "arm": "T03_SFT",
+        "weight": "cca58565b5a821db98b12c203a015c8ddb5fde2db555d30555a8cea408aae491",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 744,
+          "suffix_active_rows": 9138,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 5.721552507951856,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_Weighted",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_Weighted_outputs.json",
+      "sha256": "8d201255eb2c8f925401bc98ee8567b1d57b2bc4f8589927da419d37f7602ad1",
+      "receipt": {
+        "arm": "T03_Weighted",
+        "weight": "6fddce724f1e836d2677800ec8c07d15daf012b5180aefb993536a176c4f8e86",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 873,
+          "suffix_active_rows": 10314,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 6.548914565239102,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    },
+    {
+      "arm": "T03_Weighted_pool",
+      "source": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/gpu_discovery/T03_Weighted_pool_outputs.json",
+      "sha256": "92c80ab52ad77a9385bb8c6e12177b011e0fa00bdac87539b839e1fd57727161",
+      "receipt": {
+        "arm": "T03_Weighted_pool",
+        "weight": "527b03cf4dc80eeae662439f7f75f71009ca23db80f7be77b6ec40b700f4fcd7",
+        "device": "cuda",
+        "counts": {
+          "suffix_batch_forward": 828,
+          "suffix_active_rows": 10374,
+          "prefill_token_rows": 1576,
+          "prefill_batch_forward": 112
+        },
+        "requests": 96,
+        "wall_s": 6.02293235482648,
+        "terminals": {
+          "EOS_FINISHED": 96
+        }
+      }
+    }
+  ],
+  "paired": true
+}

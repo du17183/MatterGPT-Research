@@ -1,0 +1,18 @@
+id,guard,status,result
+I07,GPU 逐输入 FP32 最大绝对误差 / TV / 固定样本,PASS,误差 4.29e-06、TV 最大 1.15e-06、样本差 0
+J01,合法集预测质量 / 全深度,FAIL,跳支路整体合法 Top1 71.22%
+J02,合法排序误差证书,PASS_NUMERICAL,证书仅覆盖部分量化样本，回退成本未测
+J03–J04,KV 扰动保真,FAIL_FOR_AGGRESSIVE,2bit 与大量淘汰导致排名和分布变化
+J05,逐 Token 保持目标模型 Greedy,PASS_PREFIX_ONLY,合法前缀验证成功，覆盖 4 步，训练型基线及采样未复现
+J06,3 输入精度的实机 FP32 计算合同,PASS,前置 cast 量化。756 条计时，概率最大误差 2.38e-07、选择差 0
+J07,TopK 原词 ID tie / exact,PASS_CPU,1282 行，GPU Radix 原方案未实现
+J08,随机计数换 batch 顺序,PASS_COMPONENT,Philox uint32 对齐；未整合常驻 C2 调度
+J09,空行、越界、安全捕获,PASS_COMPONENT,只 bound 写入，PolyGraph 重叠
+J10,ragged 等价,PASS_COMPONENT,真实 Q/K/V 输出最大差 0
+J11–J13,同条件复用、复放和恢复,PASS_COMPONENT,COW 仅内存模型；J12 KV/状态/RNG 真实；J13 人工故障
+J14/J15,真实 Token 级位支持/终止位置,PASS_MASK_ONLY,真实 11342 个 ABI 状态，完整 EOS 原生验证留原调用
+J16,周期边、反向边、同端多重边、自镜像,PASS_GRAPH_ONLY,独立线性集匹配，未证完整 CIF/规约不变
+J17/J20,没有删拒困难请求,PASS_SIMULATION,固定保留任务，真实在线峰值 P99 未测
+J18,与独立高精度周期距离,PASS_SINGLE_PAIR,最大 1.78e-15 Å；完整 P96 几何、公差和原生结构等价未测
+J19,残差证书与参考一致,PASS_SUBPROBLEM,9/102 放行，其余回退
+全部候选,合理唯一 CIF、双属性和结构多样性,NOT_RUN,固定前缀/历史轨迹与已存 CIF。无新端点、无训练、无 C2 修改

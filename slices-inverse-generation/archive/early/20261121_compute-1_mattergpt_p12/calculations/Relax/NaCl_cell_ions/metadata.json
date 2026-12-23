@@ -1,0 +1,53 @@
+{
+  "id": "NaCl_cell_ions",
+  "formula": "NaCl",
+  "mode": "vc-relax",
+  "grid": [
+    12,
+    12,
+    12
+  ],
+  "input_no_symmetry_nk": 1728,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 120,
+  "cutoff_rho_Ry": 960,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/NaCl_cell_ions/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/NaCl_cell_ions/input.in"
+  ],
+  "input_sha256": "c3a62af1cdfee3505df3faded164c7f217bc414c32ee4aec95eb1153c5521358",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795252732.4716542
+}

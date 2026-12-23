@@ -1,0 +1,40 @@
+{
+  "expected_P93_source": "P93 prep.py checks core82 D20000_sha256 against identity",
+  "rows": [
+    {
+      "source": "B0 P93 via P82 D20000 rows",
+      "path": "@PROJECT_ROOT@/experiments/P81_supervised_data_scaling/manifests/D20000_rows.json",
+      "sha256": "2b3f4e34ce7f34bc6933977f315b5ae48426a34990452b41106cba2044888bc2",
+      "compositions": 18318,
+      "target_composition_overlap": 0,
+      "claim": "same grouped composition broader than exact structural exposure"
+    },
+    {
+      "source": "SLICES project v4 main data/train",
+      "path": "@PROJECT_ROOT@/data/splits/train.csv",
+      "sha256": "e6f32d6e900c2895e92f205cc818d2e56622ee48e41a210e805d981955006a77",
+      "compositions": 1874,
+      "target_composition_overlap": 0,
+      "claim": "project exposure audit, not necessarily B0 training"
+    },
+    {
+      "source": "SLICES project v4 main data/val",
+      "path": "@PROJECT_ROOT@/data/splits/val.csv",
+      "sha256": "e232bec03542f5714547d9aac4c1efd2d0954ff269cdd30f9f61a5db06cef880",
+      "compositions": 238,
+      "target_composition_overlap": 0,
+      "claim": "project exposure audit, not necessarily B0 training"
+    },
+    {
+      "source": "SLICES project v4 main data/test",
+      "path": "@PROJECT_ROOT@/data/splits/test.csv",
+      "sha256": "8f983b8e358fb86d116a26be897e5a8c1299ae92927dc44af75d54f1aa75c502",
+      "compositions": 238,
+      "target_composition_overlap": 0,
+      "claim": "project exposure audit, not necessarily B0 training"
+    }
+  ],
+  "overlap_B0_targets": [],
+  "c2_disjoint_not_altered": true,
+  "sealed_inputs_accessed": false
+}

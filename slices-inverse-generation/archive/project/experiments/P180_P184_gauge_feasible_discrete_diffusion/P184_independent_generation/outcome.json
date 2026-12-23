@@ -1,0 +1,92 @@
+{
+  "totals": [
+    {
+      "arm": "B1",
+      "planned_requests": 512,
+      "generated_graph": 507,
+      "cube_feasible": 507,
+      "serialization": 507,
+      "native": 465,
+      "C2": 465,
+      "accepted": 465,
+      "CIF_parsed": 455,
+      "reasonable_CIF": 455,
+      "E3_unique": 403,
+      "status_counts": "{\"EVENT_PROPOSALS_EXHAUSTED\": 5, \"GEOMETRY_REJECTED\": 3, \"NATIVE_OR_C2_REJECTED\": 42, \"NUMERIC_FAILURE\": 7, \"UNIQUE_CIF\": 455}"
+    },
+    {
+      "arm": "B2",
+      "planned_requests": 512,
+      "generated_graph": 439,
+      "cube_feasible": 409,
+      "serialization": 333,
+      "native": 310,
+      "C2": 313,
+      "accepted": 310,
+      "CIF_parsed": 309,
+      "reasonable_CIF": 309,
+      "E3_unique": 283,
+      "status_counts": "{\"EVENT_PROPOSALS_EXHAUSTED\": 73, \"NATIVE_OR_C2_REJECTED\": 23, \"NO_NATIVE_RANGE_REPRESENTATIVE\": 106, \"NUMERIC_FAILURE\": 1, \"UNIQUE_CIF\": 309}"
+    },
+    {
+      "arm": "B3",
+      "planned_requests": 512,
+      "generated_graph": 439,
+      "cube_feasible": 409,
+      "serialization": 409,
+      "native": 387,
+      "C2": 387,
+      "accepted": 387,
+      "CIF_parsed": 384,
+      "reasonable_CIF": 384,
+      "E3_unique": 353,
+      "status_counts": "{\"EVENT_PROPOSALS_EXHAUSTED\": 73, \"GAUGE_INFEASIBLE\": 30, \"NATIVE_OR_C2_REJECTED\": 22, \"NUMERIC_FAILURE\": 3, \"UNIQUE_CIF\": 384}"
+    },
+    {
+      "arm": "B4",
+      "planned_requests": 512,
+      "generated_graph": 439,
+      "cube_feasible": 409,
+      "serialization": 409,
+      "native": 387,
+      "C2": 387,
+      "accepted": 387,
+      "CIF_parsed": 384,
+      "reasonable_CIF": 384,
+      "E3_unique": 353,
+      "status_counts": "{\"EVENT_PROPOSALS_EXHAUSTED\": 73, \"GAUGE_INFEASIBLE\": 30, \"NATIVE_OR_C2_REJECTED\": 22, \"NUMERIC_FAILURE\": 3, \"UNIQUE_CIF\": 384}"
+    },
+    {
+      "arm": "B5",
+      "planned_requests": 512,
+      "generated_graph": 436,
+      "cube_feasible": 436,
+      "serialization": 436,
+      "native": 414,
+      "C2": 414,
+      "accepted": 414,
+      "CIF_parsed": 411,
+      "reasonable_CIF": 411,
+      "E3_unique": 377,
+      "status_counts": "{\"EVENT_PROPOSALS_EXHAUSTED\": 76, \"NATIVE_OR_C2_REJECTED\": 22, \"NUMERIC_FAILURE\": 3, \"UNIQUE_CIF\": 411}"
+    },
+    {
+      "arm": "B6",
+      "planned_requests": 512,
+      "generated_graph": 436,
+      "cube_feasible": 436,
+      "serialization": 436,
+      "native": 414,
+      "C2": 414,
+      "accepted": 414,
+      "CIF_parsed": 411,
+      "reasonable_CIF": 411,
+      "E3_unique": 377,
+      "status_counts": "{\"EVENT_PROPOSALS_EXHAUSTED\": 76, \"NATIVE_OR_C2_REJECTED\": 22, \"NUMERIC_FAILURE\": 3, \"UNIQUE_CIF\": 411}"
+    }
+  ],
+  "matched_B5_B6": 512,
+  "matches_SMT_GFS_native": 512,
+  "unique_B5_B6_same_input_slices": 512,
+  "errors": 0
+}

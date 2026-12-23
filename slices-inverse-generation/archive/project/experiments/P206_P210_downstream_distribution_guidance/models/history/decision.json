@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "mode": "history",
+  "candidate": "Transformer_V4",
+  "baseline": "V1_ridge",
+  "best_neural_validation_logloss": 0.30345693213572955,
+  "best_baseline_validation_logloss": 0.5496977348211793,
+  "logloss": {
+    "candidate": "Transformer_V4",
+    "baseline": "V1_ridge",
+    "split": "unseen_target_pooled",
+    "metric": "log_loss",
+    "improvement": -0.011616624792184383,
+    "lo": -0.11081469726237285,
+    "hi": 0.07972582644223182,
+    "targets": 8
+  },
+  "brier": {
+    "candidate": "Transformer_V4",
+    "baseline": "V1_ridge",
+    "split": "unseen_target_pooled",
+    "metric": "brier",
+    "improvement": 0.0037375202383477836,
+    "lo": -0.03627447900329283,
+    "hi": 0.0349296778999908,
+    "targets": 8
+  },
+  "released": false,
+  "joint_mechanism_gate": false,
+  "history_tests_govern_release": false
+}

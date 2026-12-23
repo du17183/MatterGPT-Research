@@ -1,0 +1,162 @@
+op,self_us,share_of_profiler_events,scope
+forward,13001.227000000048,0.15126839786782473,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::mm,7480.145000000003,0.08703098176572227,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::mul,6824.377999999972,0.07940117702001681,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::copy_,5265.234999999999,0.06126065354043838,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::index_select,5156.918000000005,0.06000039256262081,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::clone,2665.040000000006,0.031007560367468934,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::reshape,1894.9319999999932,0.022047405810887755,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::as_strided,1694.6790000000487,0.01971747568366076,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::slice,1660.1089999999897,0.019315256068981348,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::view,1641.411999999989,0.019097717737027384,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::bmm,1579.4660000000013,0.018376980211690864,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::sum,1544.3690000000036,0.017968628987612808,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::permute,1503.6009999999778,0.017494296061629794,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::add,1400.9969999999948,0.016300505452879737,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::fill_,1200.6390000000001,0.01396935365774527,eight same-device CPU Torch Profiler traces; native model with probe input clones
+<backward op>,1119.795000000012,0.013028739179033022,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::_to_copy,974.8139999999825,0.011341895037993144,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: ViewBackward0,969.7609999999895,0.011283103724340592,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::empty,810.4600000000158,0.009429647350666146,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::pow,783.5859999999922,0.009116970176096124,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SliceBackward0,769.791999999999,0.008956477917927896,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::slice_backward,763.1270000000022,0.00887893109317139,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::empty_strided,737.2260000000077,0.008577574707872243,eight same-device CPU Torch Profiler traces; native model with probe input clones
+<forward op>,735.7510000000063,0.008560413182513502,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::zeros,696.2259999999828,0.00810054247756163,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::to,627.0060000000163,0.007295172453608835,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: MulBackward0,612.3319999999994,0.007124441454887329,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::index,588.1909999999973,0.006843562550694097,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::select,586.1379999999875,0.0068196760343811275,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::scatter_add_,580.1769999999874,0.0067503202020669836,eight same-device CPU Torch Profiler traces; native model with probe input clones
+ViewBackward0,561.5020000000036,0.006533037838627043,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::einsum,560.8080000000002,0.006524963195509068,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: PermuteBackward0,533.7200000000012,0.006209796145395761,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::zero_,528.9759999999844,0.006154600025868928,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::cat,517.2939999999971,0.0060186807450279736,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::_index_put_impl_,512.2700000000032,0.005960226844416359,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::div,465.1519999999838,0.0054120120973975535,eight same-device CPU Torch Profiler traces; native model with probe input clones
+torch::jit::(anonymous namespace)::DifferentiableGraphBackward,459.8480000000068,0.00535030041570109,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::neg,452.2589999999909,0.005262002913363709,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::add_,450.57300000002124,0.005242386417259106,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::sigmoid,449.78399999999647,0.005233206455558455,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::_linalg_det,446.31100000000515,0.005192798335171538,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::_reshape_alias,441.3470000000045,0.005135042530506642,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::expand,440.86000000000394,0.005129376318405144,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::tensordot,427.2499999999977,0.004971024887806938,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::unsqueeze,404.52699999999743,0.0047066443178229965,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::silu,398.6640000000003,0.0046384287088886535,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::gather,389.95500000000266,0.0045371000822113,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SliceBackward0,384.1379999999899,0.004469419680169319,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: torch::jit::(anonymous namespace)::DifferentiableGraphBackward,349.2909999999956,0.004063977189202951,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: ReshapeAliasBackward0,343.93299999999635,0.004001637221154113,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::new_zeros,325.1940000000211,0.0037836102220376896,eight same-device CPU Torch Profiler traces; native model with probe input clones
+PermuteBackward0,322.7940000000099,0.003755686384165735,eight same-device CPU Torch Profiler traces; native model with probe input clones
+MulBackward0,293.6029999999837,0.0034160510711169273,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::transpose,292.5709999999838,0.0034040438208320445,eight same-device CPU Torch Profiler traces; native model with probe input clones
+detach,288.8970000000106,0.0033612970790235725,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::narrow,279.19800000000737,0.003248449869224027,eight same-device CPU Torch Profiler traces; native model with probe input clones
+MmBackward0,250.34900000002108,0.002912793703072418,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::detach,249.93299999999905,0.0029079535711743786,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::ones_like,231.01899999999796,0.0026878904588795013,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::sinc,226.529,0.0026356496121943216,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: MulBackward1,221.09299999998802,0.0025724021194145014,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::squeeze,196.51299999998855,0.0022864154798772456,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: MmBackward0,187.06300000000238,0.0021764653682571,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: ExpandBackward0,186.17300000000432,0.0021661102783796546,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::norm,185.56400000000065,0.002159024604519637,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::empty_like,178.74200000000144,0.0020796510953689866,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::resolve_conj,176.8379999999861,0.0020574981839904948,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::t,174.89400000000387,0.0020348798753145243,eight same-device CPU Torch Profiler traces; native model with probe input clones
+ReshapeAliasBackward0,174.37699999999586,0.0020288646152395425,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SincBackward0,173.79700000000685,0.002022116354420646,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::expand_as,163.6149999999933,0.001903649472249276,eight same-device CPU Torch Profiler traces; native model with probe input clones
+torch::autograd::CopySlices,158.12000000000262,0.0018397155184553546,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: UnsqueezeBackward0,153.39800000000105,0.001784775367442523,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::sub,146.29199999999952,0.0017020975374770135,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::exp,145.29799999999568,0.0016905324146250552,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::where,138.6130000000012,0.0016127528912196435,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::_unsafe_view,132.48799999999505,0.0015414889299841885,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::linalg_lu_factor_ex,130.90299999999843,0.0015230475620563774,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SumBackward1,122.52100000000974,0.0014255235582891644,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::eq,121.14099999999507,0.0014094673515126952,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: CatBackward0,120.02799999999297,0.0013965176716996125,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::embedding,117.71399999999642,0.0013695944380182356,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::arange,117.59100000000399,0.0013681633413273927,eight same-device CPU Torch Profiler traces; native model with probe input clones
+CatBackward0,116.99699999999757,0.0013612521914540417,eight same-device CPU Torch Profiler traces; native model with probe input clones
+MulBackward1,115.6779999999917,0.001345905715556917,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::stack,108.36700000000349,0.0012608427244400109,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::sqrt,108.03599999999926,0.0012569915618001394,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::sin,104.78600000000097,0.0012191780313487311,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::index_add_,104.21100000000934,0.0012124879451920374,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: AddBackward0,103.71599999999353,0.00120672865363079,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::new_empty,100.16600000000926,0.001165424643445567,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::linalg_vector_norm,97.77499999999986,0.001137605519965653,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SumBackward1,96.93599999998878,0.0011278438116428325,eight same-device CPU Torch Profiler traces; native model with probe input clones
+IndexBackward0,90.0639999999994,0.001047888555869967,eight same-device CPU Torch Profiler traces; native model with probe input clones
+UnsqueezeBackward0,87.77699999999822,0.0010212794653645947,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: torch::autograd::CopySlices,85.82000000000608,0.000998509902566703,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: ToCopyBackward0,82.91900000000214,0.0009647569635390903,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::cos,78.6419999999971,0.0009149943574649523,eight same-device CPU Torch Profiler traces; native model with probe input clones
+ScatterAddBackward0,77.15700000000516,0.0008977164827818551,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: UnsafeViewBackward0,76.72099999999318,0.0008926436522350012,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::addcmul,75.69900000000052,0.0008807527512746683,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: ScatterAddBackward0,74.02699999999913,0.0008612991442239482,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::abs,73.87699999999131,0.0008595539043568681,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::clamp_min,72.7939999999993,0.0008469532725173006,eight same-device CPU Torch Profiler traces; native model with probe input clones
+torch::autograd::CopyBackwards,72.27999999999429,0.0008409729172396934,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::lt,71.94500000000153,0.0008370752148701689,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::select_backward,69.80200000000877,0.0008121415546372038,eight same-device CPU Torch Profiler traces; native model with probe input clones
+ToCopyBackward0,67.35599999999977,0.000783682509872732,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::fmod_,67.04800000000068,0.000780098950679192,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: CloneBackward0,66.02300000000741,0.0007681731449215122,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SelectBackward0,65.37899999999172,0.0007606802484257235,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::prod,62.99699999999939,0.0007329658393380276,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::masked_fill_,62.94800000000123,0.000732395727648166,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::broadcast_tensors,62.72900000000095,0.0007298476774423588,eight same-device CPU Torch Profiler traces; native model with probe input clones
+ExpandBackward0,58.98599999999715,0.000686298125294716,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::ge,57.90599999999904,0.0006737323982524174,eight same-device CPU Torch Profiler traces; native model with probe input clones
+NormBackward1,57.3180000000084,0.0006668910579739293,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::index_select_backward,57.27299999999923,0.0006663674860137261,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: IndexSelectBackward0,50.984999999996944,0.0005932070307895211,eight same-device CPU Torch Profiler traces; native model with probe input clones
+DivBackward0,50.46100000000661,0.0005871103261876186,eight same-device CPU Torch Profiler traces; native model with probe input clones
+AddBackward0,48.26799999999912,0.0005615949193321526,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::requires_grad_,47.536000000001195,0.0005530781487812704,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SelectBackward0,47.29300000000967,0.0005502508601968469,eight same-device CPU Torch Profiler traces; native model with probe input clones
+ClampMinBackward0,45.92899999999827,0.0005343808123395611,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::new_empty_strided,45.82600000000275,0.0005331824142976141,eight same-device CPU Torch Profiler traces; native model with probe input clones
+IndexSelectBackward0,44.92999999999756,0.0005227575148254062,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::result_type,44.92900000000759,0.0005227458798930763,eight same-device CPU Torch Profiler traces; native model with probe input clones
+UnsafeViewBackward0,44.50999999999658,0.0005178708431978256,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::scalar_tensor,42.723000000001775,0.0004970792189158239,eight same-device CPU Torch Profiler traces; native model with probe input clones
+BmmBackward0,41.1279999999997,0.0004785215016634836,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SumBackward0,40.91500000000269,0.000476043261052394,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::as_strided_,40.8640000000014,0.0004754498794976027,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::ne,40.41100000000006,0.00047017925509928034,eight same-device CPU Torch Profiler traces; native model with probe input clones
+PowBackward0,38.98999999999705,0.0004536460160926364,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: DivBackward0,37.098000000000866,0.00043163272390372634,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: IndexBackward0,35.764000000000124,0.0004161117240199623,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::linalg_det,35.00699999999779,0.00040730408015786406,eight same-device CPU Torch Profiler traces; native model with probe input clones
+StackBackward0,34.490999999999985,0.00040130045501544746,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: StackBackward0,33.86399999999867,0.0003940053523714182,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: BmmBackward0,33.54499999999916,0.0003902938089209607,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: NormBackward1,30.057999999999083,0.0003497227994796891,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: TransposeBackward0,28.813999999996668,0.00033524894351609903,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::mul_,28.220000000002983,0.00032833779364289614,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SumBackward0,27.019000000000233,0.0003143642397745056,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::square,26.06299999999817,0.00030324124435553845,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SincBackward0,25.37500000000273,0.00029523641083233537,eight same-device CPU Torch Profiler traces; native model with probe input clones
+CloneBackward0,25.008999999995467,0.00029097802555679773,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SqrtBackward0,24.764000000000124,0.0002881274671074366,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SubBackward0,24.549000000003616,0.00028562595663145967,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: ClampMinBackward0,23.632000000004155,0.00027495672357793994,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::diagonal,23.023999999999432,0.0002678826846503563,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: torch::autograd::AccumulateGrad,22.91700000000128,0.0002666377468785923,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: SqrtBackward0,22.325000000002547,0.00025974986687022386,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: PowBackward0,21.17500000000473,0.00024636969455666703,eight same-device CPU Torch Profiler traces; native model with probe input clones
+autograd::engine::evaluate_function: torch::autograd::CopyBackwards,19.894999999999527,0.00023147698102496714,eight same-device CPU Torch Profiler traces; native model with probe input clones
+TransposeBackward0,14.765999999999622,0.00017180141250639148,eight same-device CPU Torch Profiler traces; native model with probe input clones
+SubBackward0,14.002999999996973,0.00016292395904961,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::mH,11.112999999995736,0.00012929900427894114,eight same-device CPU Torch Profiler traces; native model with probe input clones
+aten::resize_,8.873999999997977,0.00010324839053104493,eight same-device CPU Torch Profiler traces; native model with probe input clones
+[memory],0.0,0.0,eight same-device CPU Torch Profiler traces; native model with probe input clones

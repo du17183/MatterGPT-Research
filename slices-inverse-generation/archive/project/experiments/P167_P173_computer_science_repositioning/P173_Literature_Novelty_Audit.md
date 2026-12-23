@@ -1,0 +1,26 @@
+# 经典与 2021–2026 年相邻工作
+
+访问日期 2026-12-03，使用原始论文与可核实项目入口。作者代码未核实的事项标出。项目只比较相同的机制与协议，外部论文数值不用于本次实验裁决。
+
+| 方向 | 原始研究 | 机制、实验和重叠 | 论文 | 源码或出处 |
+|---|---|---|---|---|
+| F01 | George C. Necula，Proof-Carrying Code，POPL 1997 | 生产者携带安全证明，消费者检查。ML 安全扩展案例；研究通用证书范式，项目绕行格是不同谓词。作者代码未核实。 | [原文](https://doi.org/10.1145/263699.263712) | [核查](https://homes.cs.washington.edu/~mernst/teaching/6.893/readings/necula-popl97.pdf) |
+| F01 | L. Zoubritzky、F.-X. Coudert，CrystalNets.jl: Identification of Crystal Topologies，SciPost Chemistry 2022 | 周期图规范化、网络分类有成熟算法。F01 验证完整绕行子格的证据，而不主张全图规范化原创。 | [原文](https://www.coudert.name/papers/10.21468_SciPostChem.1.2.005.pdf) | [核查](https://github.com/coudertlab/CrystalNets.jl) |
+| F02 | Clarke、Grumberg、Jha、Lu、Veith，Counterexample-Guided Abstraction Refinement，CAV 2000 / JACM 2003 | 抽象执行反例需要判实后再精化，经典模型检查。F02 只把原生 terminal 谓词中的证人编成一个固定子句。历史作者工件未核实。 | [原文](https://www.cs.cmu.edu/~emc/papers/Papers%20In%20Refereed%20Journals/Counterexample-guided%20abstraction%20refinement.pdf) | [核查](https://doi.org/10.1007/10722167_15) |
+| F02 | Régin、De Maria、Bonlarron，Combining Constraint Programming Reasoning with Large Language Model Predictions，CP 2024 | 生成候选域加 CP 传播，在长度、词汇等文本约束上与 Beam 比较。没有核实论文专属代码。 | [原文](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CP.2024.25) | [核查](https://arxiv.org/abs/2407.13490) |
+| F03 | Dana Angluin，Learning Regular Sets from Queries and Counterexamples，Information and Computation 1987 | L*、右语言与等价反例。不把有限有界检查视作语言学习，作者代码未核实。 | [原文](https://people.eecs.berkeley.edu/~dawnsong/teaching/s10/papers/angluin87.pdf) | [核查](https://doi.org/10.1016/0890-5401(87)90052-6) |
+| F03 | Geng、Josifoski、Peyrard、West，Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning，EMNLP 2023 | 输入依赖语法支持结构化输出，在信息抽取、实体消歧和句法解析上比较。F03 证明 SLICES 特定的有界右语言。 | [原文](https://arxiv.org/abs/2305.13971) | [核查](https://github.com/epfl-dlab/GCD) |
+| F04 | Dong 等，XGrammar，MLSys 2025 | 区分依赖上下文的 Token，缓存预算，重叠 GPU 运行。NFA/PDA 功能与端点 bitset 的局部分块不同，预编译框架已是强先例。 | [原文](https://proceedings.mlsys.org/paper_files/paper/2025/hash/5c20ca4b0b20b0bd2f1d839dc605e70f-Abstract-Conference.html) | [核查](https://github.com/mlc-ai/xgrammar) |
+| F04 | XGrammar 2，2026 预印本 | 面向动态结构输出的扩展和端到端引擎。从该论文的动态语法效率不可外推本项目。 | [原文](https://arxiv.org/abs/2601.04426) | [核查](https://github.com/mlc-ai/xgrammar) |
+| T01 | Topcuoglu、Hariri、Wu，Performance-Effective and Low-Complexity Task Scheduling for Heterogeneous Computing，IEEE TPDS 2002 | HEFT、CPOP 用向上秩与预计完成时间进行列表调度。在多类任务 DAG 比较。作者工件未核实。 | [原文](https://disco.ethz.ch/courses/fs14/seminar/paper/Jochen/4.pdf) | [核查](https://doi.org/10.1109/71.993206) |
+| T01 | Zhong 等，DistServe，OSDI 2024 | 在 LLM serving 中分离 prefill 与 decode，优化满足 SLO 的 goodput。这里是 GPU 与 CPU 重建的跨阶段瓶颈。 | [原文](https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin) | [核查](https://github.com/LLMServe/DistServe) |
+| T02 | Hammer、Khoo、Hicks、Foster，Adapton，PLDI 2014 | 需求驱动依赖图和校验后复用是通用机制。没有用于绕开材料失败分母的权限。作者页链接实现。 | [原文](https://matthewhammer.org/adapton/) | [核查](https://matthewhammer.org/adapton/) |
+| T02 | Snell、Lee、Xu、Kumar，Scaling LLM Test-Time Compute Optimally，ICLR 2025 | 按难度调整搜索与验证资源，在推理题任务研究 test-time compute。F02/T02 的确定性拒绝不能由难度排序替代。精确运行代码未核实。 | [原文](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1b623663fd9b874366f3ce019fdfdd44-Abstract-Conference.html) | [核查](https://arxiv.org/abs/2408.03314) |
+| T03 | Agrawal 等，Sarathi-Serve，OSDI 2024 | 分块预填充与无停顿批次优化延迟吞吐。队列和资源调度应对照普通 SPT/LPT。 | [原文](https://www.usenix.org/conference/osdi24/presentation/agrawal) | [核查](https://github.com/microsoft/sarathi-serve) |
+| T03 | Zhen Zheng 等，BatchLLM，预印本 2024，v3 2026 | 全局前缀共享和离线多请求批调度，说明普通分组不足以形成独立增量。论文专属实现未核实。 | [原文](https://arxiv.org/abs/2412.03594) | [核查](https://arxiv.org/abs/2412.03594) |
+| S01 | Chen、Han、Hu、Ruiz、Liu，Order Matters: Probabilistic Modeling of Node Sequence for Graph Generation，ICML 2021 | Node-order 自同构路径似然和变分提议，已提供结构级 MLE 的先例。周期 GL 图表、C2 及验证域另行定义。作者代码地址未认证。 | [原文](https://proceedings.mlr.press/v139/chen21j.html) | [核查](https://arxiv.org/abs/2106.06189) |
+| S01 | Park、Wang、Berg-Kirkpatrick、Polikarpova、D’Antoni，Grammar-Aligned Decoding，NeurIPS 2024 | ASAp 用 expected futures 近似语言条件分布。在代码与结构化文本验证，明确逐步 Mask 与全局条件化差别。 | [原文](https://proceedings.nips.cc/paper_files/paper/2024/hash/2bdc2267c3d7d01523e2e17ac0a754f3-Abstract-Conference.html) | [核查](https://arxiv.org/abs/2405.21047) |
+| S02 | Xiao 等，SLICES，Nature Communications 2023 | 周期图的同拓扑、多边及序列转化用作者可逆编码作对照。原论文重建口径与当前 v4.0.2 后端不混用。 | [原文](https://www.nature.com/articles/s41467-023-42870-7) | [核查](https://github.com/xiaohang007/SLICES) |
+| S02 | You 等，GraphRNN，ICML 2018 | 分层学习节点和边的顺序分布，深度自回归图生成已有先例。S02 若要原创需可识别的商空间机制。 | [原文](https://proceedings.mlr.press/v80/you18a.html) | [核查](https://github.com/snap-stanford/GraphRNN) |
+| S03 | Guo、Pleiss、Sun、Weinberger，On Calibration of Modern Neural Networks，ICML 2017 | 温度校准在分类基准改善置信度。这里仅作单事件温度缩放基线。论文专属实现未核实。 | [原文](https://proceedings.mlr.press/v70/guo17a.html) | [核查](https://arxiv.org/abs/1706.04599) |
+| S03 | Glasserman、Yao，Some Guidelines and Guarantees for Common Random Numbers，Management Science 1992 | 共同随机数以指定耦合产生相关性，方差性质依赖单调性等条件。P110 的共享 uniform 区间交集是该原理的具体应用。作者代码未核实。 | [原文](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.38.6.884) | [核查](https://business.columbia.edu/sites/default/files-efs/pubfiles/4261/glasserman_yao_guidelines.pdf) |

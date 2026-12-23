@@ -1,0 +1,23 @@
+{
+  "files": {
+    "checkpoint": "../P104_equivalence_aware_transformer_pilot/checkpoints/10401/MLE/step_625.pt",
+    "vocabulary": "../P100_node_identity_reference_query/manifests/vocabulary.json",
+    "c2": "../P30_constrained_curriculum/src/mask30.py",
+    "training": "../P104_equivalence_aware_transformer_pilot/manifests/training_contract.json"
+  },
+  "service": {
+    "scheduler": "B2",
+    "checkpoint_sha256": "6c63a6ca5ca79043bb4ef16e9a5c6be8849dd4d18016fbe3450fb3cb2057bfa6",
+    "vocabulary_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "c2_source_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+    "precision": "float32"
+  },
+  "training_contract_sha256": "28b2d2c63da138ab51f3d6f09c506c244dcd017aa0526cc7583e0a0e16f1ed7c",
+  "frozen_policy": {
+    "width": 20,
+    "window": 415,
+    "temperature": 0.9,
+    "top_k": 50,
+    "top_p": 0.9
+  }
+}

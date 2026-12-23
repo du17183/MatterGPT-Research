@@ -1,0 +1,5 @@
+direction,problem,result,main_evidence,fair_control,obstacle,G0,G1,G2,G3,G4,G5,G6,P172
+F01,绕行子格证明携带,STOP,160 真图、96 合成、320 破坏注入；证书端到端较 HNF 慢 64.1%。,直接整数 HNF/P96 原生证书,消费者 check 较快，单次生成及验证总成本不占优。,PASS,PASS,PARTIAL,PASS,FAIL,PASS,PASS,NOT_RUN
+F02,反例驱动约束精化,STOP,P115 32/32、P116 22/22 可读原生失败，零接受样本被拒。,固定按轴必要条件、完整 native 与 P73 闭合预算,只学得固定已有轴条件；晚期过滤，未识别比固定规则更多的失败。,PARTIAL,PASS,FAIL,PASS,FAIL,PASS,PASS,NOT_RUN
+F03,C2 右语言精确商状态,STOP,"26,299 个留出前缀，591,918 次后继，零不一致；成本下降 8.0%。",现有 Masks 缓存和 F04 编译基线,是严格的领域机制但 CPU 未达到 20%，且端点/预测概率不保持。,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,NOT_RUN
+F04,约束状态增量编译,STOP,留出完整回放成本下降 9.3%，掩码顺序逐项一致。,冻结 C2 区间掩码缓存,组合公式更便宜，收益低于 20%。成熟语法引擎已有类似分块原理。,PASS,PASS,PARTIAL,PASS,FAIL,PASS,PASS,NOT_RUN

@@ -1,0 +1,54 @@
+{
+  "status": "PASS",
+  "n": 256,
+  "candidate_screen": {
+    "total": 18093,
+    "conditions_excluded": 4922,
+    "exposure_excluded": 3867
+  },
+  "scanned_groups": 896,
+  "admitted_before_quota": 869,
+  "group_exclusion": {
+    "P141_P153 entire A": 22059,
+    "P153 N07 actual panel": 32,
+    "P146 development": 64,
+    "P141 validation": 12,
+    "P141 discovery": 38,
+    "P116 test": 128,
+    "P116 pilot": 32,
+    "P154 N05 exact panel": 374,
+    "P116 whole B (contains Final candidate universe)": 771,
+    "P116 historical condition registry": 365,
+    "supervised v4": 22059
+  },
+  "selection_strata": {
+    "('large', 'hard', False, False)": 20,
+    "('large', 'hard', False, True)": 13,
+    "('large', 'hard', True, True)": 1,
+    "('large', 'ordinary', False, False)": 20,
+    "('large', 'ordinary', False, True)": 20,
+    "('large', 'ordinary', True, False)": 20,
+    "('large', 'ordinary', True, True)": 20,
+    "('mid', 'hard', False, False)": 10,
+    "('mid', 'hard', False, True)": 20,
+    "('mid', 'hard', True, True)": 2,
+    "('mid', 'ordinary', False, False)": 20,
+    "('mid', 'ordinary', False, True)": 20,
+    "('mid', 'ordinary', True, True)": 19,
+    "('small', 'hard', False, True)": 13,
+    "('small', 'ordinary', False, True)": 19,
+    "('small', 'ordinary', True, True)": 19
+  },
+  "reference_source": [
+    {
+      "path": "repositories/SLICES/data/mp20/val.csv",
+      "sha256": "7b5f4085464b3eac9fd2123acee97ec372214004ce7e983b535b33395abc3e29"
+    },
+    {
+      "path": "repositories/SLICES/data/mp20/test.csv",
+      "sha256": "dd605c7543cf95a13e150aed630d0915e74edc8dea17e85301ee6fbfeb7f500a"
+    }
+  ],
+  "final_members_used": false,
+  "release": "full MP-20 excluded before P116 B; no access to Final"
+}

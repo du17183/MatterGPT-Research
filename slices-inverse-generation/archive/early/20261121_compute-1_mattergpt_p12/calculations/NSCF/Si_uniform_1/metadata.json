@@ -1,0 +1,53 @@
+{
+  "id": "Si_uniform_1",
+  "formula": "Si",
+  "mode": "nscf",
+  "grid": [
+    15,
+    15,
+    15
+  ],
+  "input_no_symmetry_nk": 3375,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 36,
+  "cutoff_rho_Ry": 288,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/Si_uniform_1/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/Si_uniform_1/input.in"
+  ],
+  "input_sha256": "d34911d10482c23dbb0be642585430a9155e2a94d43859dc48c31db55332ba40",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": "Si_final",
+  "start_utc_epoch": 1795252270.9701822
+}

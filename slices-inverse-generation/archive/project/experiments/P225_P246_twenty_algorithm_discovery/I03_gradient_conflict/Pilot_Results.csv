@@ -1,0 +1,9 @@
+metric,value,source,scope
+check,"""真实两目标监督的线性梯度诊断""",I03_gradient_conflict/cpu_check.json,同批8结构
+unit,"""同批8结构""",I03_gradient_conflict/cpu_check.json,同批8结构
+batches,12,I03_gradient_conflict/cpu_check.json,同批8结构
+conflicting,11,I03_gradient_conflict/cpu_check.json,同批8结构
+mean_cosine,-0.5071961654863523,I03_gradient_conflict/cpu_check.json,同批8结构
+minimum_postprojection_dot,-2.42861286636753e-17,I03_gradient_conflict/cpu_check.json,同批8结构
+scope,"""组成线性代理任务的梯度，联合语言模型没有该梯度分解。""",I03_gradient_conflict/cpu_check.json,同批8结构
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P76R_bsp_evaluation_and_training/reports/P76R_final_decision.md,本轮

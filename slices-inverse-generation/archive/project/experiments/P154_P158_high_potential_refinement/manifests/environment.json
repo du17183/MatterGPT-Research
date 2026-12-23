@@ -1,0 +1,16 @@
+{
+  "host": "compute-1",
+  "python": "3.10.12 (main, Jul 15 2026, 23:40:17) [GCC 11.4.0]",
+  "executable": "@PROJECT_ROOT@/environment/.venv/bin/python",
+  "libraries": {
+    "torch": "2.9.0+cu128",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.7.2",
+    "tokenizers": "0.22.2",
+    "pymatgen": "2025.6.14"
+  },
+  "frozen_alias": "runtime.sh",
+  "precision": "train BF16 autocast + native FP32; runtime FP32",
+  "selected_h20_runtime_receipts": [],
+  "final_roster_read": false
+}

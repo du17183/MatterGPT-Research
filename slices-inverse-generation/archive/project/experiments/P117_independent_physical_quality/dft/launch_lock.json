@@ -1,0 +1,181 @@
+{
+  "source": "P12 archived QE/SSSP Precision",
+  "n_eligible": 6,
+  "n_rostered": 10,
+  "catalog_entries": 103,
+  "catalog_sha": "7b7b648915e54c8397cd8143a7385c17eeed3104ad1236cecd905126d338a4e3",
+  "archive_sha": "d91db6b4b3788501d535a5b84ebabf3859ea3e3ac6ea154c4be3718da50f0c85",
+  "budget_rank_s": 43200,
+  "stage_wall_cap_s": 5400,
+  "job_cap_s": 900,
+  "executable_sha": "97169d222c81064ce6d7cc014af914ffabf9cbc06529a08161f1912c8a0aa52c",
+  "executable": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/runtime/qe/usr/bin/pw.x",
+  "cores": [
+    1,
+    3,
+    6,
+    8,
+    11,
+    13,
+    15,
+    16
+  ],
+  "pseudos": {
+    "Ag": {
+      "filename": "Ag_ONCV_PBE-1.0.oncvpsp.upf",
+      "md5": "94f47bd0669c641108e45594df92fabc",
+      "pseudopotential": "SG15",
+      "cutoff_wfc": 55.0,
+      "cutoff_rho": 220.0,
+      "sha256": "0494aa5927b754b42d3e72535636f215b4658e9b437e639dbc09674c36c8059a",
+      "size": 259210
+    },
+    "Al": {
+      "filename": "Al.pbe-n-kjpaw_psl.1.0.0.UPF",
+      "md5": "cfc449ca30b5f3223ec38ddd88ac046d",
+      "pseudopotential": "100PAW",
+      "cutoff_wfc": 30.0,
+      "cutoff_rho": 240.0,
+      "sha256": "fd7b78921e6d0939095b681c328732668eaefd1dee6882fdbc03be463550cc97",
+      "size": 1762723
+    },
+    "Ca": {
+      "filename": "Ca_pbe_v1.uspp.F.UPF",
+      "md5": "403a4c14b9e4d4dfdc3024c9a3812218",
+      "pseudopotential": "GBRV-1.2",
+      "cutoff_wfc": 30.0,
+      "cutoff_rho": 240.0,
+      "sha256": "5887acb75823f7f92df1b3117fece4e43498cafccaaaf9cfa653615af1a20d6e",
+      "size": 575920
+    },
+    "Ce": {
+      "filename": "Ce.paw.z_12.atompaw.wentzcovitch.v1.2.upf",
+      "md5": "2241420ff980c77e0c917a2dc8a7e08e",
+      "pseudopotential": "Wentzcovitch",
+      "cutoff_wfc": 50.0,
+      "cutoff_rho": 400.0,
+      "sha256": "08bdca0ececbc70371a9fa2169f406c5dccac5b4ead0a53b358e09301d047460",
+      "size": 3330358
+    },
+    "Cu": {
+      "filename": "Cu.paw.z_11.ld1.psl.v1.0.0-low.upf",
+      "md5": "619f40885d92a09a85a8b37550532d0c",
+      "pseudopotential": "100PAW-low",
+      "cutoff_wfc": 90.0,
+      "cutoff_rho": 720.0,
+      "sha256": "b31028b2bae60cd9903260715a49b4c6d2b6dc654558c87023fa5206e427a16d",
+      "size": 1855080
+    },
+    "F": {
+      "filename": "F.oncvpsp.upf",
+      "md5": "dbf8367619a749999a0442b33b80a7e7",
+      "pseudopotential": "Dojo",
+      "cutoff_wfc": 90.0,
+      "cutoff_rho": 360.0,
+      "sha256": "ba6ca6af365222805e3ce85564616b50a2feb562106dfbf1d725170cc7afd7b8",
+      "size": 133252
+    },
+    "Fe": {
+      "filename": "Fe.pbe-spn-kjpaw_psl.0.2.1.UPF",
+      "md5": "e86618425769142926afa95317d90200",
+      "pseudopotential": "031PAW",
+      "cutoff_wfc": 90.0,
+      "cutoff_rho": 1080.0,
+      "sha256": "2317a0d3b136c09b6263e1ba328b505fb1ebf33bb4b28dc3df9e39af3184ef19",
+      "size": 1935534
+    },
+    "Ge": {
+      "filename": "ge_pbe_v1.4.uspp.F.UPF",
+      "md5": "9c9eaa91e581c3f09632fb3098b2c6b2",
+      "pseudopotential": "GBRV-1.4",
+      "cutoff_wfc": 45.0,
+      "cutoff_rho": 360.0,
+      "sha256": "1b95046ab0f3228e0404719ca66d0309af5a62313be0b22171b963566c90430b",
+      "size": 579995
+    },
+    "In": {
+      "filename": "In.pbe-dn-rrkjus_psl.0.2.2.UPF",
+      "md5": "25e7c42c3b55b68f4bf926be2e7201a4",
+      "pseudopotential": "031US",
+      "cutoff_wfc": 50.0,
+      "cutoff_rho": 400.0,
+      "sha256": "ac76860606654bf63d2950129329ee50267d50ad92296728a7d42e9355bcfb39",
+      "size": 1442304
+    },
+    "Ni": {
+      "filename": "ni_pbe_v1.4.uspp.F.UPF",
+      "md5": "1ee80287db30b12d2bc1f57a5b5d6409",
+      "pseudopotential": "GBRV-1.4",
+      "cutoff_wfc": 50.0,
+      "cutoff_rho": 400.0,
+      "sha256": "f76b86ce60cde3d83dfcc8df79ba05478db573d158289f1b226919442d977d25",
+      "size": 612014
+    },
+    "Pt": {
+      "filename": "Pt.pbe-spfn-rrkjus_psl.1.0.0.UPF",
+      "md5": "ed006ba81d2b6b3b17616bb61ae12f04",
+      "pseudopotential": "100US",
+      "cutoff_wfc": 100.0,
+      "cutoff_rho": 800.0,
+      "sha256": "08199992ba773f9fb708a9a33d360df089d3dc82a620accfdebdaad86634fe21",
+      "size": 2717913
+    },
+    "Se": {
+      "filename": "Se_pbe_v1.uspp.F.UPF",
+      "md5": "1b3568f3a8ae88f9a2a0ad0698632c85",
+      "pseudopotential": "GBRV-1.2",
+      "cutoff_wfc": 30.0,
+      "cutoff_rho": 240.0,
+      "sha256": "fcb1fe6e9c54d43fd3537f1103b9003ba92975e80c0a0214b21d1bf4abb494c8",
+      "size": 565664
+    },
+    "Ti": {
+      "filename": "ti_pbe_v1.4.uspp.F.UPF",
+      "md5": "88a00a6731bd790ddea75d31a80cb452",
+      "pseudopotential": "GBRV-1.4",
+      "cutoff_wfc": 40.0,
+      "cutoff_rho": 320.0,
+      "sha256": "747afa52fa17dc061e9eff72bcea534e81ffa5a4a5d33af3eb8fc9f1b3aee580",
+      "size": 577420
+    },
+    "Tm": {
+      "filename": "Tm.paw.z_23.atompaw.wentzcovitch.v1.2.upf",
+      "md5": "65ac1a59d66520b67f41930ed0a84655",
+      "pseudopotential": "Wentzcovitch",
+      "cutoff_wfc": 40.0,
+      "cutoff_rho": 320.0,
+      "sha256": "c1c41a375fa615f449e5f0e107a8de867587817dbc4669f1b184a1a31ed40c63",
+      "size": 3372084
+    }
+  },
+  "historical_cpu_rate_min": 7.479537145076178e-07,
+  "historical_cpu_rate_median": 1.398629208964596e-06,
+  "historical_cpu_rate_max": 3.3884198265986907e-06,
+  "source_rates": {
+    "AgS_init_none": 3.3884198265986907e-06,
+    "BaS_cutoff_120": 1.979893977949249e-06,
+    "BaS_cutoff_base": 3.0856232326460093e-06,
+    "BaS_final": 1.918909548959812e-06,
+    "BaS_init_none": 3.366013614107996e-06,
+    "BaS_kpoint_dense": 1.5065033883201847e-06,
+    "NaCl_cutoff_120": 8.245157938127995e-07,
+    "NaCl_cutoff_base": 8.550404841583708e-07,
+    "NaCl_final": 7.479537145076178e-07,
+    "NaCl_init_none": 1.093657182331387e-06,
+    "NaCl_kpoint_dense": 7.528055279532937e-07,
+    "Si_cutoff_120": 1.2907550296090072e-06,
+    "Si_cutoff_base": 1.857271171512017e-06,
+    "Si_final": 1.011560216806584e-06,
+    "Si_init_none": 3.224442982524341e-06,
+    "Si_kpoint_dense": 1.0448284035947693e-06
+  },
+  "plan_sha": "d0cf1665721e925fc26d5a1d90c28f4e309b23fb80c05f327f57cddf485fa3c7",
+  "protocol_sha": "54ad2cef4cc92f655ba5e7a9bd5deb431832514cea6f3954dabac76683f8f5f2",
+  "pilot_pair": "06467be5465a8095",
+  "planned_jobs": 14,
+  "projected_wall_s": [
+    2752.2071371479415,
+    5146.464569228014,
+    12468.195624320982
+  ]
+}

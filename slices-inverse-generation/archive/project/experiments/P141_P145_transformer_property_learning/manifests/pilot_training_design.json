@@ -1,0 +1,22 @@
+{
+  "stage": "single_seed_mechanism_pilot",
+  "initialization_seed": 42,
+  "training_seed": 14142,
+  "device_model": "NVIDIA H20",
+  "precision": "CUDA BF16 training autocast with FP32 optimizer, FP32 C2 inference",
+  "optimizer": "AdamW (0.9,0.95)",
+  "learning_rate": 0.00001,
+  "warmup_updates": 16,
+  "weight_decay": 0.01,
+  "gradient_clip": 1.0,
+  "micro_batch": 8,
+  "gradient_accumulation": 1,
+  "backbone_update": "full for all training controls",
+  "validation": "minimum correctly conditioned full sequence NLL over the specified common set of post-training snapshots (32 fixed validation structures). On ties keep the earliest. Discovery and Final are never used. Free generation after this choice uses the same frozen pipeline for all.",
+  "T01": {"arms": ["T01_MLE","T01_NCE","T01_Fixed","T01_Continuous"], "checkpoints": [64,128], "phase_gpu_h_max": 6, "loss": "rank_forward"},
+  "T02": {"arms": ["T02_MLE","T02_K2","T02_Fixed","T02_Event"], "checkpoints": [250,500], "phase_gpu_h_max": 6, "loss": "event_forward"},
+  "T03": {"arms": ["T03_MLE","T03_SFT","T03_RWSFT","T03_DPO","T03_Weighted","T03_DPO_pool","T03_Weighted_pool"], "checkpoints": [64,128], "phase_gpu_h_max": 6, "loss": "preference_loss"},
+  "GPU_project_h_max": 32,
+  "fresh_evaluation_targets": "First twelve locked new Discovery role targets only, selected on archived outcomes; no Final use",
+  "pilot_requests_per_arm": 96
+}

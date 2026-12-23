@@ -1,0 +1,41 @@
+{
+  "direction": 408,
+  "status": "STOP",
+  "gate1": false,
+  "gate2": false,
+  "training": "NOT_RUN",
+  "n": 12,
+  "actual_frozen_condition_test": true,
+  "forward_passes": 6,
+  "verified_groups": 0,
+  "label_admission": {
+    "n_sources": 26901,
+    "P81_admitted_rows": 24522,
+    "P81_manifest_sha": "8f06bea67c37bd8ddc9c7feca02188eb8fd2eeae3a336c5eede08b4cf9b606fb",
+    "eligible_method_strict": 0,
+    "with_both_properties": 26901,
+    "candidate_pairs": 241,
+    "candidate_groups": 104,
+    "verified_protocol_groups": 0,
+    "max_abs_formation_threshold": 0.35,
+    "max_abs_gap_threshold": 0.5,
+    "identity_fields_reviewed": [
+      "CIF_SHA256",
+      "SLICES",
+      "Split",
+      "Composition",
+      "Property_Source",
+      "Calculation_Method"
+    ]
+  },
+  "eform_steps": {
+    "prefix": 0.04451386455912143,
+    "prefix+8": 0.0017228132983291289,
+    "prefix+32": 0.009132474623280965
+  },
+  "bandgap_schema_rejection": "Frozen main-head condition schema",
+  "model_sha": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+  "gpu_h": 0,
+  "wall_s": 4.115947391837835,
+  "reason": "固定组成前缀对形成能有可测响应，但无同计算协议认证反事实组成组，冻结模型也没有可改变的带隙输入"
+}

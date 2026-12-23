@@ -1,0 +1,21 @@
+id,requires_training,cpu_pilot,gpu_measurement,single_h20,cost,method,risk
+J01,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,model_pilots.py,每分支一层，缺串行中间读出，分支消融可能失准
+J02,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,model_pilots.py; triton_baseline_gpu.py,获取逐项误差界可能比直接 dense 更贵
+J03,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,model_pilots.py,缓存体量偏低，真正 bit packing 尚缺
+J04,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,model_pilots.py,失去结构上下文导致支持内分布失真
+J05,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,model_pilots.py,没有因果并行训练提议，可能越验证越慢
+J06,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,new_kernels.cu; gpu_pilots.py; fast_sample.cu; confirmation_gpu.py; triton_baseline_gpu.py,小词表的核差占总时间小，现有融合可复现
+J07,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,runtime_pilots.py; gpu_pilots.py,上界扫描已读取整个合法集合
+J08,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,new_kernels.cu; runtime_pilots.py; gpu_pilots.py,随机数确定无法保证 batch 数值等同
+J09,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,new_kernels.cu; runtime_pilots.py; gpu_pilots.py,核心机制与 PolyGraph 相同
+J10,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,gpu_pilots.py; runtime_pilots.py,框架逐行 launch 抵消去 padding
+J11,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,runtime_pilots.py,共享前缀短，页内浪费大于复用
+J12,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,runtime_pilots.py,未证跨 GPU，真实恢复难度高于状态恢复
+J13,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,runtime_pilots.py,未验证真实 CPU/GPU 模型差异上的新增价值
+J14,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,c2_simd.cpp; export_independent.py,桥接和 native terminal 不在算子增量内
+J15,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,c2_simd.cpp; export_independent.py,模板分发无增益，动态 JIT 编译更贵
+J16,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,geometry_pilots.py,精确合法图不保证连续几何局部可更新
+J17,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,geometry_pilots.py,短任务同盘，普通 FIFO 已接近同等效果
+J18,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,True,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,new_kernels.cu; geometry_pilots.py; confirmation_gpu.py,成本随斜率迅速放大，单 pair 不能外推整图
+J19,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,geometry_pilots.py,求逆证书成本超过小系统主解
+J20,否（J01/J05 公开训练版仅核查）,实测或归档 trace 的数值/服务重放,False,可按正确性/微基准合同测试,见 P313 成本；各实验共用 GPU 上下文，不重复摊销,geometry_pilots.py,实机评价/重建重叠和内存未完整计时

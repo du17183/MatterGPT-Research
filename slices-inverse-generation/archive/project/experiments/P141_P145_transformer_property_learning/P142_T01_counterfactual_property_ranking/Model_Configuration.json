@@ -1,0 +1,29 @@
+{
+  "initialize": {
+    "seed": 42,
+    "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/baseline.pt",
+    "sha256": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+    "params": {
+      "n_layer": 8,
+      "n_head": 8,
+      "n_embd": 512,
+      "sym_dim": 7,
+      "vocab_size": 183,
+      "block_size": 415,
+      "num_props": 2
+    },
+    "parameters": 51371008,
+    "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+    "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+    "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+  },
+  "updated": "full backbone",
+  "main_head_only_inference": true,
+  "controls": [
+    "T01_MLE",
+    "T01_NCE",
+    "T01_Fixed"
+  ],
+  "chosen_arm": "T01_Continuous",
+  "C2_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f"
+}

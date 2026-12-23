@@ -1,0 +1,53 @@
+{
+  "id": "BaS_cutoff_lattice_probe",
+  "formula": "BaS",
+  "mode": "vc-relax",
+  "grid": [
+    11,
+    11,
+    11
+  ],
+  "input_no_symmetry_nk": 1331,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 35,
+  "cutoff_rho_Ry": 280,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/BaS_cutoff_lattice_probe/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/Relax/BaS_cutoff_lattice_probe/input.in"
+  ],
+  "input_sha256": "282c97f027340bcc624e1d34a74a41944affa4791ba397be4b6c9d5ad7a12e61",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795257930.9578838
+}

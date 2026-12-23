@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "source_identities": 33,
+  "P141": {
+    "requests": 576,
+    "arms": 6,
+    "endpoint_status": {
+      "UNIQUE_CIF": 511,
+      "NUMERIC_FAILURE": 6,
+      "PARAMETERIZED_FAMILY": 46,
+      "INVALID_STRUCTURE": 12,
+      "GEOMETRY_REJECTED": 1
+    },
+    "sha_verified_cif": 471
+  },
+  "training": {
+    "requests": 1632,
+    "arms": 17,
+    "endpoint_status": {
+      "PARAMETERIZED_FAMILY": 68,
+      "UNIQUE_CIF": 1545,
+      "INVALID_STRUCTURE": 17,
+      "NUMERIC_FAILURE": 2
+    },
+    "sha_verified_cif": 1324
+  },
+  "gates": [
+    "STOP",
+    "STOP",
+    "STOP"
+  ],
+  "GPU_h": 0.13482355018456776,
+  "holdout_called": false,
+  "owned_context_released": true
+}

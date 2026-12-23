@@ -1,0 +1,59 @@
+{
+  "admitted_A_presence": {
+    "11": 24324
+  },
+  "logged_zero_gap": 15646,
+  "P81": {
+    "recovered_rows": 24668,
+    "columns": [
+      "structure_id",
+      "material_id",
+      "source_dataset",
+      "source_version",
+      "source_split",
+      "original_cif_path",
+      "original_cif_row_0based",
+      "original_cif_sha256",
+      "serialized_structure_sha256",
+      "sequence_cif_path",
+      "sequence_cif_row_0based",
+      "slices",
+      "slices_sha256",
+      "formation_energy_per_atom",
+      "band_gap",
+      "formation_energy_available",
+      "band_gap_available",
+      "label_provenance",
+      "source_binding",
+      "calculation_protocol",
+      "structure_identity",
+      "composition",
+      "token_length",
+      "encoding_status",
+      "anchor",
+      "known_external_pretrained",
+      "alias_formation_span",
+      "alias_bandgap_span",
+      "uncertain_alias_protocol",
+      "protected_match",
+      "admitted_train",
+      "nodes",
+      "crystal_system",
+      "c2_replay",
+      "c2_first_rejected_token"
+    ],
+    "eform_columns": [
+      "formation_energy_per_atom"
+    ],
+    "gap_columns": [
+      "band_gap"
+    ],
+    "sha256": "8f06bea67c37bd8ddc9c7feca02188eb8fd2eeae3a336c5eede08b4cf9b606fb",
+    "label_presence": {
+      "11": 24668
+    }
+  },
+  "guard": "No authenticated partial A rows; P76R independent energy-only verification excluded from training. Need additional protocol-compatible signed roster",
+  "zero_vs_unspecified_vs_disabled": "PASS",
+  "synthetic_test_only": true
+}

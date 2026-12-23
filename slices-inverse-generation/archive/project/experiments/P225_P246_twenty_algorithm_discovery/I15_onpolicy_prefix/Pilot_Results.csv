@@ -1,0 +1,10 @@
+metric,value,source,scope
+check,"""旧自然生成前缀重放与真实同 Token 后缀连接""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+unit,"""真实生成前缀""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+source,"""@PROJECT_ROOT@/experiments/P216_P220_ar_fixed_k2/data/discovery/raw.jsonl""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+historical_requests,384,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+c2_first_edge,322,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+train_suffix_same_prefix,4,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+train_suffix_also_in_property_window,4,I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+scope,"""固定原训练序列的一个见证子集，未把未匹配视为不合法。""",I15_onpolicy_prefix/cpu_check.json,真实生成前缀
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P37_on_policy_distillation/reports/P37_decision.md,本轮

@@ -1,0 +1,69 @@
+{
+  "A": {
+    "Validation": {
+      "rows": 2368,
+      "groups": 2161
+    },
+    "Train": {
+      "rows": 19508,
+      "groups": 17678
+    },
+    "Calibration": {
+      "rows": 2448,
+      "groups": 2220
+    }
+  },
+  "B": {
+    "Validation": {
+      "rows": 2384,
+      "groups": 2168
+    },
+    "Train": {
+      "rows": 19625,
+      "groups": 17747
+    },
+    "Calibration": {
+      "rows": 2458,
+      "groups": 2227
+    }
+  },
+  "C": {},
+  "T01": {
+    "Train": {
+      "rows": 314,
+      "groups": 136
+    },
+    "Validation": {
+      "rows": 12,
+      "groups": 9
+    },
+    "Calibration": {
+      "rows": 28,
+      "groups": 16
+    }
+  },
+  "legacy_A": 2379,
+  "legacy_A_strict": 0,
+  "legacy_A_dual_finite": 2379,
+  "A_admission": {
+    "ELIGIBLE": 24324,
+    "PROTECTED_COMPOSITION": 198,
+    "SOURCE_REJECTED": 146
+  },
+  "B_skip": {
+    "PROTECTED_COMPOSITION": 201
+  },
+  "C_pairs": {},
+  "C_skipped": {
+    "OUTSIDE_ADMISSION": 4160
+  },
+  "T01_support": {
+    "same_chemical_system_and_crystal_system/1": 245,
+    "same_chemical_system_and_crystal_system/0": 91,
+    "same_composition_system/1": 18
+  },
+  "held_out_historical_compositions": 635,
+  "discovery_source_targets": 160,
+  "snapshot_scope": "relied on authenticated release, no per-label DFT task/formal method",
+  "A_label_missing": 0
+}

@@ -1,0 +1,11 @@
+direction,gate0,gate1,gate2,gate3,gate4,outcome,why
+N11,PASS,PARTIAL,PARTIAL,FAIL,PASS,NOT_RUN,真实解码器中的合法扩展与概率都无法仅由周期同构类决定。四个队列的晚期节省机会均小，暂不实施真实解码剪枝。
+N12,PASS,PARTIAL,PARTIAL,PARTIAL,PARTIAL,NOT_RUN,确认了简单闭合下界覆盖的旧类失败。对已准备的全局 rank/cache 增量未找到可归因的真实端点收益，生产回溯仍无配对预算证据。
+N13,PARTIAL,PARTIAL,PASS,FAIL,PARTIAL,NOT_RUN,精确小图计数揭示分布错误，现有机制未给出真实解码可算、无偏或有预算优势的校正。
+N14,PASS,PARTIAL,PASS,FAIL,PASS,NOT_RUN,当前学习顺序几乎未降低合法分支代理，简单启发式最好的变化也小。没有足够理由启动同机制的再训练。
+N15,PASS,PARTIAL,PASS,FAIL,PASS,NOT_RUN,周期规则有可逆性，但词元表示的增量低于门槛且不优于通用非周期频率规则。没有执行生成、训练或材料质量评估。
+N16,PARTIAL,PARTIAL,PASS,FAIL,PASS,NOT_RUN,严格小接口只覆盖 1.64%。本配置作为主生成路径的适用面不足，较大接口和单独多分量路线不在结论中。
+N17,PASS,PARTIAL,PASS,FAIL,PASS,NOT_RUN,"实测端点 Pareto 四队列均少于 D4。最有利的 P116 固定池事后只多 10/1,012，未见足够进一步训练的量级。在线方案另有前缀信号、同预算和独立候选三道证据缺口。"
+N18,PASS,PARTIAL,PASS,PARTIAL,PARTIAL,NOT_RUN,局部编辑能修通图验证。最终需要相对同时间重抽/Infilling 的合格唯一结构收益，目前这个条件没有独立证据。
+N19,PASS,PASS,PASS,FAIL,PASS,NOT_RUN,频繁查询下有 CPU 微基准收益，整个 P96 通道的已计时可消除部分太小，无法带来预设的整线收益。尚无由增量改变几何合法率的证据。
+N20,PASS,FAIL,PARTIAL,FAIL,PASS,NOT_RUN,已锁现有模型与 C2 后，结构化 key 相对普通前缀树实际额外共享 0 行。可作为未来普通缓存工程优化参考，缺少第二创新点的独立增量。

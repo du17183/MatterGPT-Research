@@ -1,0 +1,76 @@
+{
+  "prereg_sha": "fc69a7aff758e8df54474ca20b80fdaaa73ca045cc2c72942324c2edd4896785",
+  "teacher_pass": 24,
+  "teacher_assets": 8,
+  "apcl_token_count": 136362,
+  "stages": {
+    "apcl": {
+      "requests": 960,
+      "raw_sha": "0b569aa0092bd3f45ce53821287e0bd4f88524a6c1fb3ea766fbc155c976ed02",
+      "valid": 909,
+      "requests_by_arm": {
+        "B1": 96,
+        "A0": 96,
+        "A1": 96,
+        "A2": 96,
+        "A3": 96,
+        "A4": 96,
+        "A5": 96,
+        "A6": 96,
+        "A7": 96,
+        "A0F": 96
+      }
+    },
+    "teacher": {
+      "requests": 672,
+      "raw_sha": "091e70810259dc09ced1e5c8cd9b77579978877b727c6dd37284b5309983b3d4",
+      "valid": 632,
+      "requests_by_arm": {
+        "B1": 96,
+        "D1": 96,
+        "KD2": 96,
+        "KD3": 96,
+        "KD4": 96,
+        "KD5": 96,
+        "KD6": 96
+      }
+    },
+    "response": {
+      "requests": 168,
+      "raw_sha": "e51bbef97dc441ea6495ad54403173cf047b8033909591728a98cd1f0c57b626",
+      "valid": 159,
+      "requests_by_arm": {
+        "A0_correct": 8,
+        "A0_energy_shift": 8,
+        "A0_gap_shift": 8,
+        "A0_both": 8,
+        "A0_shuffled": 8,
+        "A0_mean": 8,
+        "A0_unrelated_target_marginal": 8,
+        "A1_correct": 8,
+        "A1_energy_shift": 8,
+        "A1_gap_shift": 8,
+        "A1_both": 8,
+        "A1_shuffled": 8,
+        "A1_mean": 8,
+        "A1_unrelated_target_marginal": 8,
+        "A5_correct": 8,
+        "A5_energy_shift": 8,
+        "A5_gap_shift": 8,
+        "A5_both": 8,
+        "A5_shuffled": 8,
+        "A5_mean": 8,
+        "A5_unrelated_target_marginal": 8
+      }
+    }
+  },
+  "splits": {
+    "cohorts": 4,
+    "fresh_apcl": 12,
+    "fresh_i18": 12,
+    "independent_unused": true,
+    "paired_by_target": true
+  },
+  "frozen_input_hashes_verified": true,
+  "checked_new_checkpoints_and_artifacts": true
+}

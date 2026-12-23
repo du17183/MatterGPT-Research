@@ -1,0 +1,6 @@
+id,family,outcome,confirmation,strongest,effect,rationale
+I18,可靠性,STOP,96 个 P259 归档请求；8 条配对测试随机流；既有注入,固定交叉结构模板,"首16差值 0.00 类，95% CI [−0.375,+0.375]；末端同为七类",已完成留出和更强对照；保留作回归测试工具。
+I16,生成预算,INCONCLUSIVE,Discovery 12 个目标×重复排序；留出未解锁,普通 UCB，6000 Token,"+0.52 pp，95% CI [−0.87,+2.34] pp",未过 +3 pp 门槛，CPU 重建时间不等。
+I14,系统,INCONCLUSIVE,Discovery 八个 CPU 计时轮；留出未解锁,等容量 C2 原生 cutoff 缓存,约束中位耗时下降 29.51%，门槛 30%,未达门且与 P173 状态规约邻近。
+I07,系统,BUDGET_LIMITED,303 个真实前缀读出；四轮 CPU,普通 GPU 合法行 gather 与 dense 均待测,CPU 算子缩短；真实端到端未知,若有独占 H20 可做廉价证伪，词表仅 183。
+I04,生成,STOP,四条真实终点失败请求，三个修复/重抽臂,冻结 C2 完整重抽,witness 3/4，重抽 4/4；预算不匹配,无法建立质量或调用预算上的优势。

@@ -1,0 +1,34 @@
+{
+  "direction": 403,
+  "status": "STOP",
+  "gate1": false,
+  "gate2": false,
+  "training": "NOT_RUN",
+  "n": 40,
+  "reason": "稀疏的 D2/D4 选后物理标签，缺少整池风险覆盖和可部署的独立校准",
+  "observations": {
+    "n": 40,
+    "composition_groups": 24,
+    "n_pairs": 12,
+    "n_common_converged": 6,
+    "all_converged": 26,
+    "risk_descriptives": {
+      "P0_error": {
+        "n": 40,
+        "spearman_vs_converged": -0.43590006358224387,
+        "risk_direction": "larger input means lower convergence if correlation negative"
+      },
+      "before_Fmax_eV_A": {
+        "n": 40,
+        "spearman_vs_converged": -0.563037582127065,
+        "risk_direction": "larger input means lower convergence if correlation negative"
+      }
+    },
+    "p117_sha": "6cf53890853da17a6fc1deda01d09916c5a18255e497abfaa3c8b4b0a9230c5d",
+    "cif_identity_check": "PASS",
+    "physics_archive_scope": "P117 MatterSim; different from NequIP/ALIGNN proxies, new force or energy inference not executed",
+    "diagnostic_only": true,
+    "brier_intercept": 0.24101027380847526,
+    "brier_two_feature": 0.19751407933566062
+  }
+}

@@ -1,0 +1,21 @@
+id	method	refs	input	mechanism	strong_baseline	related_local	main_risk	implementation
+J01	合法排名稳定性 Early Exit	CALM,LAYERSKIP,SKIP	P195 真实冻结前缀	在一条并行分支截断处比较合法支持 top1 margin 与全词表 margin；全深度为真值	固定深度、全深度、CALM 与 LayerSkip 资产核查	P106 原组件学习；P268 I06 仅按状态切换采样无层门	每分支一层，缺串行中间读出，分支消融可能失准	model_pilots.py
+J02	合法 Logit 排序保持混合精度	SMOOTH,INT8,FP8	真实 H、W、合法集合	以每个合法 logit 的绝对误差上界，第一名下界大于所有其余上界才放行，其他走高精度	FP32 FP16 BF16 FP8，INT8 operand，直接低精度 GPU GEMM	P51/P52 数值修复仅针对 TOP；P290 N12 未执行预提案	获取逐项误差界可能比直接 dense 更贵	model_pilots.py; triton_baseline_gpu.py
+J03	约束敏感 KV 量化	KIVI,KVT,KVM	真实 K/V 与 415 最大窗	按关键端点相位延长高精度尾，压缩旧 K/V，比较 KL	FP16、INT8、KIVI 类非对称诊断；KVTuner KVmix 文献非实跑	P107 SlotKV；P290 I12 调度非精度	缓存体量偏低，真正 bit packing 尚缺	model_pilots.py
+J04	约束敏感 KV 保留	ADA,H2O,ASYM	真实逐层历史 K/V	等保持数量，选择 K 范数加端点权重并重算精确最后查询	全 KV、recent、范数；Ada-KV AsymCache 仅源码边界	P290 N06 待测预提案；无淘汰方法冻结	失去结构上下文导致支持内分布失真	model_pilots.py
+J05	C2 验证 Jacobi Block	JAC,LOOK,SPEC	真实闭合前缀及冻结权重	对提议块逐位置重建合法集，直到首个分歧，证明 Greedy 已接受前缀	普通 AR、无训练 Jacobi 点，公开 Jacobi Forcing 无同任务权重	P33 投机与 P46 K2 多头训练；P270 仅末尾概率	没有因果并行训练提议，可能越验证越慢	model_pilots.py
+J06	融合式 C2 Mask–TopK–Sampling	FLASH,TRITON,FTOPK	真实 GPU logits/支持及独立 P259	在完整 Dense head 后预序对 mask、温度、TopK、TopP、inverse-CDF，p=1 无排序	同序 FP64 CDF、无排序 Torch/Triton、原生 Multinomial	P290 I07 只改 head，I09 mask 传输	小词表的核差占总时间小，现有融合可复现	new_kernels.cu; gpu_pilots.py; fast_sample.cu; confirmation_gpu.py; triton_baseline_gpu.py
+J07	带上界证书的合法精确 Top-K	RADIK,FTOPK,FLASH	冻结真实 FP32 logits	分块上界按字典序与 kth 保留者比较，要认证还需全块 max	稳定排序、torch.topk 与 radix 公开实现	P290 I07 先稀疏输出，不做筛选认证	上界扫描已读取整个合法集合	runtime_pilots.py; gpu_pilots.py
+J08	GPU 常驻确定性约束采样	RNG,VREPRO,FLASH	H20 真实请求 ID、logits、C2 mask	Philox(request_key,position) 和逆 CDF 协议，卡上计数与 CPU逐字验证	原生 CPU/GPU、已公开批不变模式	P290 N02 未执行提案，P107 请求 seed	随机数确定无法保证 batch 数值等同	new_kernels.cu; runtime_pilots.py; gpu_pilots.py
+J09	动态 CUDA Graph Plan Buffer	POLY,HYB,NGRAPH	容量与活跃行的固定图	固定指针最大 grid，设备侧 plan[active,slot] 守卫	同一 kernel eager、固定图与已公开 PolyGraph	P107 active row；P290 I12 旧调度性能	核心机制与 PolyGraph 相同	new_kernels.cu; runtime_pilots.py; gpu_pilots.py
+J10	Ragged Attention 与 C2 Sidecar	FLASH,PAGE,FA2	冻结 GPU Q/K/V 实际长度	将每行精确 seg offset 绑定 C2，测试分组无 pad 聚合，相同注意力定义	padded SDPA、无 pad 逐行；FlashInfer 未安装	P107 SlotKV 混龄 padding；P280 真实调度回放	框架逐行 launch 抵消去 padding	gpu_pilots.py; runtime_pilots.py
+J11	Copy-on-Write Branch KV	TRIE,PAGE,SGL	真实每目标八条候选	同条件且 token 前缀逐字一致才复用页，分叉复制最后不完整页	独立缓存、全 Token Trie、普通共享页	P216 AR-Fixed-K2 搜索，P107 KV，历史 N20 状态	共享前缀短，页内浪费大于复用	runtime_pilots.py
+J12	精确中断与恢复	LLUM,ICE,CACHEGEN	108 个真实中断位置	阶段锚点完整 C2 checkpoint 加尾部重放和计数 RNG，KV 仅容量走查	完整前缀重放、全量保存、Offload 参考	P290 N01 未执行；不等同 I04 生成修复	未证跨 GPU，真实恢复难度高于状态恢复	runtime_pilots.py
+J13	确定性 Replay	RR,VREPRO,RNG	真实日志与单点人工故障注入	逐步 Token、计数器及 mask 哈希，摘要链发现首个边界	完整 mask 日志、裸 token、普通 replay	P289 I18 搜索错误，本项只复放和定位	未验证真实 CPU/GPU 模型差异上的新增价值	runtime_pilots.py
+J14	SIMD CPU Parser	SIMDJSON,XGRAM,GRAM	P290 ABI 输入与 P259 留出	并行 8 端点覆盖下界，按合法位批处理 set bit，原生状态仍保留	现有优化 scalar C++、向量化；GPU 正式兼容未测	P290 I08 是 CUDA 状态、I14 是状态复用	桥接和 native terminal 不在算子增量内	c2_simd.cpp; export_independent.py
+J15	周期图状态 JIT 特化	ORC,GRAM,XGRAM	同真实 DNA C2 ABI 状态	把相位写入模板，加载时按 selector 派发，探测去分支上界	手工 C++ scalar SIMD，Gram2Token 机制核查	P173 F04 编译 cutoff、P290 I14 投影	模板分发无增益，动态 JIT 编译更贵	c2_simd.cpp; export_independent.py
+J16	增量 SLICES-to-CIF	SLICES,DBT,DIFF	真实 108 请求和原 P96 CIF 链	每完成一边更新规范端点与平移标号，多重边留存；独立段解析复核	全量 parser、现有 P96、增量 parser	P96 full rebuild；P123 多重边与 P124 规约	精确合法图不保证连续几何局部可更新	geometry_pilots.py
+J17	Work-Stealing CIF 重建	CILK,DASK,RAY	真实服务时间、3 个工作负载	每 worker 一队列，本地空则窃队末，所有服务不删	serial、静态池、共享 FIFO	P173 T01 流水开销，P290 I15 单队列	短任务同盘，普通 FIFO 已接近同等效果	geometry_pilots.py
+J18	GPU 周期几何验证	ASE,PMG,BABAI	108 真实 CIF 最小像距离	用 ||L⁻¹||_F 给全格点枚举有限球界，解析斜晶胞加护栏	Pymatgen、ASE 实现、GPU 27 镜像	P96 geometry_constraints 不同尺寸护栏	成本随斜率迅速放大，单 pair 不能外推整图	new_kernels.cu; geometry_pilots.py; confirmation_gpu.py
+J19	残差证书混合精度几何求解	HIGHAM,LAPACK,TENSOR	真实 P96 forest 系统	FP32 解后用残差乘精确保守逆范数上界，不满足则回退 FP64	FP64、FP32、固定一次精化	P96 matrix_solver，P6/P7 优化器成本	求逆证书成本超过小系统主解	geometry_pilots.py
+J20	跨阶段 Backpressure	DIST,TASS,RSTREAM	B1 历史生成、P96 服务、代理预算模型	有界未完成重建队列阻塞生产者，保留全部请求	无界 FIFO、不同固定容量、异步共享池	P173 T01，P290 I15 不含跨阶段多池	实机评价/重建重叠和内存未完整计时	geometry_pilots.py

@@ -1,0 +1,9 @@
+test,status,value
+conditional_dense_incremental_logits,PASS,2.384185791015625e-06
+masked_dense_probability,PASS,9.5367431640625e-07
+dense_native_C0_full_token_parity,PASS,142
+same_condition_exact_resume,PASS,True
+changed_condition_replay_exact,PASS,True
+stale_condition_detectable,PASS,0.26067060232162476
+mixed_batch_endpoint_parity,PASS,True
+frozen_source_integrity,PASS,8

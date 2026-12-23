@@ -1,0 +1,90 @@
+{
+  "n": 256,
+  "min_for_eligibility": 128,
+  "same_release": true,
+  "reference_power": [
+    {
+      "metric": "valid",
+      "layer": "RAW",
+      "development_groups": 32,
+      "paired_sd": 0.14716533589371403,
+      "assumption": "expected difference zero, fixed margin; normal approximation",
+      "n": 128,
+      "probability_pass": 0.08438363934831594,
+      "needed_n_for_80pct": 764,
+      "old_diff": -0.00390625,
+      "margin": 0.02
+    },
+    {
+      "metric": "valid",
+      "layer": "RAW",
+      "development_groups": 32,
+      "paired_sd": 0.14716533589371403,
+      "assumption": "expected difference zero, fixed margin; normal approximation",
+      "n": 192,
+      "probability_pass": 0.15135977432852382,
+      "needed_n_for_80pct": 764,
+      "old_diff": -0.00390625,
+      "margin": 0.02
+    },
+    {
+      "metric": "valid",
+      "layer": "RAW",
+      "development_groups": 32,
+      "paired_sd": 0.14716533589371403,
+      "assumption": "expected difference zero, fixed margin; normal approximation",
+      "n": 256,
+      "probability_pass": 0.22986205439115426,
+      "needed_n_for_80pct": 764,
+      "old_diff": -0.00390625,
+      "margin": 0.02
+    },
+    {
+      "metric": "geometry",
+      "layer": "D4",
+      "development_groups": 32,
+      "paired_sd": 0.39911280908875857,
+      "assumption": "expected difference zero, fixed margin; normal approximation",
+      "n": 128,
+      "probability_pass": 0.06727874993652029,
+      "needed_n_for_80pct": 899,
+      "old_diff": 0.10972966508360134,
+      "margin": 0.05
+    },
+    {
+      "metric": "geometry",
+      "layer": "D4",
+      "development_groups": 32,
+      "paired_sd": 0.39911280908875857,
+      "assumption": "expected difference zero, fixed margin; normal approximation",
+      "n": 192,
+      "probability_pass": 0.11943312575590809,
+      "needed_n_for_80pct": 899,
+      "old_diff": 0.10972966508360134,
+      "margin": 0.05
+    },
+    {
+      "metric": "geometry",
+      "layer": "D4",
+      "development_groups": 32,
+      "paired_sd": 0.39911280908875857,
+      "assumption": "expected difference zero, fixed margin; normal approximation",
+      "n": 256,
+      "probability_pass": 0.18160103973790614,
+      "needed_n_for_80pct": 899,
+      "old_diff": 0.10972966508360134,
+      "margin": 0.05
+    }
+  ],
+  "old_pairs_sha256": "ad9497528cdf9b725157002f7a4cd9417216c52cd6a9c9d87e838d6e94eb95ae",
+  "cutoffs": {
+    "small_atoms": 6,
+    "mid_atoms": 12,
+    "density": 5,
+    "multi_ratio": 0.35,
+    "ordinary_fmin": -1.8,
+    "ordinary_gmax": 2.5
+  },
+  "total_stopping_rule": "256 exact if available, else lower balanced number only under 128–256 fixed interval",
+  "unknown_old_external_weight_train_membership": true
+}

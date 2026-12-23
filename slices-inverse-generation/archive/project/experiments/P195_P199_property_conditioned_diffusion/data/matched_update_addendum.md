@@ -1,0 +1,3 @@
+# Matched update conditioning control
+
+The model-selection rule locks D0 at 3,000 updates and D1 at 12,000. This difference is a potential confound for the effect of adding two properties. In an additional within-architecture control evaluate the available D0 checkpoint at 12,000 on the exact same P197 Task A panel, on the same noise tapes as D1 and with the same solver, P96 and frozen proxies. Treat this comparison as a planned supplement recorded before seeing the diffusion endpoint evaluation. Leave the primary selected-checkpoint results intact. A shared pretraining history and equal updates allow a stronger interpretation of D1 relative to this control within one training seed.

@@ -1,0 +1,27 @@
+{
+  "arm": "B1",
+  "seed": 18001,
+  "device": "cpu",
+  "spec": {
+    "nodes": 20,
+    "slots": 129,
+    "elements": 86,
+    "bound": 20,
+    "width": 96,
+    "layers": 3,
+    "heads": 4
+  },
+  "torch": "2.9.0+cu128",
+  "device_name": "CPU",
+  "batch": 2,
+  "exposure_per_train_epoch": 19508,
+  "train_steps": 3,
+  "lr": 0.00035,
+  "precision": "FP32 TF32 matmul allowed on CUDA",
+  "physics_steps": "NOT_RUN",
+  "uuid": null,
+  "data_sha": "e10013a6a595c8664dc8cd22d4ba5597014fd8005bdbe6b80a8ef89ec06dcb86",
+  "model_sha": "5bb380217dd30f4e52d76045b9eac2c62995586d638e28c2d88c32c9b783ef25",
+  "train_sha": "6c4eefa5fe9a76c38d01a44fa70a72fd599b8e5be41e7827dda2d44d3e174b1e",
+  "params": 344517
+}

@@ -1,0 +1,203 @@
+{
+  "speed_gain": -0.007344590122811301,
+  "speed_gain_CI": [
+    -0.009796149458732894,
+    -0.0057133488501016905
+  ],
+  "passing_same_objective": 50,
+  "independent": {
+    "fractional_rms": {
+      "delta": 0.0016714756571997412,
+      "ci": [
+        0.0001127948543663198,
+        0.0037032842954588057
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": 0.1310157983603193,
+      "relative_ci": [
+        0.010654928307498139,
+        0.25682391807940363
+      ]
+    },
+    "cell_metric": {
+      "delta": 2.425573013534188e-05,
+      "ci": [
+        -2.287870424568517e-05,
+        9.265915916337742e-05
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": 0.00016342676796801038,
+      "relative_ci": [
+        -0.00014912605619241899,
+        0.0006483361408651191
+      ]
+    },
+    "match": {
+      "delta": 0.03125,
+      "ci": [
+        0.0,
+        0.078125
+      ],
+      "n": 64,
+      "total": 64
+    },
+    "legality": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    }
+  },
+  "direction": "I18",
+  "status": "STOP",
+  "gate1": false,
+  "gate2": false,
+  "fold_n": 64,
+  "summary": {
+    "NativeFD": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.012756249665710612,
+      "cell_metric": 0.14841967107058848,
+      "edge_MAE_A": 0.1968339002111555,
+      "minimum_A": 2.396699738577731,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.04483876174344914,
+      "match": 18,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "EQUAL": 48,
+        "DIFFERENT": 16
+      },
+      "objective": 85.5750663999382,
+      "solver_calls": 1129.015625,
+      "stage12_s": 2.218004841313814,
+      "solver_s": 0.5451156974522746,
+      "projected_gradient_inf": 0.06188699355764241,
+      "stops": {
+        "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 53,
+        "BUDGET_EXHAUSTED_BEST_SEEN": 3,
+        "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL": 8
+      }
+    },
+    "FixedGD": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.011962791715208112,
+      "cell_metric": 0.1485786730312985,
+      "edge_MAE_A": 0.19989224080021722,
+      "minimum_A": 2.359881859455549,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.04557515880151186,
+      "match": 19,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "EQUAL": 43,
+        "DIFFERENT": 21
+      },
+      "objective": 89.71697000332239,
+      "solver_calls": 53.546875,
+      "stage12_s": 1.683396361200721,
+      "solver_s": 0.010507217339181807,
+      "projected_gradient_inf": 69.95874124305756,
+      "stops": {
+        "DONE": 57,
+        "PROJECTED_GRAD": 7
+      }
+    },
+    "P6Analytic": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.012757817592370449,
+      "cell_metric": 0.1484195669836031,
+      "edge_MAE_A": 0.19685053749572495,
+      "minimum_A": 2.3967335353370123,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.04548956252983771,
+      "match": 18,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "EQUAL": 48,
+        "DIFFERENT": 16
+      },
+      "objective": 85.57414668904772,
+      "solver_calls": 31.296875,
+      "stage12_s": 1.6781254792731488,
+      "solver_s": 0.005236335411609616,
+      "projected_gradient_inf": 0.014610375196702422,
+      "stops": {
+        "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 51,
+        "BUDGET_EXHAUSTED_BEST_SEEN": 1,
+        "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL": 12
+      }
+    },
+    "Learning": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.017956160323531138,
+      "cell_metric": 0.14870716877229842,
+      "edge_MAE_A": 0.2260910504472513,
+      "minimum_A": 2.2271351501475154,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.046420765087532345,
+      "match": 11,
+      "legality": 61,
+      "cif_parse": 64,
+      "graph": {
+        "DIFFERENT": 26,
+        "EQUAL": 38
+      },
+      "objective": 129.1434393233261,
+      "solver_calls": 53.546875,
+      "stage12_s": 1.6923849879094632,
+      "solver_s": 0.019495844047924038,
+      "projected_gradient_inf": 199.9126211297297,
+      "stops": {
+        "DONE": 57,
+        "PROJECTED_GRAD": 7
+      }
+    },
+    "Monotone": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.011086341935170711,
+      "cell_metric": 0.14839531125346778,
+      "edge_MAE_A": 0.2002998130954236,
+      "minimum_A": 2.372227224587598,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.04587751553481212,
+      "match": 20,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "DIFFERENT": 15,
+        "EQUAL": 49
+      },
+      "objective": 90.180583673239,
+      "solver_calls": 93.921875,
+      "stage12_s": 1.6904506230930565,
+      "solver_s": 0.017561479231517296,
+      "projected_gradient_inf": 23.91666175342135,
+      "stops": {
+        "BUDGET_EXHAUSTED_BEST_SEEN": 45,
+        "NO_DESCENT": 12,
+        "PROJECTED_GRAD": 7
+      }
+    }
+  },
+  "gpu_h": 0,
+  "wall_s": 19.962843735236675
+}

@@ -1,0 +1,12 @@
+stage,value,unit,scope,share
+Transformer decode,1681.214714050293,us/batch,P259 same native SlotKV with LM head replaced by identity for this isolated timing,not additive across archived cohorts
+KV Decode including original head,1757.060432434082,us/batch,P195 warmed forced prefix single step; B1/8/32,measured scope
+Dense LM Head,55.056798458099365,us/batch,GPU same hidden size 96→183,3.13% of matched decode estimate
+CPU C2,5.39907,us/batch,warmed C2 with same prefix support cache; excludes host-to-GPU,unseparated in end-to-end
+C2 Cold-ish exact mask all valid rows,22.605188,ms total,P268 CPU 2260 row states,archive only
+Native Sampling,105.23253281911214,us/batch,P259 native multinomial + mask/softmax; separate GPU timer,5.68% of decode+sample envelope
+KV slab peak,19.5,MiB,"P195 batch32 two branches 1 block each, horizon 416 FP32",under 0.1% of one H20
+Peak table torch allocated,61.830078125,MiB,"same experiment phase, reserved/driver memory not equated",measured
+P96,101.216,s,sum of incremental three archived B1 96-request stages,only historical separated stage
+ALIGNN,66.635,s,"measured historical campaign total of all arms, B1 stand-alone unavailable",unseparated for B1
+D4,0.273736,ms,"12 groups of 4 selections on already evaluated pools, P268 CPU",not complete workflow

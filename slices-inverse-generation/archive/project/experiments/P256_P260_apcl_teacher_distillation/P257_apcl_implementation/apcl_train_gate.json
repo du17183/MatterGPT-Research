@@ -1,0 +1,40 @@
+{
+  "go": true,
+  "smokes": [
+    {
+      "n": 32,
+      "updates": 64,
+      "initial_NLL": 1.1576894521713257,
+      "final_NLL": 0.4754680246114731,
+      "pass_smoke": true
+    },
+    {
+      "n": 128,
+      "updates": 96,
+      "initial_NLL": 1.1516064144670963,
+      "final_NLL": 0.8535842821002007,
+      "pass_smoke": true
+    }
+  ],
+  "law": {
+    "full_kl_changed_invalid": 0.4984722128424909,
+    "legal_kl_changed_invalid": 0.0,
+    "finite_difference_error": 5.159317417735565e-12,
+    "illegal_reference_rejected": true,
+    "masked_padding_zero_grad": true,
+    "objectives": [
+      "A0",
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A25",
+      "A75",
+      "A0F"
+    ]
+  },
+  "supervised_structures": 1420
+}

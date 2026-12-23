@@ -1,0 +1,9 @@
+metric,value,source,scope
+check,"""历史训练风险支持重算""",I19_sequence_risk/cpu_check.json,混合候选池
+unit,"""混合候选池""",I19_sequence_risk/cpu_check.json,混合候选池
+source,"""P32_mrt_graph_dbs/data/mixed_pools.json""",I19_sequence_risk/cpu_check.json,混合候选池
+pools,226,I19_sequence_risk/cpu_check.json,混合候选池
+label_counts,"{""0"": 758, ""1"": 936}",I19_sequence_risk/cpu_check.json,混合候选池
+size_counts,"{""8"": 143, ""6"": 17, ""7"": 59, ""5"": 7}",I19_sequence_risk/cpu_check.json,混合候选池
+scope,"""监督来自最终 C2/重建结果，只能检验已探索的 MRT 风险。""",I19_sequence_risk/cpu_check.json,混合候选池
+train/new generation,NOT_RUN/NOT_RUN,@PROJECT_ROOT@/experiments/P32_mrt_graph_dbs/reports/P32_decision.md,本轮

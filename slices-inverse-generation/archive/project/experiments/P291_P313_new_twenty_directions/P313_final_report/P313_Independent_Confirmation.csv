@@ -1,0 +1,5 @@
+id,data,comparison,repeats,verified,evidence,status
+J06,P259 留出 96 请求，3 个 offset panel，9 种 workload-shape,同语义无排序 Dense CDF；常规 Torch multinomial,各 shape 11 计时轮，按规模及 offset 配对,同随机数 token、误差界、实际 H20 timing；TTL 及完整 CIF/min 未测,independent/J06_optimized_gpu.csv,CONDITIONAL GO 工程
+J14,P259 96 请求、12 目标、11342 状态（与本轮开发条件不交）,优化 C++ scalar,每目标 13 成对轮，置信区间按目标,冻结相位位集合等价；父应用未改，系统端到端未复验,independent/input_receipt.json; independent/simd_*.csv,CONDITIONAL GO 工程
+J12,三个已知真实归档 workload，共 18 目标,完整 KV 恢复、定间隔恢复、BOS 恢复,6 个继续位置,CPU 同 logits、支持、采样和 RNG；不构成新数据确认,../P304_J12/live_restore_cpu.csv,仅工程
+J17/J18/J19,原注册工作负载，无新增生成,共享 FIFO / 晶格 FP64参考和较快 GPU 近邻 / FP64直接求解,逐项原表；holdout 未开启,候选未通过各自强对照增量或完整系统证据,../P309_J17/pilot.csv; ../P310_J18/gpu.csv; ../P311_J19/pilot.csv,未继续正式确认

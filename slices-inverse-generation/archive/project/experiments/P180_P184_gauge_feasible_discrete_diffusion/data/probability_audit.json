@@ -1,0 +1,171 @@
+{
+  "rows": [
+    {
+      "n": 1,
+      "arm": "native",
+      "complete_trials": 64,
+      "complete_valid": 34,
+      "graph_classes": 8,
+      "unresolved": 0,
+      "fail_probability": 0.536,
+      "tv_from_joint_graph_law": 0.536,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 1,
+      "arm": "expanded_terminal",
+      "complete_trials": 216,
+      "complete_valid": 34,
+      "graph_classes": 8,
+      "unresolved": 0,
+      "fail_probability": 0.7314814814814815,
+      "tv_from_joint_graph_law": 0.7314814814814815,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 1,
+      "arm": "exact_joint",
+      "complete_trials": 216,
+      "complete_valid": 34,
+      "graph_classes": 8,
+      "unresolved": 0,
+      "fail_probability": 0.0,
+      "tv_from_joint_graph_law": 0.0,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 1,
+      "arm": "reverse_bf",
+      "complete_trials": 216,
+      "complete_valid": 34,
+      "graph_classes": 8,
+      "unresolved": 0,
+      "fail_probability": 0.015185846575006273,
+      "tv_from_joint_graph_law": 0.11143686904569886,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 1,
+      "arm": "reverse_dbm",
+      "complete_trials": 216,
+      "complete_valid": 34,
+      "graph_classes": 8,
+      "unresolved": 0,
+      "fail_probability": 0.015185846575006273,
+      "tv_from_joint_graph_law": 0.11143686904569886,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 2,
+      "arm": "native",
+      "complete_trials": 64,
+      "complete_valid": 52,
+      "graph_classes": 16,
+      "unresolved": 0,
+      "fail_probability": 0.22,
+      "tv_from_joint_graph_law": 0.22296296296296297,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 2,
+      "arm": "expanded_terminal",
+      "complete_trials": 216,
+      "complete_valid": 100,
+      "graph_classes": 16,
+      "unresolved": 0,
+      "fail_probability": 0.375,
+      "tv_from_joint_graph_law": 0.375,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 2,
+      "arm": "exact_joint",
+      "complete_trials": 216,
+      "complete_valid": 100,
+      "graph_classes": 16,
+      "unresolved": 0,
+      "fail_probability": 0.0,
+      "tv_from_joint_graph_law": 0.0,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 2,
+      "arm": "reverse_bf",
+      "complete_trials": 216,
+      "complete_valid": 100,
+      "graph_classes": 16,
+      "unresolved": 0,
+      "fail_probability": 0.00013346412925503953,
+      "tv_from_joint_graph_law": 0.041041253509059225,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 2,
+      "arm": "reverse_dbm",
+      "complete_trials": 216,
+      "complete_valid": 100,
+      "graph_classes": 16,
+      "unresolved": 0,
+      "fail_probability": 0.00013346412925503953,
+      "tv_from_joint_graph_law": 0.041041253509059225,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 3,
+      "arm": "native",
+      "complete_trials": 256,
+      "complete_valid": 256,
+      "graph_classes": 56,
+      "unresolved": 0,
+      "fail_probability": 0.0,
+      "tv_from_joint_graph_law": 0.08967632850241546,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 3,
+      "arm": "expanded_terminal",
+      "complete_trials": 1296,
+      "complete_valid": 784,
+      "graph_classes": 56,
+      "unresolved": 0,
+      "fail_probability": 0.2013888888888889,
+      "tv_from_joint_graph_law": 0.2013888888888889,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 3,
+      "arm": "exact_joint",
+      "complete_trials": 1296,
+      "complete_valid": 784,
+      "graph_classes": 56,
+      "unresolved": 0,
+      "fail_probability": 0.0,
+      "tv_from_joint_graph_law": 0.0,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 3,
+      "arm": "reverse_bf",
+      "complete_trials": 1296,
+      "complete_valid": 784,
+      "graph_classes": 56,
+      "unresolved": 0,
+      "fail_probability": 0.00012633172394991066,
+      "tv_from_joint_graph_law": 0.015104067314282533,
+      "law_entropy_claim": "none"
+    },
+    {
+      "n": 3,
+      "arm": "reverse_dbm",
+      "complete_trials": 1296,
+      "complete_valid": 784,
+      "graph_classes": 56,
+      "unresolved": 0,
+      "fail_probability": 0.00012633172394991066,
+      "tv_from_joint_graph_law": 0.015104067314282533,
+      "law_entropy_claim": "none"
+    }
+  ],
+  "exact_checks": 20,
+  "rules": "Whole-event reveal. 8 iid proposals per slot. No inverse orbit size weight."
+}

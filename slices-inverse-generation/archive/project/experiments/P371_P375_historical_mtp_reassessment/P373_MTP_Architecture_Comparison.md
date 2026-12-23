@@ -1,0 +1,9 @@
+# 架构、训练路径与推理边界
+
+- **P45 K2/K3/EA1**使用同一 P17 形成能模型起点，共享两个属性与晶系流的原始骨干、末端归一化和词表投影。每个额外 horizon 使用独立因果 Block，之前的隐表示只从正常词表头入口捕获。零初始化残差输出，确保初始主路一致。K2 一附头，K3/EA1 两附头。M2 的两个宽残差模块放在主部署路径，属于近参数量对照。现场样本和权重报表见 [架构源码](../P45_advanced_sequence_architecture/src/mtp45.py) · [训练预算](../P45_advanced_sequence_architecture/reports/P45_training_budget.md)。
+- **P86 AdaMTP**在两个未来距离用独立 Linear–GELU–Linear 辅头，非 P45 的共享 unembedding Block。冻结主头计算全词表熵，以相邻差大于阈值切组，阈值在训练集确定，目标平均组长 3。得到张量深度，依原位置屏蔽 H2/H3。先辅头暖启 50 次，无主标签更新。之后合训最多 1,950 次以对齐最大物理更新 2,000。无每批重新校准、无在线验证奖励、无按预测损失动态调距。参见 [分组](../P86_large_scale_transformer_innovation_search/src/entropy86.py) · [架构](../P86_large_scale_transformer_innovation_search/src/architecture86.py) · [训练](../P86_large_scale_transformer_innovation_search/src/train86.py)。
+- **P86 SATFormer**在两流各第二层起，令后层值为 V'=V+ReLU(Wz)·V_first，W 初始为 0，零点使用右导数。门按头按 token，Q/K、原因果 attention 及词表主目标保留。其不读 C2 图状态。P87 完整动态门干预 NOT_RUN，未证任意架构失败原因。参见 [前向源码](../P86_large_scale_transformer_innovation_search/src/architecture86.py) · [复验](../P87_positive_transformer_candidate_replication/reports/P87_final_decision.md)。
+- **P86 MegaEMA**在 attention 输出投影前做因果宽 16 滤波，系数 k_l=σ(α)β(1−σ(α)σ(δ))^l，输出 x+gain·FIR(x)。密集用 causal depthwise 卷积，增量每次更新长度 15 的历史缓冲。默认 gain 零保持映射。这里的 EMA 是激活的时间滤波，优化器更新外没有教师权重平均。该臂不训练 MTP 未来头。参见 [滤波器](../P86_large_scale_transformer_innovation_search/src/modules86.py:172)。
+- **FixedCoverage**复用 Ada 形状与训练路径。每批、每跨度准确保留相同辅助总量，优先给 NODE/U/V/PERIOD/EOS 做有容量水位的角色分配，再用剩余头部槽。对每个角色随机无放回。在 P89，训练 Seed 不同而相同 Seed 内控制 tape 同序。参见 [掩码实现](../P88_adamtp_structure_aware_mechanism/src/masks88.py) · [P89核验](../P89_fixedcoverage_multiseed_validation/manifests/training_tape_and_mask_reconciliation.json)。
+
+这些 MTP 主臂部署均读 H1，同一原生 C2。普通结构角色分类、序列级图辅助和并行生成分别建方法身份。P216–P220 的 AR-Fixed-K2 以及 MatterGen Fixed-K2 属于推理预算分支，不属于本研究的 K2 Parallel MTP。

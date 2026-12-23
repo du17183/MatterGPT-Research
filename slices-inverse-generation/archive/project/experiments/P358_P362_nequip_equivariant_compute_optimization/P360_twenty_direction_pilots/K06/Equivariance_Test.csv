@@ -1,0 +1,2 @@
+id,status,metric,scope,reason
+K06,NOT_MEASURED_FOR_THIS_SCOPE,full_model_transform,在当前模型真实输入上执行的 CPU 首检,有序块划分降低了单块消息的显式字节上界，实际反向保存张量及归约顺序不因此自动改善。CUDA 资源抑制仍待硬件。

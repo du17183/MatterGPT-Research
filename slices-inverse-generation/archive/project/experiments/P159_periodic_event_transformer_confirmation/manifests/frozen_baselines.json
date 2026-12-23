@@ -1,0 +1,86 @@
+{
+  "B0": {
+    "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+    "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+    "name": "P93 MLE/B2",
+    "kind": "native_mle"
+  },
+  "B1": {
+    "path": "@PROJECT_ROOT@/experiments/P154_P158_high_potential_refinement/data/extended_codec/bpe_plus_16.pt",
+    "sha256": "2f8e0b9f7e0b3a8ab457020c46c7d3e60d9eb4fd559b37a4d546ab5dfad03f8f",
+    "name": "bpe P158 +16",
+    "kind": "bpe",
+    "parameters": 1959936,
+    "architecture": {
+      "width": 192,
+      "layers": 4,
+      "heads": 6,
+      "ff": 768,
+      "context": 416
+    },
+    "original_weight_sha256": "95506dab4aa66b08991d4dbe113fe4f572693df2e5daa5b7ebc48ce4533508f2",
+    "manifest_sha256": "5ed87c2e604959d23ed24c72620afb7287f17ca473c8b9acb25f528d2095c35d",
+    "initial_seed": 153740,
+    "initial_optimizer_steps": 2440,
+    "extra_optimizer_steps": 4880,
+    "initial_raw_token_exposure": 22492824,
+    "extra_raw_token_exposure": 44985648,
+    "initial_structure_exposure": 156064,
+    "extra_structure_exposure": 312128,
+    "initial_update_wall_sum": 19.874896389897913,
+    "extra_train_wall_s": 44.16364958696067,
+    "estimated_extra_train_flops": 438222734438400
+  },
+  "B2": {
+    "path": "@PROJECT_ROOT@/experiments/P147_P153_next_generation_algorithm_discovery/data/codec_training/event/epoch_08.pt",
+    "sha256": "b54e42e8e60bfcd2e80fc3ec497373e1e7e436ffc6267288bfccbab5209b1e8e",
+    "name": "event P158 +00",
+    "kind": "event",
+    "parameters": 1959936,
+    "architecture": {
+      "width": 192,
+      "layers": 4,
+      "heads": 6,
+      "ff": 768,
+      "context": 416
+    },
+    "original_weight_sha256": "95506dab4aa66b08991d4dbe113fe4f572693df2e5daa5b7ebc48ce4533508f2",
+    "manifest_sha256": "5ed87c2e604959d23ed24c72620afb7287f17ca473c8b9acb25f528d2095c35d",
+    "initial_seed": 153740,
+    "initial_optimizer_steps": 2440,
+    "extra_optimizer_steps": 0,
+    "initial_raw_token_exposure": 22492824,
+    "extra_raw_token_exposure": 0,
+    "initial_structure_exposure": 156064,
+    "extra_structure_exposure": 0,
+    "initial_update_wall_sum": 22.367853204719722,
+    "extra_train_wall_s": 0.0,
+    "estimated_extra_train_flops": 0
+  },
+  "B3": {
+    "path": "@PROJECT_ROOT@/experiments/P154_P158_high_potential_refinement/data/extended_codec/event_plus_16.pt",
+    "sha256": "e78e0bca2c14e50d51e359be279f0edc72acf3c38cf53b28772759a610feafc1",
+    "name": "event P158 +16",
+    "kind": "event",
+    "parameters": 1959936,
+    "architecture": {
+      "width": 192,
+      "layers": 4,
+      "heads": 6,
+      "ff": 768,
+      "context": 416
+    },
+    "original_weight_sha256": "95506dab4aa66b08991d4dbe113fe4f572693df2e5daa5b7ebc48ce4533508f2",
+    "manifest_sha256": "5ed87c2e604959d23ed24c72620afb7287f17ca473c8b9acb25f528d2095c35d",
+    "initial_seed": 153740,
+    "initial_optimizer_steps": 2440,
+    "extra_optimizer_steps": 4880,
+    "initial_raw_token_exposure": 22492824,
+    "extra_raw_token_exposure": 44985648,
+    "initial_structure_exposure": 156064,
+    "extra_structure_exposure": 312128,
+    "initial_update_wall_sum": 22.367853204719722,
+    "extra_train_wall_s": 50.97038156911731,
+    "estimated_extra_train_flops": 264328379841024
+  }
+}

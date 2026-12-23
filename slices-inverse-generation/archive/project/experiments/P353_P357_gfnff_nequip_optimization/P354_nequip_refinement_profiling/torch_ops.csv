@@ -1,0 +1,162 @@
+op,calls,self_us,cpu_memory,self_cpu_memory
+aten::clone,20,111143.70799999998,2148787,0
+aten::empty_strided,68,115.42599999980303,15367,15367
+aten::copy_,124,599.7560000000813,0,0
+forward,1,1619.4730000001146,5808,-32428
+aten::view,145,229.7520000001241,0,0
+aten::expand,21,77.2029999999504,0,0
+aten::as_strided,288,222.2729999999283,0,0
+aten::zeros,42,86.75999999971827,405520,0
+aten::empty,77,102.2640000001702,2562728,2562728
+aten::zero_,51,52.455000000074506,0,0
+aten::requires_grad_,3,6.943000000057509,0,0
+aten::transpose,16,58.44399999998859,0,0
+aten::detach,18,21.08500000013737,0,0
+detach,18,27.339999999909196,0,0
+<forward op>,12,81.27399999997579,125622,-2128
+aten::add,32,159.27800000016578,5088,5048
+aten::mul,149,648.3210000004619,308776,306524
+aten::sum,20,582.6029999998282,5064,5040
+aten::fill_,25,29.626999999949476,0,0
+aten::select,33,89.4110000001383,0,0
+aten::index_select,7,28946.527000000002,2572,2572
+aten::sub,3,20.062000000005355,1520,1520
+aten::norm,1,62563.171,304,304
+aten::linalg_vector_norm,1,16.997999999992317,0,0
+aten::clamp_min,1,13.12400000001071,304,304
+aten::expand_as,4,413.6139999999432,0,0
+aten::div,12,58.4670000000915,7360,7056
+aten::ones_like,2,14.572000000043772,312,0
+aten::empty_like,15,24.91499999994994,2147384,0
+aten::stack,1,18.519999999989523,0,-1216
+aten::unsqueeze,24,61.48999999999069,0,0
+aten::cat,6,59.062000000005355,12480,12480
+aten::to,80,66.77799999975832,4792,-3952
+aten::_to_copy,57,116.01600000017788,8744,4
+aten::square,1,4.598999999987427,912,0
+aten::pow,10,197.20400000008522,3952,3952
+aten::result_type,10,6.298999999882653,0,0
+aten::sqrt,1,15.00800000000163,0,0
+aten::sinc,1,15.720999999990454,2432,2432
+aten::neg,12,41.762999999918975,44952,44952
+aten::lt,1,10.60899999999674,38,38
+aten::embedding,5,14.604999999894062,736,-12
+aten::reshape,166,260.5929999999353,2137856,-4608
+aten::tensordot,7,58.22200000018347,2051840,-60672
+aten::permute,74,174.41500000009546,0,0
+aten::mm,23,634.2169999997714,169996,169996
+aten::resolve_conj,62,21.619000000151573,0,0
+aten::slice,95,231.37200000006123,0,0
+aten::silu,5,33.439999999973224,42752,42752
+aten::index,2,56.02700000003097,53504,53504
+aten::broadcast_tensors,4,9.60800000000745,0,0
+aten::_reshape_alias,36,64.14899999968475,0,0
+aten::einsum,10,77.01199999987148,129280,-9728
+aten::scatter_add_,5,97.81100000016158,-48944,-48944
+aten::narrow,23,48.05299999989802,0,0
+aten::_unsafe_view,10,20.437000000209082,0,0
+aten::new_zeros,9,22.65099999983795,10128,0
+aten::new_empty,9,9.799000000173692,10128,0
+aten::bmm,3,57.38000000000466,39368,39368
+aten::addcmul,1,10.271000000007916,0,0
+aten::exp,4,17.322999999974854,0,0
+autograd::engine::evaluate_function: SumBackward0,1,5.519999999960419,0,0
+SumBackward0,1,4.052000000025146,0,0
+autograd::engine::evaluate_function: SumBackward1,5,10.784000000101514,0,0
+SumBackward1,5,12.075000000011642,0,0
+autograd::engine::evaluate_function: AddBackward0,5,12.242999999900348,0,0
+AddBackward0,5,6.531000000075437,0,0
+autograd::engine::evaluate_function: ScatterAddBackward0,3,8.336000000068452,45104,-3840
+ScatterAddBackward0,3,18.120999999984633,48944,0
+aten::gather,3,53.77699999988545,48944,48944
+autograd::engine::evaluate_function: torch::jit::(anonymous namespace)::DifferentiableGraphBackward,10,38.51899999991292,-122374,-85678
+torch::jit::(anonymous namespace)::DifferentiableGraphBackward,10,56.30700000014622,-36848,0
+<backward op>,10,105.58699999994133,-36848,-69176
+aten::squeeze,10,28.515000000130385,0,0
+autograd::engine::evaluate_function: ViewBackward0,53,105.26500000001397,4232,-680
+ViewBackward0,53,58.6189999995986,4608,0
+autograd::engine::evaluate_function: ToCopyBackward0,4,9.773999999975786,1964,-2000
+ToCopyBackward0,4,7.871000000042841,3964,0
+autograd::engine::evaluate_function: MmBackward0,7,22.942000000097323,-2054924,-2113292
+MmBackward0,7,20.298999999882653,58368,0
+aten::t,11,123.42800000018906,0,0
+aten::sigmoid,5,24.71899999998277,42752,42752
+autograd::engine::evaluate_function: SliceBackward0,35,89.934000000183,3520,-395328
+SliceBackward0,35,45.28899999981513,398848,0
+aten::slice_backward,35,79.38800000003539,398848,0
+autograd::engine::evaluate_function: torch::autograd::CopyBackwards,1,2.243999999947846,0,0
+torch::autograd::CopyBackwards,4,9.0580000000773,0,0
+autograd::engine::evaluate_function: PermuteBackward0,30,62.11699999979464,0,0
+PermuteBackward0,30,38.75300000002608,0,0
+autograd::engine::evaluate_function: CatBackward0,5,14.616999999969266,0,0
+CatBackward0,5,15.446999999927357,0,0
+autograd::engine::evaluate_function: MulBackward0,15,74.77200000005541,-152960,-370848
+MulBackward0,15,38.34600000001956,210360,0
+autograd::engine::evaluate_function: BmmBackward0,1,3.7550000000628643,19456,-10184
+BmmBackward0,1,4.983000000007451,29640,0
+autograd::engine::evaluate_function: ReshapeAliasBackward0,20,41.024000000499655,0,-32640
+ReshapeAliasBackward0,20,20.139999999839347,32640,0
+autograd::engine::evaluate_function: UnsqueezeBackward0,9,18.95400000002701,0,0
+UnsqueezeBackward0,9,10.534999999974389,0,0
+autograd::engine::evaluate_function: MulBackward1,11,26.119000000238884,-304,-12408
+MulBackward1,11,13.446999999752734,12104,-16
+aten::add_,20,40.896999999997206,0,0
+autograd::engine::evaluate_function: ExpandBackward0,9,21.066999999980908,-4448,-9200
+ExpandBackward0,9,7.728000000002794,304,0
+autograd::engine::evaluate_function: IndexBackward0,1,3.356000000028871,-44800,-48640
+IndexBackward0,1,14.083999999973457,3840,0
+aten::_index_put_impl_,1,24.836999999999534,0,0
+autograd::engine::evaluate_function: UnsafeViewBackward0,4,7.816000000049826,0,0
+UnsafeViewBackward0,4,4.934999999881256,0,0
+autograd::engine::evaluate_function: CloneBackward0,4,7.5909999999566935,0,0
+CloneBackward0,4,2.8050000000512227,0,0
+autograd::engine::evaluate_function: torch::autograd::CopySlices,3,10.843999999866355,0,-4608
+torch::autograd::CopySlices,3,19.388000000093598,4608,-4608
+aten::new_empty_strided,3,5.620999999984633,4608,0
+autograd::engine::evaluate_function: SincBackward0,1,2.8840000000200234,-2432,-4864
+SincBackward0,1,23.72399999992922,2432,-22200
+aten::sin,1,11.760999999998603,2432,2432
+aten::cos,1,8.146000000007916,2432,2432
+aten::scalar_tensor,2,4.494999999995343,16,16
+aten::eq,2,13.37100000004284,350,342
+aten::where,2,17.43599999998696,2736,2736
+autograd::engine::evaluate_function: SqrtBackward0,1,2.8779999999678694,0,-304
+SqrtBackward0,1,3.2089999999734573,304,-304
+autograd::engine::evaluate_function: PowBackward0,1,2.767999999981839,608,-304
+PowBackward0,1,4.306999999913387,912,-1824
+autograd::engine::evaluate_function: StackBackward0,1,4.37599999998929,0,0
+StackBackward0,1,4.157000000006519,0,0
+autograd::engine::evaluate_function: SelectBackward0,3,8.102999999886379,912,-1824
+SelectBackward0,3,5.946000000054482,2736,0
+aten::select_backward,3,9.127000000036787,2736,0
+autograd::engine::evaluate_function: DivBackward0,1,4.427999999956228,-304,-2128
+DivBackward0,1,6.0230000000447035,1824,-2736
+autograd::engine::evaluate_function: ClampMinBackward0,1,2.7309999999706633,0,-304
+ClampMinBackward0,1,5.538000000000466,304,-46
+aten::ge,1,7.842999999993481,38,38
+autograd::engine::evaluate_function: NormBackward1,1,3.8720000000321306,-608,-1520
+NormBackward1,1,8.489999999990687,912,-958
+aten::masked_fill_,1,7.2700000000186265,0,0
+autograd::engine::evaluate_function: SubBackward0,1,2.941999999980908,912,0
+SubBackward0,1,1.6910000000498258,912,0
+autograd::engine::evaluate_function: IndexSelectBackward0,2,6.046999999962281,-1752,-1896
+IndexSelectBackward0,2,6.178000000072643,144,0
+aten::index_select_backward,2,7.072999999916647,144,0
+aten::index_add_,2,27.40799999999581,0,0
+autograd::engine::evaluate_function: torch::autograd::AccumulateGrad,2,2.857999999949243,0,0
+autograd::engine::evaluate_function: TransposeBackward0,1,3.118000000016764,-72,-72
+TransposeBackward0,1,2.1990000000223517,0,0
+aten::linalg_det,1,4.011999999987893,8,-84
+aten::_linalg_det,1,262.00299999985145,92,57
+aten::mH,1,2.4340000000665896,0,0
+aten::linalg_lu_factor_ex,1,18.8289999999688,4,4
+aten::as_strided_,1,5.622000000032131,0,0
+aten::diagonal,1,4.615999999979977,0,0
+aten::prod,1,9.915999999968335,8,8
+aten::arange,2,14.653999999980442,24,0
+aten::resize_,1,1.0780000000377186,12,12
+aten::ne,1,5.230000000039581,3,3
+aten::fmod_,1,8.90700000000652,0,0
+aten::mul_,1,4.196000000054482,0,0
+aten::abs,2,10.411999999952968,16,8
+[memory],22,0.0,-7523,-7523

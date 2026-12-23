@@ -1,0 +1,29 @@
+{
+  "B00": {
+    "desc": "frozen MLE+C2+D2, P116 seed9301",
+    "w": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+    "sha": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+  },
+  "B01": {
+    "desc": "frozen MLE+C2+D4, P116 seed9301",
+    "w": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+    "sha": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+  },
+  "B02": {
+    "desc": "P146 selected MLE C128 with C2+D4, discovery-only comparison",
+    "w": "@PROJECT_ROOT@/experiments/P146_mattergpt_learning_capacity_diagnosis/data/training/C_MLE/step_00128.pt",
+    "sha": "d01a5411f134b83104b4d4c88cc5c46df1073bac24110abb97e8f031c549db6b"
+  },
+  "B03": {
+    "desc": "historical fixed K2+C2+D4 (separate variant)",
+    "reference": "@PROJECT_ROOT@/experiments/P114_c2_k2_incremental_benefit"
+  },
+  "B04": {
+    "desc": "historical PRA-MLE+C2+D4",
+    "reference": "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination"
+  },
+  "B05": {
+    "desc": "frozen B2 continuous batching",
+    "reference": "@PROJECT_ROOT@/experiments/P109_frozen_same_state_prediction/b2/engineering_summary.csv"
+  }
+}

@@ -1,0 +1,7 @@
+# S5 split-host recovery contract
+
+The co-located S5 attempt did not complete its first cold block. On compute-1, the frozen P96 GeometryDeadline child exceeded its 120 s initialization limit. The attempt is retained under data/e2e0_E1C and logs/*e2e0_E1C*; no arm result or throughput was calculated.
+
+The recovery tests the same fixed architecture, P96 and per-structure timeout, P0/ALIGNN contracts, and RNG/K8/R3/D4 on the same five paired target blocks. All arms use compute-1 GPU1 and compute-2 CPU with the same 16 P96 workers and single-thread settings. The CPU node previously passed the same frozen stack on independent P159-S screening arms. The remaining independent CPU jobs must finish before measuring this new topology. Time is measured on compute-1 from generation launch to availability of the result on the same shared filesystem and includes SSH, process startup, storage, and downstream scoring. Every cold arm/block uses a fresh output path and no endpoint or property reuse from prior arms or attempts. Hot mode verifies exact same-arm repeat before reusing that same arm's cold endpoint artifacts. This is a separate split-host deployment measurement. It supplies no completed co-located repeat.
+
+The old and new leases consume the same 1 GPU-hour S5 ceiling. No retries if the split-host variant fails. The resource guard and old frozen P96 deadlines are preserved. No new target panel, model, training or thresholds are introduced by this recovery.

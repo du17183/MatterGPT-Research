@@ -1,0 +1,98 @@
+{
+  "dual": [
+    {
+      "seed": 42,
+      "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/baseline.pt",
+      "sha256": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+      "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    },
+    {
+      "seed": 43,
+      "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed43/baseline.pt",
+      "sha256": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed43/config.yaml",
+      "config_sha256": "1a678242f5b3235bd1eaf1b9a9fb98233214ff52685976e36f695bca49a8f9e2",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    },
+    {
+      "seed": 44,
+      "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed44/baseline.pt",
+      "sha256": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "params": {
+        "n_layer": 8,
+        "n_head": 8,
+        "n_embd": 512,
+        "sym_dim": 7,
+        "vocab_size": 183,
+        "block_size": 415,
+        "num_props": 2
+      },
+      "parameters": 51371008,
+      "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed44/config.yaml",
+      "config_sha256": "138bb46c4ffbb1dd6eb2c498b139ebe7e2e3f20e2be3706485f0348d7ede99c8",
+      "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+    }
+  ],
+  "current_p116": [
+    {
+      "training_seed": 9301,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+      "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+      "step": 2000,
+      "tokens": 9203010,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 109.85175063705445,
+      "step_wall_s": 116.40852920943871
+    },
+    {
+      "training_seed": 9302,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+      "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+      "step": 2000,
+      "tokens": 9201316,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 110.88403167724601,
+      "step_wall_s": 118.19682479929179
+    },
+    {
+      "training_seed": 9303,
+      "method": "MLE",
+      "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+      "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+      "step": 2000,
+      "tokens": 9202382,
+      "auxiliary_tokens": 0,
+      "exposures": 64000,
+      "gpu_event_s": 109.89825696182257,
+      "step_wall_s": 116.63813432212919
+    }
+  ],
+  "c2_path": "@PROJECT_ROOT@/experiments/P30_constrained_curriculum/src/mask30.py",
+  "c2_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f"
+}

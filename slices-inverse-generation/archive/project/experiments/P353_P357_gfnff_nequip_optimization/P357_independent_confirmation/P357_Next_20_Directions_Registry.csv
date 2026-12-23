@@ -1,0 +1,21 @@
+rank,direction,required_first_test,status,novelty,GPUh_allocated
+1,GFN 原生内部的计数与归因,取得同一 vendor commit 的全 Fortran 源与可符号化构建，重复 5 条已测 ABI 输入,DESIGN_ONLY,NOT_ESTABLISHED,0
+2,拓扑初始化中的密集数组生存区间,在等价 vendor build 内记录数组 live ranges，定量区分构建与求解在内存中的贡献,DESIGN_ONLY,NOT_ESTABLISHED,0
+3,原生拓扑配置的强制分派开销,分解自动元素参数和拓扑赋值开销，保持旧赋值顺序,DESIGN_ONLY,NOT_ESTABLISHED,0
+4,原生各次拓扑冗余松弛的发生条件,同参数配置内只记录 native 次数与进入条件，先写相关性门槛,DESIGN_ONLY,NOT_ESTABLISHED,0
+5,虚拟晶格坐标的可重编码条件,P353 Q05 反例故作为严格必要条件研究，证明不同重编号下等价的充要约束,DESIGN_ONLY,NOT_ESTABLISHED,0
+6,整数周期重复结构的对称性分类,检验识别重复单元是否可在足够输入上获得原目标一致的统计价值,DESIGN_ONLY,NOT_ESTABLISHED,0
+7,密集等电荷矩阵的导出隔离性,只有拿到参数接口和真实工作量后分析落在哪条 ABI 分支,DESIGN_ONLY,NOT_ESTABLISHED,0
+8,原生 bonded/angle 参数的区间反证,同源参数卡与权重明确后验证对错项的最大后续影响,DESIGN_ONLY,NOT_ESTABLISHED,0
+9,外部参数文件的打开频次,获得有权限的 vendor trace 后核实精确文件系统开销,DESIGN_ONLY,NOT_ESTABLISHED,0
+10,GFN 数学目标的函数级计时,分离当前未能划分的 native 子函数，包版本和目标不变,DESIGN_ONLY,NOT_ESTABLISHED,0
+11,NequIP 张量布局的位级可检验候选,从多个模型 trace 分离普通 clone 诊断对统计的污染,DESIGN_ONLY,NOT_ESTABLISHED,0
+12,固定体积近似的收敛界,用当前联合 fmax 回归和移除应力分量的真实反例证伪,DESIGN_ONLY,NOT_ESTABLISHED,0
+13,具周期等价一致性的最小机器可认证步长,多尺度现象先验收正的空间和能量差分误差界,DESIGN_ONLY,NOT_ESTABLISHED,0
+14,长精修端点的失败统计与复现,冻住输入、重试参数，纳入长尾 cohort 与初始几何,DESIGN_ONLY,NOT_ESTABLISHED,0
+15,可预测的模型核算子序列,比较 cold/ steady 内核路径切换，硬件未证实前勿外推,DESIGN_ONLY,NOT_ESTABLISHED,0
+16,可辨识的节点力贡献分解,在比开发面板更大且稀疏的周期邻域先证明确有非全 halo，而后验证梯度,DESIGN_ONLY,NOT_ESTABLISHED,0
+17,原生重建最小质量条件与治具调试,自镜像引起的真正退化刚度诊断，旧 D18 不以此调整流程,DESIGN_ONLY,NOT_ESTABLISHED,0
+18,静态活动集对滤波精修的合法必要项,先验证晶格和原子共同临界方向，禁止直接阈值提前停止,DESIGN_ONLY,NOT_ESTABLISHED,0
+19,等预算重建 P95 的超时边界,分开等待、工作、OS 调度变化，先对照按结构的失败机制,DESIGN_ONLY,NOT_ESTABLISHED,0
+20,稳定性与自动回退的可执行数学证据,从独立数值界推导失败启动条件，再和原生 BFGS 比较,DESIGN_ONLY,NOT_ESTABLISHED,0

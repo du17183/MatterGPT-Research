@@ -1,0 +1,36 @@
+id	family	origin	followup	method	strong_result	caveat	class	next	disposition
+C2	动态约束解码	P15	P16→P115→P116→P118	原词表增量状态与周期覆盖预算	P115全池合理CIF+16.59pp［12.30,21.23］	不同组成外推限现有资产	—	维持冻结	FROZEN_FIRST
+D4	预算选择	P111	P112→P115→P118→P140	质量过滤和几何MaxMin	P116同池唯一93.06%→98.00%	独立势未证明物理非劣	E	用于系统和预算对照	FROZEN_SYSTEM
+MTP_K2	MTP	P45	P46→P48→P55→P83→P114	共享主干并行t+2辅助	P46的C2+9.67pp ［4.64,14.69］	对照同曝光；P83等时联合区间宽	C	保留最强训练对照	BASELINE
+MTP_K3	MTP	P45	P47→P86	共享主干并行t+2/t+3	P45相对同曝光MLE合理唯一+10pp	K2更省且同队列合理唯一更高；跨种子高效性不详	C	不原样复跑；控制标签熵与训练时钟	RETAIN_NEGATIVE
+MTP_EA1	MTP	P45	P47	事件入口交换两个未来标签	P45保持跨度总标签数	相对K3合理唯一-2pp［-3.85,-0.18］	E	区别边界事件与分支分布；旧交换保留阴性	RETAIN_NEGATIVE
+MTP_CAUSE	MTP	P47	P48→P55	按当前位置的C2压力调辅助权重	P47低固定权重C0更好	控制角色和难度后P55归因消失	G	不重做相同压力加权	RETAIN_SCOPED_STOP
+MTP_GRAD	MTP	P48	P51→P255	主辅梯度投影与固定权重	P48初始全共享23/32负内积	后续32批探针无持续冲突；单步无差	G	只在明确角色/构成异质性下提出新测试	RETAIN_SCOPED_STOP
+MTP_TOP	MTP	P50	P51→P52	TOP辅助前瞻监督和精度路径	P52保留三Seed验证原件	梯度和精度核查不可换成生成收益	I	作为预算控制的机制对照	REFERENCE
+MTP_SEQ	MTP	P49	P50→P51	顺序式辅助头	相关知识见P49原端点表	与并行主线不能合并	待核	具体效应按P49原预算查	REFERENCE_ONLY
+MTP_ADA	MTP	P86	P87→P88→P89	冻结熵差分组的训练期跨度选择	P86对K2联合+11pp单Seed	P87对K2-0.87pp，冷评成本增量	C/D	保留等预算控制，不单独重跑熵路由	BASELINE
+MTP_FC	MTP	P88	P89	区分目标角色和跨度的固定配额	P88对匹配角色随机+7.67pp	P89胜1/3且对K2三Seed均负	E/C	固定配额原方案保留STOP；配额相同可用于新目标消融	RETAIN_STOP
+MTP_EVENT_GROUP	MTP	P88	P89	将每个完整边的三个辅助角色共同覆盖	一次监督事件覆盖98.68%	与FixedCoverage结果联动且联合代理-4.67pp	E	不再只提高完整边覆盖	RETAIN_NEGATIVE
+SAT	V残差	P86	P87	按头ReLU门读取首层V	P86对K2联合+6pp	P87同权重静态门对照未运行；独立生成+0.13对MLE	C/D	没有收益触发点，训练暂缓	RETAIN_STOP
+MEGA	FIR记忆	P86	P87	输出侧16步指数FIR	P86单Seed对K2+4pp	P87对MLE-2.73pp；实际附加缓存	H/E	无因果重叠证据，不拼接MTP	RETAIN_STOP
+PRA	端点读出	P93	P96→P98→P99→P101	显式节点身份的引用概率混合	P98 MLE合理唯一+3.47pp三Seed同向	吞吐下降；P99完整反事实logits缺失	F/H	仅保留廉价读出与等成本接口假设	REOPEN_NARROW
+EML	等价训练	P62	P63→P104→P105→P255	合法边排列边缘似然	P109严格同状态logits漂移稳定	P110的C2主要终点位于预置实用带	G	只可另问非EOS的端点，不开同损失	RETAIN_SCOPED_STOP
+I02	多重边几何	P122	P123→P124→P125	保真周期多重边	P125 RMS+0.041%［.022,.064］	低于5%并弱于Stage1	G	几何不可辨识性做算法约束，不重训练同条件	RETAIN_SCOPED_STOP
+PFGP	未来图辅助	P225 I16	P247→P250	由多个相位预测剩余图不变量	P250相对弱控制显著	相对P6廉价前缀方法+2.06%且CI跨零	D/G	本轮M01只做两步分布而非图终态	RETAIN_SCOPED_STOP
+APCL	结构条件训练	P256	P257→P260	属性保持约束似然	P260等Token差0pp	等FLOPs-2.08pp且联合门未过	G/E	原版本不重开	RETAIN_STOP
+I18	候选教师蒸馏	P256	P259→P260	蒸馏best-of-k教师	P260较近等曝光MLE+2.08pp	区间跨零与代理退化	C/E	新失配信息需要额外证据	RETAIN_STOP
+CFPROP	属性训练	P141	P145→P146	多种条件目标、传导和校准	P141保存15个真实训练臂和失败范围	多数改善不能传至最终代理；P146 Final封存	E	按条件干预因果层复核，绝不打开Final	REFERENCE
+DIFF	结构离散扩散	P174	P180→P190→P199→P210	规约、覆盖与条件组合	P190零成本上界证书	固定覆盖缺陷少于所需整系统收益	G	保留动作见证测试，不迁移阴性机制	RETAIN_SCOPED_STOP
+AR_K2_SEARCH	推理预算搜索	P216	P218→P220	参考保留分支与等预算比较	P220完整搜索裁决	推理轨迹开销与训练MTP无关系	D/G	作为重抽与成本参照	REFERENCE
+PEAR	事件Tokenizer	P147	P155→P158→P159S	(u,v,image)固定事件局部读出	P158解码约3.07倍	近压缩与质量非劣未闭合	D/E	先证相同分布批量执行，预算不同不得归因	REOPEN_NARROW
+BACKGROUND	异构推理	P107	P108→P109→P313	活跃行调度与B0回退	P109生成墙钟-18.93%且200/240一致	真实异步FIFO和端到端延迟未测	B	负载水位按CPU工作估计的调度	SYSTEM_REOPEN
+REPAIR	反例恢复	P190	P272→P370	真实失败见证引导局部编辑	P370四例3/4 vs固定2/4	小样本且覆盖失败预算上限低	C/D	构建盲测失败全集后再配对重抽	REOPEN_NARROW
+PARETO	多目标搜索	P157	P160→P166→P370	Pareto前沿及同池验证	P115固定池D4 439 vs oracle440	同池Pareto较差，在线两组成无新独立证据	G/C	只留不同的在线预算问题	REFERENCE
+D01	数值重建	P314	P337→P342	保序根路径共享	P337 36结构快20.11%	强P6同速，不等价路径的质量不同	I	冻结工程基线	ENGINEERING
+FD	数值差分	P348	P352→P370	有序FP64批量扰动	P370 64例对D01快7.51%［1.76,12.57］	工程局部实现与新机制需区分	I	保留确认结果，不重复计算历史收益	ENGINEERING
+FD_TILE	数值调度	P370	P375	按工作数组预算限制批宽	P370 64对严格收据、工作数组-92.90%	进程RSS、全链非劣没有通过	H	只优先测试真正受资源限制的工作负载	REOPEN_NARROW
+SIMD	C2执行	P168	P290→P313→P370	覆盖位图mask的向量化	P370单SIMD快，591918合法后继一致	合并缓存/状态更慢	H	单项保留；不再重复组合	ENGINEERING
+P96	结构重建	P75	P96→P314	分量感知图构造及定位	P96 194个矩阵错误修复	199断连图无唯一解；不能当质量提升	I	显式证书用于评估与失败对照	ENGINEERING
+SPEC	采样加速	P33	P107→P268	树验证逐Token动态掩码	P33模型Token吞吐1.258×	端到端合理唯一吞吐0.860×	H/B	针对强制段免验证的机会界估计	REOPEN_NARROW
+TLS	图序列化	P62	P66→P67	改变声明与边的局部线性化	P66 C2库外+2.47pp请求区间为正	训练Seed区间[-4.42,9.36]	C	保留对照，不再尝试广泛重排	REFERENCE
+MGEN_FIXED_K2	MatterGen外部参照	20261109之前	不合并SLICES	共享前缀及脉冲后择优	外部冻结代理结果	与MateriaGPT并非共同模型或任务	D	仅作为公平重抽比较的设计先例	OUTSIDE_COHORT

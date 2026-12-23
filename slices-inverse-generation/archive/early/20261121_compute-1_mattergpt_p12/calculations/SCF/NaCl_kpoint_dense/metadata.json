@@ -1,0 +1,53 @@
+{
+  "id": "NaCl_kpoint_dense",
+  "formula": "NaCl",
+  "mode": "scf",
+  "grid": [
+    12,
+    12,
+    12
+  ],
+  "input_no_symmetry_nk": 1728,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 120,
+  "cutoff_rho_Ry": 960,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_kpoint_dense/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/SCF/NaCl_kpoint_dense/input.in"
+  ],
+  "input_sha256": "bcdabad1294954d08abbf573f7b583283451d77ec68b40a4ebabcc24b16b4ceb",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": null,
+  "start_utc_epoch": 1795252574.9104376
+}

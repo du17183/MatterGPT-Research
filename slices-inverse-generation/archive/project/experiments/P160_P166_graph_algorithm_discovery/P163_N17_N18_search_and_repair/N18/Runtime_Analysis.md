@@ -1,0 +1,5 @@
+# N18 最小编辑周期图纠错
+
+真实运行资源与退出状态见下列 GNU time 收据。未执行的端到端生产对照为 NOT_RUN。
+
+[repair_candidates.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/repair_candidates.resources.txt)、[repair_candidates_v2.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/repair_candidates_v2.resources.txt)、[repair_candidates_v3.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/repair_candidates_v3.resources.txt)、[reconstruct_n18.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/reconstruct_n18.resources.txt)、[reconstruct_n18_recovery.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/reconstruct_n18_recovery.resources.txt)、[p0_n18.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/p0_n18.resources.txt)、[alignn_n18.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/alignn_n18.resources.txt)、[match_n18.resources.txt](@PROJECT_ROOT@/experiments/P160_P166_graph_algorithm_discovery/logs/match_n18.resources.txt)

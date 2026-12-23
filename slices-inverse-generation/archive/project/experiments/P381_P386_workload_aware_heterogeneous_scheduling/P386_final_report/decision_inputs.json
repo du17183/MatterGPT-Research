@@ -1,0 +1,31 @@
+{
+  "batches": 75,
+  "by_split": {
+    "cold": 8,
+    "warm": 40,
+    "ablation": 9,
+    "cpu": 4,
+    "memory": 2,
+    "worker": 4,
+    "workload": 8
+  },
+  "fastest_comparator": "B5",
+  "comparison": {
+    "control": "B5",
+    "experiment": "B7",
+    "metric": "makespan_s",
+    "paired_batches": 5,
+    "effect": -0.021462895552788686,
+    "ci_low": -0.07030549509818496,
+    "ci_high": 0.026461737970848054,
+    "orders_better": 2,
+    "scope": "same task panel, order-paired descriptive",
+    "control_sum": 72.4201037203893,
+    "experiment_sum": 73.97444884246215,
+    "center": -0.026839804432160275
+  },
+  "independent_candidate": false,
+  "workload_positive": 1,
+  "whole_corpus_identical": true,
+  "warm_repeats": 40
+}

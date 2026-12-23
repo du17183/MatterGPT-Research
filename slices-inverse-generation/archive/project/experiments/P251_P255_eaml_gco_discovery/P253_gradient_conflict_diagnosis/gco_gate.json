@@ -1,0 +1,113 @@
+{
+  "go": false,
+  "pooled_conflict": 0.0,
+  "ci95": [
+    0.0,
+    0.0
+  ],
+  "sign_negative_without_dead_zone": 0.0,
+  "stage": [
+    {
+      "seed": 25301,
+      "step": 32,
+      "n": 24,
+      "mean_cos": 0.9659926015327488,
+      "negative": 0.0,
+      "positive": 1.0,
+      "neutral": 0.0,
+      "min_cos": 0.8676777954040734
+    },
+    {
+      "seed": 25301,
+      "step": 128,
+      "n": 24,
+      "mean_cos": 0.9823841113819451,
+      "negative": 0.0,
+      "positive": 1.0,
+      "neutral": 0.0,
+      "min_cos": 0.9613318618675895
+    },
+    {
+      "seed": 25302,
+      "step": 32,
+      "n": 24,
+      "mean_cos": 0.9739613861213421,
+      "negative": 0.0,
+      "positive": 1.0,
+      "neutral": 0.0,
+      "min_cos": 0.9283497985279691
+    },
+    {
+      "seed": 25302,
+      "step": 128,
+      "n": 24,
+      "mean_cos": 0.9734367361740383,
+      "negative": 0.0,
+      "positive": 1.0,
+      "neutral": 0.0,
+      "min_cos": 0.9314222735756266
+    },
+    {
+      "seed": 25303,
+      "step": 32,
+      "n": 24,
+      "mean_cos": 0.9698098183105456,
+      "negative": 0.0,
+      "positive": 1.0,
+      "neutral": 0.0,
+      "min_cos": 0.9186489764203232
+    },
+    {
+      "seed": 25303,
+      "step": 128,
+      "n": 24,
+      "mean_cos": 0.9847295180990502,
+      "negative": 0.0,
+      "positive": 1.0,
+      "neutral": 0.0,
+      "min_cos": 0.9567737621360809
+    }
+  ],
+  "control_stats": {
+    "shuffle_E": {
+      "mean": 0.9754087918278257,
+      "negative": 0.0,
+      "n": 144
+    },
+    "shuffle_B": {
+      "mean": 0.975129772678939,
+      "negative": 0.0,
+      "n": 144
+    },
+    "mean_both": {
+      "mean": 0.9781927173626445,
+      "negative": 0.0,
+      "n": 144
+    },
+    "repeat_E": {
+      "mean": 1.0,
+      "negative": 0.0,
+      "n": 144
+    },
+    "different_minibatch": {
+      "mean": 0.20500900776635372,
+      "negative": 0.0763888888888889,
+      "n": 144
+    }
+  },
+  "teacher_forced_label_response_nll_increase": {
+    "E": 0.0010073259472846985,
+    "B": 0.00015629993544684516
+  },
+  "note": "bootstrap clusters the 24 shared minibatch identities over all six seed-stage cells; conditional to these seeds",
+  "seconds": 77.55162588600069,
+  "checkpoints": {
+    "data/mask_adaptation/25301_step32.pt": "476c253bbd6875906998359eb5aa62b5439486c5780b56df370fcf3626cff0c6",
+    "data/mask_adaptation/25301_step128.pt": "ddd02df139bb139bcdcc6c4140a2aa06be0fb3c28d2773847790a0e587f1abdb",
+    "data/mask_adaptation/25302_step32.pt": "7c56402b78a6a6e19ff0527d74f6fafce61da2a52cf3982cd25ed472146f9699",
+    "data/mask_adaptation/25302_step128.pt": "0aeff2cba417da62a8fe90e9bc6804e0264f38ccbc96651b79b9c750b600792a",
+    "data/mask_adaptation/25303_step32.pt": "0d643f5406b302dcb22c91c973dab8efed32cd10bc4a91c7afaabe457c3b4457",
+    "data/mask_adaptation/25303_step128.pt": "226a546ac7c8fd5724d9190cf8b33dd8e5e5f51d93d69a26a35f89557ad9c242"
+  },
+  "torch": "2.9.0+cu128"
+}

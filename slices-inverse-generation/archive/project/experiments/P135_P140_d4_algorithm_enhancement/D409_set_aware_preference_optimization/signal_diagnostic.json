@@ -1,0 +1,34 @@
+{
+  "direction": 409,
+  "passed": true,
+  "observed": [
+    {
+      "tested_pools": 2434,
+      "pairs_with_context_preference": 1453,
+      "reversed_pairs": 216,
+      "fold": "train",
+      "n_context_rows": 10640,
+      "groups": 53,
+      "ratio": 0.1486579490708878
+    },
+    {
+      "tested_pools": 494,
+      "pairs_with_context_preference": 398,
+      "reversed_pairs": 109,
+      "fold": "calibration",
+      "n_context_rows": 3514,
+      "groups": 11,
+      "ratio": 0.27386934673366836
+    },
+    {
+      "tested_pools": 384,
+      "pairs_with_context_preference": 332,
+      "reversed_pairs": 38,
+      "fold": "discovery",
+      "n_context_rows": 1998,
+      "groups": 46,
+      "ratio": 0.1144578313253012
+    }
+  ],
+  "reason": "反转与可信上下文通过前置门；正式 DPO 仍需同支持集的样本后训练及等预算生成复验"
+}

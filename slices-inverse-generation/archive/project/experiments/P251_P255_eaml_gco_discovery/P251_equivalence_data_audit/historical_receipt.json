@@ -1,0 +1,49 @@
+{
+  "train_groups": 1847,
+  "admitted_alt_groups": 1734,
+  "validation_groups": 238,
+  "recovered_alt_views": 6904,
+  "negative_pairs": 11,
+  "anomaly_groups": [
+    "cif_0308",
+    "cif_1081",
+    "cif_1478"
+  ],
+  "reconciliation": {
+    "train / True / True": 8643,
+    "train / False / True": 885,
+    "val / False / True": 1195,
+    "train / False / False": 15
+  },
+  "exclusions": {
+    "SOURCE_3D_NOT_BIDIRECTIONAL|CANONICAL_GEOMETRY_NOT_CERTIFIED|NOT_ALLOWED_P26_TRAIN": 19,
+    "CANONICAL_GEOMETRY_NOT_CERTIFIED|NOT_ALLOWED_P26_TRAIN": 6,
+    "SOURCE_3D_NOT_BIDIRECTIONAL": 77,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|CANONICAL_GEOMETRY_NOT_CERTIFIED": 453,
+    "TEXT_COLLISION_OR_HELDOUT|VALIDATION_ONLY": 224,
+    "VALIDATION_ONLY": 884,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|VALIDATION_ONLY": 17,
+    "NOT_ALLOWED_P26_TRAIN": 240,
+    "CANONICAL_GEOMETRY_NOT_CERTIFIED": 72,
+    "PARENT_NONTRANSITIVE_OR_AMBIGUOUS|NOT_ALLOWED_P26_TRAIN": 5,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|NOT_ALLOWED_P26_TRAIN": 13,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|CANONICAL_GEOMETRY_NOT_CERTIFIED|P26_TEST_ENDPOINT_MATCH": 5,
+    "PARENT_NONTRANSITIVE_OR_AMBIGUOUS": 8,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|PARENT_NONTRANSITIVE_OR_AMBIGUOUS": 2,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|CANONICAL_GEOMETRY_NOT_CERTIFIED|TEXT_COLLISION_OR_HELDOUT|VALIDATION_ONLY": 14,
+    "CANONICAL_GEOMETRY_NOT_CERTIFIED|VALIDATION_ONLY": 8,
+    "SOURCE_3D_NOT_BIDIRECTIONAL|CANONICAL_GEOMETRY_NOT_CERTIFIED|VALIDATION_ONLY": 48
+  },
+  "assets": {
+    "@PROJECT_ROOT@/experiments/P29_serialization_cfg/data/train_views.json": "8f146598f56d948a3f670b05b41fad0065c9527b932e744efcd6c3f032830f48",
+    "@PROJECT_ROOT@/experiments/P29_serialization_cfg/data/validation_views.json": "5a36c6afffd9f5b68d13521925718f75db86a177a9fca29312b8ff421cfbbc49",
+    "@PROJECT_ROOT@/experiments/P29_serialization_cfg/data/view_reconciliation.csv": "40cd235479a34fd9b62a3944b7625218136c979d778d7226d254917582d3b6ba",
+    "@PROJECT_ROOT@/experiments/P29_serialization_cfg/data/historical_11_view_pairs.csv": "af0f4532a959fc486f31ff3d68d6986f140d0b69041f95977903192b8c30e3c6",
+    "@PROJECT_ROOT@/experiments/P29_serialization_cfg/data/view_lock.json": "70d0fcf6ee8283dbb232f0b4e5e7afd100e9a8615e81754913b4bfaf81fcd987",
+    "@PROJECT_ROOT@/experiments/P29_serialization_cfg/reports/P29_decision.md": "2546a74429d4a116203e481bce4400dcad3d2595b220faac11ef99a3eef2c77c",
+    "@PROJECT_ROOT@/experiments/P63_eml_multiseed_mechanism_attribution/reports/P63_final_decision.md": "5e34aa9bca3aeec2f349822463a626c2fdbd282719907bea4a88d581dd538b1c",
+    "@PROJECT_ROOT@/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_final_decision.md": "fa6a4f485a721f661bc18a3465d969422a7d06fa0bfc836d191f78bd976ac6b0",
+    "@PROJECT_ROOT@/experiments/P225_P246_twenty_algorithm_discovery/I09_equivalence_marginal/cpu_check.json": "82af6367abccde63e1a88c744081fae29142a3c17ba1c974479839e91213a003",
+    "@PROJECT_ROOT@/experiments/P225_P246_twenty_algorithm_discovery/I03_gradient_conflict/cpu_check.json": "f0d7bf30d8e1041bc02184fcf4975f1a3895b6e57610251613573a962494b9db"
+  }
+}

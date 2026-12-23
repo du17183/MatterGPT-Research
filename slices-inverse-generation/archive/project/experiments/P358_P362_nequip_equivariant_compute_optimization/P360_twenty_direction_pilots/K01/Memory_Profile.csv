@@ -1,0 +1,2 @@
+id,status,metric,scope,reason
+K01,NOT_MEASURED_FOR_THIS_SCOPE,per_method_memory_no_deployment,在当前模型真实输入上执行的 CPU 首检,保留直接元素式、batch GEMM 和 AOT eager 的真实局部计时。现有 e3nn 已将四条路径降到具体低阶收缩，直接专用低阶算式没有独立算法增量。

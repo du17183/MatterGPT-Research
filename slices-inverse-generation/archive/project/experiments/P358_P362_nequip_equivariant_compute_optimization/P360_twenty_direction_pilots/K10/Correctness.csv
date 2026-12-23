@@ -1,0 +1,19 @@
+case_id,stratum,layer,edges,input_channels,irrep_paths,device,direct_ns,matmul_ns,native_ns,id,variant,selected,candidate_ns,oracle_ns,scope,table
+d_fast_18,fast,layer0_convnet,38,32,2,cpu,198394,198394,505984,K10,leave_one_structure_out_shape_plan,direct_ns,198394,198394,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_fast_18,fast,layer1_convnet,38,320,2,cpu,434000,490644,1038945,K10,leave_one_structure_out_shape_plan,direct_ns,434000,434000,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_fast_10,fast,layer0_convnet,420,32,2,cpu,743924,743924,1293356,K10,leave_one_structure_out_shape_plan,direct_ns,743924,743924,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_fast_10,fast,layer1_convnet,420,320,2,cpu,1999801,1748696,2793027,K10,leave_one_structure_out_shape_plan,direct_ns,1999801,1748696,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_fast_25,fast,layer0_convnet,688,32,2,cpu,1042264,1042264,1751981,K10,leave_one_structure_out_shape_plan,direct_ns,1042264,1042264,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_fast_25,fast,layer1_convnet,688,320,2,cpu,2900924,2890752,3789391,K10,leave_one_structure_out_shape_plan,matmul_ns,2890752,2890752,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_slow_16,slow,layer0_convnet,306,32,2,cpu,466128,466128,759564,K10,leave_one_structure_out_shape_plan,direct_ns,466128,466128,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_slow_16,slow,layer1_convnet,306,320,2,cpu,1004469,1050636,1397248,K10,leave_one_structure_out_shape_plan,matmul_ns,1050636,1004469,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_slow_17,slow,layer0_convnet,676,32,2,cpu,810352,810352,1072642,K10,leave_one_structure_out_shape_plan,direct_ns,810352,810352,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_slow_17,slow,layer1_convnet,676,320,2,cpu,2468478,2197010,3427224,K10,leave_one_structure_out_shape_plan,direct_ns,2468478,2197010,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_slow_04,slow,layer0_convnet,458,32,2,cpu,600470,600470,883458,K10,leave_one_structure_out_shape_plan,direct_ns,600470,600470,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_slow_04,slow,layer1_convnet,458,320,2,cpu,2798862,2874305,3074824,K10,leave_one_structure_out_shape_plan,matmul_ns,2874305,2798862,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_failure_01,failure,layer0_convnet,256,32,2,cpu,385547,385547,697193,K10,leave_one_structure_out_shape_plan,direct_ns,385547,385547,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_failure_01,failure,layer1_convnet,256,320,2,cpu,817103,924527,1294815,K10,leave_one_structure_out_shape_plan,matmul_ns,924527,817103,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_failure_23,failure,layer0_convnet,1340,32,2,cpu,1460564,1460564,2117109,K10,leave_one_structure_out_shape_plan,direct_ns,1460564,1460564,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_failure_23,failure,layer1_convnet,1340,320,2,cpu,5117931,4776963,6431235,K10,leave_one_structure_out_shape_plan,direct_ns,5117931,4776963,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_failure_12,failure,layer0_convnet,368,32,2,cpu,567442,567442,856869,K10,leave_one_structure_out_shape_plan,direct_ns,567442,567442,"actual CPU local costs, no deployment claim",tp_cost_plan.csv
+d_failure_12,failure,layer1_convnet,368,320,2,cpu,1783672,1950427,2475170,K10,leave_one_structure_out_shape_plan,matmul_ns,1950427,1783672,"actual CPU local costs, no deployment claim",tp_cost_plan.csv

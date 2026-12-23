@@ -1,0 +1,10 @@
+identity,source,bytes,sha256,scope_and_limit
+E1/E3 确定性连续模型,未核查,,,训练数据、结构、loss、checkpoint、划分、耗时及性能未核查
+原生 SLI2Cry,@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py,102916,62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3,94ef8e079b69c37138159805e3c701b8df87a5d7
+P6 解析梯度,@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_sli2cry_p6/src/geometry.py,7911,5500bf3f771840d8bfd3d95abf8761f35724bfdb9ebbbd50fd22bee119496c6a,无需重训
+AMFR,@EARLY_EXPERIMENTS_ROOT@/20261120_compute-1_pgcd_amfr_p0/amfr/src/stage3.py,10343,e550c6ca781fd5251daa987d9d8c0465ca5c28652af9b7edfac28370fc09cc86,原始几何规则和回退，不依赖拟合权重
+P20 等价视图,@PROJECT_ROOT@/experiments/P20_multiview_contrastive_cpu/src/views.py,7634,8105e800d98323f730028dd985f0b3d096ba0a8bf1805dd0a02b96015727592f,非连续几何回归
+P28 FUDGE,@PROJECT_ROOT@/experiments/P28_fudge_mbr/src/fudge28.py,9832,9538d72fffbc76e1a01d448fa30d1dbd4ab425fc335606d97c32de87dcd982f8,历史前缀预测
+P60 条件离散,@PROJECT_ROOT@/experiments/P60_structure_aware_discrete_diffusion/checkpoints/conditioned_00560.pt,20050582,55b6e61a80290afebc3c1f7b6d44e11ace525a7dcfb9eca0dda4880c4a3877d5,序列模型，未加载
+P60 无标签离散,@PROJECT_ROOT@/experiments/P60_structure_aware_discrete_diffusion/checkpoints/unlabelled_03200.pt,20050495,d0ba4da3b704d678bc8ee761013719b4d4aecf3b14e15ad369a2e1b51dd586b1,序列模型，未加载
+P10 图证书,@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p10/src/voltage_graph.py,7176,bff91da4874150eec842304a49d8069587cec69cfbef99d076004828ed98e0d9,整数图工具

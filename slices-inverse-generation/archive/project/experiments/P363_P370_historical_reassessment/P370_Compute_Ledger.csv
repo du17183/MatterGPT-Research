@@ -1,0 +1,10 @@
+phase,host,receipt_count,summed_request_cpu_s,summed_request_wall_s,gpu_hours,execution_share,source
+development,compute-1,30,121.75011,127.591702,0,"independent workers, sums do not equal job wall",raw/ordered_fd/development
+independent,compute-1,320,1386.682788,1403.829048,0,"independent workers, sums do not equal job wall",raw/ordered_fd/independent
+tiling_confirm,compute-1,128,517.109272,521.309045,0,"independent workers, sums do not equal job wall",raw/ordered_fd/tiling_confirm
+endpoints,compute-1,8,3.315877,3.542141,0,"independent workers, sums do not equal job wall",raw/ordered_fd/endpoints
+repair_endpoints,compute-1,12,10.582035,10.901909,0,"independent workers, sums do not equal job wall",raw/ordered_fd/repair_endpoints
+A_replay,compute-1,,,,0,CPU; phase wall or receipt times in source,P370_C2_Runtime_Results.csv
+history,compute-1,,,,0,CPU; phase wall or receipt times in source,P370_Historical_Evidence_Ledger.csv
+D_generation,compute-1,,,,0,CPU; phase wall or receipt times in source,raw/tokenizer_smoke.json
+E_online,compute-1,,,,0,CPU; phase wall or receipt times in source,P365_Online_Search_Smoke.csv

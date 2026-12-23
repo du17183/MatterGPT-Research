@@ -1,0 +1,53 @@
+{
+  "id": "NaCl_uniform_2",
+  "formula": "NaCl",
+  "mode": "nscf",
+  "grid": [
+    16,
+    16,
+    16
+  ],
+  "input_no_symmetry_nk": 4096,
+  "omp": 1,
+  "cpu_ids": [
+    1,
+    2,
+    4,
+    8,
+    10,
+    12,
+    15,
+    16
+  ],
+  "mpi": 8,
+  "spin": "none",
+  "cutoff_wfc_Ry": 120,
+  "cutoff_rho_Ry": 960,
+  "command": [
+    "/usr/bin/time",
+    "-o",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/NaCl_uniform_2/gnu_time.txt",
+    "-f",
+    "%U %S %M %e",
+    "nice",
+    "-n",
+    "8",
+    "taskset",
+    "-c",
+    "1,2,4,8,10,12,15,16",
+    "mpirun",
+    "-np",
+    "8",
+    "--bind-to",
+    "none",
+    "pw.x",
+    "-nk",
+    "1",
+    "-in",
+    "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/calculations/NSCF/NaCl_uniform_2/input.in"
+  ],
+  "input_sha256": "027b12dec591129e256c2bfcbc65d122778ae4a320acce41817ef2a618183175",
+  "pseudopotentials": "@EARLY_EXPERIMENTS_ROOT@/20261121_compute-1_mattergpt_p12/audit/pseudos.json",
+  "parent": "NaCl_final",
+  "start_utc_epoch": 1795253384.9720633
+}

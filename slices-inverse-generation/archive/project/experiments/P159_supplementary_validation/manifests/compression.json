@@ -1,0 +1,29 @@
+{
+  "status": "CLOSEST_ONLY",
+  "selected": {
+    "capacity": 960,
+    "active_vocab": 961,
+    "mean_r": 0.39666904977653517,
+    "p50_r": 0.4140788721661269,
+    "p95_r": 0.5167960568254257,
+    "p99_r": 0.5601537380989543,
+    "mean_length": 59.533203125,
+    "p50_length": 48.0,
+    "p95_length": 142.89999999999998,
+    "p99_length": 169.89,
+    "rel_mean_r": -0.11538803041343715,
+    "rel_p95_length": 0.27589285714285694,
+    "passes": false,
+    "worst": 5.769401520671857
+  },
+  "tokenizer": "@PROJECT_ROOT@/experiments/P159_supplementary_validation/data/tokenizers/bpe960.json",
+  "tokenizer_sha": "7fd6e2a47bb372183e7ac87f2fd673e083a65a59835799f2213fbc087f0d88d7",
+  "spans": "@PROJECT_ROOT@/experiments/P159_supplementary_validation/data/tokenizers/spans960.json",
+  "spans_sha": "e6d70658490e32d6733263a7c3521cc5e7e92678da77c50f175d290c26239a78",
+  "training": 19508,
+  "validation": 512,
+  "event_mean_r": 0.4484102221247635,
+  "event_p95": 112.0,
+  "event_mean_length": 60.931640625,
+  "selection_leakage": false
+}

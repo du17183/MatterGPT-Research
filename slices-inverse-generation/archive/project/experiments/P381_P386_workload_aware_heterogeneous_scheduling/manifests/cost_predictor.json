@@ -1,0 +1,32 @@
+{
+  "b5_b2_stage": true,
+  "validation_p80": {
+    "wall": 1.2443676944806925,
+    "target": 1.2081587289639237,
+    "solve": 0.15545968813151567,
+    "refine": 0.007166378452673856
+  },
+  "default_phase": {
+    "wall": 3.2390222288668156,
+    "target": 1.6397812671493739,
+    "solve": 0.7031128883827478,
+    "refine": 0.8877856666222215
+  },
+  "feature_order": [
+    "n",
+    "m",
+    "rank",
+    "parallel",
+    "family",
+    "tokens",
+    "n_squared",
+    "angle_proxy"
+  ],
+  "receipt_input_source": "@PROJECT_ROOT@/experiments/P363_P370_historical_reassessment/P370_Ordered_FD_Results.csv",
+  "groups_per_split": {
+    "benchmark": 12,
+    "train": 41,
+    "val": 9,
+    "test": 8
+  }
+}

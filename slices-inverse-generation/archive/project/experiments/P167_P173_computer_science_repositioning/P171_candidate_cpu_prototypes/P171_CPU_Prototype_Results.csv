@@ -1,0 +1,5 @@
+direction,problem,result,main_evidence,fair_control,obstacle,G0,G1,G2,G3,G4,G5,G6,P172
+F03,C2 右语言精确商状态,STOP,"26,299 个留出前缀，591,918 次后继，零不一致；成本下降 8.0%。",现有 Masks 缓存和 F04 编译基线,是严格的领域机制但 CPU 未达到 20%，且端点/预测概率不保持。,PASS,PASS,PASS,PASS,FAIL,PASS,PASS,NOT_RUN
+T01,异构流水线关键路径调度,STOP,普通双阶段重叠在三个历史臂估计 +19.71%/+7.81%/+2.04%。,普通工作守恒串联流水、隔离 worker、HEFT/SPT/LPT,主要空间来自拆除历史块屏障，常规基线已经利用，完整系统增量未证实。,PARTIAL,PASS,FAIL,PASS,PARTIAL,PASS,PARTIAL,NOT_RUN
+T03,成本预测和批次资源联合调度,STOP,跨块成本预测 LPT 模拟 +2.66%，按原子数 LPT +3.81%，固定模型最大上限 8.72%。,原始队列、长度/原子数组桶、SPT/LPT 及服务 Oracle,估计成本未胜简单原子数排序，GPU 实际启动开销缺失。,PASS,PASS,PARTIAL,PASS,FAIL,PASS,PARTIAL,NOT_RUN
+S03,约束支持上的条件与配对置信度,INCONCLUSIVE,固定 177 个续作槽新增首步闭合 18 vs 边缘排序 6 vs 独立性排序 18。,冻结 masked/top-p 概率、温度、独立性联合事件排序,共同 RNG 配对事件打分更准，最强同预算简单规则仍没有产出增量；指标局限于首步 EOS。,PASS,PASS,PARTIAL,PASS,PARTIAL,PASS,PARTIAL,NOT_RUN

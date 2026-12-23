@@ -1,0 +1,4 @@
+direction,problem,result,main_evidence,fair_control,obstacle,G0,G1,G2,G3,G4,G5,G6,P172
+T01,异构流水线关键路径调度,STOP,普通双阶段重叠在三个历史臂估计 +19.71%/+7.81%/+2.04%。,普通工作守恒串联流水、隔离 worker、HEFT/SPT/LPT,主要空间来自拆除历史块屏障，常规基线已经利用，完整系统增量未证实。,PARTIAL,PASS,FAIL,PASS,PARTIAL,PASS,PARTIAL,NOT_RUN
+T02,依赖图上的结果保持取消,STOP,960 个请求全部保留；7 条 TOKEN_LIMIT 已跳过，3 个可明确提前拒绝的 P96 作业仅 0.02252s。,固定终止门、P96 早停、普通 DAG,已有廉价失败路径；取消几何族或超时任务会改变结果语义。,PARTIAL,PASS,PARTIAL,PASS,FAIL,PASS,PASS,NOT_RUN
+T03,成本预测和批次资源联合调度,STOP,跨块成本预测 LPT 模拟 +2.66%，按原子数 LPT +3.81%，固定模型最大上限 8.72%。,原始队列、长度/原子数组桶、SPT/LPT 及服务 Oracle,估计成本未胜简单原子数排序，GPU 实际启动开销缺失。,PASS,PASS,PARTIAL,PASS,FAIL,PASS,PARTIAL,NOT_RUN

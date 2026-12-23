@@ -1,0 +1,52 @@
+key	title	url	code_or_documentation	relevant_mechanism
+CALM	Confident Adaptive Language Modeling	https://papers.neurips.cc/paper_files/paper/2022/file/6fac9e316a4ae75ea244ddcef1982c71-Paper-Conference.pdf	https://github.com/google-research/t5x/tree/main/t5x/contrib/calm	在中间层读出，以置信度校准序列质量并处理缺层历史缓存
+LAYERSKIP	LayerSkip	https://aclanthology.org/2024.acl-long.681/	https://github.com/facebookresearch/LayerSkip	层退出训练后用共享模型深层验证早退草稿
+SKIP	SkipDecode	https://arxiv.org/abs/2307.02628	https://arxiv.org/pdf/2307.02628	单调层数策略控制批处理与前序 KV 可见性
+SMOOTH	SmoothQuant	https://arxiv.org/abs/2211.10438	https://github.com/mit-han-lab/smoothquant	离线缩放迁移激活难度后做 W8A8
+INT8	LLM.int8()	https://arxiv.org/abs/2208.07339	https://github.com/bitsandbytes-foundation/bitsandbytes	保留离群子空间高精度与剩余 INT8
+FP8	FP8 Formats for Deep Learning	https://arxiv.org/abs/2209.05433	https://github.com/NVIDIA/TransformerEngine	E4M3/E5M2 与缩放，数值保真约束与硬件格式分开
+KIVI	KIVI	https://openreview.net/pdf?id=L057s2Rq8O	https://github.com/jy-yuan/KIVI	K 按通道、V 按 Token 非对称量化，短尾保精度
+KVT	KVTuner	https://arxiv.org/html/2502.04420v2#S5	https://arxiv.org/html/2502.04420v2#S6	对每层 K/V 进行离线多目标精度搜索
+KVM	KVmix	https://arxiv.org/html/2506.08018v1#S3	https://arxiv.org/html/2506.08018v1#S3.SS4	层梯度敏感性与关键 Token 动态保留、CUDA 低比特存取
+ADA	Ada-KV	https://proceedings.neurips.cc/paper_files/paper/2025/file/a40ff56daab9f4808b1e18350c8a11ce-Paper-Conference.pdf	https://github.com/FFY0/AdaKV	淘汰带来的注意力输出损失界，头间分配预算
+H2O	H2O Heavy-Hitter Oracle	https://arxiv.org/abs/2306.14048	https://github.com/FMInference/H2O	累积注意力与最近 Token 联合保留
+ASYM	AsymCache	https://arxiv.org/abs/2606.02964	https://arxiv.org/pdf/2606.02964	多段 KV 与位置相关重算代价驱逐
+JAC	Jacobi Forcing	https://proceedings.mlr.press/v306/hu26aa.html	https://github.com/hao-ai-lab/JacobiForcing	渐进蒸馏训练因果并行提议模型
+LOOK	Lookahead Decoding	https://arxiv.org/abs/2402.02057	https://github.com/hao-ai-lab/LookaheadDecoding	Jacobi 轨迹提 n-gram 提议及精确验证
+SPEC	Speculative Decoding	https://proceedings.mlr.press/v202/leviathan23a/leviathan23a.pdf	https://github.com/huggingface/transformers	提议与目标概率比校正，完整采样等价需要残差取样
+FLASH	FlashInfer	https://arxiv.org/abs/2501.01005	https://docs.flashinfer.ai/api/attention.html	预规划 ragged/paged attention 与 GPU 采样
+FTOPK	FlashInfer exact Top-K	https://github.com/flashinfer-ai/flashinfer/blob/main/flashinfer/topk.py	https://github.com/flashinfer-ai/flashinfer/blob/main/include/flashinfer/topk.cuh	radix/filter 和 deterministic tie，复用来判断强比较要求
+RADIK	RadiK	https://doi.org/10.1145/3650200.3656596	https://github.com/leefige/radik	分布自适应 radix 并选择确切 k 项
+TRITON	Triton fused softmax	https://triton-lang.org/main/getting-started/tutorials/02-fused-softmax.html	https://github.com/triton-lang/triton	单 tile reduction，避免多 kernel 与重复读写
+RNG	Random123	https://users.cs.utah.edu/~hari/teaching/bigdata/random123sc11.pdf	https://github.com/DEShawResearch/random123	请求键和计数器生成 Philox，可与执行顺序无关
+VREPRO	vLLM Reproducibility	https://docs.vllm.ai/en/stable/usage/reproducibility/	https://github.com/vllm-project/vllm	明确区分随机数、调度及硬件数值的可复现范围
+POLY	PolyGraph	https://arxiv.org/html/2610.23861v1#S3	https://arxiv.org/html/2610.23861v1#S3.SS2	最大固定 grid 与 device plan buffer，逐次写活跃维度/slot
+HYB	Hybrid JIT–CUDA Graph	https://guangzhou.cs.uwm.edu/publication/compsac2026_CudaGraph.pdf	https://arxiv.org/abs/2604.23467	联合按形状捕获和 profile，限定动态回退
+NGRAPH	NVIDIA CUDA Graphs	https://docs.nvidia.com/cuda/cuda-programming-guide/04-special-topics/cuda-graphs.html	https://docs.nvidia.com/cuda/cuda-runtime-api/cuda_runtime_api/group__CUDART__GRAPH.html	固定捕获与节点参数更新边界
+PAGE	PagedAttention	https://arxiv.org/abs/2309.06180	https://github.com/vllm-project/vllm	分页、多请求分支复用及 copy-on-write
+FA2	FlashAttention-2	https://arxiv.org/abs/2307.08691	https://github.com/Dao-AILab/flash-attention	共享显存分块与变长 attention API
+TRIE	Efficient Beam Search Using Trie-Based Decoding	https://arxiv.org/abs/2502.00085	https://aclanthology.org/2025.emnlp-main.748/	每共享前缀单一 KV 与跨分支并行
+SGL	SGLang RadixAttention	https://arxiv.org/abs/2312.07104	https://github.com/sgl-project/sglang	树形前缀缓存与请求调度
+LLUM	Llumnix	https://arxiv.org/abs/2406.03243	https://github.com/AlibabaPAI/llumnix	解码请求与缓存活迁移，可跨实例负载均衡
+ICE	InferCept	https://arxiv.org/pdf/2402.01869	https://arxiv.org/abs/2402.01869	中断请求的缓存保持、丢弃与资源贸易
+CACHEGEN	CacheGen	https://arxiv.org/abs/2310.07240	https://github.com/UChi-JCL/CacheGen	KV 流式传送及缓存压缩
+RR	rr Lightweight User-Space Record & Replay	https://arxiv.org/abs/1705.05937	https://github.com/rr-debugger/rr	以外部非确定事件作重放日志而非所有内部状态
+SIMDJSON	simdjson	https://arxiv.org/abs/1902.08318	https://github.com/simdjson/simdjson	向量化 Token 分类后串行结构解析
+XGRAM	XGrammar	https://arxiv.org/abs/2411.15100	https://github.com/mlc-ai/xgrammar	分离上下文无关支持集与运行时 grammar 检查
+GRAM	Gram2Token	https://proceedings.mlr.press/v306/hua26b.html	https://proceedings.mlr.press/v306/hua26b.html	token 级约束自动机与 GPU 执行，区别周期覆盖位图
+ORC	LLVM ORC JIT	https://llvm.org/docs/ORCv2.html	https://github.com/llvm/llvm-project	延迟编译和符号链接，编译成本计入
+SLICES	SLICES inverse representation	https://www.nature.com/articles/s41467-023-42870-7	https://github.com/xiaohang007/SLICES	边标号图经嵌入、力场和几何优化得到三维晶体
+DBT	DBToaster	https://dbtoaster.github.io/papers/pvldb2012-dbtoaster.pdf	https://github.com/dbtoaster/dbtoaster-backend	对增量依赖重复求差分维护视图
+DIFF	Differential Dataflow	https://www.microsoft.com/en-us/research/publication/differential-dataflow/	https://github.com/TimelyDataflow/differential-dataflow	对增量输入保持计算结果与历史版本
+CILK	Scheduling Multithreaded Computations by Work Stealing	https://doi.org/10.1145/324133.324234	https://static.usenix.org/publications/library/proceedings/ana97/full_papers/blumofe/blumofe_html/node2.html	本地 deque 空时从随机受害者偷取任务，分析 work/span
+DASK	Dask scheduler work stealing	https://distributed.dask.org/en/stable/work-stealing.html	https://github.com/dask/distributed	计算/通信成本感知的跨 worker 任务迁移
+RAY	Ray	https://www.usenix.org/conference/osdi18/presentation/moritz	https://github.com/ray-project/ray	控制/数据面任务和实际资源调度
+ASE	Atomic Simulation Environment	https://wiki.fysik.dtu.dk/ase/ase/geometry.html	https://gitlab.com/ase/ase/-/blob/master/ase/geometry/geometry.py	Minkowski 规约处理一般周期最小像，截断邻居条件
+PMG	pymatgen	https://pymatgen.org/pymatgen.core.html#pymatgen.core.lattice.Lattice.get_distance_and_image	https://github.com/materialsproject/pymatgen	独立的晶格最短周期像实现
+BABAI	Babai nearest plane	https://doi.org/10.1007/BF02579403	https://en.wikipedia.org/wiki/Lattice_problem	近似最近格点与 exact enumeration 区分
+HIGHAM	Three-precision iterative refinement	https://epubs.siam.org/doi/10.1137/17M1140819	https://epubs.siam.org/doi/10.1137/17M1140819	低精度分解后用高精度残差与精化
+LAPACK	LAPACK DSGESV	https://www.netlib.org/lapack/explore-html/d8/dc6/group__gesv__mixed_ga2dd852850de165b9150bb7ee4f4ca3e9.html	https://github.com/Reference-LAPACK/lapack	混精改进和必要时回退全精度
+TENSOR	Tensor Core mixed precision refinement	https://doi.org/10.1098/rspa.2020.0110	https://doi.org/10.1098/rspa.2020.0110	计入分解、残差、可收敛条件与设备加速
+TASS	Stability properties of constrained queueing systems	https://doi.org/10.1109/9.182479	https://doi.org/10.1109/9.182479	以队列差和可行服务矩阵建立吞吐最优策略
+RSTREAM	Reactive Streams	https://www.reactive-streams.org/	https://github.com/reactive-streams/reactive-streams-jvm	有界消费者需求累计，建立非阻塞背压
+DIST	DistServe	https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin	https://github.com/LLMServe/DistServe	分离 prefill/decode 的 SLO 与 goodput 评价

@@ -1,0 +1,15 @@
+id,scope,contrast,metric,scale,effect,lo95,hi95,n_blocks,ci_unit,method,adjustment
+J06,P259 target-block frozen replay,native_multinomial - cuda_legal_cdf,gpu_us,fraction reduction,0.8773028707272521,0.8766637286922464,0.8779893001524447,9,batch+offset,paired group median; percentile 20000,exploratory
+J06,P259 same CDF order and uniforms,dense_id_cdf - cuda_legal_cdf,gpu_us,fraction reduction,0.7987908716703036,0.7946962776332814,0.8035429495240352,9,batch+offset,paired group median; percentile 20000,exploratory
+J06,"discovery plus two cohorts, sorted stable semantic contract",dense_steps - fused,gpu_us,fraction reduction,0.4760765196625152,0.34389971360845206,0.6044745567872938,54,cohort+batch+input_dtype+k+p,paired group median; percentile 20000,exploratory
+I07 historical,3 real archived worksets,gather - fused,gpu_us,fraction reduction,0.571357229865501,0.5570988669105933,0.5831783479947457,18,cohort+batch+width,paired group median; percentile 20000,exploratory
+I07 historical,3 real archived worksets,dense - fused,gpu_us,fraction reduction,0.7785094287310492,0.7744320518837909,0.7820961210014263,18,cohort+batch+width,paired group median; percentile 20000,exploratory
+J14,"P259 independent archive, optimized C++ baseline",scalar - simd,ns_per_mask,fraction reduction,0.5823184265590278,0.5622525396157286,0.6013876673971991,12,target,paired group median; percentile 20000,exploratory
+J15,P259 independent archive,scalar - phase_specialized,ns_per_mask,fraction reduction,0.008501109714620547,0.003685933302893312,0.013248975607988675,12,target,paired group median; percentile 20000,exploratory
+J17,"simulated FIFO service, three workloads",fifo - steal,seconds,fraction reduction,0.003778599665332968,-0.018207231576946536,0.02408867228659795,3,cohort,paired group median; percentile 20000,exploratory
+J18,"H20 single periodic pair, 3 cohorts",fast_27 - certified,gpu_us,fraction reduction,-1.550012550408397,-2.167494822807199,-0.930216209108566,6,cohort+batch,paired group median; percentile 20000,exploratory
+J19,"P96 true graph blocks, CPU",fp64 - cert,ns,fraction reduction,-3.119209804824417,-3.3173501529550924,-2.9157103178212798,36,cohort+target,paired group median; percentile 20000,exploratory
+J12,CPU real SlotKV snapshots,full_kv - interval_kv,restore_ns,fraction reduction,-3.0846163071749357,-3.5595699402861563,-2.6473673204630366,18,target,paired group median; percentile 20000,exploratory
+J12,CPU real SlotKV snapshots,from_bos - interval_kv,restore_ns,fraction reduction,0.7690606499878516,0.7114695541833135,0.8150287800444712,18,target,paired group median; percentile 20000,exploratory
+J20,fixed service sensitivity simulation,0 - 8,seconds,fraction reduction,0.0,0.0,0.0,3,cohort,paired group median; percentile 20000,exploratory
+J06,direct strong same CDF CUDA/Triton,triton - cuda,gpu_us,fraction reduction,0.14572384880325556,0.14060607164039401,0.15065707205106574,9,cohort+batch,paired group median; percentile 20000,exploratory

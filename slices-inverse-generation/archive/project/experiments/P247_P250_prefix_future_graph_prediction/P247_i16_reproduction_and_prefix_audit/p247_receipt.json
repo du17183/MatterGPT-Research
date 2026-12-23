@@ -1,0 +1,29 @@
+{
+  "passes": false,
+  "passing_labels": [],
+  "structures": 1152,
+  "prefixes": 4608,
+  "phase_support": {
+    "Train/node": 768,
+    "Train/edge": 768,
+    "Train/endpoint": 768,
+    "Train/closure": 768,
+    "Validation/node": 384,
+    "Validation/edge": 384,
+    "Validation/endpoint": 384,
+    "Validation/closure": 384
+  },
+  "official_p124_rank_crosschecks": 1152,
+  "gauge_cases": 96,
+  "noninvariant_raw_hist_cases": 96,
+  "causal_truncation_max_error": 2.384185791015625e-06,
+  "historical": {
+    "counts": {
+      "discovery": 576,
+      "i16/discovery": 192
+    },
+    "parsing": 702,
+    "correlation_scope": "descriptive; unsuccessful parser and missing outcomes retained"
+  },
+  "seconds": 12.376216111704707
+}

@@ -1,0 +1,11 @@
+direction,name,status,gate1,gate2,summary,strong_baseline,delta_unique_pp,CI_lo_pp,CI_hi_pp,model_training_seeds,gpu_h,artifact
+D401,自适应质量全局选集,STOP,False,False,比固定质量限额 B06 的唯一率更低，也未超过 D4。,B01,-2.604166666666667,-4.079861111111112,-1.388888888888889,,0,D401_adaptive_quality_set_optimization/result.json
+D402,覆盖与离群风险选集,STOP,False,False,平均指纹距离增加，唯一率与 D4 持平。,B01,0.0,0.0,0.0,,0,D402_coverage_aware_selection/result.json
+D403,不确定性鲁棒选集,STOP,False,False,选后 40 个结构中出现风险线索，部署校准缺少全池数据。,capacity/label gate,,,,,0,D403_uncertainty_robust_selection/result.json
+D404,弛豫一致性度量,STOP,False,False,共同收敛只有 6 对，终态度量训练停止。,capacity/label gate,,,,,0,D404_relaxation_consistent_metric/result.json
+D405,拓扑—几何—属性距离,STOP,False,False,学习型距离的 E3 区分低于冻结几何距离，最终集合也未超越 D4。,B01,-0.43402777777777796,-0.8680555555555559,0.0,,0,D405_multiview_representation/result.json
+D406,Set Transformer,STOP,False,False,完全揭示全池 E3 后仍只有 +0.61pp 唯一率余量，训练前停止。,capacity/label gate,,,,,0,D406_set_transformer/result.json
+D407,周期结构事件解码,STOP,False,False,16 臂统一评价中，事件臂只改变 12/96 条 Token 序列。未筛唯一有效率与原生 C2 同为 79/96，D4 输出均为 36/36。,C2,0.0,0.0,0.0,1,0,D407_structure_event_decoding/result.json
+D408,同组成反事实条件训练,STOP,False,False,形成能条件影响局部 logits，可信反事实同协议组为零；当前主模型不接收带隙字段。,capacity/label gate,,,,,0,D408_counterfactual_condition_training/result.json
+D409,集合感知偏好优化,STOP,False,False,对普通质量 DPO 的未筛点估计 +7.29pp，跨臂校正下界到零。打乱上下文臂同为 80/96，D4 后与 C2 均 36/36。,C2,0.0,0.0,0.0,1,0,D409_set_aware_preference_optimization/result.json
+D410,集合边际信用,STOP,False,False,LOO 信息强，但未筛唯一率相对共享奖励 −1.04pp，D4 后和原生 C2 均 36/36。在线 RL 受系统门约束。,C2,0.0,0.0,0.0,1,0,D410_set_marginal_credit_rl/result.json

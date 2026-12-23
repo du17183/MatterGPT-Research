@@ -1,0 +1,2 @@
+id,status,metric,scope,reason
+K16,NOT_MEASURED_FOR_THIS_SCOPE,full_model_transform,在当前模型真实输入上执行的 CPU 首检,用实际边权做低秩 SVD 需先生成全部权重，重构残差与张量积偏差不可忽略；力与 CIF 非劣效没有证书。

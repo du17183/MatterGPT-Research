@@ -1,0 +1,46 @@
+{
+  "status": "STOP_OR_LIMITED",
+  "details": [
+    {
+      "direction": "T01",
+      "status": "STOP",
+      "gate1": false,
+      "gate2": false,
+      "main": "joint",
+      "delta_vs_current_pp": -8.333333333333332,
+      "lo_pp": -16.66666666666667,
+      "hi_pp": 0.0,
+      "arms": 4,
+      "training_seed": 14142,
+      "model_seed": 42
+    },
+    {
+      "direction": "T02",
+      "status": "STOP",
+      "gate1": false,
+      "gate2": false,
+      "main": "joint_unique",
+      "delta_vs_current_pp": 0.0,
+      "lo_pp": -8.333333333333332,
+      "hi_pp": 8.333333333333332,
+      "arms": 4,
+      "training_seed": 14142,
+      "model_seed": 42
+    },
+    {
+      "direction": "T03",
+      "status": "STOP",
+      "gate1": false,
+      "gate2": false,
+      "main": "joint",
+      "delta_vs_current_pp": -11.11111111111111,
+      "lo_pp": -27.77777777777778,
+      "hi_pp": 0.0,
+      "arms": 7,
+      "training_seed": 14142,
+      "model_seed": 42
+    }
+  ],
+  "final_holdout": "SEALED",
+  "gpu_h": 0.13482355018456776
+}

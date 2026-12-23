@@ -1,0 +1,41 @@
+{
+  "status": "CONDITIONAL GO",
+  "n": 40,
+  "counts": {
+    "CONVERGED": 26,
+    "NONCONVERGED": 14
+  },
+  "n_pairs": 12,
+  "both_converged": 6,
+  "distinct_after": 6,
+  "cpu_evidence": {
+    "source": "all",
+    "metric": "D4_minus_D2_Eafter",
+    "n": 6,
+    "mean": 0.09328746795654268,
+    "ci": [
+      0.04755487375789194,
+      0.16146098242865628
+    ]
+  },
+  "positive_energy_pairs": 6,
+  "arm_convergence": {
+    "D2": {
+      "CONVERGED": 9,
+      "NONCONVERGED": 3
+    },
+    "D4": {
+      "NONCONVERGED": 6,
+      "CONVERGED": 6
+    },
+    "diagnostic": {
+      "CONVERGED": 11,
+      "NONCONVERGED": 5
+    }
+  },
+  "dft_pairs": 0,
+  "dft_runs": 3,
+  "dft_status": "BLOCKED",
+  "dft_cpu_h": 2.1070361111111113,
+  "gpu_h": 0
+}

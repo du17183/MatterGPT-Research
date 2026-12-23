@@ -1,0 +1,6 @@
+id,activity,strong,unit,verified,result,effect,uncertainty,verdict
+J06,融合式 C2 Mask–TopK–Sampling,P259 同 CDF Torch 与原生 multinomial,96 条留出候选划入三组，批规模可复用,直接 GPU 的分组 kernel 与概率,主吞吐不足，保留原型,H20 上同序无排序 CDF 62.94→12.92 μs。原生 multinomial 105.23 μs。缓存解码+采样的最大可消除份额约 5.68%。,"79.88% [79.47%, 80.35%] 核耗时降幅",CONDITIONAL GO
+J14,SIMD CPU Parser,P259 优化 C++ scalar vs AVX2,96 条留出请求、12 个目标,全等合法集合，热路径收益,桥接与整条运行链未证,"P259 留出 11342 个 mask 位步全相同。12 目标 AVX2 相对优化 scalar C++ 降 58.23% [56.23%, 60.14%]。","58.23% [56.23%, 60.14%] 热路径",CONDITIONAL GO
+J12,精确中断与恢复,原生缓存从头重放/全量/间隔恢复,Discovery 等 18 目标,6 个继续位置逐位且 RNG 完整,CPU 工程功能通过,18 目标真实 CPU KV+RNG 恢复，六个位置 logits 逐位相同。BOS 重放/全保存/间隔保存恢复中位 33.71/1.64/6.16 ms。,"-308.46% [-355.96%, -264.74%] 相对全快照",ENGINEERING_ONLY
+J18,GPU 周期几何验证,Pymatgen FP64 与 GPU 27 镜像,3 工作负载 108 CIF,实际 GPU 单对数值，无 CIF 重建,整体开销上升，停止,108 个真实 CIF 选定原子对。H20 界内精确枚举最大误差 1.78e-15 Å。27 邻域 GPU→精确 72.45→221.61 μs。斜晶胞边界例真距离 0.542712 Å，27 镜像在两种胞基下给 0.694072 和 1.454144 Å。,"-155.00% [-216.75%, -93.02%] 相对 27 镜像",STOP
+J17,Work-Stealing CIF 重建,同一历史服务、共享 FIFO,3 工作负载，每个 8 排序种子,模拟完成队列，无 live 进程池,优势与测量噪声接近,使用实际保留的 P96 服务时间，4 worker 的 FIFO→WorkStealing 事件重放 43.28→43.05 s。,"0.38% [-1.82%, 2.41%]；3 工作负载，探索性",INCONCLUSIVE

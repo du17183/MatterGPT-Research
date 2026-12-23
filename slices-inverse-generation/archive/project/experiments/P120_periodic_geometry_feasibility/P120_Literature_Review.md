@@ -1,0 +1,21 @@
+# P120 文献与原创性边界
+
+主索引核查于 2026-12-01。对照以论文作者、出版页或 arXiv 为据。表中成本仅在确认相同单位、机器和工作量时可作对照；多数论文的同口径 GPU·h 未核查。未把论文原来的贡献或指标当成本项目结果。
+
+| 方向 | 原始文献、作者、版本 | 表示、架构、目标与评价 | 重合边界 |
+| --- | --- | --- | --- |
+| A | [CrystalFlow，Luo 等，Nature Communications 2025](https://doi.org/10.1038/s41467-025-64364-4)，[arXiv 2412.11693v4](https://arxiv.org/abs/2412.11693v4)；[DiffCSP，Jiao 等，NeurIPS 2023](https://arxiv.org/abs/2309.04475)；[CFM，Lipman 等，ICLR 2023](https://arxiv.org/abs/2210.02747)；[Riemannian Flow Matching，Chen、Lipman，ICLR 2024](https://arxiv.org/abs/2302.03660) | 等变图场在坐标、晶格及可选元素上学习条件向量场，或扩散噪声预测。标准晶体生成/CSP 与公开矿物数据。CFM 对路径速度回归。 | 联合周期流、等变生成、CFM 先例直接。固定带标签电压图的条件分布需要自然重复和新增效应。 |
+| A/G | [CrysLLMGen，Khastagir 等，NeurIPS 2025](https://arxiv.org/abs/2510.23040)；[CDVAE，Xie 等，ICLR 2022](https://arxiv.org/abs/2110.06197) | 前者先由 LLM 给元素、站点和晶胞，然后固定元素，用扩散精修；后者晶体图 VAE 加扩散式解码，评价 MP-20、Perov-5 等。 | “序列粗生成→扩散几何精修”已有强先例；需约束固定电压边，并证明几何增量。 |
+| B | [Conformal Risk Control，Angelopoulos 等，ICLR 2024](https://arxiv.org/abs/2208.02814)；[Learn Then Test，Angelopoulos 等](https://arxiv.org/abs/2110.01052)；[Consistent Estimators for Learning to Defer，Mozannar、Sontag，ICML 2020](https://proceedings.mlr.press/v119/mozannar20b.html) | 单调损失的交换性校准，或以阈值族检验控制风险；选择/延后决策。成本在本项目用 AMFR 秒记录。 | 风险校准本身已有成熟统计方案。必须证明短路径的长期质量和总成本。 |
+| C | [Efficient and Modular Implicit Differentiation，Blondel 等，NeurIPS 2022](https://arxiv.org/abs/2105.15183)；[Atomic minima，Maliyov、Grigorev、Swinburne，2024](https://arxiv.org/abs/2407.02414) | 以根/固定点作隐式微分，后者用原子极小点与势的导数传播，含晶格畸变及缺陷案例。 | 通过原子几何最优解求导已有直接先例。固定 SLI2Cry 分支的接口适配只能作为组成机制。 |
+| D | [FUDGE，Yang、Klein，NAACL 2021](https://aclanthology.org/2021.naacl-main.276/)；[PICARD，Scholak、Schucher、Bahdanau，EMNLP 2021](https://aclanthology.org/2021.emnlp-main.779/)；[Synchromesh，Poesia 等，ICLR 2022](https://arxiv.org/abs/2201.11227) | FUDGE 从前缀训练未来属性分类；后两者在结构化生成中用前缀可行性约束。原公开文本、SQL、程序合成任务。 | 区分“下一 Token 硬合法”与“合法前缀最终能否重构”的风险，后者仍需因果预算实验。 |
+| E | [GraphCL，You 等，NeurIPS 2020](https://arxiv.org/abs/2010.13902)；[DiGress，Vignac 等，ICLR 2023](https://arxiv.org/abs/2209.14734)；[Matformer，Yan 等，NeurIPS 2022](https://arxiv.org/abs/2209.11807) | 图多视图对比、节点/边离散去噪、周期材料图 Transformer；图分类/分子生成或材料属性。 | 等价视图损失或周期消息传递均不够独立；同构后的真实几何下游需优于手工强不变量。 |
+| F | [DiffCSP++，Jiao 等，ICLR 2024](https://arxiv.org/abs/2402.03992)；[Identification of crystal nets，Delgado-Friedrichs、O'Keeffe，Acta Cryst. A 2003](https://doi.org/10.1107/S0108767303012017)；[Matformer，Yan 等，2022](https://arxiv.org/abs/2209.11807) | 对称晶体参数化及等变扩散、周期网识别、周期图消息。 | 群作用和晶网身份已有先例；可证几何搜索剪枝与避免优化的净增量仍待独立查新。 |
+| G | [SLICES，Xiao 等，Nature Communications 2023](https://doi.org/10.1038/s41467-023-42870-7)；[CycleGAN，Zhu 等，ICCV 2017](https://openaccess.thecvf.com/content_iccv_2017/html/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.html) | 双向周期图编码及晶体重建；一般循环神经目标的先例。 | 单一循环损失既可能多解，也可能接受退化几何；需外部几何验证。 |
+| H | [VeLO，Metz 等，arXiv 2022](https://arxiv.org/abs/2211.09760)；[Learning to learn by gradient descent，Andrychowicz 等，NeurIPS 2016](https://arxiv.org/abs/1606.04474)；[Atomic minima，Maliyov 等](https://arxiv.org/abs/2407.02414) | 学习更新规则或求导原子极小点。VeLO 的大规模元训练与本轮两组预条件不在同预算。 | 学习优化早有先例，几何专用尺度只有同最终质量的净提速才能成立。 |
+| I | [TCSP，Inorganic Chemistry 2022](https://par.nsf.gov/servlets/purl/10359253)；[RAG，Lewis 等，NeurIPS 2020](https://proceedings.nips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html)；[晶网识别](https://doi.org/10.1107/S0108767303012017) | 原型检索及物种替换、检索增广、整数周期网判定。TCSP 论文研究了 98,290 个 MP 化学式的留一测试；评估口径独立。 | 直接原型复用已有；整数周期图见证搬运保证表示一致，但低覆盖和组成转移偏差需量化。 |
+| J | [BOCA，Kandasamy 等，ICML 2017](https://proceedings.mlr.press/v70/kandasamy17a.html)；[Multi-fidelity survey，Peherstorfer 等，SIAM Review 2018](https://doi.org/10.1137/16M1082469)；[Best practices for multi-fidelity Bayesian optimization，2025](https://pubmed.ncbi.nlm.nih.gov/40702272/) | 多精度代理和成本感知优化；近期论文实证研究样本成本与保真相关性的约束。 | 采用预算、使用代理或相似重建回退不构成算法差异，需同候选池的工作秒和质量证据。 |
+
+检索同时覆盖 2020–2026 年相关文献，较早文章仅用于确认技术来源。未获得相同条件、相同硬件下的对手训练/推理成本。缺少近似重复的结论需以具体算法贡献重新核查，当前表不提供原创性证明。
+
+[A 的 CrystalGRW，Tangsongcharoen 等，预印本 arXiv:2501.08998](https://arxiv.org/abs/2501.08998) 使用测地随机游走处理周期坐标与晶格，原始任务为晶体结构和目标属性生成。它支持几何空间设计的前例判断，源运行的同口径成本未核查。[F 的 Log-Euclidean SPD 变换，Arsigny 等](https://doi.org/10.1109/TMI.2006.884898) 是基础工作，本次使用的是共同合同变换不变的广义特征值表达。

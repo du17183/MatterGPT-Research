@@ -1,0 +1,11 @@
+# English abstract draft
+
+Inverse design of crystalline materials requires generating periodic structures that can be evaluated against target properties. This thesis studies two inference-time interventions in a frozen crystal diffusion model. The interventions address property matching and local structural consistency, respectively.
+
+Fixed-K2 retains an unmodified reference trajectory, shares its early diffusion state, and expands two preconfigured field-specific guidance proposals under common random numbers. The terminal decision uses surrogate property error and quality constraints, with exact return to the reference if no proposal qualifies. In a paired experiment with 128 new inference seeds, the CHGNet magnetic-property surrogate MAE decreased from 0.034796 to 0.026332 relative to single-path generation, a 24.32% reduction. The paired 95% confidence interval for the absolute reduction was [0.005817, 0.011391]. An ALIGNN re-evaluation supported the direction of improvement on the same endpoints. Generation required 2.2 times as many logical score evaluations, and the novelty rate decreased from 71.09% to 65.63%. The incremental effect relative to strictly budget-matched rerolling remains unresolved.
+
+RC-NFGD uses an offline stage diagnostic to select a late window for neural force feedback. It maps the force on a predicted clean structure to a bounded periodic displacement and applies it through the native position predictor. In 256 paired inference seeds, MatterSim-evaluated maximum force, mean force, and relaxation RMSD decreased by 29.81%, 29.72%, and 14.17%, respectively. CHGNet, an interatomic potential unused for online force feedback, gave a 14.36% reduction in mean maximum force. Surrogate property MAE increased by approximately 1.14%, and a post-generation comparator using the same number of force calls achieved a lower terminal maximum force in a separate cohort.
+
+The findings support improvements under the frozen surrogate evaluation protocols and establish their associated costs and trade-offs. Joint benefits and DFT-level properties remain unverified.
+
+**Keywords**　inverse crystal design, diffusion models, inference-time optimization, constrained trajectory search, neural force feedback

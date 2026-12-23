@@ -1,0 +1,3 @@
+arm,status,evidence
+frozen original or ordinary exact baseline,NOT_RUN,[P177_Compute_Cost.md](P177_Compute_Cost.md) · [P177_GO_STOP_Decision.md](P177_GO_STOP_Decision.md) · [P177_Model_Architecture.md](P177_Model_Architecture.md) · [P177_Training_Configuration.md](P177_Training_Configuration.md)
+matched learned models,NOT_RUN,"P159-S 的 953 个计时 worker 作业总重建约 3,108 个 CPU worker 秒，均值约 3.26 秒/作业。历史 960 请求的 16 worker 隔离批重建阶段合计 634 秒。若按 64–128 组成、K8、七个独立候选臂，上限 3,584–7,168 请求。按旧均速约 3.25–6.49 CPU worker·h；按旧冷批重建墙钟线性外推约 39–79 分钟。两者都未含新候选结构的时间分布变化、I/O、质量与代理。B0/B1 实际同候选时复用生成端，在两组读出中登记共享身份。"

@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "host": "compute-2",
+  "config": {
+    "vocab_size": 183,
+    "block_size": 415,
+    "n_layer": 1,
+    "n_head": 4,
+    "n_embd": 96,
+    "num_props": 2,
+    "use_flash_attn": false,
+    "embd_pdrop": 0.0,
+    "resid_pdrop": 0.0,
+    "attn_pdrop": 0.0
+  },
+  "device": "_CudaDeviceProperties(name='NVIDIA H20', major=9, minor=0, total_memory=97621MB, multi_processor_count=78, uuid=da4d1856-739f-6de7-593b-85454e468fdd, pci_bus_id=103, pci_device_id=2, pci_domain_id=0, L2_cache_size=60MB)",
+  "gpu": "NVIDIA H20",
+  "torch": "2.9.0+cu128",
+  "checkpoint": "11b05527f4438ef111a6754b725e60a7fab49f664ee66de55364b838281aab2f",
+  "cubin": "c38920d5c2fead8f5a90d142e819f27a24f4c00b71d53113d680ce8e13baf87b",
+  "seconds": 4.144542479887605,
+  "n_rows": 594,
+  "profiler": "CUDA event timing; allocation and host enqueue included where exposed by same stream",
+  "global_throughput_measured": false
+}

@@ -1,0 +1,367 @@
+{
+  "independent": {
+    "fractional_rms": {
+      "delta": -0.00281859103678383,
+      "ci": [
+        -0.006399313201808396,
+        -0.00046502166617555486
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": -0.22740603314925698,
+      "relative_ci": [
+        -0.5011952279147021,
+        -0.03790193612952736
+      ]
+    },
+    "cell_metric": {
+      "delta": -0.00010517541346097281,
+      "ci": [
+        -0.0009340953573825565,
+        0.0006942710668052062
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": -0.0007084020825176666,
+      "relative_ci": [
+        -0.006487107425138976,
+        0.004907477922460968
+      ]
+    },
+    "match": {
+      "delta": -0.046875,
+      "ci": [
+        -0.109375,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    },
+    "legality": {
+      "delta": -0.015625,
+      "ci": [
+        -0.046875,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    }
+  },
+  "against_plain": {
+    "fractional_rms": {
+      "delta": 0.00027037520888002417,
+      "ci": [
+        -0.0006430808157810359,
+        0.0010048630350510143
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": 0.017462154160183548,
+      "relative_ci": [
+        -0.03453415476888062,
+        0.07443930574750834
+      ]
+    },
+    "cell_metric": {
+      "delta": 0.00042454173036166054,
+      "ci": [
+        -0.0006934880845536535,
+        0.0022986534051707354
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": 0.002849306941994084,
+      "relative_ci": [
+        -0.004964236608316395,
+        0.016022739582634605
+      ]
+    },
+    "match": {
+      "delta": 0.015625,
+      "ci": [
+        -0.03125,
+        0.078125
+      ],
+      "n": 64,
+      "total": 64
+    },
+    "legality": {
+      "delta": 0.0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    }
+  },
+  "against_stage1": {
+    "fractional_rms": {
+      "delta": -0.0017885696285869484,
+      "ci": [
+        -0.005721401387970274,
+        0.001210932064593093
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": -0.13323123388583283,
+      "relative_ci": [
+        -0.431957333013695,
+        0.08791007944054091
+      ]
+    },
+    "cell_metric": {
+      "delta": 0.00042454173036166054,
+      "ci": [
+        -0.000693488084553625,
+        0.0022986534051707905
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": 0.002849306941994084,
+      "relative_ci": [
+        -0.004964236608316212,
+        0.016022739582634803
+      ]
+    },
+    "match": {
+      "delta": -0.046875,
+      "ci": [
+        -0.125,
+        0.015625
+      ],
+      "n": 64,
+      "total": 64
+    },
+    "legality": {
+      "delta": -0.015625,
+      "ci": [
+        -0.046875,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    }
+  },
+  "against_stage2": {
+    "fractional_rms": {
+      "delta": -0.0024547602279057484,
+      "ci": [
+        -0.0074794872946051475,
+        0.001810684581346093
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": -0.19240403598784805,
+      "relative_ci": [
+        -0.6529962854954365,
+        0.12869687317792136
+      ]
+    },
+    "cell_metric": {
+      "delta": -0.0001540309840965537,
+      "ci": [
+        -0.0005277123119118377,
+        0.00021665615892317718
+      ],
+      "n": 64,
+      "total": 64,
+      "relative": -0.0010378070708922163,
+      "relative_ci": [
+        -0.0036662569010839714,
+        0.0014611973946006573
+      ]
+    },
+    "match": {
+      "delta": -0.078125,
+      "ci": [
+        -0.15625,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    },
+    "legality": {
+      "delta": -0.015625,
+      "ci": [
+        -0.046875,
+        0.0
+      ],
+      "n": 64,
+      "total": 64
+    }
+  },
+  "direction": "I19",
+  "status": "STOP",
+  "gate1": false,
+  "gate2": false,
+  "fold_n": 64,
+  "summary": {
+    "Init": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.015483496846942404,
+      "cell_metric": 0.1489982437850467,
+      "edge_MAE_A": 0.23588976707070614,
+      "minimum_A": 2.2826572684393263,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.0452894468253362,
+      "match": 12,
+      "legality": 62,
+      "cif_parse": 64,
+      "graph": {
+        "DIFFERENT": 15,
+        "EQUAL": 49
+      },
+      "objective": 4347777.347932876,
+      "solver_calls": 1.0,
+      "stage12_s": 1.6762197479547467,
+      "solver_s": 0.003330604093207512,
+      "projected_gradient_inf": 1979574832.8350902,
+      "stops": {
+        "DONE": 64
+      }
+    },
+    "InitFixed": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.012394530601278552,
+      "cell_metric": 0.14846852664122406,
+      "edge_MAE_A": 0.21689482172432376,
+      "minimum_A": 2.3473903558356493,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.045188367177615874,
+      "match": 16,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "DIFFERENT": 14,
+        "EQUAL": 50
+      },
+      "objective": 118.26839178176195,
+      "solver_calls": 4.0,
+      "stage12_s": 1.6763719950904488,
+      "solver_s": 0.003482851228909567,
+      "projected_gradient_inf": 66.37027896110354,
+      "stops": {
+        "DONE": 64
+      }
+    },
+    "Unroll": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.015213121638062379,
+      "cell_metric": 0.14857370205468506,
+      "edge_MAE_A": 0.23770334486023947,
+      "minimum_A": 2.2862192634734333,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.04619428494333988,
+      "match": 13,
+      "legality": 62,
+      "cif_parse": 64,
+      "graph": {
+        "DIFFERENT": 16,
+        "EQUAL": 48
+      },
+      "objective": 78645658.12051046,
+      "solver_calls": 4.0,
+      "stage12_s": 1.6765108858744497,
+      "solver_s": 0.003621742012910545,
+      "projected_gradient_inf": 18619805402.055927,
+      "stops": {
+        "DONE": 64
+      }
+    },
+    "P6Analytic": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.012757817592370449,
+      "cell_metric": 0.1484195669836031,
+      "edge_MAE_A": 0.19685053749572495,
+      "minimum_A": 2.3967335353370123,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.045279842081072275,
+      "match": 18,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "EQUAL": 48,
+        "DIFFERENT": 16
+      },
+      "objective": 85.57414668904772,
+      "solver_calls": 31.296875,
+      "stage12_s": 1.6782410172672826,
+      "solver_s": 0.00535187340574339,
+      "projected_gradient_inf": 0.014610375196702422,
+      "stops": {
+        "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 51,
+        "BUDGET_EXHAUSTED_BEST_SEEN": 1,
+        "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL": 12
+      }
+    },
+    "Stage1": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.01342455200947543,
+      "cell_metric": 0.1489982437850467,
+      "edge_MAE_A": 0.22990946517809233,
+      "minimum_A": 2.3549431114298756,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.04357007164071547,
+      "match": 16,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "DIFFERENT": 16,
+        "EQUAL": 48
+      },
+      "objective": null,
+      "solver_calls": 0.0,
+      "stage12_s": 1.685327951068757,
+      "solver_s": null,
+      "projected_gradient_inf": null,
+      "stops": {
+        "FROZEN_NATIVE": 64
+      }
+    },
+    "Stage2Ref": {
+      "n": 64,
+      "failed": 0,
+      "fractional_rms": 0.01275836141015663,
+      "cell_metric": 0.1484196710705885,
+      "edge_MAE_A": 0.19685123814031952,
+      "minimum_A": 2.3967327473870736,
+      "model_s": null,
+      "recorded_native_s": null,
+      "evaluation_s": 0.046375815763894934,
+      "match": 18,
+      "legality": 63,
+      "cif_parse": 64,
+      "graph": {
+        "EQUAL": 48,
+        "DIFFERENT": 16
+      },
+      "objective": null,
+      "solver_calls": 0.0,
+      "stage12_s": 2.365629027794057,
+      "solver_s": null,
+      "projected_gradient_inf": null,
+      "stops": {
+        "FROZEN_NATIVE": 64
+      }
+    }
+  },
+  "gpu_h": 0,
+  "derivative": {
+    "n": 16,
+    "passing": 16,
+    "implicit_eligible": 0,
+    "implicit_state": "NOT_RUN_WITHOUT_SAME_OBJECTIVE_LOCAL_FIXED_POINT_CERTIFICATE"
+  },
+  "wall_s": 22.19144600396976
+}

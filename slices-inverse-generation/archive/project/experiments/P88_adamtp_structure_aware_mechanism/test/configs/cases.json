@@ -1,0 +1,149 @@
+{
+  "MLE-s1500": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/MLE/step_1500.pt",
+    "sha256": "e9d8364f53a48a86a3c2a26aaf258596fe592aa160916be6adc50c2f88407a6b",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 0,
+    "physical_updates": 1500,
+    "tokens": 6903426,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 82.32058494949338,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8179409181689121,
+      "wrong_nll": 0.8796254218560132,
+      "condition_delta": 0.06168450368710105,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s1500": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/K2/step_1500.pt",
+    "sha256": "b710b5b4b9735db6d2e9c292cd5def649a5f8e525924aee0a71e6122b08260b2",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 6,
+    "physical_updates": 1500,
+    "tokens": 6903426,
+    "auxiliary_tokens": 6855426,
+    "gpu_event_s": 88.42389864730832,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8521659137996586,
+      "wrong_nll": 0.9218399787736626,
+      "condition_delta": 0.06967406497400408,
+      "valid_tokens": 34152
+    }
+  },
+  "AdaMTP-s1500": {
+    "method": "AdaMTP",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/AdaMTP/step_1500.pt",
+    "sha256": "9947b86f297bb7e6d10a5826c0209d91431b44b26e089be17a3e82b891e6fd5c",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 0,
+    "physical_updates": 1550,
+    "tokens": 6903426,
+    "auxiliary_tokens": 7625384,
+    "gpu_event_s": 87.2738890848161,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8410947062031506,
+      "wrong_nll": 0.9144330430181614,
+      "condition_delta": 0.07333833681501084,
+      "valid_tokens": 34152
+    }
+  },
+  "RandomMatched-s1500": {
+    "method": "RandomMatched",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/RandomMatched/step_1500.pt",
+    "sha256": "5eab97f86a13ad145a4af394e1b2d71916f2483fad813cf36cf8e50b6cdb18b3",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 6,
+    "physical_updates": 1550,
+    "tokens": 6903426,
+    "auxiliary_tokens": 7625384,
+    "gpu_event_s": 85.87565133953115,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8501838474984078,
+      "wrong_nll": 0.9172929346938411,
+      "condition_delta": 0.06710908719543328,
+      "valid_tokens": 34152
+    }
+  },
+  "TypeMatchedRandom-s1500": {
+    "method": "TypeMatchedRandom",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/TypeMatchedRandom/step_1500.pt",
+    "sha256": "f4fca573d2136ac1e0f31bb60cab108034f453f101e0a5975cb4ce659c27b2c3",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 0,
+    "physical_updates": 1550,
+    "tokens": 6903426,
+    "auxiliary_tokens": 7625384,
+    "gpu_event_s": 85.89921148967734,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8475033011026533,
+      "wrong_nll": 0.9174643449745348,
+      "condition_delta": 0.06996104387188158,
+      "valid_tokens": 34152
+    }
+  },
+  "FixedCoverage-s1500": {
+    "method": "FixedCoverage",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/FixedCoverage/step_1500.pt",
+    "sha256": "9a5ee81e4aa1612fbea0507123817f3318e144400aff2c2abc32a0fdb7addc0f",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 6,
+    "physical_updates": 1550,
+    "tokens": 6903426,
+    "auxiliary_tokens": 7625384,
+    "gpu_event_s": 86.23268777561195,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8546680513883703,
+      "wrong_nll": 0.9260099245251467,
+      "condition_delta": 0.0713418731367764,
+      "valid_tokens": 34152
+    }
+  },
+  "StructureAware-s1500": {
+    "method": "StructureAware",
+    "path": "@PROJECT_ROOT@/experiments/P88_adamtp_structure_aware_mechanism/training/StructureAware/step_1500.pt",
+    "sha256": "a7b55e9e6550b62db7f1522cadf3c3b73f8a8e1b5a4d77d803c608631157ad5d",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8801,
+    "temperature": 0.9,
+    "card": 0,
+    "physical_updates": 1550,
+    "tokens": 6903426,
+    "auxiliary_tokens": 7625384,
+    "gpu_event_s": 85.61586305713647,
+    "exposures": 48000,
+    "validation": {
+      "nll": 0.8533523391577086,
+      "wrong_nll": 0.9245867216494916,
+      "condition_delta": 0.07123438249178306,
+      "valid_tokens": 34152
+    }
+  }
+}

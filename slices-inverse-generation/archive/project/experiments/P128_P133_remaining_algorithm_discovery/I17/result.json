@@ -1,0 +1,35 @@
+{
+  "direction": "I17",
+  "gate1": false,
+  "gate2": false,
+  "status": "STOP",
+  "test": "NOT_RUN",
+  "reason": "没有达到质量合同且已证明可节省端到端时间的快速路径，无可部署的 conformal 接受对象",
+  "prior_P120_lines": [
+    [
+      "@PROJECT_ROOT@/experiments/P121_periodic_geometry_pilots/P121_J_Multifidelity_Search.md",
+      15,
+      "组合测试 105。保持合格数的可部署策略最大工作量节省 0.00%。"
+    ],
+    [
+      "@PROJECT_ROOT@/experiments/P121_periodic_geometry_pilots/P121_GO_STOP_Decision.md",
+      8,
+      "- B/J：两个评分器 AUC 0.850/0.831，但 76 个校准组成不足以认证严格的接受条件风险。J 保持合格的可部署策略最佳节省为 0%。知道测试真实结果且无额外开销的 Oracle 也仅省 0.096%，范围限本数据和既有长短流程。"
+    ]
+  ],
+  "screened_paths": [
+    "I05",
+    "I06",
+    "I07",
+    "I08",
+    "I09",
+    "I10",
+    "I11",
+    "I12",
+    "I13",
+    "I14",
+    "I15",
+    "I16"
+  ],
+  "wall_s": 1.114618310239166
+}

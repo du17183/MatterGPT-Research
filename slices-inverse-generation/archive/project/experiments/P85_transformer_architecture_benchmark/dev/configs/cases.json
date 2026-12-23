@@ -1,0 +1,615 @@
+{
+  "F0": {
+    "method": "Frozen",
+    "path": "@PROJECT_ROOT@/experiments/P17_cross_attention/runs/eform/42/M1/model.pt",
+    "sha256": "ec952a4de9e207b4686e3ae16f195243f64dc3b0f88ebe1108aa63aaa8f5230e",
+    "step": 0,
+    "n": 0,
+    "training_seed": 0,
+    "temperature": 0.9,
+    "tokens": 0,
+    "gpu_event_s": 0.0,
+    "exposures": 0,
+    "card": 0
+  },
+  "MLE-s0250": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/MLE/step_250.pt",
+    "sha256": "e09681d749ca1640e42a1bd80294300bbc13c4b240faf4ce818980590d79d831",
+    "step": 250,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 1145199,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 13.864865570068355,
+    "exposures": 8000,
+    "card": 0,
+    "validation": {
+      "nll": 0.9619504419694491,
+      "wrong_nll": 1.013045667736333,
+      "condition_delta": 0.05109522576688408,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-s0500": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/MLE/step_500.pt",
+    "sha256": "fe361b4e628e820ae79c6aaa2c7f261bcdf3d95e8ce4e73da8ed204c22360e60",
+    "step": 500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 2293686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 27.512419086456326,
+    "exposures": 16000,
+    "card": 0,
+    "validation": {
+      "nll": 0.9162672216648183,
+      "wrong_nll": 0.9705794390930619,
+      "condition_delta": 0.05431221742824359,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-s1000": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/MLE/step_1000.pt",
+    "sha256": "1675aef213ff8767b6f93ae51927702c9b0456dfea648a6eb6331a1161768924",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 54.74162990188603,
+    "exposures": 32000,
+    "card": 0,
+    "validation": {
+      "nll": 0.854706475371135,
+      "wrong_nll": 0.9140495716701712,
+      "condition_delta": 0.059343096299036294,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-s1500": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/MLE/step_1500.pt",
+    "sha256": "285c6e8c755fe7a918edda08ae098f8a79805b58497aa61e7ab7f312c2dcf119",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 6898244,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 82.02507028198256,
+    "exposures": 48000,
+    "card": 0,
+    "validation": {
+      "nll": 0.8215407556715657,
+      "wrong_nll": 0.8823613917193722,
+      "condition_delta": 0.0608206360478065,
+      "valid_tokens": 34152
+    }
+  },
+  "MLE-s2000": {
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/MLE/step_2000.pt",
+    "sha256": "06b4851dc6ffda90385ba7dced27fc8d6edddd3df1ee5302affc36b6e97f871d",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 109.40978872680668,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.7884212770013012,
+      "wrong_nll": 0.8589345646507708,
+      "condition_delta": 0.07051328764946965,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s0250": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/K2/step_250.pt",
+    "sha256": "250d1cc9c910200f2dcb62efe0b3d0e3bc4184787cd03f978f7cd07ff0904b97",
+    "step": 250,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 1145199,
+    "auxiliary_tokens": 1137199,
+    "gpu_event_s": 14.767296298980707,
+    "exposures": 8000,
+    "card": 0,
+    "validation": {
+      "nll": 1.010089262164597,
+      "wrong_nll": 1.0681422383926544,
+      "condition_delta": 0.058052976228057655,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s0500": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/K2/step_500.pt",
+    "sha256": "e7c69a86cb7b32b2f372c086e7af7b9d6ba61ca05661ed714efeace50c5b278d",
+    "step": 500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 2293686,
+    "auxiliary_tokens": 2277686,
+    "gpu_event_s": 29.342008899688707,
+    "exposures": 16000,
+    "card": 0,
+    "validation": {
+      "nll": 0.9559693111974592,
+      "wrong_nll": 1.017877610457477,
+      "condition_delta": 0.061908299260017716,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s1000": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/K2/step_1000.pt",
+    "sha256": "ee99c06783e890aebe599ca5e6732cd834ec7e9672c5b791ed766fda3e8731ad",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 4573831,
+    "gpu_event_s": 58.47157556152342,
+    "exposures": 32000,
+    "card": 0,
+    "validation": {
+      "nll": 0.8903433468448498,
+      "wrong_nll": 0.9572810201852655,
+      "condition_delta": 0.06693767334041564,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s1500": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/K2/step_1500.pt",
+    "sha256": "99b5c476607c06b9e4baac151a8234cbc92996eac5329b7d99f026bd1a4328a5",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 6898244,
+    "auxiliary_tokens": 6850244,
+    "gpu_event_s": 87.64318113327022,
+    "exposures": 48000,
+    "card": 0,
+    "validation": {
+      "nll": 0.8533659251631494,
+      "wrong_nll": 0.9172757886617182,
+      "condition_delta": 0.06390986349856889,
+      "valid_tokens": 34152
+    }
+  },
+  "K2-s2000": {
+    "method": "K2",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/K2/step_2000.pt",
+    "sha256": "fd008584ca3bef21e7128ef1026883411ddb2b64eabd5f35681ec17cd934d8e7",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 9141686,
+    "gpu_event_s": 116.94166339874275,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.815580152242182,
+      "wrong_nll": 0.8972837296658138,
+      "condition_delta": 0.08170357742363185,
+      "valid_tokens": 34152
+    }
+  },
+  "ResFormer-s0250": {
+    "method": "ResFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/ResFormer/step_250.pt",
+    "sha256": "446585792f6a465dc8dfd5711485b0289860543cb117aa367a6337fbcf7c35f8",
+    "step": 250,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 1145199,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 14.473579498291013,
+    "exposures": 8000,
+    "card": 0,
+    "validation": {
+      "nll": 0.9619910069722765,
+      "wrong_nll": 1.0129844610125323,
+      "condition_delta": 0.050993454040255695,
+      "valid_tokens": 34152
+    }
+  },
+  "ResFormer-s0500": {
+    "method": "ResFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/ResFormer/step_500.pt",
+    "sha256": "14f3b23ed76826fb29475dabe241c0068c92dfd2b7ef68adaa32f2b687485208",
+    "step": 500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 2293686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 28.74398273086547,
+    "exposures": 16000,
+    "card": 0,
+    "validation": {
+      "nll": 0.9162599014493111,
+      "wrong_nll": 0.9705930358214746,
+      "condition_delta": 0.054333134372163416,
+      "valid_tokens": 34152
+    }
+  },
+  "ResFormer-s1000": {
+    "method": "ResFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/ResFormer/step_1000.pt",
+    "sha256": "1ef06cf434488b68912d2713c203a3a338d51a03ffe9c33035ccf308b50a9929",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 57.228710002899085,
+    "exposures": 32000,
+    "card": 0,
+    "validation": {
+      "nll": 0.8546700065435864,
+      "wrong_nll": 0.913994116033651,
+      "condition_delta": 0.059324109490064635,
+      "valid_tokens": 34152
+    }
+  },
+  "ResFormer-s1500": {
+    "method": "ResFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/ResFormer/step_1500.pt",
+    "sha256": "bdfd84198a8cfeb21ecc35ecd8a871f7beb0b182fe6650b73f5d1afc8cc412f7",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 6898244,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 85.75948127746562,
+    "exposures": 48000,
+    "card": 0,
+    "validation": {
+      "nll": 0.8215420710227896,
+      "wrong_nll": 0.8824730786207159,
+      "condition_delta": 0.06093100759792618,
+      "valid_tokens": 34152
+    }
+  },
+  "ResFormer-s2000": {
+    "method": "ResFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/ResFormer/step_2000.pt",
+    "sha256": "9906c104a6e348f7d9baa42def978a539ef81706d87272d9a814eecedb298df1",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 114.3741838073728,
+    "exposures": 64000,
+    "card": 0,
+    "validation": {
+      "nll": 0.7881476339061859,
+      "wrong_nll": 0.8589152918958809,
+      "condition_delta": 0.07076765798969496,
+      "valid_tokens": 34152
+    }
+  },
+  "Canon-s0250": {
+    "method": "Canon",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/Canon/step_250.pt",
+    "sha256": "703e6ddc0c9cb3966c721e82d034b219e545e22ca48cf668aff4abec0881093a",
+    "step": 250,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 1145199,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 19.798521564483654,
+    "exposures": 8000,
+    "card": 6,
+    "validation": {
+      "nll": 0.9612483982739389,
+      "wrong_nll": 1.0122843903438579,
+      "condition_delta": 0.05103599206991904,
+      "valid_tokens": 34152
+    }
+  },
+  "Canon-s0500": {
+    "method": "Canon",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/Canon/step_500.pt",
+    "sha256": "48c2e43f5163646a95f7f678ea034821f96dd707799233fd5ad14be296392f28",
+    "step": 500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 2293686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 39.43634071731568,
+    "exposures": 16000,
+    "card": 6,
+    "validation": {
+      "nll": 0.9147259660168146,
+      "wrong_nll": 0.9691381644353735,
+      "condition_delta": 0.05441219841855894,
+      "valid_tokens": 34152
+    }
+  },
+  "Canon-s1000": {
+    "method": "Canon",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/Canon/step_1000.pt",
+    "sha256": "7fed617decb06871b6951f68895ccf9a271eb7298eea9ffa49787dbdc72e392d",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 78.63850346374511,
+    "exposures": 32000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8520211822731374,
+      "wrong_nll": 0.911244120523002,
+      "condition_delta": 0.059222938249864576,
+      "valid_tokens": 34152
+    }
+  },
+  "Canon-s1500": {
+    "method": "Canon",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/Canon/step_1500.pt",
+    "sha256": "f0227e8c8c56d7d4804df21bcfeb37b05865c4a60660f6f1ec78a1947501fea5",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 6898244,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 117.91928140258798,
+    "exposures": 48000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8174213615841038,
+      "wrong_nll": 0.8779742092794712,
+      "condition_delta": 0.0605528476953674,
+      "valid_tokens": 34152
+    }
+  },
+  "Canon-s2000": {
+    "method": "Canon",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/Canon/step_2000.pt",
+    "sha256": "c353e3dce0a00087f758deab78414d56215e582c5ea8f1d848249a0685026ddd",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 157.3499546089177,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7831966268790078,
+      "wrong_nll": 0.8541284285487489,
+      "condition_delta": 0.07093180166974115,
+      "valid_tokens": 34152
+    }
+  },
+  "DenseFormer-s0250": {
+    "method": "DenseFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/DenseFormer/step_250.pt",
+    "sha256": "1036c2c507c16e7b620de69adfd1c3b22c94cffadc974c7ca2426fc791f0ce9c",
+    "step": 250,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 1145199,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 16.531024188995353,
+    "exposures": 8000,
+    "card": 6,
+    "validation": {
+      "nll": 0.9618444561148505,
+      "wrong_nll": 1.012851985842932,
+      "condition_delta": 0.051007529728081445,
+      "valid_tokens": 34152
+    }
+  },
+  "DenseFormer-s0500": {
+    "method": "DenseFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/DenseFormer/step_500.pt",
+    "sha256": "9bd1d2c9b7b2a53db4856037ee1b3b59753857059bf17befdbe0245781429ef7",
+    "step": 500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 2293686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 32.914485954284665,
+    "exposures": 16000,
+    "card": 6,
+    "validation": {
+      "nll": 0.9161314080766225,
+      "wrong_nll": 0.9704233090473746,
+      "condition_delta": 0.05429190097075208,
+      "valid_tokens": 34152
+    }
+  },
+  "DenseFormer-s1000": {
+    "method": "DenseFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/DenseFormer/step_1000.pt",
+    "sha256": "3cd2b57ee18d59fb71f68fc3dc5e48e7ce3bf98565556ae9f871672ef3956896",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 65.6081473731994,
+    "exposures": 32000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8546654564291623,
+      "wrong_nll": 0.9139209496218194,
+      "condition_delta": 0.05925549319265709,
+      "valid_tokens": 34152
+    }
+  },
+  "DenseFormer-s1500": {
+    "method": "DenseFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/DenseFormer/step_1500.pt",
+    "sha256": "17fb431b06b3e0bf4d221ad81119b7c333ead9c54ad66cad7849a0836e5435a3",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 6898244,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 98.36892469406122,
+    "exposures": 48000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8214280179189726,
+      "wrong_nll": 0.8823168341966613,
+      "condition_delta": 0.06088881627768872,
+      "valid_tokens": 34152
+    }
+  },
+  "DenseFormer-s2000": {
+    "method": "DenseFormer",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/DenseFormer/step_2000.pt",
+    "sha256": "43e44cc74a8c75cd4af36ecd6e80b18e96c8471fab78af4c5bbf76aae8fd7aa9",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 131.2226402359007,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7877846505832382,
+      "wrong_nll": 0.8585506929784951,
+      "condition_delta": 0.07076604239525687,
+      "valid_tokens": 34152
+    }
+  },
+  "GatedAttention-s0250": {
+    "method": "GatedAttention",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/GatedAttention/step_250.pt",
+    "sha256": "9578a6ea992206add6127d26d08bdaf51b5fe20ad7ffe4a5005e32abcf6b5cf3",
+    "step": 250,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 1145199,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 15.1541641998291,
+    "exposures": 8000,
+    "card": 6,
+    "validation": {
+      "nll": 0.9596271063634176,
+      "wrong_nll": 1.0107270538122768,
+      "condition_delta": 0.051099947448859144,
+      "valid_tokens": 34152
+    }
+  },
+  "GatedAttention-s0500": {
+    "method": "GatedAttention",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/GatedAttention/step_500.pt",
+    "sha256": "115f95e1f0ef8a421e0e0b64892768ed062729af45adf64f8558fa2d7619fae6",
+    "step": 500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 2293686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 30.091775722503673,
+    "exposures": 16000,
+    "card": 6,
+    "validation": {
+      "nll": 0.9114541263540111,
+      "wrong_nll": 0.9662105357459848,
+      "condition_delta": 0.05475640939197375,
+      "valid_tokens": 34152
+    }
+  },
+  "GatedAttention-s1000": {
+    "method": "GatedAttention",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/GatedAttention/step_1000.pt",
+    "sha256": "11f0edf172529cae297d786981fd2d5eb125703d2ae46b1e50edab95a390e96c",
+    "step": 1000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 4605831,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 59.98061404037474,
+    "exposures": 32000,
+    "card": 6,
+    "validation": {
+      "nll": 0.847986074319403,
+      "wrong_nll": 0.9077763042508034,
+      "condition_delta": 0.05979022993140043,
+      "valid_tokens": 34152
+    }
+  },
+  "GatedAttention-s1500": {
+    "method": "GatedAttention",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/GatedAttention/step_1500.pt",
+    "sha256": "160d7d2ae21ff60167b8f73f9ca8edf997cbe9961c96bca252a34b6f52b9063d",
+    "step": 1500,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 6898244,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 89.85640460205074,
+    "exposures": 48000,
+    "card": 6,
+    "validation": {
+      "nll": 0.8143922363910331,
+      "wrong_nll": 0.8744672327137686,
+      "condition_delta": 0.06007499632273549,
+      "valid_tokens": 34152
+    }
+  },
+  "GatedAttention-s2000": {
+    "method": "GatedAttention",
+    "path": "@PROJECT_ROOT@/experiments/P85_transformer_architecture_benchmark/training/GatedAttention/step_2000.pt",
+    "sha256": "ffe85a022bd0a6d8ad8c12aaa61e5ee3497efc982843a919f60f7134ef122013",
+    "step": 2000,
+    "n": 20000,
+    "training_seed": 8501,
+    "temperature": 0.9,
+    "tokens": 9205686,
+    "auxiliary_tokens": 0,
+    "gpu_event_s": 119.82028258514414,
+    "exposures": 64000,
+    "card": 6,
+    "validation": {
+      "nll": 0.7803482481008616,
+      "wrong_nll": 0.8515797210929265,
+      "condition_delta": 0.07123147299206489,
+      "valid_tokens": 34152
+    }
+  }
+}

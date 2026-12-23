@@ -1,0 +1,88 @@
+{
+  "p26_n": 2379,
+  "sources": {
+    "@PROJECT_ROOT@/experiments/P26_dataset_reconstruction/reports/P26_dataset_A_manifest.csv": "ffb111417b5dd034a306cfd8f1fabab44cb0e9dbecb0b66e43266450b35ff5d2",
+    "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/A_P26_snapshot_identity_audit.csv": "eacaef5901dc0bfe2bc52b9e69db32703c53b0b17088f163dbb1334c61dd8bde",
+    "@PROJECT_ROOT@/experiments/P195_P199_property_conditioned_diffusion/data/labels.npz": "3a512b1146f39b01cecd5f1fd3802f6395b5ff5b7d29ddcb73423943ee373790"
+  },
+  "partition": {
+    "('train', 'TASK_METHOD_UNVERIFIED', False)": 1903,
+    "('val', 'TASK_METHOD_UNVERIFIED', False)": 238,
+    "('test', 'TASK_METHOD_UNVERIFIED', False)": 238
+  },
+  "formal_dft_task_method_known": 0,
+  "actual_model_supervision": "CDVAE_MP20_P81_SINGLE_SNAPSHOT",
+  "actual_provenance_fields": [
+    "id",
+    "CIF_sha",
+    "source_seq_sha",
+    "composition",
+    "split"
+  ],
+  "scope": {
+    "Train": {
+      "n": 19508,
+      "e_quantile": [
+        -5.153569277999999,
+        -2.8262344077551727,
+        -0.7767689525725443,
+        -0.17856997437758634,
+        0.0798248545000007
+      ],
+      "b_quantile": [
+        0.0,
+        0.0,
+        0.0,
+        2.850159999999997,
+        17.9023
+      ],
+      "zero_b": 12553
+    },
+    "Validation": {
+      "n": 2368,
+      "e_quantile": [
+        -4.308746384848485,
+        -2.789107169935714,
+        -0.7552449885833339,
+        -0.1563363407916666,
+        0.0788183618750002
+      ],
+      "b_quantile": [
+        0.0,
+        0.0,
+        0.0,
+        2.860250000000001,
+        7.9633
+      ],
+      "zero_b": 1493
+    },
+    "Calibration": {
+      "n": 2448,
+      "e_quantile": [
+        -4.324166963611112,
+        -2.7832869504166666,
+        -0.7241984243191966,
+        -0.15795480640876394,
+        0.0781813674999991
+      ],
+      "b_quantile": [
+        0.0,
+        0.0,
+        0.0,
+        2.9410700000000003,
+        8.1632
+      ],
+      "zero_b": 1600
+    }
+  },
+  "normalization": {
+    "mean": [
+      -1.19630851358798,
+      0.7372561256920231
+    ],
+    "sd": [
+      1.031539696769681,
+      1.3820437037727968
+    ]
+  }
+}

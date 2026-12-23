@@ -1,0 +1,6 @@
+{
+ "case": "mp-998786", "repeat": 5, "seed": 2026112107,
+ "arms": {"A0": "native objective plus native 2-point epsilon=1e-8", "A1": "P6 indexed objective with analytic gradient supplying combined f,g", "A2": "native objective plus independent bounded 3-point, eps step 3e-6 max(1,abs(x))"},
+ "diagnostics": "All FG locations and actual native objective calls, accepted step details, P6 cutoff initial and near final of mp-754178, function-arithmetic and step-scale interventions",
+ "entrance": "All 5 A0/A1 x endpoints internally repeat exactly, native objectives match P6 to 1e-8 and x matches to 1e-9; parity of target context; report independent bounded reference outcomes before guard construction."
+}

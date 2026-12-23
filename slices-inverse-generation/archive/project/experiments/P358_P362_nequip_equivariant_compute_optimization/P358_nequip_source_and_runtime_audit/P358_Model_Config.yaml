@@ -1,0 +1,33 @@
+# Recovered frozen inference configuration
+origin: exact OAM-S TorchScript archive
+nequip: 0.17.1
+mode: cpu_torchscript
+model_dtype: float32
+model_output_dtype: float64
+training_dtype: UNKNOWN
+training_config: UNVERIFIED
+tf32: false
+cutoff_A: 4.5
+num_types: 89
+neighbor_backend: matscipy
+spherical_harmonics_lmax: 1
+spherical_harmonics_parity_tag: 1e
+normalization: component
+num_bessels: 8
+convolution_layers: 2
+pair_potential: ZBL
+frozen_ase_force_wrapper: 'positions plus symmetric strain -> single VJP'
+type_names: ["H", "He", "Li", "Be", "B", "C", "N", "O", "F", "Ne", "Na", "Mg", "Al", "Si", "P", "S", "Cl", "Ar", "K", "Ca", "Sc", "Ti", "V", "Cr", "Mn", "Fe", "Co", "Ni", "Cu", "Zn", "Ga", "Ge", "As", "Se", "Br", "Kr", "Rb", "Sr", "Y", "Zr", "Nb", "Mo", "Tc", "Ru", "Rh", "Pd", "Ag", "Cd", "In", "Sn", "Sb", "Te", "I", "Xe", "Cs", "Ba", "La", "Ce", "Pr", "Nd", "Pm", "Sm", "Eu", "Gd", "Tb", "Dy", "Ho", "Er", "Tm", "Yb", "Lu", "Hf", "Ta", "W", "Re", "Os", "Ir", "Pt", "Au", "Hg", "Tl", "Pb", "Bi", "Ac", "Th", "Pa", "U", "Np", "Pu"]
+learned_parameter_counts: 616360
+compiled_energy_stages:
+  - spharm
+  - edge_norm
+  - bessel_encode
+  - factor
+  - type_embed
+  - layer0_convnet
+  - layer1_convnet
+  - per_atom_energy_readout
+  - per_type_energy_scale_shift
+  - pair_potential
+  - total_energy_sum

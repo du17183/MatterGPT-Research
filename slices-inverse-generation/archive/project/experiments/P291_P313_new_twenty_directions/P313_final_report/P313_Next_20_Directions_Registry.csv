@@ -1,0 +1,21 @@
+id,method,hypothesis,baseline,go,overlap_guard,status
+K01,周期树宽的精确消元,把 P96 forest 方程重新排列为小 separator 的局部消元,冻结 dense 与稀疏 LU,保持严格几何且求解层至少减少 30%，整段占比够大,区分 J19 精度与本项消元结构,PROPOSED_NOT_RUN
+K02,矩阵局部移位的低秩更新,对有共同定序前缀的合法图可证明地更新 Cholesky 或 LU 前因子,P96 完整重建；同尺寸符号排序缓存,有重用且首次变化后所有端点一致,J16 只做 parser，本项要求可验证算子更新,PROPOSED_NOT_RUN
+K03,拓扑分隔器并行重建,用可证 coupling 的块 Schur 补并行建立周期分量，而非分别优化后拼接,P96 同分量解和通用稀疏分解,严谨配对且已有工作区分度,不再做完整多重边表示压缩,PROPOSED_NOT_RUN
+K04,优化器的周期同构 warm start 合同,基于 exact E2 和合法几何胞基变换复用初始化，证明右端/初值对应,每候选原生 P96，普通 exact duplicate cache,节省实机优化迭代且质量匹配,禁止复用同拓扑的最终几何和标签,PROPOSED_NOT_RUN
+K05,CIF 重建缓存的接受与陈旧失效,以模型/版本/输入/公差的可证明等价键复用已完全认证的端点,内容哈希和当前缓存,真实线上高命中且结果无错接,区别 I14 mask 状态复用,PROPOSED_NOT_RUN
+K06,周期几何求解的稀疏模式自检,用不依赖浮点的结构秩证书防止不可解矩阵进入数值优化,P96 秩判据；P173 既有 HNF,失败能提前裁决且合理 CIF 假拒 0,不重新做 I01 前缀可达性,PROPOSED_NOT_RUN
+K07,求解器异常的微分定位,用 P96 的随机扰动和变量重参数化定位哪个阶段破坏等价，输出最小反例,固定几何回放、P96 可重复日志,找到真实新缺陷并配对修复,区别只注入的 I18/J13,PROPOSED_NOT_RUN
+K08,结构重建 Solver 预算预测器,以周期残差梯度范数预测同一优化作业的完成时间，比较早期观测的物理信号,FIFO 与 elapsed threshold,无提前删请求前提下有现实吞吐,区别生成预算分配 I16,PROPOSED_NOT_RUN
+K09,高成本 MLIP 证人延用,仅对可认证的等价表示重用模型前向几何图，物理端点照旧计算,模型自己的 neighbor cache,带缓存建构成本仍过端到端门,不做代理筛选 J20,PROPOSED_NOT_RUN
+K10,周期最小像的候选向量枚举,复用约化晶格的球面枚举结构，按 cell 而非 pair 并行,ASE Minkowski 与 Pymatgen 向量化库,复杂斜胞准确，真实成批 P96 提速,J18 是全枚举逐 pair 原型,PROPOSED_NOT_RUN
+K11,可核查结构标准化日志,记录规范化操作群的可逆证书，统一 CIF 与重复判定语义,原 E3 matcher、只存 CIF,减少不能解释的合法重复判定,有歧义的匹配不跳过,PROPOSED_NOT_RUN
+K12,确定性阶段预算分账,在相同 EOS 轨迹上拆分 GPU/CPU/GPU 等待与实时占用，验证不同任务阶段公平性,静态流水成本模型及原资源台账,真实端到端公平/吞吐至少一项改善,区别 J20 固定背压,PROPOSED_NOT_RUN
+K13,原生跨模型条件映射校验,用显式属性条件随访保持 logits/proxy 版本一致性，在推理入口严格验证,当前 SHA 与 manifest；普通请求校验,真实回归错误可复现,无真实故障即工程,PROPOSED_NOT_RUN
+K14,尺度不变的生成结构哈希 gate,对基矢变换和周期标签变换间的等价类做候选检索加严格复核,P10 E1/E2/E3 与已有 matcher,减少复核调用且保证召回,必须明显超过 P10 本地规模,PROPOSED_NOT_RUN
+K15,周期序列后缀的对齐学习目标审计,区分真实动态合法集合下 TP 变化与裸 token 全词表误差，精确归因校准差,P19 合法端点损失、P55、P99,证明新校准信号并超强 baseline,没有新信号时只做分析,PROPOSED_NOT_RUN
+K16,后端非确定性的异步合并修复,多个阶段以固定可复现提交顺序记录 equivalent duplicates，评估失败恢复,普通幂等任务表、J12 CPU KV,并发和故障下成功率更高,不重复实现 prefix checkpoint,PROPOSED_NOT_RUN
+K17,面向处理延迟的可组合不变量,推导给定 window 边界的最大状态数与可解释 sync bound，用真实 trace 证伪,当前原生 mask profile，现有 Amdahl,减少不可观测系统成本,仅估算不做创新,PROPOSED_NOT_RUN
+K18,周期约束中间表示的差分编译验证,建立规格到 C2 编译目标间的语义对齐证明，覆盖多动态字段闭环,P173 F03/F04 和普通 grammar 编译,证明独立新增不变量且真错误可诊断,区别 J15 热相位模板,PROPOSED_NOT_RUN
+K19,可独立审计的成对系统试验,在真实端到端包括共享 CPU 后端时按负载簇配对预算，逐项证伪伪加速,冻结普通 FIFO、多随机重复,估计效率提高且对漂移稳健,仅定测试协议不占第二创新,PROPOSED_NOT_RUN
+K20,跨后端自适应结构表示密度,由真实缓存和符号解码代价选择可逆 ABI 蒸馏表示，不换原生输出,原 C2 标签与 P159 PEAR,保持端点分布且 P96 数据搬运下降,区别 I09 单纯 mask 压缩,PROPOSED_NOT_RUN

@@ -1,0 +1,11 @@
+module,path,input_1_irrep,input_2_irrep,output_irrep,path_weights_per_edge,serialized_source,instructions_mode,coefficient,formal_CG_dense_elements,actual_CG_nonzero_structural,output_scalars_per_edge
+model.func.spharm.sh,module,,,1×0e + 1×1e,,SphericalHarmonics,,,,,
+model.func.layer0_convnet.equivariant_nonlin.mul,module,64×1e,64×0e,64×1e,0,ElementwiseTensorProduct,"[[0, 0, 0, 'uuu', False, 1.7320508075688772, [64]]]",,,,
+model.func.layer0_convnet.conv.tp_scatter,module,32×0e,1×0e + 1×1e,32×0e + 32×1e,,TensorProductScatter,"[[0, 0, 0, 'uvu', True], [0, 1, 1, 'uvu', True]]",,,,
+model.func.layer0_convnet.conv.tp_scatter.tp,0,32×0e,1×0e,32×0e,32,e3nn TensorProduct generated FX code,uvu,1.0,1,1,32
+model.func.layer0_convnet.conv.tp_scatter.tp,1,32×0e,1×1e,32×1e,32,e3nn TensorProduct generated FX code,uvu,1.7320508075688772,9,3,96
+model.func.layer1_convnet.equivariant_nonlin.mul,module,,,,0,ElementwiseTensorProduct,,,,,
+model.func.layer1_convnet.conv.tp_scatter,module,128×0e + 64×1e,1×0e + 1×1e,128×0e + 64×0e,,TensorProductScatter,"[[0, 0, 0, 'uvu', True], [1, 1, 1, 'uvu', True]]",,,,
+model.func.layer1_convnet.conv.tp_scatter.tp,0,128×0e,1×0e,128×0e,128,e3nn TensorProduct generated FX code,uvu,1.0,1,1,128
+model.func.layer1_convnet.conv.tp_scatter.tp,1,64×1e,1×1e,64×0e,64,e3nn TensorProduct generated FX code,uvu,1.0,9,3,64
+model.func.layer1_convnet.conv.sc,module,128×0e + 64×1e,32×0e,128×0e,524288,FullyConnectedTensorProduct,"[[0, 0, 0, 'uvw', True, 0.015625, [128, 32, 128]]]",,,,

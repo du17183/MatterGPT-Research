@@ -1,0 +1,21 @@
+id,direction,planned_path,state,gpu_h,evidence
+I01,周期拓扑条件残差几何 Transformer,I01_residual_geometry_transformer,STOP,0,I01_residual_geometry_transformer/GO_STOP_Decision.md
+I02,Node-Edge 双类型 Token,I02_node_edge_token_transformer,STOP（I02-B 等规约 GNN，原计划 Transformer 未放行）,0,../P125_i02_multiedge_neural_learning/P125_GO_STOP_Decision.md
+I03,Cycle-Space Token,I03_cycle_space_token_transformer,STOP（Cycle-Space Token 单 Seed 独立 Pilot）,0,../P126_i03_cycle_space_token_transformer/GO_STOP_Decision.md
+I04,拓扑稀疏 Attention,I04_topology_sparse_attention,STOP（2-hop Topology Sparse Attention 单 Seed 独立 Pilot）,0,../P127_i04_topology_sparse_attention/GO_STOP_Decision.md
+I05,Local-Global Hierarchical,I05_local_global_transformer,下一顺位，待单独预注册,0,P122_Overall_Decision.md
+I06,Invariant-Equivariant 双流,I06_invariant_equivariant_transformer,排队未执行,0,P122_Overall_Decision.md
+I07,Recurrent Iterative Refinement,I07_recurrent_refinement_transformer,排队未执行,0,P122_Overall_Decision.md
+I08,Masked Periodic Geometry,I08_masked_geometry_transformer,排队未执行,0,P122_Overall_Decision.md
+I09,Multi-Task Geometry Relations,I09_multitask_geometry_transformer,排队未执行,0,P122_Overall_Decision.md
+I10,Vector-Quantized Geometry,I10_vq_geometry_token_transformer,排队未执行,0,P122_Overall_Decision.md
+I11,不确定性感知残差,I11_uncertainty_geometry,排队未执行,0,P122_Overall_Decision.md
+I12,拓扑—几何循环一致性,I12_topology_geometry_cycle,排队未执行,0,P122_Overall_Decision.md
+I13,对称商空间损失,I13_symmetry_quotient_loss,排队未执行,0,P122_Overall_Decision.md
+I14,周期循环闭合预测,I14_cycle_closure_prediction,排队未执行,0,P122_Overall_Decision.md
+I15,力和能量条件修正,I15_force_energy_conditioned_refinement,排队未执行,0,P122_Overall_Decision.md
+I16,局部异常与修复,I16_local_subgraph_repair,排队未执行,0,P122_Overall_Decision.md
+I17,Conformal Geometry Verifier,I17_conformal_geometry_verifier,排队未执行,0,P122_Overall_Decision.md
+I18,Energy-Monotone Learned Optimizer,I18_energy_monotone_optimizer,排队未执行,0,P122_Overall_Decision.md
+I19,Unrolled Optimization,I19_differentiable_unrolled_optimization,排队未执行,0,P122_Overall_Decision.md
+I20,Periodic Rigidity Reduced Space,I20_periodic_rigidity_optimization,排队未执行,0,P122_Overall_Decision.md

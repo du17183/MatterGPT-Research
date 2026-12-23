@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/generated.json": "2221b99c49dd82de5f6d182ca1c18e204e625384de2a95676310d6cbf91a1a89",
+    "@PROJECT_ROOT@/experiments/P113_pra_k2_d4_triple_combination/data/test/pools.json": "8ab670835fde8ddc66ffca1a7965d0cc0ae4db0fb05b7f931a411b1b5405def9",
+    "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+  },
+  "checkpoint": {
+    "training_seed": "9301",
+    "method": "MLE",
+    "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+    "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+    "step": "2000",
+    "tokens": "9203010",
+    "auxiliary_tokens": "0",
+    "exposures": "64000",
+    "gpu_event_s": "109.85175063705445",
+    "step_wall_s": "116.40852920943871"
+  },
+  "cohort_size": 832,
+  "request_counts": {
+    "('EOS_FINISHED', False)": 820,
+    "('EOS_FINISHED', True)": 9,
+    "('TOKEN_LIMIT', False)": 3
+  },
+  "groups": [
+    {
+      "target": "cif_0101",
+      "composition": "Co:1 Cu:2 O:3",
+      "priority": "1e19ac7e4f5d693e7388e7972268932aa2ff7f2d8226e11b925d73fdb8905e23",
+      "enriched": true,
+      "initial_eos_native_fail": 1
+    },
+    {
+      "target": "cif_0424",
+      "composition": "Ga:2 Ni:1 Pr:1",
+      "priority": "3ca67d5f08815d167de2db0362b53f2093f7e2905d6a5c2bb2fac113fd2fb843",
+      "enriched": true,
+      "initial_eos_native_fail": 1
+    },
+    {
+      "target": "cif_0137",
+      "composition": "Mn:1 O:4 P:1",
+      "priority": "8f651ff4a82dffd3d04f8a3ecb9d8d083387cc45770ba589bf3279c19aafec28",
+      "enriched": true,
+      "initial_eos_native_fail": 1
+    },
+    {
+      "target": "cif_0753",
+      "composition": "Cu:3 O:8 P:2",
+      "priority": "cb3b9c203ca89cebf855a4b2d244378711bcca570de929163e854228d1ae63f1",
+      "enriched": true,
+      "initial_eos_native_fail": 1
+    },
+    {
+      "target": "cif_2066",
+      "composition": "Bi:1 F:1 O:1",
+      "priority": "e8b91fc16c601e253a380bf7f99ae88994ebc4d98b7e919fe86bf5e887a13c6d",
+      "enriched": true,
+      "initial_eos_native_fail": 1
+    },
+    {
+      "target": "cif_0373",
+      "composition": "As:1 Cu:3 O:7",
+      "priority": "fdd101fc86b6a8d1a01c67a854d363651d9bed4c0353fa5d77efa4c30565695c",
+      "enriched": true,
+      "initial_eos_native_fail": 1
+    },
+    {
+      "target": "cif_0638",
+      "composition": "Ho:1 Lu:3",
+      "priority": "037aac35094d4584bac910c3eb8cb30307de10fc68a7b4773731a5ced5349298",
+      "enriched": false,
+      "initial_eos_native_fail": 0
+    },
+    {
+      "target": "cif_2337",
+      "composition": "Al:3 Hf:1",
+      "priority": "04cacd928b571a0db6cbea631e839573d2d25886f5e6b7083fa8e1f6cfbbc824",
+      "enriched": false,
+      "initial_eos_native_fail": 0
+    },
+    {
+      "target": "cif_1912",
+      "composition": "F:6 Hg:1 Rh:1",
+      "priority": "070de6806489b5147bff5e611cd5780187b27b4edfea5634059c8b91bcdea374",
+      "enriched": false,
+      "initial_eos_native_fail": 0
+    },
+    {
+      "target": "cif_2185",
+      "composition": "Li:1 Nd:1 Se:2",
+      "priority": "074b35d5a3a1853a6425489726f7ab3661e641112d00ddb60b59576992c00d8c",
+      "enriched": false,
+      "initial_eos_native_fail": 0
+    },
+    {
+      "target": "cif_0668",
+      "composition": "Os:1 Pd:1 Tm:2",
+      "priority": "09149e5806e98734cd18c7b65786f4280d5a1702ea37af5090c79262fc389a5f",
+      "enriched": false,
+      "initial_eos_native_fail": 0
+    },
+    {
+      "target": "cif_0036",
+      "composition": "Fe:1 Te:2",
+      "priority": "0b88c25287b734fa5a22d5ef26e11e220033b4fd672f104a0cf47f887deff41e",
+      "enriched": false,
+      "initial_eos_native_fail": 0
+    }
+  ]
+}
