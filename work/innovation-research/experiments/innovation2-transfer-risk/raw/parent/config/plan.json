@@ -1,0 +1,14 @@
+{
+ "task":"Development-only, unrelaxed crystal structure recovery from reduced formula. Not novelty, property control, or B3 throughput.",
+ "reference":"Batch12 clean_reserve first 1000, all 4000, no training",
+ "target":"All original 256 validation formulas. No resampling, no unopened_mp. Formula only. Source assignments frozen before target coordinates parsed.",
+ "test":"Frozen P65 bidirectional StructureMatcher, ltol .2, stol .3, angle 5, primitive and scale true, no supercell.",
+ "primary":"Fraction of all validation formulas with >=1 reference structure hit in first 6. Every absent position counted as a miss. At 1k and 4k separately.",
+ "secondary":"First candidate hit, first 3 hit, number of templates and unique signatures, exact cell occupancy, time, source coverage, benefit/loss, leave-chemical-system-out stratum",
+ "controls":{"B0":"Coefficient preserving bijections, chemical cost, no signature diversification","B1":"B0 plus unique orbit signatures first","B2":"same bijections, one representative per signature by kernel vote mass, tau=0.20; maximum one vote per donor and signature","B3ref":"B1 plus filling vacant slots only with non-bijective orbit assignments"},
+ "experiments":{"U":"Minimum mean chemical cost assignment of whole orbits to exact target multiplicities, no anchor","H":"Protect three B1 seeds, remaining slots compete across B1 and U by worst transferred element distance then mean, distinct signatures first","Hmean":"H by mean cost only","Hfixed":"H without orbit transfer, same bottleneck criterion"},
+ "algorithm_scope":"U uses one exact optimal assignment per source. H includes original bijections. No splitting an equivalent orbit. Relaxing a source species across several orbits and merging source species permitted. Integer cost on periodic group/17,row/6, electronegativity/3.5, log radius/2, Mendeleev number/103 in sum, each missing component dropped and renormalized. B2 exp(-cost/tau).",
+ "decision":"Screening signal only if H improves over strongest controlled reference including U and Hfixed at both sizes by >=5% relative on top6, lower 95% target-paired bootstrap of H minus all such comparators positive, no top3 loss vs B1. Check leave-system direction. Stop method on failure. No formal confirmation or additional training.",
+ "scope_note":"B3ref is a control name only. No B3 reconstruction, no GPU, no neural updates, no change to project metrics. Counts and geometry of target are hidden until plans committed.",
+ "bootstrap":20000,"seed":171214
+}

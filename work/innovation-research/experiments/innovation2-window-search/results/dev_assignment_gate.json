@@ -1,0 +1,82 @@
+{
+ "split": "dev",
+ "blocks": 12,
+ "budget": 216,
+ "summary": {
+  "opt": {
+   "hits": 34,
+   "served": 27,
+   "same_order": 29,
+   "same_order_bound": 36,
+   "fix_mapping": 46,
+   "fix_choices": 68,
+   "oracle": 78
+  },
+  "residual": {
+   "hits": 46,
+   "served": 30,
+   "same_order": 36,
+   "same_order_bound": 36,
+   "fix_mapping": 46,
+   "fix_choices": 78,
+   "oracle": 78
+  },
+  "RF": {
+   "hits": 53,
+   "served": 32,
+   "same_order": 35,
+   "same_order_bound": 36,
+   "fix_mapping": 54,
+   "fix_choices": 76,
+   "oracle": 78
+  },
+  "ET": {
+   "hits": 49,
+   "served": 33,
+   "same_order": 35,
+   "same_order_bound": 36,
+   "fix_mapping": 50,
+   "fix_choices": 76,
+   "oracle": 78
+  },
+  "HGB": {
+   "hits": 53,
+   "served": 35,
+   "same_order": 35,
+   "same_order_bound": 36,
+   "fix_mapping": 54,
+   "fix_choices": 76,
+   "oracle": 78
+  },
+  "mix": {
+   "hits": 55,
+   "served": 34,
+   "same_order": 35,
+   "same_order_bound": 36,
+   "fix_mapping": 56,
+   "fix_choices": 77,
+   "oracle": 78
+  },
+  "emp": {
+   "hits": 50,
+   "served": 30,
+   "same_order": 36,
+   "same_order_bound": 36,
+   "fix_mapping": 50,
+   "fix_choices": 77,
+   "oracle": 78
+  },
+  "blend": {
+   "hits": 50,
+   "served": 30,
+   "same_order": 36,
+   "same_order_bound": 36,
+   "fix_mapping": 50,
+   "fix_choices": 77,
+   "oracle": 78
+  }
+ },
+ "best": "mix",
+ "require": 60,
+ "release": true
+}

@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N09,P454,拓扑支持约束粒子 Gibbs（替代失败 GFlowNet 路径罚项）,DUPLICATE_STOP_REPLACED,周期状态仅用作零支持早拒，保留完整前缀模型概率；有限图精确质量校验,条件粒子 Gibbs 与 PGAS 有限状态,移动率 13.10% → 52.80%；非法质量 0,—,0,5.860 核秒,枚举有限状态和 3 个随机种子；未使用晶体 LM,HOLD_TOY,替代方向通过有限分布检查，未验证实际 CIF 预算。

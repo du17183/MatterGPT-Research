@@ -1,0 +1,15 @@
+# 分批进展
+
+|批次|实现数|进展|代码|数据|清单|
+|---|---|---|---|---|---|
+|[Batch01](../innovation2-batch01/Batch01_GO_STOP_Decision.md)|20|{'STOP': 20}|[源码](../innovation2-batch01/Batch01_Implementation_Index.md)|[结果](../innovation2-batch01/Batch01_Experiment_Results.csv)|[校验](../innovation2-batch01/Batch01_SHA256SUMS)|
+|[Batch02](../innovation2-batch02/Batch02_GO_STOP_Decision.md)|20|{'STOP': 20}|[源码](../innovation2-batch02/Batch02_Implementation_Index.md)|[结果](../innovation2-batch02/Batch02_Experiment_Results.csv)|[校验](../innovation2-batch02/Batch02_SHA256SUMS)|
+|[Batch03](../innovation2-batch03/Batch03_GO_STOP_Decision.md)|20|{'STOP': 20}|[源码](../innovation2-batch03/Batch03_Implementation_Index.md)|[结果](../innovation2-batch03/Batch03_Experiment_Results.csv)|[校验](../innovation2-batch03/Batch03_SHA256SUMS)|
+|[Batch04](../innovation2-batch04/Batch04_GO_STOP_Decision.md)|20|{'STOP': 19, 'BLOCKED': 1}|[源码](../innovation2-batch04/Batch04_Implementation_Index.md)|[结果](../innovation2-batch04/Batch04_Experiment_Results.csv)|[校验](../innovation2-batch04/Batch04_SHA256SUMS)|
+|[Batch05](../innovation2-batch05/Batch05_GO_STOP_Decision.md)|20|{'生成初筛 STOP': 15, '开发 STOP': 2, '预测初筛 STOP': 3}|[源码](../innovation2-batch05/Batch05_Implementation_Index.md)|[结果](../innovation2-batch05/Batch05_Experiment_Results.csv)|[校验](../innovation2-batch05/Batch05_SHA256SUMS)|
+|[Batch06](../innovation2-batch06/Batch06_GO_STOP_Decision.md)|20|{'SCREEN_STOP': 16, 'DEV_STOP': 1, 'DIAGNOSTIC_ONLY': 3}|[源码](../innovation2-batch06/Batch06_Implementation_Index.md)|[结果](../innovation2-batch06/Batch06_Experiment_Results.csv)|[校验](../innovation2-batch06/Batch06_SHA256SUMS)|
+|[Batch07](../innovation2-batch07/Batch07_GO_STOP_Decision.md)|20|{'NOT_SELECTED': 7, 'SCREEN_STOP': 9, 'DEV_STOP': 3, 'DIAGNOSTIC_ONLY': 1}|[源码](../innovation2-batch07/Batch07_Implementation_Index.md)|[结果](../innovation2-batch07/Batch07_Experiment_Results.csv)|[校验](../innovation2-batch07/Batch07_SHA256SUMS)|
+|[Batch08](../innovation2-batch08/Batch08_GO_STOP_Decision.md)|20|{'SCREEN_STOP': 16, 'DIAGNOSTIC_ONLY': 2, 'DEV_STOP': 2}|[源码](../innovation2-batch08/Batch08_Implementation_Index.md)|[结果](../innovation2-batch08/Batch08_Experiment_Results.csv)|[校验](../innovation2-batch08/Batch08_SHA256SUMS)|
+|[Batch09](../innovation2-batch09/Batch09_GO_STOP_Decision.md)|20|{'SCREEN_STOP': 16, 'DEV_STOP': 3, 'NOT_SELECTED': 1}|[源码](../innovation2-batch09/Batch09_Implementation_Index.md)|[结果](../innovation2-batch09/Batch09_Experiment_Results.csv)|[校验](../innovation2-batch09/Batch09_SHA256SUMS)|
+|[Batch10](../innovation2-batch10/Batch10_GO_STOP_Decision.md)|20|{'SCREEN_STOP': 15, 'NOT_SELECTED': 1, 'DEV_STOP': 2, 'DIAGNOSTIC_ONLY': 2}|[源码](../innovation2-batch10/Batch10_Implementation_Index.md)|[结果](../innovation2-batch10/Batch10_Experiment_Results.csv)|[校验](../innovation2-batch10/Batch10_SHA256SUMS)|
+|[Batch11](../innovation2-batch11/Batch11_GO_STOP_Decision.md)|20|{'SCREEN_STOP': 15, 'DEV_STOP': 2, 'NOT_SELECTED': 1, 'DIAGNOSTIC_ONLY': 2}|[源码](../innovation2-batch11/Batch11_Implementation_Index.md)|[结果](../innovation2-batch11/Batch11_Experiment_Results.csv)|[校验](../innovation2-batch11/Batch11_SHA256SUMS)|

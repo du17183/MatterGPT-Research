@@ -1,0 +1,141 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "six": {
+          "seconds": 12.588744496009895,
+          "valid": 22,
+          "unique": 21,
+          "joint": 15,
+          "rate": 100.08940926550437
+        },
+        "fixed": {
+          "seconds": 11.32139564199315,
+          "valid": 19,
+          "unique": 18,
+          "joint": 14,
+          "rate": 95.39459923068851
+        },
+        "window": {
+          "seconds": 12.100226712005679,
+          "valid": 22,
+          "unique": 21,
+          "joint": 15,
+          "rate": 104.13028036489972
+        }
+      },
+      "checks": {
+        "pools_intervened": 1,
+        "activated": 3,
+        "changed": 0,
+        "altered_native": 3,
+        "in_b3": 0,
+        "changed_in_b3": 0
+      },
+      "vs_fixed_pct": 9.157416881731528,
+      "strict_formal_group": false
+    },
+    "dev-b": {
+      "arms": {
+        "six": {
+          "seconds": 12.03753956699802,
+          "valid": 23,
+          "unique": 21,
+          "joint": 12,
+          "rate": 104.6725531398793
+        },
+        "fixed": {
+          "seconds": 11.937051839006017,
+          "valid": 21,
+          "unique": 19,
+          "joint": 11,
+          "rate": 95.50096752322777
+        },
+        "window": {
+          "seconds": 14.743571197002893,
+          "valid": 23,
+          "unique": 21,
+          "joint": 12,
+          "rate": 85.46097707020506
+        }
+      },
+      "checks": {
+        "pools_intervened": 2,
+        "activated": 6,
+        "changed": 1,
+        "altered_native": 6,
+        "in_b3": 1,
+        "changed_in_b3": 1
+      },
+      "vs_fixed_pct": -10.512972500075223,
+      "strict_formal_group": false
+    },
+    "dev-c": {
+      "arms": {
+        "six": {
+          "seconds": 12.440883560004295,
+          "valid": 24,
+          "unique": 16,
+          "joint": 6,
+          "rate": 77.164937310905
+        },
+        "fixed": {
+          "seconds": 12.888308787994902,
+          "valid": 24,
+          "unique": 16,
+          "joint": 6,
+          "rate": 74.48611107876413
+        },
+        "window": {
+          "seconds": 13.576085616005003,
+          "valid": 24,
+          "unique": 16,
+          "joint": 6,
+          "rate": 70.71257703827715
+        }
+      },
+      "checks": {
+        "pools_intervened": 4,
+        "activated": 11,
+        "changed": 0,
+        "altered_native": 11,
+        "in_b3": 1,
+        "changed_in_b3": 0
+      },
+      "vs_fixed_pct": -5.0660908266464855,
+      "strict_formal_group": false
+    }
+  },
+  "pooled": {
+    "six": {
+      "valid": 69,
+      "unique": 58,
+      "joint": 33,
+      "seconds": 37.06716762301221,
+      "rate": 93.88362324828753
+    },
+    "fixed": {
+      "valid": 64,
+      "unique": 53,
+      "joint": 31,
+      "seconds": 36.14675626899407,
+      "rate": 87.97469892831677
+    },
+    "window": {
+      "valid": 69,
+      "unique": 58,
+      "joint": 33,
+      "seconds": 40.419883525013574,
+      "rate": 86.09624017957462
+    }
+  },
+  "gate": {
+    "quantity_pct": 0.0,
+    "throughput_pct": -8.294719354959446,
+    "quantity_pass": false,
+    "time_pass": false,
+    "quality": true,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

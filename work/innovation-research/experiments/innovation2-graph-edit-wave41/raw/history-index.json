@@ -1,0 +1,1097 @@
+{
+  "waves": {
+    "W01": {
+      "experiments/innovation2-cross-wave1/reports/Development_Evidence.md": {
+        "sha256": "802fc497a95f5bb0889bc50f9afe0d9f54cbab0dd13cc7e0a5703526b68fef82",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave1/reports/Formal_Decision.md": {
+        "sha256": "f4b62b8a0af2f9af036ca2a2a0430bef55f28585c92814659b8c1e2bcedfbabb",
+        "relevant": [
+          "**STOP，3/6 组达到主基线吞吐线，不能作为已验收的创新点 2。** 这是以通过开发门槛的等价预筛版本，在 RTX 4090 上对预先封存的 48 个新组成和六种 Seed 的实测。每组八组成，模型轮换使用 9301、9302、9303。固定共享快版保持真实的三个生成提议和三个 B3 槽；同预算参照与编辑分别都是六提议、三个 B3 槽。18 次从冷启动运行到最终 D4。正式组没有参与算法选择。",
+          "同六候选对照产出 128、联合属性容差命中且唯一 79；联合编辑为 130、81。两臂各得到 139 份合理 CIF，合并合理唯一吞吐为 **108.81 → 108.96 CIF/min**，提高 **0.13%**。48 个组成中只有 3 个触发编辑，4 个编辑得到真实 B3 执行。新增合理唯一结构全部来自 E 组，新增耗时使该组相对同六候选的净吞吐只提高 1.45%。A、C、D、F 无编辑动作，差异属于原六候选策略及每次冷进程、重构实际时钟的差值。历史 Q01 的 161 → 170 和开发组复验的 +6.06% 合并吞吐是已观察到的局部正证据。"
+        ]
+      },
+      "experiments/innovation2-cross-wave1/reports/Reproduction.md": {
+        "sha256": "6e0274357050a9a64001bebaaeeb56eefec5782d0ad1bab82c78da0997835160",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave1/reports/Search_50.md": {
+        "sha256": "49aafe4b1b68a606d38eb6fe77b0899982d08d597a1611c2aa7020c436fb918a",
+        "relevant": []
+      }
+    },
+    "W02": {
+      "experiments/innovation2-cross-wave2/reports/Draft_Evidence.md": {
+        "sha256": "2f41e3fab808f6f441185c7367608f328e40efb18c1af15ca7ad7ae2f08dd771",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave2/reports/Search_50.md": {
+        "sha256": "5ff625a8761b129defa3872d2402c647cc74ee62613d42fbd96f43973d364a0e",
+        "relevant": []
+      }
+    },
+    "W03": {
+      "experiments/innovation2-cross-wave3/reports/Geometry_Evidence.md": {
+        "sha256": "9bf481e0fe6465fc940896689c747f1708cbe4e6db5194d2b183438ccd7aac5c",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave3/reports/Search_50.md": {
+        "sha256": "1ebc6c361ce2b455a17ce28e8858aa973ab883a29fed7a48de7d9097d4407a84",
+        "relevant": [
+          "| Z08 | 周期图的局部等变算子 | 用已见边上的轨道摘要选择编辑区，必须验证超出已有图关系偏置。待证。 |",
+          "| Z28 | 重构长度尾部样本的偏置校正 | 固定已有长尾样本训练会夸大可复现性，需新组 CPU 记录。待证。 |",
+          "| Z36 | 历史 B3 重构轨迹的同输入复用 | 同词元与种子才可能合约一致，纯量级的命中率需核查。待证。 |"
+        ]
+      }
+    },
+    "W04": {
+      "experiments/innovation2-cross-wave4/reports/Orbit_Evidence.md": {
+        "sha256": "16ddd9921e6e05e4cb26adbe00ab9ec620efa1de6b67830a0244af157c9e4a7b",
+        "relevant": [
+          "用冻结模型在 CPU 上重放 Q01 的 24 个组成，覆盖三份权重。原六候选重放逐词与 144/144 份真实归档相同。改变后三槽的前缀后，18/24 个组成出现原候选池未见的规范周期图键。可用连通满秩图候选由 135 降至 131，累计图键类从 103 升至 105。按每组成旧交付缺额截断，能覆盖 4 个潜在缺额，相对旧实绩 59 份约为 6.78% 的代理机会。此值用于开发筛查。原 B3、E3/D4 三维合理性和数量须由真实下游结果独立评价。 [实际冻结前向记录](../raw/prompt-counterfactual.json) · [历史规范"
+        ]
+      },
+      "experiments/innovation2-cross-wave4/reports/Search_50.md": {
+        "sha256": "63a70671b9827b75342d2e117c203b452cb9327a4f0c6be2526c2f36b24be8e8",
+        "relevant": [
+          "核心参考序列顺序和测试时结构化搜索。P67 在原序列中同步调整节点名称和边端点，曾发现三维重构对输入表述敏感。因此新候选进入冻结 B3 前将验收逆输运，并单独测 3D 效果。 [Order Matters](https://arxiv.org/abs/1511.06391) · [Ordered Tokens](https://proceedings.mlr.press/v306/gao26x.html) · [P67](../../../archive/project/experiments/P67_node_reference_aware_seria"
+        ]
+      }
+    },
+    "W05": {
+      "experiments/innovation2-cross-wave5/reports/Cold_Start_Evidence.md": {
+        "sha256": "6cb2f7cf9d1cd63bb5276276e10bf7ee12a7e3bac70b0f3e9f4f166ac7aa60af",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave5/reports/Search_50.md": {
+        "sha256": "5dbbb5ed4b8ef109b8e9489a3f63958adc21fa37dec309a14c846b816b9f231f",
+        "relevant": [
+          "| V11 | 无权重构造的推理模型模板 | 验证写满所有参数与常量，否则不能运行。待证。 |"
+        ]
+      }
+    },
+    "W06": {
+      "experiments/innovation2-cross-wave6/reports/Native_Slicing_Evidence.md": {
+        "sha256": "c807664bbbf628ee1b22dce62f0af7c134f86f494eaad697e9824ec3e765e5f4",
+        "relevant": [
+          "CPU 每次核对 720 条，包含 Q01 的 384 条、Q07 开发的 144 条以及 192 条短序列或格式挑战。两个冷进程交替顺序的比较均为 720/720 相同，原生通过数为 572。切片校验器的 CPU 就绪中位数提前 **1.90 秒**。GPU 用现有 24 个开发组成复现第五轮发现的等待，复用组成是刻意控制输入与 B3 工作量，结果属于开发消融。每组对照固定共享快版、只切片以及切片加等价加载三个独立冷进程。候选和重构预算均为三个。三个臂之间 72/72 个原生成请求及其 CIF 摘要完全一致。"
+        ]
+      },
+      "experiments/innovation2-cross-wave6/reports/Research_Progress.md": {
+        "sha256": "4985501350c84c77021cf3173cecd95b669497359c4c0cd113c25bbb73b42356",
+        "relevant": [
+          "| 1 | [周期图联合编辑](../../innovation2-cross-wave1/reports/Search_50.md) | CPU 开发 161 → 170；4090 新开发复验相对同六候选吞吐 +6.06%；六组正式只有 3/6 过线。 [正式验收](../../innovation2-cross-wave1/reports/Formal_Decision.md) |"
+        ]
+      },
+      "experiments/innovation2-cross-wave6/reports/Search_50.md": {
+        "sha256": "ea83307fe960b9139795276728791ab71397c55a94cda30ef710fb8b145a7d44",
+        "relevant": []
+      }
+    },
+    "W07": {
+      "experiments/innovation2-cross-wave7/reports/Search_50.md": {
+        "sha256": "62f6775af9db6f230c00402dc8fa1ed04c51450060157ba5193c2d043211a101",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave7/reports/Trigger_Decision.md": {
+        "sha256": "770e7dbd87263da4ef8272307f924c0b9edb90934c74686ef60f5d69fc238d83",
+        "relevant": [
+          "同六对照交付 57。商图门控为 57，合并吞吐 **−4.93%**。逐槽保护为 56，合并吞吐 **−6.83%**。两种门控各有四个置换后的提议实际进入 B3，真实端点没有带来足量净增。第七轮 **STOP**，本轮正式六组不启用。筛查已进入第八轮，以两个实际可见的短前缀做选择并保留原类。 [12次合规运行](../raw/audit-dev-verified.json) · [仅供审计的先导](../raw/audit-dev.json) · [下一轮50项](../../innovation2-cross-wave8/reports/Search"
+        ]
+      }
+    },
+    "W08": {
+      "experiments/innovation2-cross-wave8/reports/Decision.md": {
+        "sha256": "052974dc76d4d41f152c5a3617a50073c98a5777c381492fd53273be5e24a6bd",
+        "relevant": [
+          "比较置换和原声明的 32 个自由词元前缀，只有颜色商图 WL 类增加且原有规范周期图类全部保留，才切换后三槽中的部分槽。保留选中分支的 KV 状态并继续生成。备选前缀在出现 EOS 前终止，任何已完成的原提议均保留。审计确认每组成仍只有六条最终提议，B3 仍限三个槽。固定共享快版沿用其历史真实三提议设置。",
+          "**STOP。** 两个开发门槛均未通过，正式六组未启动。下一轮实测把判定提前到第一个自由词元之前，检验能否免去试探生成。 [50 项前缀筛查](Search_50.md) · [逐组原始审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave8/reports/Search_50.md": {
+        "sha256": "83d3dc12f07ffaf2e2f3f2557097d77de425c1644022a4c9fd4e22940dbf87ad",
+        "relevant": [
+          "| V02 | 有序边词元 | 规范周期图 | 8 | 11 | 11 | 是 |",
+          "| V07 | 固定站点边多重集 | 规范周期图 | 9 | 12 | 12 | 是 |",
+          "| V11 | 规范周期图 | 有序边词元 | 8 | 11 | 11 | 是 |",
+          "| V12 | 规范周期图 | 规范周期图 | 10 | 18 | 18 | 是 |",
+          "| V13 | 规范周期图 | 颜色商图 WL | 10 | 18 | 18 | 是 |",
+          "| V14 | 规范周期图 | 固定站点边多重集 | 9 | 12 | 12 | 是 |",
+          "| V15 | 规范周期图 | 元素对与位移维数 | 10 | 16 | 16 | 是 |"
+        ]
+      }
+    },
+    "W09": {
+      "experiments/innovation2-cross-wave9/reports/Decision.md": {
+        "sha256": "c61b37105fc0703c4579ba4d15f1375686b67a66948d126ec7fae90994996dec",
+        "relevant": [
+          "**STOP。** 正式六组封存。下一轮将原视图和备选视图放在同一次预填中，计算元素对／自环的预期覆盖增量，复用初始 KV。 [CPU 的 50 项筛查](Search_50.md) · [4090 原始审计](../raw/audit-dev.json) · [第十轮锁定规则](../../innovation2-cross-wave10/config/rule.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave9/reports/Search_50.md": {
+        "sha256": "933c6db971aa58eea468b12c7a878dd681b73d9b7c991d03f962f2a76bad2e28",
+        "relevant": []
+      }
+    },
+    "W10": {
+      "experiments/innovation2-cross-wave10/reports/Decision.md": {
+        "sha256": "72d895aad0131821c45bd01f96c5da3a9fd12f9a8856a98294005c4e34ae2c9e",
+        "relevant": [
+          "**STOP。** 正式六组未启动。后续受保护的置换入槽实验直接检验合格生成候选能否带来新的有效交付。 [50项筛查](Search_50.md) · [逐组审计](../raw/audit-dev.json) · [跨轮候选入槽损失](../raw/admission-attribution.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave10/reports/Search_50.md": {
+        "sha256": "302f87630e8239eb64832e63d4211dd0f42593889e4fd0ee254ebfb515c44948",
+        "relevant": []
+      }
+    },
+    "W11": {
+      "experiments/innovation2-cross-wave11/reports/Decision.md": {
+        "sha256": "4e83d074c6790aeae40597b867dc9a40a916b3666702f13eb0b68fd5943cecfc",
+        "relevant": [
+          "**STOP。** 保护 B 组的机制已复现。开发组的数量、吞吐与合理性护栏未同时通过，正式六组未启用。下一轮转向相同物理起点下的声明重排，减少改序时对首条出边源原子的同时干预。 [50项筛查](Search_50.md) · [4090审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave11/reports/Search_50.md": {
+        "sha256": "7ed699200f2ef03499bc7fd54df12ee17857a74af76e1fdfce6c1f62ad46604c",
+        "relevant": [
+          "对已生成的周期图计算十种多重集 Jaccard 差异，交叉五个边际距离阈值。只有相同的三条请求按同一顺序曾被实际重构并交付时，才能查表得到冻结 D4 的结果。缺少联合端点记录的目标标记 UNKNOWN。假设 UNKNOWN 全满额时可得到数学上的宽松上界，未用于放行正式组。",
+          "选择元素对边多重集，采用仍有相同乐观上界和已记录 B 保留的保守 0.20 边际。旧 B 的已重构三条原始请求和顺序完全保留。此规则在 24 个旧组成中有 13 个混合三元组没有实际端点，其真正贡献只能由新运行确定。 [50项原始数据](../raw/screen.json) · [锁定规则](../config/rule.json)"
+        ]
+      }
+    },
+    "W12": {
+      "experiments/innovation2-cross-wave12/reports/Decision.md": {
+        "sha256": "8fd489080b8fb8894125dba1187335c2f65c86acba334fbe4e0af958d189ea38",
+        "relevant": [
+          "**STOP。** 数量通过，吞吐和质量护栏未通过，正式六组仍封存。 [50项CPU筛查](Search_50.md) · [RTX 4090逐组原始审计](../raw/audit-dev.json) · [逐组成收益与耗时归因](../../innovation2-cross-wave13/raw/screen.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave12/reports/Search_50.md": {
+        "sha256": "1661fb8e2e52100957cd8fd4435bc5dd2f672e52fe0f3681e0f32ac4ee418b09",
+        "relevant": []
+      }
+    },
+    "W13": {
+      "experiments/innovation2-cross-wave13/reports/Decision.md": {
+        "sha256": "f25aff966c522f35378216078049dbcc1658b829e12a76f1ffeec4e3033d5361",
+        "relevant": [
+          "**STOP。** 历史回放的数量幅度未能得到独立验证，吞吐也未过门。正式六组保持封存。下一轮检查冻结权重对同一原子多重集不同声明顺序的逐位置似然，检验能否提前识别会损害结构质量的置换。 [50项筛查与完整端点](Search_50.md) · [RTX 4090 逐组审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave13/reports/Overview.md": {
+        "sha256": "a66e0e1112dae678861b9431ba733a613f989cccdc586ac6450af86a70cfcba6",
+        "relevant": [
+          "| 7 | 商图门控 · [第7轮证据](../../innovation2-cross-wave7/reports/Trigger_Decision.md) | 57 → 57 | +0.00% | -4.93% | 通过 | STOP |",
+          "| 8 | 双视图前缀 · [第8轮证据](../../innovation2-cross-wave8/reports/Decision.md) | 62 → 64 | +3.23% | -1.99% | 通过 | STOP |",
+          "| 9 | 首词元支持比例 · [第9轮证据](../../innovation2-cross-wave9/reports/Decision.md) | 59 → 59 | +0.00% | -5.04% | 通过 | STOP |",
+          "| 10 | 同批预填的首边覆盖 · [第10轮证据](../../innovation2-cross-wave10/reports/Decision.md) | 59 → 59 | +0.00% | -5.25% | 通过 | STOP |",
+          "| 11 | 第 5 槽保护与置换入槽 · [第11轮证据](../../innovation2-cross-wave11/reports/Decision.md) | 54 → 53 | -1.85% | +4.87% | 未通过 | STOP |",
+          "| 12 | 同一物理起点的声明置换 · [第12轮证据](../../innovation2-cross-wave12/reports/Decision.md) | 56 → 60 | +7.14% | +2.53% | 未通过 | STOP |",
+          "| 13 | 更严格的首边碰撞门控 · [第13轮证据](../../innovation2-cross-wave13/reports/Decision.md) | 57 → 58 | +1.75% | -2.48% | 通过 | STOP |"
+        ]
+      },
+      "experiments/innovation2-cross-wave13/reports/Search_50.md": {
+        "sha256": "f4b032be1cffc6b8e7e01b2dc70db8c66ab9136f67daa3b3b2cb0a344bbff62d",
+        "relevant": []
+      }
+    },
+    "W14": {
+      "experiments/innovation2-cross-wave14/reports/Decision.md": {
+        "sha256": "7c35f71d1954dea040dd3f891da9db24ceff8784431acd66dbd92042a1a618fd",
+        "relevant": [
+          "**STOP，保留候选算法。** 正式六组未启用。第十五轮只变更曾独立验证过的等价启动，使用真正四臂在新组成隔离耗时成本。 [50项似然筛选](Search_50.md) · [4090完整结果](../raw/audit-dev.json) · [下一轮延迟敏感性](../../innovation2-cross-wave15/raw/screen.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave14/reports/Search_50.md": {
+        "sha256": "c323b660f84c513784860d1217f48221e4e19b301628f8653ec6371edb6ed0d9",
+        "relevant": []
+      }
+    },
+    "W15": {
+      "experiments/innovation2-cross-wave15/reports/Decision.md": {
+        "sha256": "b35f4034b7808308558f3199f296e26b4ccf7b37f3092c6d6a3d5dbf8cb0bd6c",
+        "relevant": [
+          "**STOP。** 复验的合格提议完全等价，未能获得稳定的数量增量和开发吞吐。正式六组未启用。 [50项时钟敏感性](Search_50.md) · [完整逐组结果](../raw/audit-dev.json) · [相同请求阶段归因](../raw/startup-attribution.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave15/reports/Search_50.md": {
+        "sha256": "ddf69759d82023291666b53dad226678eaad1660aebd4773baefe963b8a281ac",
+        "relevant": []
+      }
+    },
+    "W16": {
+      "experiments/innovation2-cross-wave16/reports/Decision.md": {
+        "sha256": "69d4a420a6211643a8534b799b50a46ae8d8fb79972c810323639de9fffacbe2",
+        "relevant": [
+          "**STOP。** 最优边权／次序把累计 L1 电压减少 581，改写 266 个图。在 96 对代表记录中，环路周期表示 96 对精确相等。95 对成功得到的晶格度量和初始边坐标也精确相等。剩余一对无法恢复上述两个量，仍为 UNKNOWN。现有证据已说明边电压减少本身没有提供新的重构初值。没有依据为这个代理增量增加 RTX 4090 或 B3 预算。下一轮改为在生成时对齐不同声明视图的端点概率，算法介入早于 B3。 [50项与日志](Search_50.md) · [原始配对](../raw/screen.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave16/reports/Search_50.md": {
+        "sha256": "946d2ab672dfdaec8d5faf69395ff6e450cdd44036fe031939cf9193d4479b67",
+        "relevant": []
+      }
+    },
+    "W17": {
+      "experiments/innovation2-cross-wave17/reports/Decision.md": {
+        "sha256": "a2ac6dec1bb4f788008750871148bfdd051760c2d3a1cd36b60f6ccf4404d38e",
+        "relevant": [
+          "保留同起点声明置换、一次提示预填和三个原声明槽。解码首个动作前，把备选声明的端点概率映回同一物理原子索引。以原声明分布为参照，对备选声明做有限对数比校准，之后仍由冻结 C2 合法掩码和原采样器裁决。没有增加模型前向或重构候选。未校准版仅去掉第一步概率校准，其余一致。",
+          "**正式结论为 STOP，原子声明置换尚不够作为已通过的创新点 2。** C2、B3、E3、D4 和 checkpoint 冻结，R2 没有变动。按照用户要求继续新一批，正式组的结构结果不会进入后续开发选择。 [50项筛查](Search_50.md) · [六组原始统计与差额](Formal_Results.md) · [开发审计](../raw/audit-dev.json) · [正式首动作检查](../raw/first-action-audit-formal.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave17/reports/Formal_Results.md": {
+        "sha256": "5b4bb0a177cb11972605c183e551b8d8f5314eabcded92f0e158359ce3cfce42",
+        "relevant": [
+          "- 未校准置换 **STOP**，3/6 组严格超过固定共享 10%。六组合计合理总数 139 → 139，联合属性命中唯一数 69 → 71。",
+          "- 首动作校准 **STOP**，3/6 组严格超过固定共享 10%。六组合计合理总数 139 → 139，联合属性命中唯一数 69 → 74。"
+        ]
+      },
+      "experiments/innovation2-cross-wave17/reports/Search_50.md": {
+        "sha256": "07f8f706e9ad3c5e67551de72f611a0948b0d055d5853e8f5df23703e90e42c6",
+        "relevant": []
+      }
+    },
+    "W18": {
+      "experiments/innovation2-cross-wave18/reports/Decision.md": {
+        "sha256": "0be83380139f75962c70ee62c32a5f3bdb484d62522a67df50bb6e94bbe65f0c",
+        "relevant": [
+          "**STOP。** 在历史开发的 24 个组成上，最强配置的平均首边类期望增量为 0.01163。按与冻结采样器一致的词表顺序和共享随机带，先算出至少一条候选改变首边平移 Token 的概率。即使此类组成随后都满额，50 项里最宽的条件期望也只增加 **0.172 份合理唯一 CIF**。该数依赖已观察到的首边端点和 CPU 概率，不能外推成未知组成的严格收益上界。开发证据不足以追加 GPU 或 B3 重构。 [50项筛查](Search_50.md)"
+        ]
+      },
+      "experiments/innovation2-cross-wave18/reports/Search_50.md": {
+        "sha256": "503d9c8a9d0eb728a278990dffb055b0d164cc01a1ae70dc370d66777c5fb4e1",
+        "relevant": []
+      }
+    },
+    "W19": {
+      "experiments/innovation2-cross-wave19/reports/Decision.md": {
+        "sha256": "07e1a6357d5722949979f63da5a386e0e519db93f1b6a2c1c170e03abeeca1b5",
+        "relevant": [
+          "**STOP。** 真实算法节省了 Transformer 生成调用耗时，但该系统的正式开发双门槛未通过，正式六组不启动。 [50项CPU数值对照](Search_50.md) · [4090完整对照](../raw/audit-dev.json) · [实际阶段时间差](../raw/timing-audit.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave19/reports/Search_50.md": {
+        "sha256": "fb938d6da35a0e406e140b740eb0cbbbd11ed7ee2559e9b549acc4c410302c99",
+        "relevant": []
+      }
+    },
+    "W20": {
+      "experiments/innovation2-cross-wave20/reports/Decision.md": {
+        "sha256": "bfbbb94bec99edd621fe64aedf744e2b3be6d25e32e4b81cf0460db403f4d18d",
+        "relevant": [
+          "**STOP。** 对 24 个开发组成重算真实的端点与平移 Token 联合概率。首边期望覆盖增量最大为每组成约 0.065 类。50 种规则中，在任何首边被改动的组成随后都满额的假设下，相对现有置换的 61 份实际交付，最大的条件期望增量是 **1.425 份**。达到 5% 期望相对增量需超过 3.05 份。现有计算还未扣除枚举条件分布产生的额外前向开销。由于没有端点收益证据，本轮无新的 B3 重构或 GPU 验收。 [50项规则与计算](Search_50.md)"
+        ]
+      },
+      "experiments/innovation2-cross-wave20/reports/Search_50.md": {
+        "sha256": "12de977e074f0b64e16e7c77057b3478662e028ee24ee02b55780dc93d94d653",
+        "relevant": [
+          "在第十七轮开发组成上，对实际声明视图重跑冻结 Transformer。不按旧样本的真实目标边决定生成。枚举每个原生 Top-p 支持的首端点，获得条件平移分布并形成同一物理编号下的首边联合分布。十种分布校准各五档强度。原声明锚点、合法支持、六候选及三个重构槽保留。"
+        ]
+      }
+    },
+    "W21": {
+      "experiments/innovation2-cross-wave21/reports/Decision.md": {
+        "sha256": "d4a4fd08d4dcceb4d5120e5883fcdd1cdc302bef6727716553d0413cbfcbb2b7",
+        "relevant": [
+          "**STOP**。开发双门未通过，正式组封存。 [CPU 50 项](Search_50.md) · [RTX 4090 审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave21/reports/Search_50.md": {
+        "sha256": "1a106d8483e4e7b884b2f0329eca2a11e8579e95d0a2dbbe2200568f48511787",
+        "relevant": []
+      }
+    },
+    "W22": {
+      "experiments/innovation2-cross-wave22/reports/Decision.md": {
+        "sha256": "c8eebf2e69c2c5e89acff26d3d63754a1e821d7311ef659d55a4b73b5e8caa2b",
+        "relevant": [
+          "**STOP。** 保留定义、脚本和原始激活记录。无新 B3 或 RTX 4090 计时。GPU 预算交给中段相似触发的短时采样窗口。 [50 项历史试验](Search_50.md) · [逐规则数量上界](../raw/panel-quantity-bound.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave22/reports/Search_50.md": {
+        "sha256": "248f3a65401316c285dac1a274225161a3e6576c2223b10cbb58a4a17aea514d",
+        "relevant": []
+      }
+    },
+    "W23": {
+      "experiments/innovation2-cross-wave23/reports/Decision.md": {
+        "sha256": "250b9bb49033ff3ca4582f5413b34d07dd484a5951e67e6cbadec4ba876725e6",
+        "relevant": [
+          "**STOP**。新组成开发的数量和吞吐门均未过，正式六组未启用。 [50 项 CPU 记录](Search_50.md) · [4090 原始审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave23/reports/Search_50.md": {
+        "sha256": "89a2ed95cc7fa958d45cb85d2f5d6b5fdeca4b41d3ab6951880f931e7009f4e1",
+        "relevant": []
+      }
+    },
+    "W24": {
+      "experiments/innovation2-cross-wave24/reports/Decision.md": {
+        "sha256": "1b07a8b26bd0b0c1bbf9e7403a64aca5011568be78fff9344d65589625fb94b3",
+        "relevant": [
+          "**STOP**。无独立 GPU 或新 B3 结果。保留 CPU 算法、逐组诊断和条件上界。 [50 项 CPU 筛查](Search_50.md)"
+        ]
+      },
+      "experiments/innovation2-cross-wave24/reports/Search_50.md": {
+        "sha256": "820a98d74686ac98907605e1edf75b05dce6053babdfd0b34225781f770a9a46",
+        "relevant": []
+      }
+    },
+    "W25": {
+      "experiments/innovation2-cross-wave25/reports/Decision.md": {
+        "sha256": "78f4d2b7508347125f50bc86c8955ddf17aa052031d49be44bf8c81ba7d897aa",
+        "relevant": [
+          "**STOP**。无新 B3 或 4090 结果。转入第 26 轮候选内部周期边重复，因后者另外触及历史真实失败候选。 [50 项 CPU 筛查](Search_50.md)"
+        ]
+      },
+      "experiments/innovation2-cross-wave25/reports/Search_50.md": {
+        "sha256": "3c22b0876a79834e9d9d3660dd629a8726b93e26f0b43400f767e90f91c6dcb0",
+        "relevant": []
+      }
+    },
+    "W26": {
+      "experiments/innovation2-cross-wave26/reports/Decision.md": {
+        "sha256": "1ff42ab0561ee12b0a4884b777bcfe94b4ca4f156dc728a6f596af07dfb40ea9",
+        "relevant": [
+          "**STOP**。 [50项CPU记录](Search_50.md) · [4090独立配置与审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave26/reports/Search_50.md": {
+        "sha256": "1fc1e3585ef22a94d80efffd14945a16686ff9e8609c0d0947dd98033cfb9214",
+        "relevant": []
+      }
+    },
+    "W27": {
+      "experiments/innovation2-cross-wave27/reports/Decision.md": {
+        "sha256": "e1113d94b68a54e2e6984b79013c2958b7fc9f9e8b66584c78d75a1299899a9b",
+        "relevant": [
+          "**STOP**。两项开发门未过。下一轮测试 Transformer 中段的注意力历史掩码。 [50项CPU记录](Search_50.md) · [4090独立审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave27/reports/Search_50.md": {
+        "sha256": "8dc5ded59ef2c777992edd9cc7ed042aed60694f9c5c8f8be7f0266024ae1511",
+        "relevant": [
+          "只在冻结模型可观察的中段状态计算。保持原随机带，对照实际下一动作，并记录触发组成的数量空间。未真实重构的三维结果保持 UNKNOWN。 [逐组原始CPU数据](../raw/screen.json)"
+        ]
+      }
+    },
+    "W28": {
+      "experiments/innovation2-cross-wave28/reports/Decision.md": {
+        "sha256": "3474a39af0efc77a30251bb8585438f2ad6f5a92d5501c8c22e6c0baddd9471d",
+        "relevant": [
+          "在 50 项 CPU 测试后，选择在第四十八个自由词元遮蔽最多六条较旧的、同一元素对的已完成边。保留最近三条边，八词元后恢复全上下文。C2 一直读取完整图和词元，无附加模型前向，不改原随机带，不增加候选或重构预算。对三组新组成和三个种子完成独立配对。加载预检有一个参数传递错误，修复后的全部运行从冷启动计时，预检不计入任何结果。",
+          "**STOP**。数量、吞吐、质量护栏均未同时通过开发关口。没有启用正式六个组。 [50项真实数值预筛](Search_50.md) · [4090冷启动审计](../raw/audit-dev.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave28/reports/Search_50.md": {
+        "sha256": "ad777a82735af74998cb588e97acbee72147f0fa8673bbd5e9deb0b94cdfd05f",
+        "relevant": [
+          "只在冻结模型可观察的中段状态计算。保持原随机带，对照实际下一动作，并记录触发组成的数量空间。未真实重构的三维结果保持 UNKNOWN。 [逐组原始CPU数据](../raw/screen.json)"
+        ]
+      }
+    },
+    "W29": {
+      "experiments/innovation2-cross-wave29/reports/Decision.md": {
+        "sha256": "eccac9ca6d5f6b1d3b9b53eea411c07d17f58e90daf57f58225c65231b582484",
+        "relevant": [
+          "按同时可见的证据工作。结束的候选只提供由生成边直接识别的连接与周期秩代理。对仍在生成中段且其当前图大部分落入已结束图的候选，比较其原随机带下一端点与图之外另一个 C2 合法端点。没有在 EOS 或重构后动已完成候选。",
+          "**STOP**。本轮没有新增 GPU 或 B3 请求，C2、B3 和 R2 保持。 [50 项实际级别回放](Search_50.md)"
+        ]
+      },
+      "experiments/innovation2-cross-wave29/reports/Middle_Decode_Overview.md": {
+        "sha256": "c4c9922c1da728361451a76fe712fead900f11e19445871df89fe2b0d9a08d78",
+        "relevant": [
+          "| 21 | 整数绕行秩引导 · [记录](../../innovation2-cross-wave21/reports/Decision.md) | 52 → 52 | 90.31／83.51 | -7.53% | STOP |",
+          "| 23 | 相似分支的短时窗口 · [记录](../../innovation2-cross-wave23/reports/Decision.md) | 58 → 58 | 93.88／86.10 | -8.29% | STOP |",
+          "| 26 | 候选内部精确周期边重复纠正 · [记录](../../innovation2-cross-wave26/reports/Decision.md) | 55 → 55 | 86.12／86.61 | +0.57% | STOP |",
+          "| 27 | 非主模态概率保留 · [记录](../../innovation2-cross-wave27/reports/Decision.md) | 58 → 60 | 96.46／92.89 | -3.70% | STOP |",
+          "| 28 | Transformer 注意力历史掩码 · [记录](../../innovation2-cross-wave28/reports/Decision.md) | 58 → 60 | 97.46／97.79 | +0.33% | STOP |"
+        ]
+      },
+      "experiments/innovation2-cross-wave29/reports/Search_50.md": {
+        "sha256": "a2a1efd1c750bc8139b411260cd02d4e97f7e86f83a6b08a08cab53e4fb931ca",
+        "relevant": []
+      }
+    },
+    "W30": {
+      "experiments/innovation2-cross-wave30/reports/Decision.md": {
+        "sha256": "41d5bff638078e10cdca1867e10df0330c8e970366fbc1155db7253b491a9c8d",
+        "relevant": [
+          "**STOP**。没有开启 GPU 或 B3 重放，也没有把一次下游三维未知的改动记成合理唯一 CIF。 [50 项概率对照](Search_50.md)"
+        ]
+      },
+      "experiments/innovation2-cross-wave30/reports/Search_50.md": {
+        "sha256": "5155f51615c7f4994050f9ba131e90b6a90238d11870cfa7c5ca216d563d949c",
+        "relevant": []
+      }
+    },
+    "W31": {
+      "experiments/innovation2-cross-wave31/reports/Cross_Stage_Decode_Overview.md": {
+        "sha256": "673f18e7dfe0e050e42cf7cf624388ed7f6dfb52c62f3703bfa39f4aed4d77a6",
+        "relevant": [
+          "在 Q07 的图规范化口径下，第 31–33 轮开发集的重复候选数分别为 32→32、29→29、46→46。三个方法合计改变了 22 条实际生成轨迹，其中 20 条改变了规范化图键、6 条进入 B3。在 72 个组成的逐池口径下，也没有一个候选池的重复候选数发生变化。第 33 轮联合属性命中少一份。这个结果说明本批方法可以改变词元路径，但目前缺少周期图去重和端到端收益证据。 [第 31 轮](Decision.md) · [第 32 轮](../../innovation2-cross-wave32/reports/Decision.md) · [第 ",
+          "后续第 34 轮沿用冻结模型，并对归档序列重新计算真实采样支持。50 种多阶段规则中，最强者能触及 3 个旧 Oracle 未满额的组成。就算这三个组成全补满，生成增量也只有 4 份，相对旧实际交付 161 份为 2.48%。每条路径第一次实际分叉之后是否有效仍缺新重构证据。 [第 34 轮首个分叉审计](../../innovation2-cross-wave34/reports/First_Departure.md)",
+          "第 35 轮把首次协同提前，CPU 乐观空间达到 17 份。4090 上实际改变了 41 条候选的规范化周期图。重复候选从 24 条增至 28 条，两处 D4 的一增一减相互抵消。真实结果表明，首次分叉上界只能说明干预可触达的空间。 [第 35 轮冻结概率审计](../../innovation2-cross-wave35/reports/First_Departure.md) · [第 35 轮 GPU 数据](../../innovation2-cross-wave35/reports/Decision.md)",
+          "第 36 轮保住两条由前缀图选出的锚分支，54 条候选的规范化图键发生变化。24 个组成逐池核对，周期图重复数量持平。D4 在 JVASP-19841 多交付一份，在 JVASP-16528 少交付一份，联合属性命中增加一份。第 35–36 轮使用不同组成，各自与自己的两条基线配对。 [第 36 轮 CPU 筛查](../../innovation2-cross-wave36/reports/First_Departure.md) · [第 36 轮 GPU 数据](../../innovation2-cross-wave36/reports/Decis"
+        ]
+      },
+      "experiments/innovation2-cross-wave31/reports/Decision.md": {
+        "sha256": "1d338b664185d1b0923af6561e56593069814417f2c08387ab5b1c179b3080af",
+        "relevant": [
+          "# 第 31 轮　按周期图相似度分组的多阶段随机流耦合",
+          "原生解析通过 143→143。Q07 的固定编号、平移规范化和符号坐标轴变换口径下，规范化周期图重复候选为 32→32，重复对 86→86。",
+          "**开发判定 STOP**。交付量与端到端吞吐均须相对等预算原六候选分别严格超过 5%，且质量护栏通过。未达门槛的轮次不使用正式持出组成。正式验收对比固定共享快版，六个组分别严格超过 10%。"
+        ]
+      },
+      "experiments/innovation2-cross-wave31/reports/Reproduction.md": {
+        "sha256": "913930f917ffc5ec3675c15ceb26236953c352feb7b8e4fbe5994dc481328452",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave31/reports/W27_Throughput_Attribution.md": {
+        "sha256": "4b531b583269cafeedaf0eba38bb3437784d91d2a5e834b721d5b873768f8b50",
+        "relevant": [
+          "两份增量各来自一个组成。B 组 JVASP-16659 和 C 组 JVASP-68454 均从 2 份变为 3 份。这两组最后交付 D4 的组成分别为 JVASP-116887 和 JVASP-15930，两个增量组成均未决定整组结束时间。它们在两臂中都重构出三份合理 CIF，E3 分组从 0、0、1 变为 0、1、2，新增交付来自减少重复。",
+          "- **A 组**的最后 D4 组成由 JVASP-100834 换为 JVASP-22346。窗口方案中 JVASP-22346 的关键 B3 输入与基线存在字节完全相同的请求。该请求的计算回执用时由 1.483 秒增至 3.038 秒。两臂关键请求的转换与重构阶段用时相差约 1.63 秒，包含 relax 嵌套用时。两个嵌套计时不可相加。"
+        ]
+      }
+    },
+    "W32": {
+      "experiments/innovation2-cross-wave32/reports/Decision.md": {
+        "sha256": "309d93df67e7d44dce027e17f4599b38b6957100bcd3f5313dd9348f474dcb11",
+        "relevant": [
+          "# 第 32 轮　按周期图状态调整采样区间顺序",
+          "在相同四个检查点，根据各分支的部分周期图和同组历史，调整随后 24 个位置的端点与周期位移的 CDF 顺序。模型输出的每个词元仍有原来的概率，Top-p 和 C2 合法掩码继续在同一位置应用。50 项 CPU 检查比较 10 组图特征与 5 种自身和同伴特征权重，使用受控分类分布衡量动作分离。",
+          "原生解析通过 137→137。Q07 的固定编号、平移规范化和符号坐标轴变换口径下，规范化周期图重复候选为 29→29，重复对 78→78。",
+          "**开发判定 STOP**。交付量与端到端吞吐均须相对等预算原六候选分别严格超过 5%，且质量护栏通过。未达门槛的轮次不使用正式持出组成。正式验收对比固定共享快版，六个组分别严格超过 10%。"
+        ]
+      }
+    },
+    "W33": {
+      "experiments/innovation2-cross-wave33/reports/Decision.md": {
+        "sha256": "4e176cdf9c418a9c84ee4689bf3fd083c69719876a9bea2f2c3edb3247cba4ec",
+        "relevant": [
+          "原生解析通过 141→141。Q07 的固定编号、平移规范化和符号坐标轴变换口径下，规范化周期图重复候选为 46→46，重复对 122→122。",
+          "**开发判定 STOP**。交付量与端到端吞吐均须相对等预算原六候选分别严格超过 5%，且质量护栏通过。未达门槛的轮次不使用正式持出组成。正式验收对比固定共享快版，六个组分别严格超过 10%。"
+        ]
+      }
+    },
+    "W34": {
+      "experiments/innovation2-cross-wave34/reports/First_Departure.md": {
+        "sha256": "24b1e6709c64e0403532ac674ad212b761103de770911b0abb6c3d6878dfe274",
+        "relevant": []
+      }
+    },
+    "W35": {
+      "experiments/innovation2-cross-wave35/reports/Decision.md": {
+        "sha256": "ad3c108d4613d3fbfb33dfb9a81f5c04b098f13aed889cddfc93a9a829353f63",
+        "relevant": [
+          "在第 8、32、56、80 个自由词元后重新编组。每组保留一条锚分支，按照已生成的周期图分组，联合调配同组其他分支接下来的 24 个随机数。50 项 CPU 检查使用真实的冻结模型分类概率，并筛选可实际改变旧前缀延续的候选规则。",
+          "原生解析通过 142→140。Q07 的固定编号、平移规范化和符号坐标轴变换口径下，规范化周期图重复候选为 24→28，重复对 56→65。",
+          "**开发判定 STOP**。交付量与端到端吞吐均须相对等预算原六候选分别严格超过 5%，且质量护栏通过。未达门槛的轮次不使用正式持出组成。正式验收对比固定共享快版，六个组分别严格超过 10%。"
+        ]
+      },
+      "experiments/innovation2-cross-wave35/reports/First_Departure.md": {
+        "sha256": "551b07dd20ece643e53444033ae40263db246eb64d04db074256468362909073",
+        "relevant": []
+      }
+    },
+    "W36": {
+      "experiments/innovation2-cross-wave36/reports/Decision.md": {
+        "sha256": "0a22e7fd89d9c0271fa2bff186edb88e5b960d1ea2586e56c0baa13667e93e3b",
+        "relevant": [
+          "# 第 36 轮　保护周期图锚分支的多阶段协同",
+          "原生解析通过 140→141。Q07 的固定编号、平移规范化和符号坐标轴变换口径下，规范化周期图重复候选为 18→18，重复对 49→49。",
+          "**开发判定 STOP**。交付量与端到端吞吐均须相对等预算原六候选分别严格超过 5%，且质量护栏通过。未达门槛的轮次不使用正式持出组成。正式验收对比固定共享快版，六个组分别严格超过 10%。"
+        ]
+      },
+      "experiments/innovation2-cross-wave36/reports/First_Departure.md": {
+        "sha256": "cad3c9ab0679d7a318757ab39d234f9dba918213b41cda42e5d61c5af90d4ff0",
+        "relevant": []
+      }
+    },
+    "W37": {
+      "experiments/innovation2-cross-wave37/reports/Decision.md": {
+        "sha256": "fb8d1eddc853158b6be787b2c39f9f4f9d97857caf60b50b4208fb31959d4753",
+        "relevant": [
+          "规范化周期图重复候选 **16→9**，有 26 条轨迹改动，12 条进入实际 B3。合理且唯一的联合属性命中 32→32。交付量和吞吐分别变化 +3.64%、+3.63%。",
+          "**开发判定 STOP**。正式六组使用既有固定快版门槛，开发双项未过的运行不使用正式划分。",
+          "[50 项文献与逐项筛查](Mechanism_Screen.md) · [旧路线排除](Exclusion_Ledger.md) · [4090 完整统计](../raw/audit-dev.json) · [CPU 机会筛查](../raw/crossover-screen.json) · [模型组合估计](../raw/portfolio-screen.json) · [周期图重复](../raw/canonical-audit.json)"
+        ]
+      },
+      "experiments/innovation2-cross-wave37/reports/Exclusion_Ledger.md": {
+        "sha256": "a2cd8362a0f1bf319914078049a568859753b4adb8b0307c24d3aca254597ca8",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave37/reports/Mechanism_Screen.md": {
+        "sha256": "45c60d5f454f4f6670e4170d32b3e77f98126c875b1f1718659eacf2b88491aa",
+        "relevant": [
+          "| 37-13 | 图编译 | **等式饱和及商类提取**。对多个图重写规则共同闭包，提取生成期可复用的等价证书 | 不允许用周期图等价代替KV等价。作为解析证书单独使用不产生额外交付 | 文献与本地证据筛查 | [egg](https://dl.acm.org/doi/10.1145/3434304) |"
+        ]
+      },
+      "experiments/innovation2-cross-wave37/reports/Reproduction.md": {
+        "sha256": "5aa4b04378382f07f5753eef115acdbc19819c6106271844f0aac14c1c16fc4f",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave37/reports/Waves_37_39_Overview.md": {
+        "sha256": "4b0ad74843c656954431fcba6886b7961075d3596a89c1a7a11a620edf149729",
+        "relevant": [
+          "| 39 | 按周期图状态迁移活轨迹到另一冻结检查点 | 58→58，0.00% | 103.42→97.40 CIF/min，−5.83% | −0.48% | 开发未过 |",
+          "第 37 轮把候选池中的规范化周期图重复从 16 降至 9，两份 D4 增量分别来自 JVASP-117693（0→1）和 JVASP-56634（2→3）。B 组交付量持平且吞吐相对等预算基线下降 8.45%。按这一轮 55 份的基线，开发数量线至少需要 58 份。若交付 58 份，端到端耗时还必须严格低于约 36.64 秒。本次交付为 57 份、36.487 秒。 [第 37 轮完整报告](Decision.md) · [机制台账](Mechanism_Screen.md)"
+        ]
+      }
+    },
+    "W38": {
+      "experiments/innovation2-cross-wave38/reports/Decision.md": {
+        "sha256": "94c703aca118b85c74c9a93634669f2dc1a8ab5750f86f384e706548f3c372d7",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave38/reports/Mechanism_Screen.md": {
+        "sha256": "def1821a033b1dcd0a768d51213748a3c02754494113041f43264aec7bf926ce",
+        "relevant": [
+          "| 38-07 | Transformer推理 | **单神经元因果定位和门控**。用可重构重复病例定位重复子图生成的FFN通道，按图状态门控 | 需要真实反事实证据避免把节点编号偏好当作生成机制，现有日志不具备该证据 | 文献和本地准入筛查 | [Knowledge Neurons](https://aclanthology.org/2022.acl-long.581/) |",
+          "| 38-13 | Transformer任务 | **可逆文本中部补全训练**。把部分周期图缺口显式放进条件，补全缺边 | 原模型只因果续写，未经FIM训练直接把完整后缀作为前缀会改任务 | 需训练，未放行 | [Fill-in-the-Middle](https://arxiv.org/abs/2207.14255) |",
+          "| 38-18 | 解码搜索 | **截断区间自适应的Slice采样**。以单调图事件密度切出合法后缀条件区域 | 离散周期图未定义具备可达性的采样区段，需要可计算证书和纳入多次前向开销 | 文献和本地准入筛查 | [Slice Sampling](https://arxiv.org/abs/physics/0009028) |",
+          "| 38-20 | 解码搜索 | **多目标非支配排序**。在活图上同时比较生成似然、覆盖和潜在可重构性 | 区别于距离单排序，需要验证真正互相冲突的在线目标和等前向支出 | 文献和本地准入筛查 | [NSGA-II](https://doi.org/10.1109/4235.996017) |"
+        ]
+      }
+    },
+    "W39": {
+      "experiments/innovation2-cross-wave39/reports/Decision.md": {
+        "sha256": "7ed84efe12f01b58104fcaa329bb2d9a79552113d12bde63f2c8c5e8e6901737",
+        "relevant": [
+          "从旧 Q01 的 64 个组成复算迁移位置和候选动作。1094 个原动作复现、0 个不一致；可证切换会使 30 个组成分叉。仅在发生分叉的低产出组成中填满旧候选缺额的乐观情景可增加 12 份，足以开展一次独立开发验证。正式模型选择只用活候选的周期图重合，未读取旧B3或3D标签。 [CPU证据](../raw/switch-screen.json) · [模型选择先例](https://arxiv.org/abs/2406.18665)",
+          "24 个新组成上，33 条候选真正改变，其中 14 条进入三个冻结槽。规范化周期图重复数由 31 变为 32。联合属性命中 41→42。",
+          "**开发判定 STOP**。开发数量和吞吐各须严格超过等预算原六候选 5%。正式六组采用固定共享快版且逐组超过 10%。"
+        ]
+      },
+      "experiments/innovation2-cross-wave39/reports/Mechanism_Screen.md": {
+        "sha256": "e771c48390e84c3dd33e4dd85c3f0c18f9292f7031c5120b24310a338a8d8871",
+        "relevant": [
+          "| 39-21 | 图约束解码 | **二阶谱聚类的图分区**。将不完备周期图的局部块作候选结构诊断 | 区别于W38多级粗化，需证谱分区联系低产出重复，而非引入新的不稳定标签 | 文献和本地证据准入 | [On Spectral Clustering](https://papers.nips.cc/paper/2001/hash/801272ee79cfde7fa5960571fee36b9b-Abstract.html) |",
+          "| 39-22 | 图约束解码 | **符号化约束的最小化信息传播**。让多个未来节点选择互相传播支持信息而不是做完整重构 | 缺C2之外可独立认证的物理约束，不能自行把合法动作设为不合法 | 文献和本地证据准入 | [AC-3](https://doi.org/10.1016/0004-3702(77)90007-8) |"
+        ]
+      }
+    },
+    "W40": {
+      "experiments/innovation2-cross-wave40/reports/W40A_Ablation_Protocol.md": {
+        "sha256": "60d54ba6aa135de2d47ecd815671c8d302eba86278683a2fdf89f6a1e32eedd8",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave40/reports/W40A_Source_Audit.md": {
+        "sha256": "7a0846f3ad9206bada46656bf312a2578b80efd271cfe1c376a46a87304b76ee",
+        "relevant": [
+          "逐组成净变化为 JVASP-117693 从 0 到 1 份、JVASP-56634 从 2 到 3 份。全池规范化周期图重复 16→9，联合属性命中 32→32。较固定共享快版全程吞吐 +13.25%。"
+        ]
+      },
+      "experiments/innovation2-cross-wave40/reports/W40B_CPU_Validation.md": {
+        "sha256": "64404e7594c8449b812069c510f9450c808a3b5b6d9a250dcdc11c0cf51d2d26",
+        "relevant": [
+          "历史交叉中严格图键改变 26/26，规范周期图键改变 26/26。节点声明和已覆盖节点检验通过；全组商图分量不增、周期绕行秩不降。原始图记录逐项列出交换前后节点端点、周期位移、平行边和自环。",
+          "[每条缓存／logit／概率对照](../raw/cpu-kv-validation.json) · [实际图编辑明细](../raw/cpu-graph-cases.json) · [验证脚本](../src/cpu_validate.py)"
+        ]
+      },
+      "experiments/innovation2-cross-wave40/reports/W40C_Mechanism_Analysis.md": {
+        "sha256": "74f460cecbc8ee2e6a12ffbc3308228a06178c1ac0fa949269a96068fe098477",
+        "relevant": [
+          "规范图唯一数及重复按组成运行分别计算后相加。物理合理率只用送交冻结 B3 的三个槽为分母。其余未重构候选的原生率有记录，全部六候选的物理合理率无真实数据。属性护栏按冻结双属性阈值计算。三维距离保留原评价的同组成指纹距离和角度距离。"
+        ]
+      },
+      "experiments/innovation2-cross-wave40/reports/W40C_Throughput_Analysis.md": {
+        "sha256": "7c8a8e612b375bdffdeb0c141defcfecc8b497c75749fd8745c7055cde457f3e",
+        "relevant": []
+      },
+      "experiments/innovation2-cross-wave40/reports/W40D_GO_STOP_Decision.md": {
+        "sha256": "b028d3f3d9e29d6ecf95c6ac3731fe14c0e60ec52802724b7e261609af62e408",
+        "relevant": [
+          "**STOP。** A3 相对等预算 A0，合理唯一 CIF **334→363（+8.68%）**，全链路合理唯一 CIF/min **95.38→98.67（+3.45%）**。最低交付数为 **351**，以 A3 本次交付量换算允许的总时钟为 217.474 秒。真实 A3 用时 220.743 秒。当前完整路线未能稳定跨过基线或质量门，关闭本轮 W37 路线；历史正结果归档。",
+          "1. **生成新的周期图。** A3 的 164/164 次有效交叉都改变规范化图键，跨 144 次组成运行的候选图重复 145→94。",
+          "2. **产生新的合理三维结构。** A3 相对 A0，新增三维匹配类 60，其中来自已编辑槽 60，最终规范图键也不同的已编辑槽为 60；原路径缺失类 31，无法可靠判定新颖性的类 0。以同组成同种子已重构结构为参照。",
+          "7. **耗时压低了收益。** A3 完整墙钟增加 10.637 秒，结构数量增长转换成 +3.45% 吞吐。按本次实际交付还需减少约 3.268 秒才达到吞吐线。组合时钟受生成、重构、评价和冷启动波动共同影响。"
+        ]
+      },
+      "experiments/innovation2-cross-wave40/reports/W40E_Independent_Confirmation_Protocol.md": {
+        "sha256": "352283193f8d3ee4e9f8188b325ffd06c92dbd409c439e0039b51094fe41d776",
+        "relevant": [
+          "**开发决定 STOP。本轮未获 GO，封存名单保持隔离，本协议未激活。**"
+        ]
+      },
+      "experiments/innovation2-cross-wave40/reports/W40_Reproduction_Commands.md": {
+        "sha256": "c05bdf11d561a2a33b3b1efb3eb51ba150fcb6e269ee7253db90db6455444293",
+        "relevant": []
+      }
+    }
+  },
+  "q_reports": {
+    "Q01": {
+      "experiments/innovation2-q01-oracle/reports/Q01_Oracle.md": {
+        "sha256": "7b31bd8944651a7e81fcf77e9a38a65696a87132b2fc626d26eba1ac779bcbff",
+        "relevant": [
+          "在 64 个新开发组成和 192 个正式重构槽下，当前 A3 交付 **161** 份合理唯一 CIF，Oracle 在真实冻结 E3/D4 下最多交付 **165** 份。剩余产出空间 **2.48%**，槽利用率 **83.85% → 85.94%**，提升 **2.08 个百分点**。按事前开发判据，Q01 低于 5% 放行线。后续研究重点转向候选生成质量，Q02–Q06 未启动。",
+          "| A3 当前关闭分层的周期图路由 | 188 | 161 | 161 | 102 | 270.16 |",
+          "| A4 周期图贪心 MaxMin | 186 | 160 | 160 | 104 | 276.28 |",
+          "| A5 周期图精确组合选择 | 186 | 160 | 160 | 104 | 278.05 |"
+        ]
+      }
+    },
+    "Q07": {
+      "experiments/innovation2-q07/reports/Q07_Decoding_Comparison.md": {
+        "sha256": "9cdb1c664aa16dba392e7d6adec8b2f0bd5558173cab10a14c43dbcf1e99db71",
+        "relevant": []
+      },
+      "experiments/innovation2-q07/reports/Q07_Failure_Attribution.md": {
+        "sha256": "87fa8c2ff276295934f63b10e8ee293638e535ea47109eed8b73f4405edb5152",
+        "relevant": []
+      },
+      "experiments/innovation2-q07/reports/Q07_GO_STOP_Decision.md": {
+        "sha256": "d98df92d00b22b43d3736c8780e09b723185ea530a79177342b886c7f508329d",
+        "relevant": [
+          "# Q07 GO / STOP 决策",
+          "**Q07 STOP。** 在 64 组成的归因中，池内重复造成 23 个 Oracle 缺额，合理候选不足造成 4 个。受限候选池的主要问题是生成了相同或等效的周期图。"
+        ]
+      },
+      "experiments/innovation2-q07/reports/Q07_Generation_Diagnosis.md": {
+        "sha256": "8d34c509139a8ba6b1eca2fad2f325d7aae928aa25f8f1d52d22e5827fb025da",
+        "relevant": [
+          "960 对中有 184 对无法形成两个通过冻结合理性检查的三维端点，最终重复标签记为 UNKNOWN。189 对最终匹配中，172 对在有收据的 B3 松弛入口构型已匹配，17 对在该入口不匹配而在最终端点匹配。松弛入口在初始求解之后，无法判定究竟是早期词元、初始重构还是先前几何步骤首次造成几何合并。两种证据可以重叠。17 个受限组成的最终重复对中，171 对里有 154 对规范化周期图相同。可证明的生成期重复已远多于只在最终阶段观察到的新增匹配。",
+          "- 153–202 检验了算术随机带与批内概率耦合。第 203–219 项检验了词元与周期图别名的排除补采，独立组在匹配成本下未优于强基线。 [历史批内耦合](../../innovation2-wave4/reports/approach.md) · [历史别名排除](../../innovation2-wave5/reports/decoder.md)"
+        ]
+      },
+      "experiments/innovation2-q07/reports/Q07_Reproduction.md": {
+        "sha256": "fb60756ab45a80e6653844fe3537e74ff6ecee14e8c9bee701593eaa80c3bb00",
+        "relevant": []
+      }
+    },
+    "Q08": {
+      "experiments/innovation2-q08/reports/Q08_Feasibility_Ceiling.md": {
+        "sha256": "2fa16494cbb267162a0c56e513284729f8b16aca01b143fff42a2bce4b66f81e",
+        "relevant": [
+          "每组八个组成，固定每组成三个 B3 槽，因此一组数学交付上限为 **24** 份。固定共享快版保持历史的三生成提议、三重构槽和真实运行配置。配对的历史六候选控制臂使用六生成提议、三 B3 槽、关闭前缀分层的冻结生成和周期图路由。候选模型的正式主基线仍为固定共享快版，另须与六候选控制臂做同预算比较。"
+        ]
+      },
+      "experiments/innovation2-q08/reports/Q08_GO_STOP_Decision.md": {
+        "sha256": "78709d589601e87389e057264a02953d199deb8076c0a785de3b2ab09611aa3a",
+        "relevant": [
+          "# Q08 GO / STOP 决策",
+          "**Q08 CPU 审计完成。决定 STOP，RTX 4090 训练未放行。** 冻结模型在部分目标上的生成集中已有直接证据。最后一轮训练集的图频次尚无法认证，当前可部署的模式表示也没有证明能在低产出组成上引导多个可交付结构。",
+          "| P102–P105、P63 | 已查过周期图表示、序列化等价、REVA 和有限视图等价似然。P104 平均合理唯一率差为负；P105 未放行变分与重要性目标。Q08 若今后重新启动，具体主张应落在可预测的周期拓扑条件与端到端六候选收益上。 |"
+        ]
+      },
+      "experiments/innovation2-q08/reports/Q08_Graph_Mode_Representation.md": {
+        "sha256": "3ef532a8a1e68a4a848c330e4abf45ace87edb644a41f57decd429657687b981",
+        "relevant": [
+          "| Z0 | 固定站点的规范化周期图键，用于诊断 | 1,834 | 0.05% | 0/384 | 64/64 | 3/64 |",
+          "不变性用 64 个固定种子训练图变换验证，覆盖平移代表、带符号轴变换、边序以及有／无站点重编号。该测试比较抽象周期图的表示，未将合成图送入 C2。Z0 键含固定站点和元素标头，因此 0/384 的未见组成覆盖符合其诊断用法。Z1、Z2、Z3 代理的训练标签归一熵分别为 **0.782、0.902、0.657**。本机没有可经身份验证、输入范围适配的冻结可学习编码器。Z3 代理用于实测图编码的信息瓶颈，可学习 Z3 本身为 **未实测**。CPU 聚类拟合未修改任何神经网络权重。 [表示程序与逐图审计](../src/modes.py) · [原始数据](",
+          "同组成比较 **189** 对冻结 E3 重复端点和 **587** 对不同端点。模式预测使用同晶系下组成元素相似度和给定形成能取 48 个训练近邻，输出其前三个模式；对照使用全训练集前三种模式。命中率的分母是 Q01 已实际重构的 **340** 份合理候选。标签预测未读取目标实际图、站点数、真实带隙或重构结果。"
+        ]
+      },
+      "experiments/innovation2-q08/reports/Q08_Training_Distribution_Audit.md": {
+        "sha256": "0056f832ff5a0e7dfc48d7d5092b16c3f0393763fc85a32fdc78a97bda733712",
+        "relevant": []
+      },
+      "experiments/innovation2-q08/reports/Q08_Transformer_Design.md": {
+        "sha256": "120b2a1de95084317c3bf1b3df43c646225f3aea11ccded4042fb1633c473bf0",
+        "relevant": [
+          "# Q08 周期图条件化 Transformer 设计",
+          "**设计已记录，训练未放行。** 设计的可检验问题是同一组成及属性条件下，面向真实周期图模式的条件是否改变六次生成中可交付结构的分布。训练谱系及可部署标签通过前置审计后，才进入小规模实验。"
+        ]
+      }
+    },
+    "Q09": {
+      "experiments/innovation2-q09/reports/Q09A_Training_Data_Recovery.md": {
+        "sha256": "79fc798fa6ea28c9f42dad1807425fbc24d70988001dbbeaef02d31f6ad3e338",
+        "relevant": []
+      },
+      "experiments/innovation2-q09/reports/Q09B_Graph_Representation_Final.md": {
+        "sha256": "f965e4aa041621f0af083d57722ea9d7b7e5dca5f86005e45fe62448410c5912",
+        "relevant": [
+          "# Q09-B 周期图结构表示最终评估",
+          "- **B 生成中可用**的是已经出现的 Token 与部分周期图。Q07 中，第四条边的分量数预测单候选失败的组成内平均 AUC 为 0.546。此前定向分叉轮次的同池四边信号可做组级预警，但无法给出将来会生成哪个合理归属模式。",
+          "- **C 只作标签或评价**的是完整周期图、最终节点和边统计、B3 合理性、E3 类和三维距离、D4 交付。固定检索使用 A。用 C 核验已选标签是否有历史合理端点，不能由此推断对模型施加该条件就会生成同样的端点。",
+          "以组成做配对自助抽样。分母是已实际重构且通过冻结评价的候选。前三命中反映预报标签覆盖，未将事后落在某标签里的 CIF 算作新算法实际交付。能同时命中**不同模式且 E3 不同**的历史合理端点，在 Q01 全部 64 个组中分别有 Z1 6 个、Z2 12 个、Z3 代理 10 个。在独立持出的 42 个组中分别有 2、7、6 个。"
+        ]
+      },
+      "experiments/innovation2-q09/reports/Q09C_Final_Throughput_Ceiling.md": {
+        "sha256": "578234129f322c49bd981988bc6c650c72f10c6af953d768a23fa67b1a58b5c1",
+        "relevant": [
+          "右侧固定池范围下限来自实际交付。上限对每个组内组成用 `min(3, 已选合理候选数 + 未选原生通过数)` 相加，依然乐观地允许未重构候选全部成为不同的合理结构。没有拼接不同臂的历史候选。除 A 已由实际交付达到数学上限外，精确池 Oracle 均为 **UNKNOWN**。F、L 的上限低于 24 来自当前候选池的原生判退与已选失败。"
+        ]
+      },
+      "experiments/innovation2-q09/reports/Q09_Final_GO_STOP_Decision.md": {
+        "sha256": "fc018a98b050d8aa2b8ab4a88128fac3157e53bd3229a2f4af5448d70809284f",
+        "relevant": [
+          "# Q09 最终 GO／STOP 决策",
+          "**STOP。关闭当前周期图条件化 Transformer 与周期图等价类生成分布优化路线。** Q09 完成 A、B、C 三项 CPU 审计。证据支持保留之前的算法、配对结果和概率集中分析，未支持以这条路线继续推进创新点 2 的正式验收。"
+        ]
+      },
+      "experiments/innovation2-q09/reports/Q09_Reproduction_Commands.md": {
+        "sha256": "e8393a8e0e78f0d0629f4e1cdc0bf334cc411427804ab7f1753a1cc769040adf",
+        "relevant": []
+      }
+    },
+    "Q10": {
+      "experiments/innovation2-q10/reports/Q10A_Conditional_Control_Audit.md": {
+        "sha256": "09e649bdc612afac2e4d17f6325b9f2f0f769e254ee9680718103bbb377b1682",
+        "relevant": [
+          "**形成能条件确实参与了生成。带隙是现有证据中更难控制的一项。** 冻结单形成能模型的同组成、同随机带实验可确认输入数值会改变续写与周期图。历史双条件实验也确认两个属性都能改变 Token 概率，但尚未证明同一组成的生成结构会按双目标稳定移动。新 CPU 续写未重构，其实际属性为 **UNKNOWN**。"
+        ]
+      },
+      "experiments/innovation2-q10/reports/Q10B_Property_Data_Audit.md": {
+        "sha256": "c967472a39cddab7f2bc94b7e9dcbbbba58e654fc5e6adc1ee627d3aa251c367",
+        "relevant": [
+          "固定哈希划分三次。结构隔离通过已知来源身份、CIF 字节、重编码序列和规范化图键连接。由于较宽的周期图等价、站点重排和任意三维等价未全量重判，表中的结构重合是可核对下界。三种分割都是**D20000 内部的数据诊断**，已训练的 P115 权重可能看过这些行，因此不将这些划分冒充既有模型的独立泛化测试。"
+        ]
+      },
+      "experiments/innovation2-q10/reports/Q10C_Transformer_Algorithm_Design.md": {
+        "sha256": "8f4c035e05418af7cde8b0edb33d8218a2974a221e2d2fda479929e9ff7227fb",
+        "relevant": [
+          "- **梯度、推理与成本。** 梯度通过两个投影与无条件结构视图回到共享主干。额外一个训练结构视图、检索与每批成对打分；推理卸下对比头，仍走原条件生成。在 D20000 的 2,835 个已观察同组成不同结构对中，没有形成能差达到 0.10 eV/atom 的对。带隙有较大差分，任务与校正协议及真结构阴阳性不足。P142 已在原生双条件上实测普通条件对比和距离排序，独立训练方法门、系统门都失败。表征分离仍有工程意义，当前提高生成控制的增量未建立。 [P142 对照、协议和 STOP](../../../../../slices-inverse-gener",
+          "- **目标与梯度。** `L = L_MLE + λ₁L_property + λ₂L_consistency`，其中 `L_consistency = −E_{s∼pθ,C2}[R(s,t)]`。若有已准入的端点监督，离散序列可用得分函数梯度 `−E[(R−b)∇θ log pθ,C2(s|c,t)]`，其中 `b` 是与当前采样动作无关的基线且梯度停止。奖励、CIF 重构、独立评价器与合法动作集合保持固定。教师强制的属性回归可以给已知结构一个先验信号，本身不能替未采样的新结构提供标签。"
+        ]
+      },
+      "experiments/innovation2-q10/reports/Q10_GO_STOP_Decision.md": {
+        "sha256": "50e2bba062784582cbff456d9fef50308f9aa76344cd951796ebbd388db52764",
+        "relevant": [
+          "# Q10 GO／STOP 决策",
+          "**STOP。现有证据给出了属性条件控制的明确缺陷，尚未定位到有充分依据、可以通过训练改善的 Transformer 机制。** 属性条件方向未被确定为第二创新点。本轮停在 CPU 审计和算法设计阶段。",
+          "**不选择训练主方案。** M1 的条件隔离设计仅归档，B1 普通 MLE 是对应的等预算机制对照。M2 和 M3 保留设计比较，无训练计划生效。没有启动 RTX 4090、任何模型训练、B3 新重构或 R3。C2、B3、E3、D4 和原始 MatterGPT checkpoint 保持冻结，R2 保留。原 Q09 STOP 不受本轮影响。研究仍处于重新评估第二创新点的阶段。"
+        ]
+      },
+      "experiments/innovation2-q10/reports/Q10_Reproduction_Commands.md": {
+        "sha256": "6d73ea58fa59054f1125d3ce81e74d73b9d9d0287ebc4dfe93f34cbbb2d4182e",
+        "relevant": []
+      }
+    }
+  },
+  "p_reports": {
+    "P120": {
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Dataset_Leakage_Audit.md": {
+        "sha256": "1b7abbb959144841b2c981d0ad82d119a060efb66ac2c3ffca15111b7148afea",
+        "relevant": []
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Failure_Case_Analysis.md": {
+        "sha256": "635798032c545ff39a93465e8b2e40fd6a891e48f6d4a24717b8e61c8e95007b",
+        "relevant": []
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_GO_STOP_Decision.md": {
+        "sha256": "4539026e59d4b0bd9fef25129c175a6af6f8680e94ac4735b0698b2facdc370e",
+        "relevant": []
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Geometry_Multimodality_Analysis.md": {
+        "sha256": "ffcaceb8ffccadadcc5371da7e87b8b25911f73614a658594e439cd9c9c605e5",
+        "relevant": []
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Historical_Audit.md": {
+        "sha256": "d2f94655bc4cac85d4fbef4906fa38ae4a06bb4ce35848a1261bcedaad01aa79",
+        "relevant": []
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Historical_Implementation_Audit.md": {
+        "sha256": "d828d862b7319f2ff8b6464e1b0f8af7af201aab07b0025e78ad6f588c860ad1",
+        "relevant": [
+          "结构匹配、周期图再提取、最短 PBC 距离、几何/力合同、耗时与调用量分别计数。AMFR 的代理力与已归档合格标记仅支持原环境结论。"
+        ]
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Literature_Review.md": {
+        "sha256": "29b3a353a7fd53071f39b69508d398b895092dd6642ee5de5e85b714b58182e2",
+        "relevant": [
+          "| D | [FUDGE，Yang、Klein，NAACL 2021](https://aclanthology.org/2021.naacl-main.276/)；[PICARD，Scholak、Schucher、Bahdanau，EMNLP 2021](https://aclanthology.org/2021.emnlp-main.779/)；[Synchromesh，Poesia 等，ICLR 2022](https://arxiv.org/abs/2201.11227) | FUDGE 从前缀训练未来属性分类；后两者在结构化生成中用前缀可行性约",
+          "| F | [DiffCSP++，Jiao 等，ICLR 2024](https://arxiv.org/abs/2402.03992)；[Identification of crystal nets，Delgado-Friedrichs、O'Keeffe，Acta Cryst. A 2003](https://doi.org/10.1107/S0108767303012017)；[Matformer，Yan 等，2022](https://arxiv.org/abs/2209.11807) | 对称晶体参数化及等变扩散、周期网识别、周期图消息。 | 群",
+          "| G | [SLICES，Xiao 等，Nature Communications 2023](https://doi.org/10.1038/s41467-023-42870-7)；[CycleGAN，Zhu 等，ICCV 2017](https://openaccess.thecvf.com/content_iccv_2017/html/Zhu_Unpaired_Image-To-Image_Translation_ICCV_2017_paper.html) | 双向周期图编码及晶体重建；一般循环神经目标的先例。 | 单一循环损失既可能多解，也可能",
+          "| I | [TCSP，Inorganic Chemistry 2022](https://par.nsf.gov/servlets/purl/10359253)；[RAG，Lewis 等，NeurIPS 2020](https://proceedings.nips.cc/paper/2020/hash/6b493230205f780e1bc26945df7481e5-Abstract.html)；[晶网识别](https://doi.org/10.1107/S0108767303012017) | 原型检索及物种替换、检索增广、整数周期网判定。TCSP"
+        ]
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Research_Ranking.md": {
+        "sha256": "c6bbadb45940efa39c30ae2b7677a479d7f9cfb30ecbbbe31d0b6b6756f2bf4d",
+        "relevant": [
+          "| 9 | J 多保真调度 | 2/4/1/3/4/4 | 55 | STOP 新增计算，允许回放 |",
+          "| 10 | A 条件多模态 | 3/1/1/4/2/4 | 47 | STOP 真实训练，允许合成诊断 |"
+        ]
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Symmetry_Equivalence_Analysis.md": {
+        "sha256": "93d974f473c4cea09b5242f20c501ee9b9c43af2b43b95694f13b45498857d8a",
+        "relevant": []
+      },
+      "archive/project/experiments/P120_periodic_geometry_feasibility/P120_Ten_Directions_Comparison.md": {
+        "sha256": "0dee52a268e62a59cf8b0e33811277abee17b2a74139053809cdf9a34e941bba",
+        "relevant": [
+          "| E | 多视图约束的周期图表征 | 组成、手工图不变量、等价视图 Ridge，体积 MAE 至少改善 5%，另比手工强对照。 |",
+          "| G | 几何重提硬周期图 | 真实 CIF 对比旧原生 Stage 2 与软边梯度，同时保留独立最短距护栏。 |",
+          "| I | 周期图检索和见证搬运 | 随机同 N、组成最近邻；≥10% 可迁移，并改善几何误差。 |"
+        ]
+      }
+    },
+    "P121": {
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_A_Conditional_Generation.md": {
+        "sha256": "48c0d840eda88d69833a9c8da98a4eb17c2dd37929569ddff5e8057d316c3c91",
+        "relevant": [
+          "# P121-A 周期图条件生成",
+          "**STOP。** CPU 墙钟 30.655 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_B_Conformal_Risk_Control.md": {
+        "sha256": "64498d035e5baafd12eb4b15c94e9aa728328026fd1de327ecd9a1f68a993edf",
+        "relevant": [
+          "**STOP。** CPU 墙钟 2.6078 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_C_Implicit_Differentiation.md": {
+        "sha256": "6e5a2e54f445910daa60e58e9a47ac271b169c90b0e107f78d25b68ceecdea3c",
+        "relevant": [
+          "**STOP。** CPU 墙钟 1.4016 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_Comparative_Results.md": {
+        "sha256": "149447104390e62aadedfbf3758a160e654d64e30093815e3d672b7c4a303d98",
+        "relevant": [
+          "| A | 周期图条件生成 | STOP | 30.655 | [详情](P121_A_Conditional_Generation.md) |",
+          "| B | 带风险控制的选择性重建 | STOP | 2.6078 | [详情](P121_B_Conformal_Risk_Control.md) |",
+          "| C | 固定原生分支的隐式梯度 | STOP | 1.4016 | [详情](P121_C_Implicit_Differentiation.md) |",
+          "| D | 仅前缀的几何风险估计 | STOP | 9.3264 | [详情](P121_D_Geometry_Verifier.md) |",
+          "| E | 周期图表示与视图一致性 | STOP | 8.6053 | [详情](P121_E_Graph_Representation.md) |",
+          "| F | 周期商空间中的几何对齐 | STOP | 19.484 | [详情](P121_F_Symmetry_Quotient.md) |",
+          "| G | 独立硬边重提取与周期图回环 | STOP_AS_SOLE_LOSS | 83.627 | [详情](P121_G_Cycle_Consistency.md) |"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_D_Geometry_Verifier.md": {
+        "sha256": "e37a416c29e91494c08fc4ed177fcd1926be3bf338443785b90c3f5c9c7dd95e",
+        "relevant": [
+          "**STOP。** CPU 墙钟 9.3264 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_E_Graph_Representation.md": {
+        "sha256": "5e514bffa8c4a284a552fdf651e17d3d85cdb44f756ef64aece6b73930510e7b",
+        "relevant": [
+          "# P121-E 周期图表示与视图一致性",
+          "**STOP。** CPU 墙钟 8.6053 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_F_Symmetry_Quotient.md": {
+        "sha256": "18aef2538ad880bc57a1650b0b9924444c20d51303a4061d928c4941471289ad",
+        "relevant": [
+          "**STOP。** CPU 墙钟 19.484 秒，GPU 0。",
+          "对真实已对齐 CIF 中 192 个独立测试例，施加已知节点排列、平移、整数基剪切与重包。裸周期分数坐标误差、仅恢复原子次序、恢复完整见证依次比较。晶格用正确逆合同变换核对并用广义特征值 SPD 距离；边及最短周期接触用实空间长度核对。另要求历史有界周期图等价算法独立找见证。搜索超限单列，不判不同。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_Final_Ranking.md": {
+        "sha256": "14989cf98cccc0a8192e717a46857ebd753b73b4516cacc667c93a955aad8508",
+        "relevant": [
+          "| 3 | D 前缀几何 Verifier | 3/3/2/4/4/4 | 63 | STOP 在线介入，保留副研究 |",
+          "| 4 | G 几何回环 | 2/4/1/4/4/4 | 58 | STOP 单独优化，保留硬检查 |",
+          "| 5 | B 校准路由 | 2/4/1/3/5/4 | 57 | STOP 加速主张 |",
+          "| 6 | I 检索迁移 | 2/4/1/3/4/4 | 55 | STOP 替换原生 |",
+          "| 7 | E 等价图表示 | 2/4/1/3/4/4 | 55 | STOP 体积代理增量主张 |",
+          "| 8 | H 学习型预条件 | 3/3/1/3/3/3 | 52 | STOP，主要问题是稳定性与时间 |",
+          "| 9 | J 多保真调度 | 2/4/0/3/4/4 | 51 | STOP；同等质量下可节省空间很小 |"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_GO_STOP_Decision.md": {
+        "sha256": "e8bb4a9625159d35f09ce3ab788086b01e2ebc3583ca49443e2ff301da206c24",
+        "relevant": [
+          "**STOP：十个方案均未获得第二创新点或 GPU 扩展的准入。** A1/C2 仍冻结，D4 仍按 P119 保存为选择算法的独立证据；本轮没有重判两者。P120 和 P121 合计 0 GPU·h，无新增正式模型训练、MLIP 弛豫或 DFT。",
+          "- D/E：96 Token 上可保住 99% 成功时捕获的失败不足 20%。体积代理相对组成有收益，但手工周期图强对照下区间跨零。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_G_Cycle_Consistency.md": {
+        "sha256": "3e5045161121147c5fbab17e5d82797c4ff7e207496b35ffb2ba9b49043e038b",
+        "relevant": [
+          "# P121-G 独立硬边重提取与周期图回环",
+          "用固定 EconNN（tol=.2、cutoff=10 Å）从真实 CIF 和旧 Stage 2 重提边，再对带元素周期图用精确 E2。候选软边项用 \\(\\mathrm{mean}\\ \\mathrm{softplus}((d-3Å)/0.25Å)\\)，对 log-晶格尺度做一步梯度；另作原晶胞 0.4 倍压力对照。独立于软目标计算最短 PBC 距和体积，避免以同一个损失充当物理护栏。该软项没有对非边或空间尺度施加约束，测试用于查出失效模式。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_H_Learned_Optimizer.md": {
+        "sha256": "f2eb06f17d10a16e3c46d29130c62480d3f21da709c5379404bdaeff0781ee00",
+        "relevant": [
+          "**STOP。** CPU 墙钟 3.449 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_I_Retrieval_Geometry.md": {
+        "sha256": "73520eb36866882f78e31411f53dd3c0e83a0bb17064ac963930013f71cdfef6",
+        "relevant": [
+          "# P121-I 跨组成周期图检索和几何迁移",
+          "**STOP。** CPU 墙钟 59.307 秒，GPU 0。",
+          "检索训练集，只看节点数、无元素标签的周期图候选桶及精确电压图见证。用见证的原子映射、整数基与 switching 变换把训练 donor 的坐标和晶格搬运至测试图，再赋测试符号。查看统一匹配与体积对数误差。随机同 N 和元素原子序数描述最近邻均只用训练。未找到证书时明确保留请求。这个阶段不运行额外 force-field 优化。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_J_Multifidelity_Search.md": {
+        "sha256": "83561e5c983a476b95d2b8cb24ac3395304debbb71f4325c5d95192f8e4a873f",
+        "relevant": [
+          "**STOP。** CPU 墙钟 2.6501 秒，GPU 0。"
+        ]
+      },
+      "archive/project/experiments/P121_periodic_geometry_pilots/P121_Optional_Research_Question.md": {
+        "sha256": "168344a42b4b971b5a41f55356ea2426da8dc575e7c43cb9df33f1b1d6b9aad4",
+        "relevant": []
+      }
+    },
+    "P122": {
+      "archive/project/experiments/P122_20_algorithm_discovery/P122_Algorithm_Ranking.md": {
+        "sha256": "c61d8c9240ba18455bc77f4242622e7e75e985784eeb550af3dbc0241f8fa3f0",
+        "relevant": [
+          "I01 原创潜力/独立收益/现有方法差异/资料可行性/成本/可解释性/C2 衔接各为 2/1/2/4/5/4/4（满分 5）。按 25/25/15/10/10/10/5 权重得 51/100。此分数表示当前优先级。原生对照领先与否决门决定 STOP，分数不能替代准入。"
+        ]
+      },
+      "archive/project/experiments/P122_20_algorithm_discovery/P122_Literature_Comparison.md": {
+        "sha256": "6d41f5c73f9d3bc11c2c1d8bd8ac3621544301c1b9abf0dfb0fc0fbce73b7d34",
+        "relevant": []
+      },
+      "archive/project/experiments/P122_20_algorithm_discovery/P122_Overall_Decision.md": {
+        "sha256": "e5bbd07c171cc1fd43bf27ed2ca3f5af0a19af8e590a3673ce22c7e4e0dd2eec",
+        "relevant": [
+          "**I01 STOP。暂不进入 I02 训练。** 本轮按用户要求先关完 I01，再裁决 I02。属 20 方向活动的首轮交付，其他方向按登记状态保留，不作未经实验的最终总裁决。"
+        ]
+      }
+    },
+    "P123": {
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Data_Pipeline_Audit.md": {
+        "sha256": "c544c9a891f9091fe7dd9df29d7cea9965b2118f63b52393d385d7a283945f52",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_GO_STOP_Decision.md": {
+        "sha256": "88f7889984789fec4badf3db431404a24f3db848b5233350fa7f0b40a0eb6688",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Geometry_Error_Association.md": {
+        "sha256": "c16e12684158d6bd3447edc50e4d231e6ebab0b883632860ae88b901bd0f48bb",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Information_Loss_Report.md": {
+        "sha256": "78b01ca6e63b1dde1face53384e5255be7ee4180b8b52ce6db5121b00563aea2",
+        "relevant": [
+          "**I01 的 B3 映射是非单射。** 在固定相同节点、端点、精确每端点的边数、F0/H0 时，两个非同构周期图的 I01 读取张量逐位相同，边向量方向不同。给相同的各向异性晶胞后长度相差 1.93876 Å。任何只看这些张量的下游网络都会收到相同输入。完整 B4 可直接区分。普通 B1 和 B2 都无法区分。"
+        ]
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Literature_Audit.md": {
+        "sha256": "ec873b782d0d480593b29321c91ae20ca0a302c63b200c1e40fad07d7dfc64ac",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Multi_Edge_Analysis.md": {
+        "sha256": "52e56a7fa296166fc9297bc8a051769009e4f4c3980a105958a57610eb3b3518",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Optional_I02B_Protocol.md": {
+        "sha256": "b5260398c9334e54a963345d5bf5b587e81f1683fb6baabb2959d48bec05f3b4",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Representation_Comparison.md": {
+        "sha256": "54ef942e941f56d93bfed8e3293cc068c9b0b4056c2a3457cad6d0b6a431e34b",
+        "relevant": []
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Source_Code_Audit.md": {
+        "sha256": "1e87c53b8f8bdf6f8445ae6e713287af6cc8cdec36510a4287cf50a46169c0c5",
+        "relevant": [
+          "| 带标签周期图 | [SLICES core.py:177](../../repositories/SLICES-v4.0.2/src/slices/core.py#L177)、[core.py:911](../../repositories/SLICES-v4.0.2/src/slices/core.py#L911) | EconNN 等策略创建 pymatgen StructureGraph，多条镜像边有独立 to_jimage，编码时按边遍历。原构图的邻居选择范围与还原给定 SLICES 的完整边范围分开。 |",
+          "| I01 关边 | [model122.py:103](../P122_20_algorithm_discovery/I01_residual_geometry_transformer/src/model122.py#L103)、[model122.py:118](../P122_20_algorithm_discovery/I01_residual_geometry_transformer/src/model122.py#L118) | zeros_like 清空全部七维，包括端点存在性、重数和几何摘要。注意力仅用真实节点 padding mask，",
+          "**I01 还有一个独立的坐标规约风险。** [原生 get_coordinates](../../repositories/SLICES-v4.0.2/src/slices/core.py#L1359) 将树边弧直接从根累积为分数坐标。设 \\(k_i\\) 为树中从根到 i 的有向电压和，则已存 \\(F_i^{tree}=F_i^{raw}+k_i\\)。在树规约坐标上计算边向量时须把标签转换为 \\(t^{tree}=t+k_i-k_j\\)，或将坐标减回 \\(k\\)。P6 的 48 个原生求解上下文逐边回对真实弧矩阵。直接把原标签套到原生树坐标 48/48"
+        ]
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/P123_Toy_Graph_Tests.md": {
+        "sha256": "25dcb7a48590cbdeab820bce1c37bdfb994883c31c6f90343576ce248d1a5a15",
+        "relevant": [
+          "| 5 等节点、等端点、等重数的 I01 碰撞 | 锚定标签和晶胞方向，将一个端点的两镜像从 ±x 换为 ±y | B1、B2 相同。**I01 五项实际读取输入全部逐位相同**。两周期图证书为 DIFFERENT，B4 区分。 |"
+        ]
+      },
+      "archive/project/experiments/P123_periodic_multi_edge_audit/README.md": {
+        "sha256": "9ded71680c0f2e5b8e77166f8f86d2e028e62fd64209cee8f885e9c418825082",
+        "relevant": []
+      }
+    },
+    "P124": {
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Cell_Identifiability.md": {
+        "sha256": "770fc196adf844f5046a8766b15b070de6552472e2aa464da8ba01402701906b",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Coordinate_Gauge_Audit.md": {
+        "sha256": "6ec3ea375916c97fc86205269b4faacb212187de36a73cd14a014859ac510564",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Counterexample_Reproduction.md": {
+        "sha256": "8df1e3f113ea88cdd3a1fec11d5d5cbc13f2d22cb54f43c9bd02df07093b8ec3",
+        "relevant": [
+          "从 P123 原始反例的两组整数边、F、H、H' 重算。两组 Na/Cl/O、端点集合和每端点重数相同。P10 判定周期商图 DIFFERENT。拿原 I01 pack 跑两组图，五项实际读取张量 {'z': True, 'mask': True, 'f': True, 'cell': True, 'pair': True}，逐位一致。进行整数节点切换时，按 \\(n'=n+k_i-k_j\\) 同时变更标签，两个图各自的物理向量保持。独立 E2 检查与几何计算均不走模型。"
+        ]
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_GFN_FF_Failure_Analysis.md": {
+        "sha256": "458ea4f2a637b8ac303e1d599463b4549db69442627ccaa7805fb3bdcd5aa73e",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_GO_STOP_Decision.md": {
+        "sha256": "fff2b52e3420bfe62fee381ec0142cfccb0717770fa3d4a0b3767f8c7f6ebf88",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Geometry_Mechanism_Results.md": {
+        "sha256": "dba2121e6e3ba344770ec0d947dd3dfa62a9bf4fbcbf38c5e4fe878a4c77dd51",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Literature_Novelty_Audit.md": {
+        "sha256": "e302fb71f1f9b5203efeb78a1ea4453ee58e0d7a1a4cc900c8e70fea45e8f4d4",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Objective_Consistency.md": {
+        "sha256": "71627d67c95de035ef9ca3209555a1fe07015cc756bb7f4b72378d7a6dc4aaeb",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Optional_I02B_Protocol.md": {
+        "sha256": "4c5a253915d955dc2aab8fff9d93d5e9a7e1f288acf385503b21c0725ed6d7ba",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/P124_Representation_Information_Audit.md": {
+        "sha256": "20a676548b347f5b979b28a08a74bee276451728055b0b62cbba4d3cb0a91da8",
+        "relevant": []
+      },
+      "archive/project/experiments/P124_gauge_consistent_multi_edge_geometry/README.md": {
+        "sha256": "eddb2242c53a90a53cb62040e420fc8dc9a5c8fb08aabc862e82e1fec7a11d27",
+        "relevant": []
+      }
+    },
+    "P125": {
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_Ablation_Results.md": {
+        "sha256": "f5b2188701167e3be7c51ac71c5e82b7374ccb5aa297a43b55fe97c468ca4c51",
+        "relevant": []
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_Compute_Cost.md": {
+        "sha256": "4e3bcd431db98ec40f86ddd422fa6aeb6838221b243261e1b6df604b8ebbeb03",
+        "relevant": []
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_Data_Audit.md": {
+        "sha256": "52c3e6a6aea39d744f79c650535d6c92c0fbbb047cf3cec31d4e611a31fe514c",
+        "relevant": [
+          "【已直接核查】每个新配对要求原始元素、端点、整数像与 EconNN 重提周期图拥有 E2 见证，记录原子双射，并用双向严格匹配验证注册后目标结构。原生 Stage 2 Solver 上回算弧，准入行规约误差最大 4.618e-14 Å。Stage 1 和 2 沿用同一个原生树和坐标规约。部分标签在重提邻接与原图不一致时不入训。新面板失败分型为 REFERENCE_NOT_SAME_NODE_MULTISET 4、TypeError 32。主测试十条配对失败为 REFERENCE_NOT_SAME_NODE_MULTISET 2、TypeError 8。3"
+        ]
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_Experiment_Protocol.md": {
+        "sha256": "21be73a8fb9f5499455900af094cd5f8669a5b020cac36f628af89ee693f5fac",
+        "relevant": [
+          "每臂在第 200/400/600 步用校准集的平均周期坐标 RMS＋0.2×SPD 距离选档，冻结后一次在主测试评价。相同归一化和 SPD 参数化。主坐标误差按等价平移重新对齐，晶胞指标为广义谱对数的归一化范数，严格结构匹配、周期图重提及几何护栏沿用 P122。边长误差在与源标签一致的整数坐标规约计算。成对按 E2 聚类 bootstrap 4,000 次、seed 12503。NequIP 单点可选，只有出现几何准入信号时才考虑主要尾部。",
+          "B1 相对 B0 的主 RMS 至少减少 5%，按 E2 配对的 95% 区间下界 >0，严格结构匹配和几何合法点差均不低于 −5 pp，晶胞 SPD 平均误差不得增大逾 5%。B1 击败摘要且相对 Stage 1 坐标 RMS 亦正向、无几何恶化才 GO；若击败摘要但相对 Stage 1 RMS 改善不足且未明显退化，可 CONDITIONAL GO，后续仅一次有明确假设补证。明显弱于原生初值定义为同持出 B1 的 RMS 增加≥5%，且不利差 95% 区间排除零。摘要收益门不通过或明显弱于原生均 STOP。禁止事后更换 Loss、模型规模、候选子集和"
+        ]
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_GNN_Results.md": {
+        "sha256": "a8b9dfda7689bf954b5eea9c4c80feb2cd6f0672b1318c9ddc2b1857e317fac0",
+        "relevant": []
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_GO_STOP_Decision.md": {
+        "sha256": "f77ad20d00ad576b23718809b34dc71e013313d89117f772b254736d4e764997",
+        "relevant": [
+          "**STOP。归档 I02-B。**",
+          "【由数据推断】论文可写“在对齐规约、同更新预算、全新按周期图分组持出的单种子对照下，保真边表示没有带来达到预注册门槛的连续重建收益”。这不能推出所有周期多边网络都无效，也无法对物理稳定性、训练种子泛化作结论。"
+        ]
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_Model_Implementation.md": {
+        "sha256": "3d0144673c06e8abf7e2d5f0961476fa936106ec35b667c1f96373c74acf93d8",
+        "relevant": []
+      },
+      "archive/project/experiments/P125_i02_multiedge_neural_learning/P125_Transformer_Results.md": {
+        "sha256": "aacd1871c8312ec8d37e09c230dd8ea5ddc0c3d879d4052bf1cf72ff591b6527",
+        "relevant": []
+      }
+    }
+  },
+  "absent_standalone": [
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06"
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "measurements": [
+    {
+      "target": "JVASP-119731",
+      "seed": 1206145879,
+      "mode": "bucket8",
+      "wall_s": 0.3137134880089434,
+      "start": 99506.284706044,
+      "end": 99506.598419532,
+      "capture_s": 0.40484695199120324,
+      "native_and_result_readback_s": 0.00029168800392653793,
+      "launches": 25,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [],
+      "effective_tape_sha": [
+        "834c28f3d6e2952e900440595d4fb655b847ed4b9727ddb04fbb02ba6d9bb2d4",
+        "c36438189cdf91a6e4c1a585217b81e9390e382385feec47adf6530362eafbd3",
+        "8e9045bdba00159a54e7ce99bc64b76796ebf9f37e702eb56dac4201a7c70ad9",
+        "5d7ab2a3312aca33b1006a985b529c0d3ed42f7e19efa2f3b42525fc14646937",
+        "af6391d0c902ca899fb888a66f5e996317ac0e28ad2e8a8b4f9d687a73b7c259",
+        "20f621bf30a0345c761361ea2229a430fedad482d9c0018aee6b6cddfb0864bb"
+      ],
+      "native_check_started": 99506.598708722,
+      "native_check_finished": 99507.66107602,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-74067",
+      "seed": 1206145880,
+      "mode": "bucket8",
+      "wall_s": 0.1329554030089639,
+      "start": 99506.599431079,
+      "end": 99506.732386482,
+      "capture_s": 1.5653000446036458e-05,
+      "native_and_result_readback_s": 0.00022919900948181748,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 23,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "end": 46,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 47,
+          "groups": [
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "end": 70,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 71,
+          "groups": [
+            [
+              1,
+              3,
+              4
+            ]
+          ],
+          "end": 94,
+          "n_live": 4
+        }
+      ],
+      "effective_tape_sha": [
+        "f303d6ceae9a437a5d4e22b4f66d6d96542fedc1957290c70e51ba3c3a9f82a9",
+        "40fe9f1efe963d5678e7a9c34019bf0d6a5519d1fa3a73aa0a3ff6cc8ca8d861",
+        "a0725421b9a04ec3c3774cb71befcc7808aafd0d6275c94a45de613ef90633c4",
+        "4c92c5c652cd3e64d4ec9ffe98d7871194006ec25206f9c969c0eed7d903f0c6",
+        "83c7d7de2522963d624ea27383da57fd0ac5dd7bd7f156406bd23b073bb1b04b",
+        "5aff90ee38542035b6b362c89d2d1016f0ba2756f185b783eccf5896e08bccd9"
+      ],
+      "native_check_started": 99507.662855151,
+      "native_check_finished": 99507.703047379,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-75508",
+      "seed": 1206145881,
+      "mode": "bucket8",
+      "wall_s": 0.1506558419932844,
+      "start": 99506.73286945,
+      "end": 99506.883525292,
+      "capture_s": 1.4795994502492249e-05,
+      "native_and_result_readback_s": 0.0002252269914606586,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 29,
+          "groups": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "end": 52,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 53,
+          "groups": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "end": 76,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 77,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "end": 100,
+          "n_live": 6
+        },
+        {
+          "offset": 80,
+          "position": 101,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "end": 124,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "d4f04332d6abb170088277d14d69b5fea9e57b1da9f33206af0a183342dcd250",
+        "baa511d133d514e0519b0182e6bdb7225818017919894e6f9f5f64b2f19bd19d",
+        "04900bb7c32f8fc02e987d5a3add3353dcef3765a6db0958d0e7caac4d982898",
+        "6545c27740dd65bc9335b85ce8b84a6813f1e2cf141f82860de921f9ea10381a",
+        "74f52c9f273d919baebbd1a510c3e5f790ec625657036b2dcabdd7ddaa4a0720",
+        "8eed6390055c44b8c5656c193d6599fded1a6513dbc44794781e1b9b1b90c32c"
+      ],
+      "native_check_started": 99507.704226378,
+      "native_check_finished": 99507.754052593,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 1
+      }
+    },
+    {
+      "target": "JVASP-57139",
+      "seed": 1206145882,
+      "mode": "bucket8",
+      "wall_s": 0.27185676799854264,
+      "start": 99506.8840395,
+      "end": 99507.155896268,
+      "capture_s": 1.4991994248703122e-05,
+      "native_and_result_readback_s": 0.000291204996756278,
+      "launches": 24,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [
+        {
+          "offset": 32,
+          "position": 57,
+          "groups": [
+            [
+              0,
+              2
+            ]
+          ],
+          "end": 80,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 81,
+          "groups": [
+            [
+              0,
+              2
+            ]
+          ],
+          "end": 104,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "0c50f22d6d910160f10763c6d9b850af926757703e71531ba50621d492605c29",
+        "8c370707eedb9808c77a4870c03514c150501bb341e99afd8613c99f239d23d5",
+        "8de2b721b60849f8a20e2c8a87445e972e566d376761d7fb6a4754b953af9002",
+        "53131750342ee8b58278fc25816aed6532fb8aec0472fc15cf91bce5f067d958",
+        "22ef20e90fd1a43fd43c876b2d0fbdd620ebb04119adcd5ed348eafc77e04c82",
+        "8a9ec21b0e49481b7d0eda3b9a86e45eec4660bf54f107f286c7a07e17c00a83"
+      ],
+      "native_check_started": 99507.755344916,
+      "native_check_finished": 99507.867057079,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-21842",
+      "seed": 1206145883,
+      "mode": "bucket8",
+      "wall_s": 0.48206074500922114,
+      "start": 99507.156374926,
+      "end": 99507.638435671,
+      "capture_s": 1.4343007933348417e-05,
+      "native_and_result_readback_s": 0.0003336160007165745,
+      "launches": 44,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [],
+      "effective_tape_sha": [
+        "be2cf8043406e99d39d774c76d28953594c000c9a6b42b6cf088f78694d254fe",
+        "a5d3d8621c492e9ff6da256c6b3c49be9034cf48be648fe7d1d62bd459e66610",
+        "95fd291863359fff8802c95c7528a2c6927a51f95071c237f1337911b3454e2b",
+        "44941037a59bb91b53624f27c92b7625719a6a10d258127d39e1e549aefe2a55",
+        "faa12d84c032714c9922af0271f128034568b3c3e359f0b2a2b5ec63523b8743",
+        "f62fc3279eaa147d1441d9e4af13486f3fddb12d1123ee772e3da67acd2e1f75"
+      ],
+      "native_check_started": 99507.868819215,
+      "native_check_finished": 99508.130973813,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-91556",
+      "seed": 1206145884,
+      "mode": "bucket8",
+      "wall_s": 0.1271510560036404,
+      "start": 99507.638871056,
+      "end": 99507.766022112,
+      "capture_s": 1.4254008419811726e-05,
+      "native_and_result_readback_s": 0.0002465389989083633,
+      "launches": 10,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 23,
+          "groups": [
+            [
+              2,
+              3
+            ]
+          ],
+          "end": 46,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 47,
+          "groups": [
+            [
+              0,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "end": 70,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 71,
+          "groups": [
+            [
+              0,
+              2,
+              5
+            ]
+          ],
+          "end": 94,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "17d6739b0f02782647d4b31676f6f9532ff437dc532d6274106367ac27ff0032",
+        "181f4d2faa1f65372f3c33df91f69b8e6479a15ab90612a0194be44da137a28e",
+        "e9846416d04414f89dc15b2d61682d416cf1161ab5483ba84744692c02ed6075",
+        "5e6f31443373bcfe521586cff419730bc969f002c501d0deea8c36ab3d7fdab1",
+        "2821e852cd44a56194a4ebdd66f34f358a834e6082b306acd48b88aa5f15b625",
+        "9bc88aa2ce3740e744e0d4100ee65b041b1c52e02e774c4fcdc81cc56105cbc0"
+      ],
+      "native_check_started": 99508.133623955,
+      "native_check_finished": 99508.175422473,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-103865",
+      "seed": 1206145885,
+      "mode": "bucket8",
+      "wall_s": 0.17329487499955576,
+      "start": 99507.766725037,
+      "end": 99507.940019912,
+      "capture_s": 1.5123994671739638e-05,
+      "native_and_result_readback_s": 0.0002630689996294677,
+      "launches": 13,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [],
+      "effective_tape_sha": [
+        "2d2c15f122e3225dbe02dd7e5e54964363fc4771e724d8e97c4ede35741dfb8a",
+        "8896ac4a04c7b3aac6c8a1a6c38f26274b2f6284eb03fdfa03b8d06046976715",
+        "0526bc868fe86977b564967d53482a02bd98ff989f35096e53624521540cc85a",
+        "04bc54f69edc7784468444bcfb7ed8cce9a46f415ddec71ddee569fd62ea17af",
+        "d6d40198f83666c822835d220405ae7da0d2d305b2839231ccc58849345e4f43",
+        "f352bb061396548d50c0c4d4a0db4e30d396df6e27cf5a3efda6cea652ceed47"
+      ],
+      "native_check_started": 99508.17662695,
+      "native_check_finished": 99508.265078603,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-68460",
+      "seed": 1206145886,
+      "mode": "bucket8",
+      "wall_s": 0.08607859999756329,
+      "start": 99507.940839569,
+      "end": 99508.026918169,
+      "capture_s": 1.467400579713285e-05,
+      "native_and_result_readback_s": 0.00024077198759187013,
+      "launches": 6,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 20,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "end": 43,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 44,
+          "groups": [
+            [
+              0,
+              3
+            ]
+          ],
+          "end": 67,
+          "n_live": 5
+        }
+      ],
+      "effective_tape_sha": [
+        "c83158d40a90c38ec46db9bf5c53671d8fa271ba99d7a0416f202daa14922ab5",
+        "1fcc1ac7bd2099d20226de8868d6e4dd405933258ba3c5d7914ef05bb5fb9b5e",
+        "63bce4e34bee712b79035d412c4cc8ea244ff99f604c6ddec145314ed4fc6eae",
+        "6fbde391748cb16ce1f1f7664be98f38969868b8db21d4ad55e53cdb696f28c8",
+        "b24b2c9e8719abe214c777e5a649299decba51a55d1628e7715c99b2bb4a9ca9",
+        "d0e98388074f7ccbb3b26e4ddb9a42a8a46468cc32b0736855ba167ec24430a1"
+      ],
+      "native_check_started": 99508.271007435,
+      "native_check_finished": 99508.316388891,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 4,
+        "topology_eligible": 3,
+        "native_strict_graph_duplicates": 0
+      }
+    }
+  ],
+  "weights": {
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+  },
+  "device": "NVIDIA GeForce RTX 4090"
+}

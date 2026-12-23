@@ -1,0 +1,12 @@
+{
+  "rosters": ["360-prospective-a.json","360-prospective-b.json"],
+  "requests_per_pool": 3,
+  "weights": [9303,9302],
+  "seeds": [997360,997460],
+  "arms": ["fenced","shared","paced"],
+  "order": [["shared","paced","fenced"],["fenced","paced","shared"]],
+  "hypothesis": "359 eliminated per-worker cold startup. A block had doubled solver wall time when initialization of the proxy/selector overlapped actual geometry. Stagger the lightweight preparers ahead of first release while starting only one P96 model loader.",
+  "offsets_from_pipeline_start_s": {"shared_p96":0,"P0":1.5,"ALIGNN":2.5,"D4":3.5},
+  "primary": "at least 10 percent improvement in reasonable unique CIF/min over both fenced baseline and shared-with-fenced-proxies baseline in each block",
+  "guardrails": "frozen output equality, all initialized P96 child PIDs accounted for (no fallback), unchanged CPU/GPU resources"
+}

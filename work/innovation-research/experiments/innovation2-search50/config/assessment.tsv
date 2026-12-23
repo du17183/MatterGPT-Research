@@ -1,0 +1,51 @@
+id	state	evidence	conclusion
+01	真实生成	raw/001-005-rtx4090/metrics.csv	按属性流/晶系流各自合并，配对结果一致，长前缀预填约 2×，短提示近持平
+02	真实生成	raw/001-005-rtx4090/metrics.csv	生成中按精确状态共享，真实全程收益小
+03	真实生成	raw/001-005-rtx4090/metrics.csv	长度和重复比例按预设阈值派工，范围内最好约 6% 墙钟收益
+04	真实生成	raw/001-005-rtx4090/metrics.csv	拆开融合矩阵按分支计算，未见独立的大幅提升
+05	真实生成	raw/001-005-rtx4090/metrics.csv	首层单条件键和词键做稳定合并，独立加速不足
+06	真实生成	raw/006-resident/metrics.csv	缓存复用节约重访预填，探针不支持通用显著加速
+07	保留验证	raw/007-reserve-elastic-inference/metrics.csv	两个流各存共享前缀，后缀按请求隔离。严格配对下，弹性对照 320 MiB 的 KV 占用中位数减少 52.4%，墙钟持平
+08	真实生成	raw/007-008-split-kv-v2/metrics.csv	合法集合按已核验前缀共享，序列一致。单组成试验收益不足
+09	机制先导	raw/009-011-numerics-v2/precision_certificates.csv	60 条真实冻结前缀验证低精度采样边界。没有整轨迹混合精度加速证据
+10	机制先导	raw/009-011-numerics-v2/precision_certificates.csv	基于观测误差界的 TopK/TopP/CDF 充分条件，覆盖适用的实测区间，无全模型误差证书
+11	机制先导	raw/009-011-numerics-v2/common_random.csv	共随机数的配对前缀上，实测单步词集合事件的方差
+12	真实训练和生成	raw/012-013-student-2000/student_metrics.csv	10.95M 单流学生实训。与冻结 51.37M 教师比较对数似然、生成和 native 检查
+13	真实训练和生成	raw/012-013-reserve-4835052/student_metrics.csv	三种训练种子均改善形成能差分响应，但 native 数较教师少。独立晶系差分监督没有运行
+14	机制先导	raw/014-017-probes/014_depth.csv	后截一/二层仅 72/84 和 69/84 采样一致。未训练动态停止风险模型
+15	机制先导	raw/014-017-probes/015_forced.csv	105 条真实轨迹的 8481 个采样位置单例合法集为零，连块合并的机会在此数据为零
+16	真实重建先导	raw/016-p96-repair	同一组成的 9 个 native 失败均可恢复。4 对实际进入 P96，唯一 CIF 4/4 对 3/4，规模和合理性需另验
+17	机制先导	raw/014-017-probes/016-017_physical_graph.csv	整数周期秩用来优先尝试修改。未取代原 parser，无法证明等价性或全量省时
+18	真实算子先导	raw/018-019-serving/018_torch_varlen_attention.csv	Torch BF16 无填充注意力在三组实测缓存片段上更快，逐步重打包后更慢。官方 FlashInfer 导入成功，内核缺 nvcc
+19	真实算子先导	raw/018-019-serving/019_cuda_graph_fixed_step.csv	3 组真实冻结前缀的固定位置解码结果逐位一致，捕获图单步 1.13–1.29×，无整轮 C2 加速结论
+20	真实流水线先导	raw/live-compact-bounded-corrected/runtime.json	两臂新生成 32 个配对请求，经 P96、P0、ALIGNN、D4 都交付 28 个池内合理唯一 CIF，吞吐 24.21→24.12
+21	真实参考复算	raw/021-026-038-049-phase-proxy/021_external_fixed_reference_hull.csv	154718 条已发布参考数据，独立复算 19 个组成参考凸包。候选统一口径能量 0
+22	标签先导	raw/021-026-038-049-phase-proxy/022_competing_phases.csv	已构造真实竞争相输入表，暂无候选的同口径监督，模型改造未做
+23	数据受限	raw/021-026-038-049-phase-proxy/scope.json	本轮可用的同口径生成候选 DFT 配对为零，未训练偏好模型
+24	代理复评	raw/021-026-038-049-phase-proxy/024-025_proxy_disagreement.csv	91 个同一对象的 P0 与 ALIGNN 预测，标出同池相对分歧，无独立标签复核收益
+25	代理复评	raw/021-026-038-049-phase-proxy/024-025_proxy_disagreement.csv	有同池靠近代理边界的测量，尚无可作判决的生成结构热力学标签
+26	代理复评	raw/021-026-038-049-phase-proxy/026-038-049_selection_replay.csv	有等量候选代理复核排序，真实双标签主动查询未验证
+27	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	4 个同势快照扰动重启，观察同族和收敛差异。无凸包结论
+28	机制先导	raw/028-041-048-geometry/028_directional_hvp.csv	对 BFGS 端点的 20 个独立随机方向做双步长差分，未替换求解器
+29	真实材料审计	raw/021-037-050-reference/029_bond_valence.csv	实际端点做原子键价赋值，保留无法赋值分母，无独立异常标签
+30	真实参考复算	raw/021-037-050-reference/021-030_reference_coverage.csv	旧本地子集缺完整端元，公开新参考端元已补齐，候选能量口径仍无
+31	真实材料审计	raw/021-037-050-reference/031-037_novelty_transitions.csv	91 个端点对 2383 个已恢复 CIF 子库，没有前新后旧变化。严格限制参考覆盖
+32	数据受限	raw/021-037-050-reference/scope.json	4 个开发组成观察到的 91 个可比标签为单类，未用常量标签训练辅助头
+33	真实材料先导	raw/033-pdd-full/033_pdd_ranking.csv	160 个超胞或小位移查询均保留双向匹配。PDD 排序减少准确匹配调用 238→167，计入距离计算后墙钟增加
+34	真实材料先导	raw/034-periodic-match/034_periodic_match.csv	元素着色的周期电压图，枚举符号和轴置换并求各节点整数平移。16/16 表示变换匹配，12 个相邻真采样不匹配
+35	真实材料先导	raw/033-036-novelty-metrics-complete/034-036_metric_comparison.csv	原 DScribe 周期 SOAP/REMatch 在同一结构对实际计算
+36	真实材料先导	raw/033-036-novelty-metrics-complete/034-036_metric_comparison.csv	以元素和接触图路径定义 FGW 距离，以线性规划求解每步传输，实测 29 对，优化为局部解
+37	数据受限	raw/021-037-050-reference/scope.json	已有固定 SHA 子库和复核结果，双时点结构库与训练发行身份尚未认证
+38	代理复评	raw/038-039-selection/038-039_surface.csv	对现有 P96 末态用冻结 RDF 和角度指纹进行双代理窗口内的 MaxMin 选择，缺实际稳定窗口标签
+39	机制先导	raw/038-039-selection/038-039_surface.csv	91 个结构末态按空间群重放覆盖，4 池都只见单一空间群。新原型规划生成未执行
+40	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	实际端点受扰动后全按固定步预算精修，差异明显。新颖性仍受限于参考库
+41	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	GPMin 0/4 同势收敛，首轮不可作为优化
+42	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	线搜索收敛 2/4，但和 BFGS 原结构双向匹配 0/4
+43	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	ASE 晶胞变量缩放比较 1× 与 2×。自适应条件数派工未做
+44	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	Niggli 4/4 末态匹配，样本很小，热启动存在固定顺序影响
+45	机制先导	raw/028-041-048-geometry/045_reordered_force.csv	真实元素顺序反转下测得力差。原势固定精度干预未做
+46	机制先导	raw/046-cutoff-adaptive/046_cutoff_predicate.csv	128 条原始邻居无需回退，36 条构造边界例触发有理数回退，全部与精确判决一致。生产势邻居路径未替换
+47	真实几何先导	raw/047-trust/047_multifidelity_trust.csv	在 4 个实际起点用 S 提议、L 势能和应变检验，预热全部被应变拒绝。L 调用 41→43，无法作为加速
+48	真实几何先导	raw/028-041-048-geometry/041-048_geometry.csv	原势、全程对称投影、短前段投影后释放，共 12 条真实优化轨迹
+49	代理复评	raw/021-026-038-049-phase-proxy/026-038-049_selection_replay.csv	同预算复核计划在冻结输出上回放，尚无真实重资源复核的调度收益
+50	真实材料审计	raw/021-037-050-reference/050_terminal_ledger.csv	105 条真实请求全部记账，91 条 CIF、9 原生失败、4 数值失败、1 参数化结构族

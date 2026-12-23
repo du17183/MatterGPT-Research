@@ -1,0 +1,77 @@
+{
+  "targets": 32,
+  "requests_by_decode": {
+    "C0": 768,
+    "C2": 768
+  },
+  "accepted_cifs": {
+    "C0": 496,
+    "C2": 684
+  },
+  "identity": {
+    "eligible_pairs": 1525,
+    "frozen_exact_pairs": 1525,
+    "solved_pairs": 1180,
+    "trace_pairs": 1180,
+    "cif_pairs": 1180,
+    "cif_bytes_exact": 1180
+  },
+  "b3_timing": {
+    "C0": {
+      "effect": 0.07037520230549699,
+      "lo": 0.04532359378318129,
+      "hi": 0.0943644464537612
+    },
+    "C2": {
+      "effect": 0.10925598133440872,
+      "lo": 0.07674369546652864,
+      "hi": 0.13712803432109083
+    }
+  },
+  "unique_cifs_d4_from_p116_ledger": {
+    "B": 226,
+    "D": 263
+  },
+  "historical_service_replay": {
+    "A0": {
+      "wall_s_replay": 192.34256589654856,
+      "unique": 226,
+      "unique_per_min_replay": 70.4992154845914,
+      "unique_by_budget_s": {
+        "76.0": 77,
+        "114.0": 126,
+        "152.0": 176
+      }
+    },
+    "A1": {
+      "wall_s_replay": 336.1750581090043,
+      "unique": 263,
+      "unique_per_min_replay": 46.93982976834455,
+      "unique_by_budget_s": {
+        "76.0": 60,
+        "114.0": 90,
+        "152.0": 119
+      }
+    },
+    "A2": {
+      "wall_s_replay": 179.1856054315928,
+      "unique": 226,
+      "unique_per_min_replay": 75.67572164816981,
+      "unique_by_budget_s": {
+        "76.0": 86,
+        "114.0": 137,
+        "152.0": 188
+      }
+    },
+    "A3": {
+      "wall_s_replay": 298.18041270810016,
+      "unique": 263,
+      "unique_per_min_replay": 52.9209811492468,
+      "unique_by_budget_s": {
+        "76.0": 65,
+        "114.0": 99,
+        "152.0": 138
+      }
+    }
+  }
+}

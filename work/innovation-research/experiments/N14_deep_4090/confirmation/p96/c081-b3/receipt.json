@@ -1,0 +1,230 @@
+{
+  "case": "ext-mp-mp-752462",
+  "index": 81,
+  "arm": "b3",
+  "input_sha256": "0616f7fe4ed7b969c935a426bc7ba49169eb8a2f3c7da0b47d1735d73b6edf69",
+  "input_composition": "Co:2 Cr:1 O:6",
+  "full_wall_s": 3.8017367470311,
+  "python_cpu_s": 3.800589863,
+  "result": {
+    "input_sha256": "0616f7fe4ed7b969c935a426bc7ba49169eb8a2f3c7da0b47d1735d73b6edf69",
+    "graph_cert_sha256": "1ad280231b6f2b7554d57f5abc230b56c9618564dbfe7566e61cbefc66abb8c7",
+    "native_pass": true,
+    "matrix_constructed": true,
+    "matrix_solved": true,
+    "geometry_endpoint": false,
+    "cif": null,
+    "cif_sha256": null,
+    "family": null,
+    "diagnostics": {
+      "exact_rank": 18,
+      "incidence_rank": 8,
+      "edge_residual": 1.1102230246251565e-15,
+      "system_residual": 2.7755575615628914e-16,
+      "residual_limit": 2e-09,
+      "scalar_vertex_nullity": 1,
+      "construct_s": 0.0007424659561365843,
+      "solve_s": 0.0003948769881390035,
+      "component_diagnostics": [
+        {
+          "nodes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "edge_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "rank": 18,
+          "incidence_rank": 8,
+          "internal_scalar_nullity": 1,
+          "condition": 6.240545997605233
+        }
+      ],
+      "legacy_parser_certificate": "1ad280231b6f2b7554d57f5abc230b56c9618564dbfe7566e61cbefc66abb8c7",
+      "phase_seconds": {
+        "get_inner_p_target": 0,
+        "get_metric_tensor": 0,
+        "lbfgsb": 0,
+        "relax": 0,
+        "relax_large_cell1": 0,
+        "relax_large_cell2": 0
+      },
+      "legacy_status": "RECONSTRUCTION_FAIL",
+      "legacy_error": "MissingLatticeBasis('The frozen initializer returned no integer lattice basis')",
+      "legacy_traceback": "Traceback (most recent call last):\n  File \"/PROJECT_ROOT/work/innovation-research/archive/project/scripts/evaluate.py\", line 90, in calculate\n    stages,energy=DECODER.to_structures()\n  File \"/PROJECT_ROOT/work/innovation-research/archive/project/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 141, in to\n    try: return self.span(\"to_structures\",old_to,*x,**kw)\n  File \"/PROJECT_ROOT/work/innovation-research/archive/project/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py\", line 110, in span\n    out=fn(*args,**kwargs)\n  File \"/PROJECT_ROOT/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py\", line 1810, in to_structures\n    net.get_lattice_basis()\n  File \"/PROJECT_ROOT/work/innovation-research/archive/project/experiments/P96_component_aware_backend_repair/src/reconstruction_backend.py\", line 41, in certified\n    raise MissingLatticeBasis(\"The frozen initializer returned no integer lattice basis\")\nstatus_contract.MissingLatticeBasis: The frozen initializer returned no integer lattice basis\n",
+      "relax_converged": null,
+      "relax_ran": false,
+      "L_BFGS_B": null,
+      "legacy_lattice_return": -1,
+      "worker_log": "/PROJECT_ROOT/work/innovation-research/experiments/N14_deep_4090/confirmation/p96/c081-b3/p96/worker_logs/0000.log"
+    },
+    "final_energy_evaluated": false,
+    "components": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "periodic_lift": "COUNTABLY_INFINITE",
+    "voltage_subgroups": [
+      {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "cycles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "voltage_generators": [
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            1,
+            -1,
+            0
+          ],
+          [
+            -2,
+            1,
+            1
+          ],
+          [
+            -1,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            1
+          ]
+        ],
+        "smith_invariants": [
+          1,
+          1
+        ],
+        "rank": 2,
+        "lift_components": "COUNTABLY_INFINITE",
+        "free_quotient_rank": 1
+      }
+    ],
+    "status": "NUMERIC_FAILURE",
+    "reason": "Numerical or nonidentifiable initializer failure, see evidence",
+    "wall_s": 0.027852586994413286
+  },
+  "parsed": null,
+  "stages": [],
+  "events": [
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0018252109875902534
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0016504899831488729
+    },
+    {
+      "stage": "native_check",
+      "outcome": "PASS",
+      "seconds": 0.006427041022107005
+    },
+    {
+      "stage": "from_SLICES",
+      "outcome": "PASS",
+      "seconds": 0.0017238190048374236
+    },
+    {
+      "stage": "simple_cycle_basis",
+      "outcome": "PASS",
+      "seconds": 0.0009084789780899882
+    },
+    {
+      "stage": "get_lattice_basis",
+      "outcome": "PASS",
+      "seconds": 0.002593819983303547
+    },
+    {
+      "stage": "to_structures",
+      "outcome": "EXCEPTION",
+      "error": "MissingLatticeBasis('The frozen initializer returned no integer lattice basis')",
+      "seconds": 0.003642869007308036
+    }
+  ]
+}

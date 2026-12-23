@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N08,P453,失败归因 Unlikelihood,PARTIAL_OVERLAP,通过配对几何故障定位负边，屏蔽无法归因样本,真实失败源审计；训练 NOT_RUN,另 8 条完成 7 份合理 CIF，1 条为拓扑分量族,—,0,54.80 核秒,无配对归因 Token 标签,BLOCKED_ATTRIBUTION,可用失败无法作因果 Token 分配，未启动负监督。

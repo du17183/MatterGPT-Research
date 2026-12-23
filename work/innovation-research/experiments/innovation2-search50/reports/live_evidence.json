@@ -1,0 +1,83 @@
+{
+  "dense-barrier": {
+    "total_s": 69.38519299000018,
+    "pools": [
+      {
+        "pool": "pool_000",
+        "deliver_s": 45.68361069999992,
+        "generate_s": 0.6830965439994543,
+        "candidate": 16,
+        "reasonable": 16,
+        "unique": 16,
+        "selected": [
+          "LIVE-0-12",
+          "LIVE-0-11",
+          "LIVE-0-7"
+        ],
+        "selected_unique": 3,
+        "evaluation": "DELIVERED"
+      },
+      {
+        "pool": "pool_002",
+        "deliver_s": 69.04567391099954,
+        "generate_s": 0.2510085399999298,
+        "candidate": 16,
+        "reasonable": 16,
+        "unique": 12,
+        "selected": [
+          "LIVE-2-14",
+          "LIVE-2-15",
+          "LIVE-2-5"
+        ],
+        "selected_unique": 3,
+        "evaluation": "DELIVERED"
+      }
+    ],
+    "unique": 28,
+    "workers": 4,
+    "full_reconstructed_unique_per_min": 24.212658747553274
+  },
+  "compact-bounded": {
+    "total_s": 69.64136635700015,
+    "pools": [
+      {
+        "pool": "pool_000",
+        "deliver_s": 45.22109789699971,
+        "generate_s": 0.8765182139995886,
+        "candidate": 16,
+        "reasonable": 16,
+        "unique": 16,
+        "selected": [
+          "LIVE-0-12",
+          "LIVE-0-11",
+          "LIVE-0-7"
+        ],
+        "selected_unique": 3,
+        "evaluation": "DELIVERED"
+      },
+      {
+        "pool": "pool_002",
+        "deliver_s": 69.28851907999979,
+        "generate_s": 0.23377690000052098,
+        "candidate": 16,
+        "reasonable": 16,
+        "unique": 12,
+        "selected": [
+          "LIVE-2-14",
+          "LIVE-2-15",
+          "LIVE-2-5"
+        ],
+        "selected_unique": 3,
+        "evaluation": "DELIVERED"
+      }
+    ],
+    "unique": 28,
+    "workers": 4,
+    "full_reconstructed_unique_per_min": 24.12359331647621
+  },
+  "true_paired_requests": 32,
+  "source_runs": {
+    "dense-barrier": "live-dense-barrier-corrected",
+    "compact-bounded": "live-compact-bounded-corrected"
+  }
+}

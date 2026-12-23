@@ -1,0 +1,16 @@
+{
+ "data":"Freeze old blend forecasts and within-edge top 3 for task-specific comparisons. Four-fold chemistry-system cross-fitting on reference only: per seed SHA-independent shuffle, hold out 216,216,252,252 for supervision; other 32 are used to fit predictors only. No responses from both historical diagnostic waves or the test enter model fitting. Use 16 pool regroupings within each OOF fold. Same 936 OOF examples per seed across losses; regroupings are correlated. Predictors for evaluation use all 968 reference rows with the original hyperparameters and seed. Only this experiment uses the unopened 936 labels, after predictions and all code locked.",
+ "information":"Known composition and geometry summary, opt gap and formation energy plus OOF predictions only. Same bounded linear decision score with a fixed baseline plus rho*tanh(x w). Standardize features on train; no model sees test outcomes. Aggregate test scores across three training partitions by averaging before the exact assignment. Each of 26 test blocks scored once; three refits are a stability check and not extra samples.",
+ "actions":"Fixed pool-target triples, no outcome feedback, no dynamic relabeling. Hungarian optimal six-by-six assignment. Single-cycle training compares elementary alternations to the initial score optimum. Baselines edge-MSE, SPO+ with uniform subgradient at tied true optimizers, listwise CE over 720 assignments, all nonidentity permutations, 409 random nonidentity permutations, 2-swaps alone. Include previous independent static predictors separately on fixed and on own top3. Original adaptive method supplementary only (feedback).",
+ "primary":"cycle ensemble vs highest total hits over all non-proposed static controls, including matched and own triples. No score sign or model picking from test. Positive counts in all three seed comparisons vs blend and matched full, at least +5% vs best static and no fewer served, positive lower 95% paired intact block-bootstrap bound including sensitivity vs reselected maximum. No replacing original goals. Report all comparisons irrespective of outcome.",
+ "temperature":0.25,
+ "list_temperature":0.5,
+ "regularization":0.02,
+ "optimizer":"Adam, float64, all 416 regrouped blocks as a single full batch per update; initialize all weights to zero; no early stopping or hyperparameter sweep. All controls same score, input rows and update count, comparison enumeration costs recorded separately.",
+ "steps":80,
+ "learning_rate":0.025,
+ "repacks":16,
+ "ablations":["mse","spo","list","full","random409","swap","cycle"],
+ "bootstrap_seed":731513,
+ "safety":"Local CPU only; no new B3, D4, generation, DFT, GPU or neural network training. Do not unfreeze any previous result. No changes to candidate properties, interval, geometry filters or formal holdout. Once scored, 936 cannot be used as fresh again."
+}

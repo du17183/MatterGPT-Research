@@ -1,0 +1,10 @@
+{
+  "design": "fixed-composition continuation with frozen C2; independent reduced-composition holdout",
+  "generation_quality_primary": "P96 and D4 reasonable unique CIF per submitted draw",
+  "acceptance": {"minimum_gain_pp": 3, "paired_target_ci95_lower_above_pp": 0,
+                 "compare_to": "strongest practical baseline at matched submitted and proposal budgets"},
+  "generation_safety_metrics": ["native legality", "joint proxy hit", "D4 selected unique", "actual forwards", "wall"],
+  "ai_infra": {"acceptance": "at least 10 percent end-to-end throughput gain with identical outputs",
+               "phase_profile_only": "eligible only as an operator result"},
+  "seeds": {"roster": 203252, "development_decode": 912030, "blind_decode": 932252}
+}

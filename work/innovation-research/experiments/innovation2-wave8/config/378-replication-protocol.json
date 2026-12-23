@@ -1,0 +1,9 @@
+{
+  "condition": "Only run if 378 passes all three already locked confirmation blocks. Archive all confirmation and replication outcomes.",
+  "cohorts": {
+    "j": {"weights":9302,"sample_seed":1041378,"pools":7,"order":["shared","split","fenced"]},
+    "k": {"weights":9303,"sample_seed":1042378,"pools":7,"order":["split","fenced","shared"]}
+  },
+  "reason": "Test whether the selected architecture's end-to-end gains survive a further prospective workload and two new sampling streams. No configuration is changed after viewing 378.",
+  "scope": "Same 10 percent minimum versus both previous strong baselines, same CPU budget, cold model and native worker startup included, exact request and optimizer parity. A replication failure is to be reported including all outcomes."
+}

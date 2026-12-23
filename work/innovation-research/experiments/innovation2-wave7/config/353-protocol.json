@@ -1,0 +1,13 @@
+{
+  "rosters": ["353-live-new-a.json", "353-live-new-b.json"],
+  "pools_per_block": 8,
+  "draws_per_pool": 3,
+  "groups_per_cuda_batch": 4,
+  "weights": [9303, 9302],
+  "sample_seeds": [986353, 986453],
+  "arm_order": [["bucket8", "grouped"], ["grouped", "bucket8"]],
+  "baseline": "bucket8 discards inter-target GPU batching; otherwise same CPU staged deployment",
+  "parity": ["tokens", "P96 CIF and trace", "proxy", "D4"],
+  "stage_gate": "decode engine construction and native parse counted in full; at least 20 percent less engine wall time in both blocks with exact receipts",
+  "system_gate": "at least 10 percent more reasonable unique CIFs per minute in both blocks with exact receipts"
+}

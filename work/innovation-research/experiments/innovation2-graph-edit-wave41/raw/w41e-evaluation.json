@@ -1,0 +1,121 @@
+{
+  "results": {
+    "synthetic": {
+      "random": {
+        "n_1": 1024,
+        "c2_1": 1020,
+        "native_1": 1019,
+        "changed_1": 1018,
+        "edge_1": 1,
+        "endpoints_1": 52,
+        "translation_1": 43,
+        "n_3": 1013,
+        "c2_3": 1012,
+        "native_3": 1011,
+        "changed_3": 1009,
+        "edge_3": 2,
+        "endpoints_3": 54,
+        "translation_3": 43,
+        "proposal_inference_seconds": 0.4976771090005059
+      },
+      "frequency": {
+        "n_1": 1024,
+        "c2_1": 1020,
+        "native_1": 1019,
+        "changed_1": 1001,
+        "edge_1": 17,
+        "endpoints_1": 75,
+        "translation_1": 303,
+        "n_3": 1013,
+        "c2_3": 1012,
+        "native_3": 1011,
+        "changed_3": 993,
+        "edge_3": 17,
+        "endpoints_3": 75,
+        "translation_3": 299,
+        "proposal_inference_seconds": 2.068974731999333
+      },
+      "mattergpt": {
+        "n_1": 1024,
+        "c2_1": 1023,
+        "native_1": 1023,
+        "changed_1": 459,
+        "edge_1": 563,
+        "endpoints_1": 654,
+        "translation_1": 723,
+        "n_3": 1013,
+        "c2_3": 1012,
+        "native_3": 1012,
+        "changed_3": 451,
+        "edge_3": 561,
+        "endpoints_3": 651,
+        "translation_3": 719,
+        "proposal_inference_seconds": 2.7459242900367826
+      },
+      "editor": {
+        "n_1": 1024,
+        "c2_1": 1020,
+        "native_1": 1020,
+        "changed_1": 963,
+        "edge_1": 57,
+        "endpoints_1": 108,
+        "translation_1": 317,
+        "n_3": 1013,
+        "c2_3": 1013,
+        "native_3": 1012,
+        "changed_3": 621,
+        "edge_3": 391,
+        "endpoints_3": 564,
+        "translation_3": 632,
+        "proposal_inference_seconds": 0.15879544596828055
+      }
+    },
+    "real": {
+      "random": {
+        "n_1": 850,
+        "c2_1": 849,
+        "native_1": 849,
+        "changed_1": 848,
+        "normalized_duplicate_count": 0,
+        "pools_with_native_output": 144,
+        "proposal_inference_seconds": 0.1561568979959702
+      },
+      "frequency": {
+        "n_1": 850,
+        "c2_1": 849,
+        "native_1": 847,
+        "changed_1": 847,
+        "normalized_duplicate_count": 17,
+        "pools_with_native_output": 144,
+        "proposal_inference_seconds": 0.5135256440116791
+      },
+      "mattergpt": {
+        "n_1": 850,
+        "c2_1": 850,
+        "native_1": 848,
+        "changed_1": 846,
+        "normalized_duplicate_count": 15,
+        "pools_with_native_output": 144,
+        "proposal_inference_seconds": 1.0131810049933847
+      },
+      "editor": {
+        "n_1": 850,
+        "c2_1": 849,
+        "native_1": 848,
+        "changed_1": 848,
+        "normalized_duplicate_count": 16,
+        "pools_with_native_output": 144,
+        "proposal_inference_seconds": 0.1843156690010801
+      }
+    }
+  },
+  "selected_epoch": 8,
+  "frozen_teacher_hashes": {
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+  },
+  "stats_gate": true,
+  "real_legality_gate": true,
+  "gate": "PASS"
+}

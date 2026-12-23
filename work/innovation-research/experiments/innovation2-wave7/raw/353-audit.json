@@ -1,0 +1,545 @@
+{
+  "device": {
+    "a": {
+      "arms": {
+        "bucket8": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+          },
+          "engine_wall_s": 2.654626272000314,
+          "setup_through_final_s": 8.617408856000111,
+          "first_pool_after_setup_s": 6.591067650999321,
+          "median_pool_after_setup_s": 7.495666737999272,
+          "max_allocated_bytes": null,
+          "max_reserved_bytes": null,
+          "capture_s": 0.3309191370008193,
+          "native": 24
+        },
+        "grouped": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+          },
+          "engine_wall_s": 1.7395673260016338,
+          "setup_through_final_s": 7.842239790001258,
+          "first_pool_after_setup_s": 6.694629924000765,
+          "median_pool_after_setup_s": 7.18914633300119,
+          "max_allocated_bytes": null,
+          "max_reserved_bytes": null,
+          "capture_s": 0.40375577099803195,
+          "native": 24
+        }
+      },
+      "exact_requests": 24,
+      "total_requests": 24,
+      "engine_reduction_pct": 34.47034920321064,
+      "startup_and_engine_reduction_pct": 8.995384563413388
+    },
+    "b": {
+      "arms": {
+        "bucket8": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+          },
+          "engine_wall_s": 2.210280536999562,
+          "setup_through_final_s": 8.44431844599967,
+          "first_pool_after_setup_s": 6.87063694400058,
+          "median_pool_after_setup_s": 7.481498901999657,
+          "max_allocated_bytes": null,
+          "max_reserved_bytes": null,
+          "capture_s": 0.39492328300184454,
+          "native": 23
+        },
+        "grouped": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+          },
+          "engine_wall_s": 1.5459725829987292,
+          "setup_through_final_s": 7.9808904839992465,
+          "first_pool_after_setup_s": 6.967161869999472,
+          "median_pool_after_setup_s": 7.251077162000001,
+          "max_allocated_bytes": null,
+          "max_reserved_bytes": null,
+          "capture_s": 0.4127734840003541,
+          "native": 23
+        }
+      },
+      "exact_requests": 24,
+      "total_requests": 24,
+      "engine_reduction_pct": 30.055368215956225,
+      "startup_and_engine_reduction_pct": 5.488044594291253
+    }
+  },
+  "live": {
+    "a": {
+      "arms": {
+        "bucket8": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+          },
+          "engine_wall_s": 4.09818072500093,
+          "setup_through_final_s": 11.648379494001347,
+          "first_pool_after_setup_s": 8.662199171001703,
+          "median_pool_after_setup_s": 9.889554368000972,
+          "max_allocated_bytes": 539817472,
+          "max_reserved_bytes": 624951296,
+          "capture_s": 0.31852468099714315,
+          "native": 24
+        },
+        "grouped": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+          },
+          "engine_wall_s": 2.7863379640002677,
+          "setup_through_final_s": 10.180601592999665,
+          "first_pool_after_setup_s": 7.89905979499963,
+          "median_pool_after_setup_s": 9.148587326499182,
+          "max_allocated_bytes": 793063936,
+          "max_reserved_bytes": 876609536,
+          "capture_s": 0.33401281499936886,
+          "native": 24
+        }
+      },
+      "exact_requests": 24,
+      "total_requests": 24,
+      "engine_reduction_pct": 32.01036872282796,
+      "startup_and_engine_reduction_pct": 12.600704688214826,
+      "system": {
+        "bucket8": {
+          "total_s": 24.097715510000853,
+          "reasonable_unique": 20,
+          "cifs_min": 49.797251507180626,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 16.108541639001487,
+              "property_first": 16.02405764300056,
+              "d4_finished": 23.029763766000542
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 12.941319436000413,
+              "property_first": 11.91971537200152,
+              "d4_finished": 22.977124566001294
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 13.533277507000093,
+              "property_first": 12.732542669000395,
+              "d4_finished": 22.990571136000653
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 22.884159132001514,
+              "property_first": 15.875240343000769,
+              "d4_finished": 23.51400000400099
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 16.965636165999967,
+              "property_first": 16.748955408000256,
+              "d4_finished": 23.038239662000706
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 18.2663793540014,
+              "property_first": 17.590224687000955,
+              "d4_finished": 23.151597534000757
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 21.475543958000344,
+              "property_first": 20.54581062500074,
+              "d4_finished": 23.187478665000526
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 23.927224002000003,
+              "property_first": 22.09260131800147,
+              "d4_finished": 24.097119092000867
+            }
+          ]
+        },
+        "grouped": {
+          "total_s": 22.928132373999688,
+          "reasonable_unique": 20,
+          "cifs_min": 52.33745079737895,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 21.964074163000987,
+              "property_first": 17.242875173000357,
+              "d4_finished": 22.174791200000982
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 12.17026820800129,
+              "property_first": 11.259657091000918,
+              "d4_finished": 20.30630238699996
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 9.961162728999625,
+              "property_first": 9.918780103000245,
+              "d4_finished": 20.234895056000823
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 14.626263424001081,
+              "property_first": 12.883820134000416,
+              "d4_finished": 20.585370398999657
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 14.451286515000902,
+              "property_first": 13.6999420989996,
+              "d4_finished": 20.322681902000113
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 16.097517621001316,
+              "property_first": 15.628661127000669,
+              "d4_finished": 20.648623207000128
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 20.101885899999616,
+              "property_first": 19.087094638000053,
+              "d4_finished": 20.720152918000167
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 22.767271499000344,
+              "property_first": 21.067912043001343,
+              "d4_finished": 22.927444197001023
+            }
+          ]
+        }
+      },
+      "parity": {
+        "new_requests": true,
+        "geometry": true,
+        "proxy": true,
+        "d4": true,
+        "geometry_request_matches": 24,
+        "total_requests": 24
+      },
+      "fully_delivered": true,
+      "throughput_gain_pct": 5.101083319492106,
+      "system_pass": false
+    },
+    "b": {
+      "arms": {
+        "bucket8": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+          },
+          "engine_wall_s": 4.270790968001165,
+          "setup_through_final_s": 11.155677345001095,
+          "first_pool_after_setup_s": 7.619617065000057,
+          "median_pool_after_setup_s": 9.385522491500524,
+          "max_allocated_bytes": 539805184,
+          "max_reserved_bytes": 624951296,
+          "capture_s": 0.31755487399823323,
+          "native": 20
+        },
+        "grouped": {
+          "gpu": "NVIDIA GeForce RTX 4090",
+          "weights": {
+            "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+            "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+            "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+          },
+          "engine_wall_s": 2.634569880001436,
+          "setup_through_final_s": 9.66952207400027,
+          "first_pool_after_setup_s": 7.817066546998831,
+          "median_pool_after_setup_s": 8.382521625499066,
+          "max_allocated_bytes": 793063936,
+          "max_reserved_bytes": 876609536,
+          "capture_s": 0.32882279099976586,
+          "native": 20
+        }
+      },
+      "exact_requests": 24,
+      "total_requests": 24,
+      "engine_reduction_pct": 38.311898200101346,
+      "startup_and_engine_reduction_pct": 13.321963562049222,
+      "system": {
+        "bucket8": {
+          "total_s": 20.380279381000946,
+          "reasonable_unique": 15,
+          "cifs_min": 44.16033672428478,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 11.373959330001526,
+              "property_first": 10.578144591001546,
+              "d4_finished": 19.55891885300116
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 12.448365055000977,
+              "property_first": 11.8976302580013,
+              "d4_finished": 19.757033824000246
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 14.831321365001713,
+              "property_first": 13.416131440000754,
+              "d4_finished": 19.810937736001506
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 12.926391052000326,
+              "property_first": 12.926976115000798,
+              "d4_finished": 19.773550849000458
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 15.56587708799998,
+              "property_first": 15.494844856000782,
+              "d4_finished": 19.838232488000358
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 18.265845809000893,
+              "property_first": 17.819628433000616,
+              "d4_finished": 19.877526260001105
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 14.677547152999978,
+              "property_first": 13.87735745900136,
+              "d4_finished": 19.781119660001423
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 20.17275415200129,
+              "property_first": 17.65412581400051,
+              "d4_finished": 20.379641011000786
+            }
+          ]
+        },
+        "grouped": {
+          "total_s": 22.591752133999762,
+          "reasonable_unique": 15,
+          "cifs_min": 39.837547555487426,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 15.016273852999802,
+              "property_first": 11.51374528999986,
+              "d4_finished": 21.351806593998845
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 12.110183385999335,
+              "property_first": 11.763978091999888,
+              "d4_finished": 21.157882964998862
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 12.496588964999319,
+              "property_first": 12.418827831999806,
+              "d4_finished": 21.313901832998454
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 13.192524919999414,
+              "property_first": 13.193079369999396,
+              "d4_finished": 21.337463909998405
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 16.713935341998877,
+              "property_first": 16.470393572999456,
+              "d4_finished": 21.433375476999572
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 22.441518336998342,
+              "property_first": 20.16105409499869,
+              "d4_finished": 22.590806216998317
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 12.887478866998208,
+              "property_first": 12.498587172998668,
+              "d4_finished": 21.323958198998298
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 16.320976234999762,
+              "property_first": 15.778909122998812,
+              "d4_finished": 21.40641532399968
+            }
+          ]
+        }
+      },
+      "parity": {
+        "new_requests": true,
+        "geometry": true,
+        "proxy": true,
+        "d4": true,
+        "geometry_request_matches": 24,
+        "total_requests": 24
+      },
+      "fully_delivered": true,
+      "throughput_gain_pct": -9.788850107250557,
+      "system_pass": false
+    }
+  },
+  "system_pass": false
+}

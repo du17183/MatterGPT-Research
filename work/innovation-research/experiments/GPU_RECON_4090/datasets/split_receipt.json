@@ -1,0 +1,27 @@
+{
+  "splits": {
+    "D_dev": {
+      "rows": 8,
+      "file": "D_dev.local.json",
+      "sha256": "8780379a2abbf3c7f9cdd3598f457d99ecdfb07e0e3d136ab56b0d2ed74a2494"
+    },
+    "D_cal": {
+      "rows": 8,
+      "file": "D_cal.local.json",
+      "sha256": "c92e242a840a959d5f724b640dddc6facab8354d2fa503b3542ab6ed02bc9d02"
+    },
+    "D_reserve": {
+      "rows": 11,
+      "file": "D_reserve.local.json",
+      "sha256": "17b6e1f22ff2731a81fe09ad94c497c867ca83d6ca43864da6bb4983ae10edab"
+    }
+  },
+  "identity_rules": [
+    "disjoint reduced composition",
+    "disjoint structure and raw SHA groups"
+  ],
+  "selection": "frozen prior identity inventory screened for previous exposures and N14 groups",
+  "stress": 11,
+  "stress_is_independent": false,
+  "formal": "NOT_RUN_WITHOUT_DEVELOPMENT_PASS"
+}

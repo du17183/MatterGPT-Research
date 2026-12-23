@@ -1,0 +1,16 @@
+{
+  "cohorts": {
+    "g":{"weights":9301,"seed":24049301,"order":["t0v0a0","t1v1a1","t0v1a0","t1v0a1","t1v0a0","t0v1a1","t1v1a0","t0v0a1","sync"]},
+    "h":{"weights":9302,"seed":24049302,"order":["t1v1a1","t0v0a0","t1v0a1","t0v1a0","t0v1a1","t1v0a0","t0v0a1","t1v1a0","sync"]},
+    "i":{"weights":9303,"seed":24049303,"order":["t0v1a0","t1v0a1","t1v1a0","t0v0a1","t0v0a0","t1v1a1","t0v1a1","t1v0a0","sync"]}
+  },
+  "targets_per_block":8,
+  "requests_per_target":3,
+  "factors":{
+    "t":"Precomputed sealed C2 table or exact C2 table formed on the cold path. With a parallel validator and without materialization, the native process transmits the canonical table after deriving it. With materialization and no parallel validator, the original native routine builds only its own parser on the GPU host before inference.",
+    "v":"Original synchronous in-process native validation or original validation in a concurrently launched CPU process and independently advancing GPU. Additional sync arm keeps the validation process and startup overlap, then waits after each pool to isolate steady asynchronous publication.",
+    "a":"Previously accepted readiness-based scheduler and loan policy or the earlier shared P96 scheduler."
+  },
+  "effect":"Estimate factorial/Shapley seconds saved within each block plus full-candidate drop-one effects; additive attribution is on wall time. Also report throughput ratios and all interactions. No pruning of arms or changing settings after timing.",
+  "parity":"Require all variants to use identical original outputs and the same B3 optimizer traces under the same CPU/GPU budget."
+}

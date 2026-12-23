@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N14,P459,分支和误差触发 Broyden Jacobian,PARTIAL_OVERLAP,矩形残差 Jacobian 以排斥签名、误差及拒步触发刷新,固定周期刷新及矩形 Jacobian 割线,较 B3 +19.56%；较周期刷新 +2.03%,+12.95% 至 +26.26%,0,181.98 核秒,19/19 结构匹配；回退 4 次；13 次分支变化,HOLD_ENGINEERING,强基线消融 CI 跨零；优先保留作为后续研究。

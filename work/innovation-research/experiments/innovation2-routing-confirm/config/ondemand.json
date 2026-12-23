@@ -1,0 +1,62 @@
+{
+  "targets_per_block": 8,
+  "main_baseline": "fixed",
+  "threshold_pct": 10,
+  "gate": "Strictly above 10% additional reasonable unique CIF/min in all six paired RTX 4090 blocks. Cold process to final D4; three B3 slots for each target.",
+  "cohorts": {
+    "g": {
+      "weights": 9301,
+      "seed": 27520000,
+      "order": [
+        "fixed",
+        "s0n6g1",
+        "ondemand"
+      ]
+    },
+    "h": {
+      "weights": 9302,
+      "seed": 27520997,
+      "order": [
+        "fixed",
+        "ondemand",
+        "s0n6g1"
+      ]
+    },
+    "i": {
+      "weights": 9303,
+      "seed": 27521994,
+      "order": [
+        "s0n6g1",
+        "fixed",
+        "ondemand"
+      ]
+    },
+    "j": {
+      "weights": 9301,
+      "seed": 27522991,
+      "order": [
+        "s0n6g1",
+        "ondemand",
+        "fixed"
+      ]
+    },
+    "k": {
+      "weights": 9302,
+      "seed": 27523988,
+      "order": [
+        "ondemand",
+        "fixed",
+        "s0n6g1"
+      ]
+    },
+    "l": {
+      "weights": 9303,
+      "seed": 27524985,
+      "order": [
+        "ondemand",
+        "s0n6g1",
+        "fixed"
+      ]
+    }
+  }
+}

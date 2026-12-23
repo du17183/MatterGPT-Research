@@ -1,0 +1,18 @@
+mechanism_id,mechanism_name,implemented,source_location,current_parameters,historical_result,remaining_problem,proposed_increment
+M01,求解器,是,source/trust_steps.py:18–90,投影阻尼 Gauss–Newton，单位箱域半径 0.25,,机制增量需和同求解框架配对,改进自适应状态，保持投影和原目标
+M02,残差向量,是,source/stage2_residual.py:43–73,Gram、covered 排斥、未覆盖排斥，固定索引,,机制增量需和同求解框架配对,保留旧指数及截止半径
+M03,Jacobian 类型,是,source/stage2_residual.py:74–103,分段解析 FP64，非 AD 及有限差分,,机制增量需和同求解框架配对,新内核区分行和列的实际工作量
+M04,秩一更新对象,是,source/trust_steps.py:66,整个矩形 Jacobian,,机制增量需和同求解框架配对,增加筛选行或精确小列块
+M05,固定刷新,是,source/trust_steps.py:57,每 8 个已接受步，拒步可提前,,机制增量需和同求解框架配对,扫 2/4/8/16 周期与标准无周期
+M06,刷新触发,是,source/trust_steps.py:57–73,分支切换或 eta>0.6，拒绝且近似、投影梯度小而仍近似,,机制增量需和同求解框架配对,避免将既有阈值重新命名为新贡献
+M07,分支记录,是,source/stage2_residual.py:53–72,covered clamp、pair clamp、active cutoff，签名字节,,机制增量需和同求解框架配对,追踪每个分支映射到的实际残差行
+M08,分支检测,是,source/trust_steps.py:47–52,按全部分支签名的字节不等判定,,机制增量需和同求解框架配对,按具体影响与变化大小分级
+M09,分支后处理,有条件,source/trust_steps.py:57–68,只有接受后 N14 分支改变触发全量刷新；拒步在近似时重算,,机制增量需和同求解框架配对,带真实原目标复核的按行复用
+M10,信赖域,是,"source/trust_steps.py:25–46,74–77",半径截断、投影，rho<.25 缩 0.4，rho>.75 可扩 2x,,机制增量需和同求解框架配对,保留同框架对照，研究刷新选择
+M11,更新前割线误差,是,source/trust_steps.py:55–59,"||r_new-(r+Js)||/max(1e-12,||r_new-r||)",,机制增量需和同求解框架配对,稳健分块误差和小步拒收
+M12,接受率 rho,是,source/trust_steps.py:46–54,actual/predicted、rho>=.05 且真实下降为正,,机制增量需和同求解框架配对,利用拒步历史和已用半径
+M13,局部残差行,否,source/stage2_residual.py:74–103,原版统一构造全部导数,,机制增量需和同求解框架配对,只计算请求的行，记录有效矩阵元素
+M14,多步割线,否,source/trust_steps.py:66,"只使用当前 s,y",,机制增量需和同求解框架配对,固定锚点的低秩正则化/截断多割线
+M15,B3 回退,有条件,source/reference_p96.py:137–152,环境开关；若不收敛、非有限、目标变差或残差失配，原 x0 调 B3,,机制增量需和同求解框架配对,在线保留原合同及完整时间
+M16,上一轮 +19.56%,已测,audit/Prior_32_Request_Attribution.csv,跨 32 外部组成，13 个未形成 CIF,见冻结配对证据,机制增量需和同求解框架配对,用同一解析内核分开报告求解、刷新、精修
+M17,上一轮 +2.03%,已测,audit/Prior_Arm_Attribution.csv,"相对固定周期8,95% CI 跨零",见冻结配对证据,机制增量需和同求解框架配对,核查触发频率、解析步成本、回退和独立强基线

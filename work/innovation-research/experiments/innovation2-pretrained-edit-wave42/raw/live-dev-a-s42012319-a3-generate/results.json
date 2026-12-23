@@ -1,0 +1,650 @@
+{
+ "measurements": [
+  {
+   "target": "JVASP-100493",
+   "seed": 42012319,
+   "mode": "bucket8",
+   "wall_s": 0.1473489840136608,
+   "start": 118253.13274316,
+   "end": 118253.280092144,
+   "capture_s": 0.39302993299497757,
+   "native_and_result_readback_s": 0.00030474900268018246,
+   "launches": 11,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 70,
+     "position": 17,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "1"
+      },
+      {
+       "legal": 4,
+       "chosen": "2"
+      },
+      {
+       "legal": 21,
+       "chosen": "+-o"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_0e212772fdb40f3bb16587d769b48cf30cf5bbb9e0eb98085fdba726a2ac4504",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 67,
+     "position": 16,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "1"
+      },
+      {
+       "legal": 4,
+       "chosen": "2"
+      },
+      {
+       "legal": 21,
+       "chosen": "-++"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_ece8f5301203135946a929baef7a0159f6d9a67b40ac6fe9c3a631f86aeaec92",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.0423219189979136,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 137,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118253.322676426,
+   "native_check_finished": 118253.436054617,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 6,
+    "native_strict_graph_duplicates": 2
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.04154684800596442
+  },
+  {
+   "target": "JVASP-33059",
+   "seed": 42012320,
+   "mode": "bucket8",
+   "wall_s": 0.14913122600410134,
+   "start": 118253.323648088,
+   "end": 118253.472779314,
+   "capture_s": 1.596601214259863e-05,
+   "native_and_result_readback_s": 0.00020855299953836948,
+   "launches": 12,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 1,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": false,
+     "forward_calls": 3,
+     "prefix_tokens": 51,
+     "position": 11,
+     "choices": [
+      {
+       "legal": 15,
+       "chosen": "6"
+      },
+      {
+       "legal": 15,
+       "chosen": "14"
+      },
+      {
+       "legal": 27,
+       "chosen": "ooo"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_3463ed7bd43f5415c0726998f4dbcddfbbc0d728434df525bb8164130a3c4b1b",
+     "reason": "SOURCE_NATIVE_REJECT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": false,
+     "forward_calls": 3,
+     "prefix_tokens": 45,
+     "position": 9,
+     "choices": [
+      {
+       "legal": 15,
+       "chosen": "4"
+      },
+      {
+       "legal": 15,
+       "chosen": "12"
+      },
+      {
+       "legal": 26,
+       "chosen": "oo+"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_010509ddcab88da105a7fcc6de0eb564c093b6136eff8bfe90c2ae2d6deabb29",
+     "reason": "SOURCE_NATIVE_REJECT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.031212829999276437,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 96,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118253.504140811,
+   "native_check_finished": 118253.517059171,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 1,
+    "topology_eligible": 1,
+    "native_strict_graph_duplicates": 0
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.0009163060021819547
+  },
+  {
+   "target": "JVASP-98065",
+   "seed": 42012321,
+   "mode": "bucket8",
+   "wall_s": 0.27365066899801604,
+   "start": 118253.504985912,
+   "end": 118253.778636581,
+   "capture_s": 1.6044999938458204e-05,
+   "native_and_result_readback_s": 0.0002591560041764751,
+   "launches": 25,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 61,
+     "position": 12,
+     "choices": [
+      {
+       "legal": 14,
+       "chosen": "1"
+      },
+      {
+       "legal": 14,
+       "chosen": "11"
+      },
+      {
+       "legal": 26,
+       "chosen": "ooo"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_26414994d44bddf795c4fab60874af610e75df61d6a1ec67c0b363c57e669b43",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 109,
+     "position": 28,
+     "choices": [
+      {
+       "legal": 14,
+       "chosen": "4"
+      },
+      {
+       "legal": 14,
+       "chosen": "9"
+      },
+      {
+       "legal": 26,
+       "chosen": "o+o"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_7622b2754e62cbf5042966969bc3d07758c54acdc76c1f206690ff84d83392b6",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.043620438998914324,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 170,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118253.822437342,
+   "native_check_finished": 118253.906047895,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 6,
+    "native_strict_graph_duplicates": 0
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.0345820869988529
+  },
+  {
+   "target": "JVASP-94117",
+   "seed": 42012322,
+   "mode": "bucket8",
+   "wall_s": 0.19801332600764,
+   "start": 118253.82293892,
+   "end": 118254.020952246,
+   "capture_s": 1.7202008166350424e-05,
+   "native_and_result_readback_s": 0.0002844039991032332,
+   "launches": 19,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 74,
+     "position": 19,
+     "choices": [
+      {
+       "legal": 8,
+       "chosen": "2"
+      },
+      {
+       "legal": 8,
+       "chosen": "3"
+      },
+      {
+       "legal": 24,
+       "chosen": "-+-"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_3e44b3a277e0d1de073629eb0fbe2bf2bbe61f12a30b044b9cb6ffd828f0f541",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 26,
+     "position": 3,
+     "choices": [
+      {
+       "legal": 8,
+       "chosen": "0"
+      },
+      {
+       "legal": 8,
+       "chosen": "4"
+      },
+      {
+       "legal": 25,
+       "chosen": "+o-"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_b123cda6214800abd95fe954dddf78a2e11557fd5ab8cae2554bf77b717676cf",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.042682489001890644,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 100,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118254.063838729,
+   "native_check_finished": 118254.208945598,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 4,
+    "native_strict_graph_duplicates": 0
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.06955831999948714
+  },
+  {
+   "target": "JVASP-79365",
+   "seed": 42012323,
+   "mode": "bucket8",
+   "wall_s": 0.13832952300435863,
+   "start": 118254.064301558,
+   "end": 118254.202631081,
+   "capture_s": 1.5633006114512682e-05,
+   "native_and_result_readback_s": 0.0002402820100542158,
+   "launches": 11,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 55,
+     "position": 12,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "0"
+      },
+      {
+       "legal": 4,
+       "chosen": "1"
+      },
+      {
+       "legal": 23,
+       "chosen": "++o"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_ed9941afe88529876b7e400d880e559ca9a764f6d381065427692b7327fee6e4",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 82,
+     "position": 21,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "1"
+      },
+      {
+       "legal": 4,
+       "chosen": "3"
+      },
+      {
+       "legal": 23,
+       "chosen": "--o"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_cdeae3febe499e9c4418c9811c5fd5cec86f967aac0b1cac42a86cab9cc6e53c",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.03534653200767934,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 137,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118254.278749837,
+   "native_check_finished": 118254.365858862,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 6,
+    "native_strict_graph_duplicates": 0
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.044320129993138835
+  },
+  {
+   "target": "JVASP-79766",
+   "seed": 42012324,
+   "mode": "bucket8",
+   "wall_s": 0.09630254199146293,
+   "start": 118254.238721778,
+   "end": 118254.33502432,
+   "capture_s": 1.5855010133236647e-05,
+   "native_and_result_readback_s": 0.00022470499970950186,
+   "launches": 7,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 16,
+     "position": 1,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "0"
+      },
+      {
+       "legal": 4,
+       "chosen": "2"
+      },
+      {
+       "legal": 25,
+       "chosen": "o-+"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_137f76e157d9753325d8b81fa7466f145b4c59e61cec9974da3e8b4819b1c8c5",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 16,
+     "position": 1,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "0"
+      },
+      {
+       "legal": 4,
+       "chosen": "3"
+      },
+      {
+       "legal": 23,
+       "chosen": "ooo"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_a216552d464a01a3725f505200d763da4376af30d2f8a165e628872627f09e8c",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.028160593996290118,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 32,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118254.410443675,
+   "native_check_finished": 118254.446649981,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 6,
+    "native_strict_graph_duplicates": 1
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.025187817998812534
+  },
+  {
+   "target": "JVASP-38787",
+   "seed": 42012325,
+   "mode": "bucket8",
+   "wall_s": 0.10436502899392508,
+   "start": 118254.363686578,
+   "end": 118254.468051607,
+   "capture_s": 1.6354999388568103e-05,
+   "native_and_result_readback_s": 0.00022421299945563078,
+   "launches": 7,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 67,
+     "position": 17,
+     "choices": [
+      {
+       "legal": 5,
+       "chosen": "1"
+      },
+      {
+       "legal": 5,
+       "chosen": "4"
+      },
+      {
+       "legal": 25,
+       "chosen": "+o-"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_29f9747feec75cbaf6e8db6379160fca5f72ffbe77273654159872650f238031",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 25,
+     "position": 3,
+     "choices": [
+      {
+       "legal": 5,
+       "chosen": "0"
+      },
+      {
+       "legal": 5,
+       "chosen": "2"
+      },
+      {
+       "legal": 23,
+       "chosen": "+o+"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_36a4f485b3a98a48fea1369c706df27b6ac4e2bfbc2328512dc5f2fd37b26e7f",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.030234475998440757,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 92,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118254.498467147,
+   "native_check_finished": 118254.547045424,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 6,
+    "native_strict_graph_duplicates": 0
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.022851563000585884
+  },
+  {
+   "target": "JVASP-36182",
+   "seed": 42012326,
+   "mode": "bucket8",
+   "wall_s": 0.09516965500370134,
+   "start": 118254.498877812,
+   "end": 118254.594047467,
+   "capture_s": 1.6240999684669077e-05,
+   "native_and_result_readback_s": 0.0002433050103718415,
+   "launches": 7,
+   "chunk": 8,
+   "short_blocks": 0,
+   "requests": 3,
+   "native": 3,
+   "teacher_attempts": [
+    {
+     "source": 0,
+     "destination": 4,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 52,
+     "position": 13,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "1"
+      },
+      {
+       "legal": 4,
+       "chosen": "3"
+      },
+      {
+       "legal": 24,
+       "chosen": "oo-"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_6ec84ba34a6fadee015ce13311f6806d8bc8accb9636c3e643fbd6d68f4062cb",
+     "reason": "VALID_EDIT"
+    },
+    {
+     "source": 1,
+     "destination": 5,
+     "accepted": true,
+     "forward_calls": 3,
+     "prefix_tokens": 28,
+     "position": 5,
+     "choices": [
+      {
+       "legal": 4,
+       "chosen": "0"
+      },
+      {
+       "legal": 4,
+       "chosen": "2"
+      },
+      {
+       "legal": 25,
+       "chosen": "o-o"
+      }
+     ],
+     "proposed_slices": "LOCAL_SHA256_23401a479321cafb12b30578ca32d5776d0ce14ccb8d0b9018ba867410699348",
+     "reason": "VALID_EDIT"
+    }
+   ],
+   "full_proposals": 4,
+   "teacher_seconds": 0.027125382010126486,
+   "teacher_forward_calls": 6,
+   "prefix_reused_token_positions": 80,
+   "prefix_recomputed_token_positions": 2,
+   "native_check_started": 118254.621295907,
+   "native_check_finished": 118254.655780514,
+   "gpu_proposals": 6,
+   "proposal_counts": {
+    "native_valid": 6,
+    "topology_eligible": 6,
+    "native_strict_graph_duplicates": 1
+   },
+   "reservation": null,
+   "teacher_native_and_publish_s": 0.019957440003054217
+  }
+ ],
+ "weights": {
+  "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+  "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+  "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+ },
+ "device": "NVIDIA GeForce RTX 4090"
+}

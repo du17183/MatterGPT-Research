@@ -1,0 +1,724 @@
+{
+  "measurements": [
+    {
+      "target": "JVASP-18886",
+      "seed": 925768547,
+      "mode": "bucket8",
+      "wall_s": 0.16665373799332883,
+      "start": 95498.718486608,
+      "end": 95498.885140346,
+      "capture_s": 0.39891230200009886,
+      "native_and_result_readback_s": 0.00027119000151287764,
+      "launches": 12,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [
+        2,
+        3,
+        5
+      ],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.008013988734504096,
+        "typed_pair_gain": 0.1258074793272419,
+        "typed_js": 0.004768937526322503,
+        "physical_coverage": 0.37370020022728623,
+        "physical_pair_gain": 0.6885264306843006,
+        "physical_js": 0.12358002341625736,
+        "element_coverage": 0.008013988734504096,
+        "element_pair_gain": 0.1258074793272419,
+        "element_js": 0.004768937526322503,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -1.9261410236358643,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          3,
+          4,
+          5,
+          1,
+          2
+        ],
+        "3": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "5": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          1
+        ]
+      },
+      "probe_prefixes": [
+        "+ w a DDO b ODD c ODD o Ag Ag Ag Ag Te Te 0",
+        "+ w a DDO b ODD c ODD o Ag Ag Ag Ag Te Te 0",
+        "+ w a DDO b ODD c ODD o Ag Ag Ag Ag Te Te 0",
+        "+ w a DDO b ODD c ODD o Ag Ag Ag Ag Te Te 0",
+        "+ w a DDO b ODD c ODD o Ag Ag Ag Ag Te Te 0",
+        "+ w a DDO b ODD c ODD o Ag Ag Ag Ag Te Te 0"
+      ],
+      "native_check_started": 95498.885372172,
+      "native_check_finished": 95499.990990969,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-107242",
+      "seed": 925768548,
+      "mode": "bucket8",
+      "wall_s": 0.23406411000178196,
+      "start": 95498.885652491,
+      "end": 95499.119716601,
+      "capture_s": 1.5141995390877128e-05,
+      "native_and_result_readback_s": 0.002847272000508383,
+      "launches": 21,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 1.9320746830753892,
+        "typed_pair_gain": 9.171989769808373,
+        "typed_js": 0.4770737571385604,
+        "physical_coverage": 2.925434444253045,
+        "physical_pair_gain": 11.92520528792128,
+        "physical_js": 0.693147182281395,
+        "element_coverage": 1.9320746830753892,
+        "element_pair_gain": 9.171989769808373,
+        "element_js": 0.4770737571385604,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -3.8509464263916016,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          6,
+          7,
+          8,
+          9,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "3": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          1,
+          2,
+          3
+        ],
+        "5": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          2,
+          3,
+          8,
+          9,
+          1
+        ]
+      },
+      "probe_prefixes": [
+        "+ w a DDO b OOD c OOD o Ho Ho Si Si Os Os Os Os C C 0",
+        "+ w a DDO b OOD c OOD o Ho Ho Si Si Os Os Os Os C C 0",
+        "+ w a DDO b OOD c OOD o Ho Ho Si Si Os Os Os Os C C 0",
+        "+ w a DDO b OOD c OOD o Ho Ho Si Si Os Os Os Os C C 0",
+        "+ w a DDO b OOD c OOD o Ho Ho Si Si Os Os Os Os C C 0",
+        "+ w a DDO b OOD c OOD o Ho Ho Si Si Os Os Os Os C C 0"
+      ],
+      "native_check_started": 95499.992751224,
+      "native_check_finished": 95500.099052112,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-34760",
+      "seed": 925768549,
+      "mode": "bucket8",
+      "wall_s": 0.14889116199628916,
+      "start": 95499.120173607,
+      "end": 95499.269064769,
+      "capture_s": 1.5095007256604731e-05,
+      "native_and_result_readback_s": 0.0002696330047911033,
+      "launches": 13,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [
+        2,
+        3,
+        5
+      ],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.7380728516504185,
+        "typed_pair_gain": 4.403394924508817,
+        "typed_js": 0.13950737270897465,
+        "physical_coverage": 0.9467449712185734,
+        "physical_pair_gain": 2.7686602270706517,
+        "physical_js": 0.34276607562713174,
+        "element_coverage": 0.7380728516504185,
+        "element_pair_gain": 4.403394924508817,
+        "element_js": 0.13950737270897465,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -1.0171277523040771,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          2,
+          3,
+          4,
+          1
+        ],
+        "3": [
+          0,
+          3,
+          4,
+          1,
+          2
+        ],
+        "5": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "probe_prefixes": [
+        "o w a ECC n OOO k OOO o Rb Cl O O O 0",
+        "o w a ECC n OOO k OOO o Rb Cl O O O 0",
+        "o w a ECC n OOO k OOO o Rb Cl O O O 0",
+        "o w a ECC n OOO k OOO o Rb Cl O O O 0",
+        "o w a ECC n OOO k OOO o Rb Cl O O O 0",
+        "o w a ECC n OOO k OOO o Rb Cl O O O 0"
+      ],
+      "native_check_started": 95500.100775365,
+      "native_check_finished": 95500.146047479,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 2,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-10994",
+      "seed": 925768550,
+      "mode": "bucket8",
+      "wall_s": 0.21930593100842088,
+      "start": 95499.270353655,
+      "end": 95499.489659586,
+      "capture_s": 1.604600402060896e-05,
+      "native_and_result_readback_s": 0.001995530998101458,
+      "launches": 18,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.5344422639695761,
+        "typed_pair_gain": 2.7907075247859456,
+        "typed_js": 0.07443649729405417,
+        "physical_coverage": 0.23507833659098676,
+        "physical_pair_gain": 0.30750930142180133,
+        "physical_js": 0.20302198529985518,
+        "element_coverage": 0.5344422639695761,
+        "element_pair_gain": 2.7907075247859456,
+        "element_js": 0.07443649729405417,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -2.9690663814544678,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "3": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          11,
+          10
+        ],
+        "5": [
+          0,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          1,
+          2
+        ]
+      },
+      "probe_prefixes": [
+        "+ v a DDD b OOO g OOO c OOD o Ba Ba Pd Pd F F F F F F F F 0",
+        "+ v a DDD b OOO g OOO c OOD o Ba Ba Pd Pd F F F F F F F F 0",
+        "+ v a DDD b OOO g OOO c OOD o Ba Ba Pd Pd F F F F F F F F 0",
+        "+ v a DDD b OOO g OOO c OOD o Ba Ba Pd Pd F F F F F F F F 0",
+        "+ v a DDD b OOO g OOO c OOD o Ba Ba Pd Pd F F F F F F F F 0",
+        "+ v a DDD b OOO g OOO c OOD o Ba Ba Pd Pd F F F F F F F F 0"
+      ],
+      "native_check_started": 95500.147173892,
+      "native_check_finished": 95500.212046596,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-57157",
+      "seed": 925768551,
+      "mode": "bucket8",
+      "wall_s": 0.5055783449934097,
+      "start": 95499.489942531,
+      "end": 95499.995520876,
+      "capture_s": 1.4486999134533107e-05,
+      "native_and_result_readback_s": 0.0026123849966097623,
+      "launches": 50,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 1.1170705968827095,
+        "typed_pair_gain": 6.073075024964062,
+        "typed_js": 0.200379755104744,
+        "physical_coverage": 0.8549575478724476,
+        "physical_pair_gain": 1.683548456869719,
+        "physical_js": 0.28853287957994483,
+        "element_coverage": 1.1170705968827095,
+        "element_pair_gain": 6.073075024964062,
+        "element_js": 0.20037975510474407,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -2.576084613800049,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "3": [
+          0,
+          5,
+          4,
+          3,
+          2,
+          1,
+          6
+        ],
+        "5": [
+          0,
+          4,
+          3,
+          2,
+          1,
+          6,
+          5
+        ]
+      },
+      "probe_prefixes": [
+        "+ x a DDO c OOO o V V Fe S S S S 0",
+        "+ x a DDO c OOO o V V Fe S S S S 0",
+        "+ x a DDO c OOO o V V Fe S S S S 0",
+        "+ x a DDO c OOO o V V Fe S S S S 0",
+        "+ x a DDO c OOO o V V Fe S S S S 0",
+        "+ x a DDO c OOO o V V Fe S S S S 0"
+      ],
+      "native_check_started": 95500.213410884,
+      "native_check_finished": 95500.281035144,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-41492",
+      "seed": 925768552,
+      "mode": "bucket8",
+      "wall_s": 0.12033185300242621,
+      "start": 95499.995890651,
+      "end": 95500.116222504,
+      "capture_s": 1.4457997167482972e-05,
+      "native_and_result_readback_s": 0.0002508220059098676,
+      "launches": 9,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [
+        2,
+        3
+      ],
+      "prefill_alternatives": [
+        2,
+        3
+      ],
+      "first_action_scores": {
+        "typed_coverage": -0.0107947883097268,
+        "typed_pair_gain": -0.15751442618037892,
+        "typed_js": 0.01275438805403597,
+        "physical_coverage": 0.1806405472809307,
+        "physical_pair_gain": 0.7584290514646357,
+        "physical_js": 0.06871222838060154,
+        "element_coverage": -0.0107947883097268,
+        "element_pair_gain": -0.15751442618037892,
+        "element_js": 0.012754388054035967,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -2.736107110977173,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "3": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      "probe_prefixes": [
+        "+ v a DDD b OOO g OOO c OOO o Zn Zn Zn Rh 0",
+        "+ v a DDD b OOO g OOO c OOO o Zn Zn Zn Rh 0",
+        "+ v a DDD b OOO g OOO c OOO o Zn Zn Zn Rh 0",
+        "+ v a DDD b OOO g OOO c OOO o Zn Zn Zn Rh 0",
+        "+ v a DDD b OOO g OOO c OOO o Zn Zn Zn Rh 0",
+        "+ v a DDD b OOO g OOO c OOO o Zn Zn Zn Rh 0"
+      ],
+      "native_check_started": 95500.282490675,
+      "native_check_finished": 95500.321026568,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 4
+      }
+    },
+    {
+      "target": "JVASP-120425",
+      "seed": 925768553,
+      "mode": "bucket8",
+      "wall_s": 0.26573499701044057,
+      "start": 95500.116792776,
+      "end": 95500.382527773,
+      "capture_s": 1.444500230718404e-05,
+      "native_and_result_readback_s": 0.003157565006404184,
+      "launches": 23,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.8323807282279925,
+        "typed_pair_gain": 4.273888241077314,
+        "typed_js": 0.12994504770355111,
+        "physical_coverage": 0.7184656044200506,
+        "physical_pair_gain": 1.129110835175669,
+        "physical_js": 0.29963237115204866,
+        "element_coverage": 0.8323807282279927,
+        "element_pair_gain": 4.273888241077314,
+        "element_js": 0.12994504770355111,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -3.990706443786621,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "3": [
+          0,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          3,
+          2,
+          1,
+          5,
+          4,
+          13
+        ],
+        "5": [
+          0,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          4,
+          5,
+          1,
+          2,
+          3,
+          6,
+          7
+        ]
+      },
+      "probe_prefixes": [
+        "+ w a DDD b ODO c ODO o Li Li Mn Mn Cr Cr O O O O O O O O 0",
+        "+ w a DDD b ODO c ODO o Li Li Mn Mn Cr Cr O O O O O O O O 0",
+        "+ w a DDD b ODO c ODO o Li Li Mn Mn Cr Cr O O O O O O O O 0",
+        "+ w a DDD b ODO c ODO o Li Li Mn Mn Cr Cr O O O O O O O O 0",
+        "+ w a DDD b ODO c ODO o Li Li Mn Mn Cr Cr O O O O O O O O 0",
+        "+ w a DDD b ODO c ODO o Li Li Mn Mn Cr Cr O O O O O O O O 0"
+      ],
+      "native_check_started": 95500.383014972,
+      "native_check_finished": 95500.462046849,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-65705",
+      "seed": 925768554,
+      "mode": "bucket8",
+      "wall_s": 0.12842780399660114,
+      "start": 95500.383800282,
+      "end": 95500.512228086,
+      "capture_s": 1.4453005860559642e-05,
+      "native_and_result_readback_s": 0.0011092429922427982,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.7375839451795585,
+        "typed_pair_gain": 4.154269974254062,
+        "typed_js": 0.2005478710700301,
+        "physical_coverage": 0.8539299606472535,
+        "physical_pair_gain": 3.8963441485194013,
+        "physical_js": 0.3644458056607075,
+        "element_coverage": 0.7375839451795585,
+        "element_pair_gain": 4.154269974254062,
+        "element_js": 0.20054787107003014,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -2.8370039463043213,
+      "site_permutation_lanes": [
+        2,
+        3
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "3": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      "probe_prefixes": [
+        "o w b OOO g OOO j OOO o Ba Y Hg Hg 0",
+        "o w b OOO g OOO j OOO o Ba Y Hg Hg 0",
+        "o w b OOO g OOO j OOO o Ba Y Hg Hg 0",
+        "o w b OOO g OOO j OOO o Ba Y Hg Hg 0",
+        "o w b OOO g OOO j OOO o Ba Y Hg Hg 0",
+        "o w b OOO g OOO j OOO o Ba Y Hg Hg 0"
+      ],
+      "native_check_started": 95500.512330402,
+      "native_check_finished": 95500.592642128,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 5,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    }
+  ],
+  "weights": {
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+  },
+  "device": "NVIDIA GeForce RTX 4090"
+}

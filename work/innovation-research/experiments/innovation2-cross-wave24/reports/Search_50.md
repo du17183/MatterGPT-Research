@@ -1,0 +1,56 @@
+# 第 24 轮 50 项　中段结构动作筛查
+
+| 编号 | 策略／参数 | 触发的旧组成 | 已知失败候选 | 旧面板数量上界 |
+| --- | --- | ---: | ---: | ---: |
+| 01 | `duplicates48／0.05` | 3 | 0 | 0 |
+| 02 | `duplicates48／0.10` | 3 | 0 | 0 |
+| 03 | `duplicates48／0.20` | 3 | 0 | 0 |
+| 04 | `duplicates48／0.35` | 3 | 0 | 0 |
+| 05 | `duplicates48／0.50` | 3 | 0 | 0 |
+| 06 | `duplicates_mid／0.05` | 4 | 0 | 1 |
+| 07 | `duplicates_mid／0.10` | 4 | 0 | 1 |
+| 08 | `duplicates_mid／0.20` | 4 | 0 | 1 |
+| 09 | `duplicates_mid／0.35` | 4 | 0 | 1 |
+| 10 | `duplicates_mid／0.50` | 4 | 0 | 1 |
+| 11 | `duplicates_late／0.05` | 3 | 0 | 1 |
+| 12 | `duplicates_late／0.10` | 3 | 0 | 1 |
+| 13 | `duplicates_late／0.20` | 3 | 0 | 1 |
+| 14 | `duplicates_late／0.35` | 3 | 0 | 1 |
+| 15 | `duplicates_late／0.50` | 3 | 0 | 1 |
+| 16 | `near_mid／0.05` | 4 | 0 | 1 |
+| 17 | `near_mid／0.10` | 4 | 0 | 1 |
+| 18 | `near_mid／0.20` | 4 | 0 | 1 |
+| 19 | `near_mid／0.35` | 4 | 0 | 1 |
+| 20 | `near_mid／0.50` | 4 | 0 | 1 |
+| 21 | `quotient_mid／0.05` | 5 | 0 | 0 |
+| 22 | `quotient_mid／0.10` | 5 | 0 | 0 |
+| 23 | `quotient_mid／0.20` | 5 | 0 | 0 |
+| 24 | `quotient_mid／0.35` | 5 | 0 | 0 |
+| 25 | `quotient_mid／0.50` | 5 | 0 | 0 |
+| 26 | `quotient_late／0.05` | 3 | 0 | 0 |
+| 27 | `quotient_late／0.10` | 3 | 0 | 0 |
+| 28 | `quotient_late／0.20` | 3 | 0 | 0 |
+| 29 | `quotient_late／0.35` | 3 | 0 | 0 |
+| 30 | `quotient_late／0.50` | 3 | 0 | 0 |
+| 31 | `stall48／0.05` | 9 | 0 | 0 |
+| 32 | `stall48／0.10` | 9 | 0 | 0 |
+| 33 | `stall48／0.20` | 9 | 0 | 0 |
+| 34 | `stall48／0.35` | 9 | 0 | 0 |
+| 35 | `stall48／0.50` | 9 | 0 | 0 |
+| 36 | `stall_mid／0.05` | 10 | 0 | 1 |
+| 37 | `stall_mid／0.10` | 10 | 0 | 1 |
+| 38 | `stall_mid／0.20` | 10 | 0 | 1 |
+| 39 | `stall_mid／0.35` | 10 | 0 | 1 |
+| 40 | `stall_mid／0.50` | 10 | 0 | 1 |
+| 41 | `stall_late／0.05` | 4 | 0 | 1 |
+| 42 | `stall_late／0.10` | 4 | 0 | 1 |
+| 43 | `stall_late／0.20` | 4 | 0 | 1 |
+| 44 | `stall_late／0.35` | 4 | 0 | 1 |
+| 45 | `stall_late／0.50` | 4 | 0 | 1 |
+| 46 | `stall_quotient／0.05` | 11 | 0 | 0 |
+| 47 | `stall_quotient／0.10` | 11 | 0 | 0 |
+| 48 | `stall_quotient／0.20` | 11 | 0 | 0 |
+| 49 | `stall_quotient／0.35` | 11 | 0 | 0 |
+| 50 | `stall_quotient／0.50` | 11 | 0 | 0 |
+
+旧面板数量上界假设触发的每个组成均交付三个不同的合理结构。上界不估计未知组成，也不代表真实改写后的三维结果。 [逐组成、逐规则原始数据](../raw/screen.json)

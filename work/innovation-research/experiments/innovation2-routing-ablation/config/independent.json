@@ -1,0 +1,68 @@
+{
+  "targets_per_block": 8,
+  "main_baseline": "fixed",
+  "gate": "At least 10% higher reasonable unique CIF per minute against the fixed parallel-parser baseline in every independent block. Keep all attempts and three B3 endpoint slots.",
+  "cohorts": {
+    "a": {
+      "weights": 9301,
+      "seed": 26519301,
+      "order": [
+        "latency",
+        "fixed",
+        "s1n3",
+        "s1n6g1"
+      ]
+    },
+    "b": {
+      "weights": 9302,
+      "seed": 26519302,
+      "order": [
+        "fixed",
+        "s1n3",
+        "s1n6g1",
+        "latency"
+      ]
+    },
+    "c": {
+      "weights": 9303,
+      "seed": 26519303,
+      "order": [
+        "s1n6g1",
+        "latency",
+        "fixed",
+        "s1n3"
+      ]
+    },
+    "d": {
+      "weights": 9303,
+      "seed": 26529303,
+      "order": [
+        "s1n3",
+        "fixed",
+        "latency",
+        "s1n6g1"
+      ]
+    },
+    "e": {
+      "weights": 9301,
+      "seed": 26529301,
+      "order": [
+        "s1n6g1",
+        "s1n3",
+        "latency",
+        "fixed"
+      ]
+    },
+    "f": {
+      "weights": 9302,
+      "seed": 26529302,
+      "order": [
+        "fixed",
+        "latency",
+        "s1n6g1",
+        "s1n3"
+      ]
+    }
+  },
+  "protocol_amendment": "Before any independent run, added prefix-only s1n3 based on first ablation block. Independent compositions, weights, seeds and acceptance threshold are unchanged. Preserve original protocol."
+}

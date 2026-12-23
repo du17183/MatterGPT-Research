@@ -1,0 +1,16 @@
+{
+  "full_baseline_candidates": 6,
+  "full_treatment_candidates": 4,
+  "editor_candidates": 2,
+  "b3_slots": 3,
+  "development_compositions": 24,
+  "paired_seed_sets": 2,
+  "arms": ["a0","a1","a2","a3","a4"],
+  "b3_budget": 720,
+  "method": "three-step C2-masked greedy edge replacement with causal source-lane KV view and fixed suffix",
+  "failed_edit": "use unchanged source in its allocated edit slot",
+  "quality": "reasonable CIF counts non-decreasing globally and per paired seed, eform and gap hit rates non-decreasing globally, joint unique non-decreasing",
+  "minimum_delivery_ratio_vs_A0": 1.05,
+  "minimum_throughput_ratio_vs_A0": 0.95,
+  "formal_strict_minimum_throughput_ratio_vs_fixed": 1.1
+}

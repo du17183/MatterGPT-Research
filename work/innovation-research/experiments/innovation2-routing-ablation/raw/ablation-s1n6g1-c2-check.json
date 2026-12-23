@@ -1,0 +1,31 @@
+{
+  "phase": "ablation",
+  "arm": "s1n6g1",
+  "frozen_source_sha": {
+    "constraints.py": "693fdfac638fea279b60f8d90c558d20a54cf6fd817f2458e080cee3f42e301f",
+    "core.py": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3",
+    "utils_wyckoff.py": "b3e67a57c46beb888b3d6a79dda10f57870f23292d3fd2eeb4c9f6f449371fa5",
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001"
+  },
+  "verified": {
+    "chosen_tokens": 14553,
+    "natural_eos": 143,
+    "proposals": 144
+  },
+  "exact_partition_marginals": {
+    "group_sizes": [
+      3,
+      6,
+      2,
+      4,
+      5,
+      1
+    ],
+    "finite_uniform_grid": 600,
+    "each_lane_category_counts": [
+      150,
+      180,
+      270
+    ]
+  }
+}

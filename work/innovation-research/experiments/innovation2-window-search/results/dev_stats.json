@@ -1,0 +1,169 @@
+{
+ "part": "dev",
+ "n": 12,
+ "query_budget": 216,
+ "baseline": {
+  "method": "mix",
+  "hits": 55,
+  "rate": 0.25463,
+  "served": 34,
+  "delta_vs_method": -4,
+  "ci_hits": [
+   -10.0,
+   1.0
+  ],
+  "ci_pp": [
+   -4.62963,
+   0.46296
+  ],
+  "win": 1,
+  "tie": 8,
+  "loss": 3,
+  "sign_p": 0.625,
+  "t1.0": 9,
+  "t1.5": 6,
+  "t2.0": 10,
+  "t2.5": 18,
+  "t3.0": 10,
+  "t3.5": 2
+ },
+ "proposed": {
+  "method": "ordinal",
+  "hits": 51,
+  "rate": 0.236111,
+  "served": 33,
+  "delta_vs_method": 0,
+  "ci_hits": [
+   0.0,
+   0.0
+  ],
+  "ci_pp": [
+   0.0,
+   0.0
+  ],
+  "win": 0,
+  "tie": 12,
+  "loss": 0,
+  "sign_p": null,
+  "t1.0": 9,
+  "t1.5": 7,
+  "t2.0": 13,
+  "t2.5": 14,
+  "t3.0": 4,
+  "t3.5": 4
+ },
+ "rel_pct": -7.27273,
+ "need": 58,
+ "simultaneous_max_sensitivity": [
+  -12.0,
+  -1.0
+ ],
+ "guard": {
+  "number": false,
+  "ci_positive": false,
+  "reach": false,
+  "increment": false
+ },
+ "passes": false,
+ "switch": {
+  "opt": {
+   "gained": 29,
+   "lost": 12,
+   "gained_targets": 16,
+   "lost_targets": 10
+  },
+  "residual": {
+   "gained": 27,
+   "lost": 22,
+   "gained_targets": 14,
+   "lost_targets": 16
+  },
+  "RF": {
+   "gained": 11,
+   "lost": 13,
+   "gained_targets": 6,
+   "lost_targets": 9
+  },
+  "ET": {
+   "gained": 12,
+   "lost": 10,
+   "gained_targets": 6,
+   "lost_targets": 8
+  },
+  "HGB": {
+   "gained": 6,
+   "lost": 8,
+   "gained_targets": 3,
+   "lost_targets": 6
+  },
+  "mix": {
+   "gained": 8,
+   "lost": 12,
+   "gained_targets": 4,
+   "lost_targets": 8
+  },
+  "emp": {
+   "gained": 14,
+   "lost": 13,
+   "gained_targets": 9,
+   "lost_targets": 11
+  },
+  "blend": {
+   "gained": 8,
+   "lost": 7,
+   "gained_targets": 6,
+   "lost_targets": 7
+  },
+  "update": {
+   "gained": 10,
+   "lost": 9,
+   "gained_targets": 6,
+   "lost_targets": 7
+  },
+  "order": {
+   "gained": 0,
+   "lost": 0,
+   "gained_targets": 0,
+   "lost_targets": 0
+  },
+  "edge": {
+   "gained": 0,
+   "lost": 0,
+   "gained_targets": 0,
+   "lost_targets": 0
+  },
+  "binary": {
+   "gained": 2,
+   "lost": 3,
+   "gained_targets": 2,
+   "lost_targets": 3
+  }
+ },
+ "model_values": {
+  "update": {
+   "static": 55.69265,
+   "recourse": 55.69265,
+   "perfect_expert": 57.04883
+  },
+  "order": {
+   "static": 55.69265,
+   "recourse": 55.96077,
+   "perfect_expert": 57.04883
+  },
+  "edge": {
+   "static": 55.69265,
+   "recourse": 55.96077,
+   "perfect_expert": 57.04883
+  },
+  "binary": {
+   "static": 55.69265,
+   "recourse": 55.91789,
+   "perfect_expert": 57.04883
+  },
+  "ordinal": {
+   "static": 55.69265,
+   "recourse": 55.96077,
+   "perfect_expert": 57.04883
+  }
+ }
+}

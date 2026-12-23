@@ -1,0 +1,12 @@
+{
+  "cohorts": {
+    "g": {"weights":9301,"sample_seed":1021378,"pools":7,"order":["fenced","split","shared"]},
+    "h": {"weights":9302,"sample_seed":1022378,"pools":7,"order":["split","shared","fenced"]},
+    "i": {"weights":9303,"sample_seed":1023378,"pools":7,"order":["shared","fenced","split"]}
+  },
+  "methods": "378 materializes immutable C2 tables while initializing the native parser concurrently on an existing CPU core. 379 publishes completed pools only after the original parser verifies their rows, while the GPU starts the next pool. The pilot also runs the split synchronous variant.",
+  "quality": "original model weights, token tape, EOS status and native parser flags, B3 parameter trace and CIF bytes, both proxies and D4; all original calls to native validation preserved before eligibility checks",
+  "resource": "same nine physical cores and same 4090, validator on the ALIGNN core before first publication and during small checks; all models and processes launched cold and timed",
+  "primary": ">=10 percent improvement in reasonable unique CIF/min versus both previous baselines in all three groups",
+  "independence": "three new restored validation blocks sealed using composition only; no fit and no reuse of earlier tests"
+}

@@ -1,0 +1,62 @@
+{
+  "pairs": {
+    "False": 123,
+    "True": 57
+  },
+  "signatures": {
+    "literal": {
+      "00": 123,
+      "10": 40,
+      "11": 17
+    },
+    "strict": {
+      "00": 123,
+      "10": 38,
+      "11": 19
+    },
+    "gauge": {
+      "00": 123,
+      "10": 21,
+      "11": 36
+    },
+    "axis_gauge": {
+      "00": 123,
+      "11": 50,
+      "10": 7
+    },
+    "incidence": {
+      "00": 116,
+      "11": 54,
+      "01": 7,
+      "10": 3
+    }
+  },
+  "topology_outcomes": [
+    {
+      "topology_eligible": true,
+      "p96_outcome": "UNIQUE_CIF",
+      "n": 195
+    },
+    {
+      "topology_eligible": false,
+      "p96_outcome": "PARAMETERIZED_FAMILY",
+      "n": 10
+    },
+    {
+      "topology_eligible": false,
+      "p96_outcome": "GENERATION_FILTER",
+      "n": 5
+    },
+    {
+      "topology_eligible": true,
+      "p96_outcome": "NUMERIC_FAILURE",
+      "n": 2
+    },
+    {
+      "topology_eligible": true,
+      "p96_outcome": "GEOMETRY_REJECTED",
+      "n": 1
+    }
+  ],
+  "dataset": "fixed236 historical, no new tuning data"
+}

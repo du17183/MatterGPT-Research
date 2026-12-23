@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N10,P455,周期拓扑 Grammar-Aligned Decoding,PARTIAL_OVERLAP,结构累计覆盖、周期秩和长度预算作为方差控制，保留精确前缀,原模型输出精确两步未来,16 条真实前缀的局部原生质量均为 1.00,—,11.79 秒,11.750 核秒,窗口限制为最后边标签和 EOS；未测完整重建,STOP_LOCAL,这个窗口中拓扑乘子未带来新增可行性。

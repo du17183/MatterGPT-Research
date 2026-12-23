@@ -1,0 +1,54 @@
+arm,wall_s,forward_cuda_events_s,generation_process_s,torch_peak_allocated_bytes,nvml_peak_device_mib,nvml_250ms_samples,nvml_nonzero_samples,actual_gpu_hours_generation_process,observations,timing_scope,repeat_or_statistic,numerical_device_span_s
+g01-staged,178.29798046300002,4.991014973878861,43.542409832999994,380950528,,0,0,0.012095113842499998,,,,
+staged,109.29689441099993,3.7532809634208677,9.857283501999973,283349504,1456.0,437,264,0.0027381343061111036,,,,
+best-barrier,142.2957481740001,3.68629919731617,9.490444534000062,283349504,1441.0,569,152,0.002636234592777795,,,,
+overlap,121.848820466,10.602765830039978,20.660120886999948,283349504,1439.0,487,126,0.005738922468611097,,,,
+bounded,107.60246649999999,5.192458757042884,41.79779002500004,283349504,1448.0,430,295,0.011610497229166678,,,,
+relax_control_cuda,12.105255309999905,,,,,,,,9,sum of measured around individual relaxation calls with share of host time,,
+relax_sl-exact_cuda,7.700975856000014,,,,,,,,9,sum of measured around individual relaxation calls with share of host time,,
+G04_G05_gpu_single_1,13.489199525999993,,,29758464,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_fixed_masked_8,6.231799339999952,,,74925056,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_compact_8,6.143320490000178,,,74925056,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_fifo_refill_8,5.9148840329999075,,,74925056,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_bucket_refill_8,5.761698003999982,,,44823552,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_fixed_masked_16,5.5554675190001035,,,86949376,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_bucket_refill_16,5.509660739000083,,,59798528,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_torchsim_cell_fire_auto_False,1.244225140999788,,,119860736,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+G04_G05_torchsim_cell_fire_auto_True,7.311673536999933,,,21092738560,,,,,32,"optimizer arm wall including packing, synchronization and fallback",,
+Stage2_fp64_serial_gpu,0.46176725800000895,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.46173260498046875
+Stage2_M0_fp64_chol,0.08002459099998305,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.07999552154541016
+Stage2_fp64_compact,0.08067591700000776,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.08065340423583985
+Stage2_fp64_qr,0.2365753260000929,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.23654489135742188
+Stage2_fp64_svd,1.8977421520000917,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,1.897677490234375
+Stage2_M1_fp32,0.07138197699987359,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.07134441375732421
+Stage2_M2_fixed,0.12576933800005463,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.1257334747314453
+Stage2_M3_periodic,0.12670875499998147,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12668268585205078
+Stage2_M4_error,0.12103404699996645,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12101046752929688
+Stage2_M5_branch,0.1271370269998897,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12710009765625
+Stage2_M6_joint,0.12701164199984305,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.1269601287841797
+Stage2_M7_guarded,0.12593151200007924,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12589231872558593
+Stage2_M8_mixed_chol_refine,0.09142713400001412,,,,,,,,8,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.09139321899414063
+Stage2_M0_fp64_chol,0.08235425699990628,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.08231983947753906
+Stage2_fp64_compact,0.08543274299995574,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.08539260864257812
+Stage2_fp64_qr,0.3234630440001638,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.32342291259765626
+Stage2_fp64_svd,5.337077181000041,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,5.3369150390625
+Stage2_M1_fp32,0.10272454200003267,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.10268624114990234
+Stage2_M2_fixed,0.12391614800003481,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12389139556884765
+Stage2_M3_periodic,0.12507883499984018,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12505289459228516
+Stage2_M4_error,0.12839289499993356,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12836495971679687
+Stage2_M5_branch,0.12884505400006674,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12881692504882813
+Stage2_M6_joint,0.12523908599996503,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12520272064208984
+Stage2_M7_guarded,0.12782239100010884,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.12779654693603515
+Stage2_M8_mixed_chol_refine,0.09101348800004416,,,,,,,,24,"Stage 2 solve wall per timing record, not a GPU quota bill",median_3,0.09098995208740235
+G09_resident_serial,0.21155708699984643,,,264594944,,,,,32,resident model competition microbenchmark with matched calls,0,
+G09_resident_serial,0.20229660400013927,,,264594944,,,,,32,resident model competition microbenchmark with matched calls,1,
+G09_resident_serial,0.20889058900002055,,,264594944,,,,,32,resident model competition microbenchmark with matched calls,2,
+G09_round_robin_4,0.15708773699998346,,,264594944,,,,,32,resident model competition microbenchmark with matched calls,0,
+G09_round_robin_4,0.15759194300017043,,,264594944,,,,,32,resident model competition microbenchmark with matched calls,1,
+G09_round_robin_4,0.15712399500011998,,,264594944,,,,,32,resident model competition microbenchmark with matched calls,2,
+G09_streams_concurrent,0.13863765299993247,,,301938176,,,,,32,resident model competition microbenchmark with matched calls,0,
+G09_streams_concurrent,0.13617314599991914,,,327950848,,,,,32,resident model competition microbenchmark with matched calls,1,
+G09_streams_concurrent,0.13663937100000112,,,356059648,,,,,32,resident model competition microbenchmark with matched calls,2,
+G09_phased_reload,1.3106531230000655,,,341243392,,,,,32,resident model competition microbenchmark with matched calls,0,
+G09_phased_reload,1.3210241049998785,,,341243392,,,,,32,resident model competition microbenchmark with matched calls,1,
+G09_phased_reload,1.3425650290000704,,,341243392,,,,,32,resident model competition microbenchmark with matched calls,2,

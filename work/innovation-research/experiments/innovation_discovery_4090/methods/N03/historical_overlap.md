@@ -1,0 +1,5 @@
+# 历史核查
+
+PARTIAL_OVERLAP
+
+P79/P80 静态 LoRA，P225–P246 I06 条件适配。

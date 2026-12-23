@@ -1,0 +1,701 @@
+{
+  "method": "357",
+  "candidate": "critical",
+  "baselines": [
+    "fifo",
+    "length"
+  ],
+  "blocks": {
+    "a": {
+      "arms": {
+        "fifo": {
+          "total_s": 22.96203292700011,
+          "reasonable_unique": 19,
+          "cifs_min": 49.6471720785454,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 16.244665059999534,
+              "property_first": 15.529407530000753,
+              "d4_finished": 19.83386856300058
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 20.58313363399975,
+              "property_first": 14.711261378999552,
+              "d4_finished": 20.833200008999484
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 17.458006533001026,
+              "property_first": 16.61067967300005,
+              "d4_finished": 20.098032306999812
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 17.897053548000258,
+              "property_first": 17.86902171499969,
+              "d4_finished": 20.135174291999647
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 19.443383587000426,
+              "property_first": 19.10127530600039,
+              "d4_finished": 20.220884600999852
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 18.665169002000766,
+              "property_first": 18.24521722999998,
+              "d4_finished": 20.169884291000926
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 20.97854738299975,
+              "property_first": 19.899776125001154,
+              "d4_finished": 21.24722577800094
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 22.599665583000387,
+              "property_first": 21.130831489999764,
+              "d4_finished": 22.96137478899982
+            }
+          ],
+          "first_usable_pool": "pool_000",
+          "first_usable_s": 19.83386856300058,
+          "median_usable_s": 20.19538444600039,
+          "usable_pool_s": {
+            "pool_000": 19.83386856300058,
+            "pool_001": 20.833200008999484,
+            "pool_002": 20.098032306999812,
+            "pool_003": 20.135174291999647,
+            "pool_004": 20.220884600999852,
+            "pool_005": 20.169884291000926,
+            "pool_006": 21.24722577800094,
+            "pool_007": 22.96137478899982
+          },
+          "max_p96_end_s": 22.599665583000387,
+          "first_generation_publication_s": 6.758903818999897
+        },
+        "length": {
+          "total_s": 21.76783804400111,
+          "reasonable_unique": 19,
+          "cifs_min": 52.370841683754946,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 15.562458035999953,
+              "property_first": 14.961397852001028,
+              "d4_finished": 19.095558827000787
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 19.539316807000432,
+              "property_first": 14.095527171000867,
+              "d4_finished": 20.53335220900044
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 19.386234423000133,
+              "property_first": 17.124172386000282,
+              "d4_finished": 20.065178715000002
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 19.32138529599979,
+              "property_first": 17.920176490000813,
+              "d4_finished": 19.685923981000087
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 19.558126145000642,
+              "property_first": 16.458839973000067,
+              "d4_finished": 20.551504287999705
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 20.17093104200103,
+              "property_first": 19.870199520000824,
+              "d4_finished": 20.693877949001035
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 21.573999276000905,
+              "property_first": 17.67554640399976,
+              "d4_finished": 21.767426649999834
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 20.178796816000613,
+              "property_first": 19.086405096000817,
+              "d4_finished": 21.104980236999836
+            }
+          ],
+          "first_usable_pool": "pool_000",
+          "first_usable_s": 19.095558827000787,
+          "median_usable_s": 20.542428248500073,
+          "usable_pool_s": {
+            "pool_000": 19.095558827000787,
+            "pool_001": 20.53335220900044,
+            "pool_002": 20.065178715000002,
+            "pool_003": 19.685923981000087,
+            "pool_004": 20.551504287999705,
+            "pool_005": 20.693877949001035,
+            "pool_006": 21.767426649999834,
+            "pool_007": 21.104980236999836
+          },
+          "max_p96_end_s": 21.573999276000905,
+          "first_generation_publication_s": 6.786485091000941
+        },
+        "critical": {
+          "total_s": 21.705540963999738,
+          "reasonable_unique": 19,
+          "cifs_min": 52.5211512530729,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 15.80849699800092,
+              "property_first": 15.47823860400058,
+              "d4_finished": 19.403683844000625
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 20.13850172599996,
+              "property_first": 14.591273472000466,
+              "d4_finished": 20.591938125000524
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 19.912270753000485,
+              "property_first": 18.0110786690002,
+              "d4_finished": 20.532385116001024
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 21.410268480000013,
+              "property_first": 20.32644499900016,
+              "d4_finished": 21.704709707000802
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 20.443574992999856,
+              "property_first": 16.988293861000784,
+              "d4_finished": 21.170150555000873
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 21.117573384000934,
+              "property_first": 20.686028657999486,
+              "d4_finished": 21.315863928999534
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 21.407040097999925,
+              "property_first": 19.606339314999786,
+              "d4_finished": 21.622081372999673
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 20.429512267000973,
+              "property_first": 18.330010550000225,
+              "d4_finished": 21.147729149000952
+            }
+          ],
+          "first_usable_pool": "pool_000",
+          "first_usable_s": 19.403683844000625,
+          "median_usable_s": 21.158939852000913,
+          "usable_pool_s": {
+            "pool_000": 19.403683844000625,
+            "pool_001": 20.591938125000524,
+            "pool_002": 20.532385116001024,
+            "pool_003": 21.704709707000802,
+            "pool_004": 21.170150555000873,
+            "pool_005": 21.315863928999534,
+            "pool_006": 21.622081372999673,
+            "pool_007": 21.147729149000952
+          },
+          "max_p96_end_s": 21.410268480000013,
+          "first_generation_publication_s": 6.77771835600106
+        }
+      },
+      "parity": {
+        "fifo": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 24,
+          "total_requests": 24
+        },
+        "length": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 24,
+          "total_requests": 24
+        },
+        "critical": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 24,
+          "total_requests": 24
+        }
+      },
+      "fully_delivered": true,
+      "throughput_pct": {
+        "fifo": 5.788807406755536,
+        "length": 0.2870100316997082
+      },
+      "passes": false
+    },
+    "b": {
+      "arms": {
+        "fifo": {
+          "total_s": 18.088273991999813,
+          "reasonable_unique": 16,
+          "cifs_min": 53.07305718746821,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 14.081390249999458,
+              "property_first": 13.790245207001135,
+              "d4_finished": 17.912458111999513
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 17.742812876000244,
+              "property_first": 14.64076005700008,
+              "d4_finished": 18.0879112420007
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 14.707551064000654,
+              "property_first": 14.011758935999751,
+              "d4_finished": 17.927715772999363
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 15.761598962999415,
+              "property_first": 15.212183902000106,
+              "d4_finished": 17.94475939900076
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 15.780646123001134,
+              "property_first": 15.746760334999635,
+              "d4_finished": 17.956991215000016
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 16.45031221700083,
+              "property_first": 15.966240339999786,
+              "d4_finished": 17.966493476000323
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 17.610216162000143,
+              "property_first": 17.23852497900043,
+              "d4_finished": 18.081040203000157
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 17.394423723000727,
+              "property_first": 16.731324157999552,
+              "d4_finished": 18.061301519999688
+            }
+          ],
+          "first_usable_pool": "pool_000",
+          "first_usable_s": 17.912458111999513,
+          "median_usable_s": 17.96174234550017,
+          "usable_pool_s": {
+            "pool_000": 17.912458111999513,
+            "pool_001": 18.0879112420007,
+            "pool_002": 17.927715772999363,
+            "pool_003": 17.94475939900076,
+            "pool_004": 17.956991215000016,
+            "pool_005": 17.966493476000323,
+            "pool_006": 18.081040203000157,
+            "pool_007": 18.061301519999688
+          },
+          "max_p96_end_s": 17.742812876000244,
+          "first_generation_publication_s": 6.761663958999634
+        },
+        "length": {
+          "total_s": 18.290262760001497,
+          "reasonable_unique": 16,
+          "cifs_min": 52.486944151474916,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 14.324600286001441,
+              "property_first": 13.864370028000849,
+              "d4_finished": 18.10358141100005
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 17.877601236001283,
+              "property_first": 14.918504616000064,
+              "d4_finished": 18.276874046001467
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 17.684653930000422,
+              "property_first": 16.43542307500138,
+              "d4_finished": 18.269245616000262
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 16.13130356700094,
+              "property_first": 15.630300960001478,
+              "d4_finished": 18.144731200000024
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 17.9274121870003,
+              "property_first": 17.854138937000243,
+              "d4_finished": 18.289851630001067
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 16.872076494000794,
+              "property_first": 16.635730388999946,
+              "d4_finished": 18.15599792500143
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 15.904938822000986,
+              "property_first": 14.869525019999855,
+              "d4_finished": 18.12535294100053
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 17.35143381600028,
+              "property_first": 17.12374252600057,
+              "d4_finished": 18.183668528001363
+            }
+          ],
+          "first_usable_pool": "pool_000",
+          "first_usable_s": 18.10358141100005,
+          "median_usable_s": 18.169833226501396,
+          "usable_pool_s": {
+            "pool_000": 18.10358141100005,
+            "pool_001": 18.276874046001467,
+            "pool_002": 18.269245616000262,
+            "pool_003": 18.144731200000024,
+            "pool_004": 18.289851630001067,
+            "pool_005": 18.15599792500143,
+            "pool_006": 18.12535294100053,
+            "pool_007": 18.183668528001363
+          },
+          "max_p96_end_s": 17.9274121870003,
+          "first_generation_publication_s": 6.7323421130004135
+        },
+        "critical": {
+          "total_s": 18.377885734998927,
+          "reasonable_unique": 16,
+          "cifs_min": 52.23669435335381,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 14.244849193999471,
+              "property_first": 13.782780818999527,
+              "d4_finished": 18.19859725400056
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 17.971149392998996,
+              "property_first": 14.810691275999488,
+              "d4_finished": 18.353050712999902
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 17.3589560599994,
+              "property_first": 16.86078236600042,
+              "d4_finished": 18.335976750000555
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 16.47515321500032,
+              "property_first": 15.71043883799939,
+              "d4_finished": 18.235469406999982
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 16.794072058999518,
+              "property_first": 16.60346564899919,
+              "d4_finished": 18.247767277000094
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 17.619825024999955,
+              "property_first": 17.355654375000086,
+              "d4_finished": 18.346539457999825
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 15.996997476000615,
+              "property_first": 15.182275933999335,
+              "d4_finished": 18.218584213000213
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 18.032759916999566,
+              "property_first": 17.657744280999395,
+              "d4_finished": 18.377588295999885
+            }
+          ],
+          "first_usable_pool": "pool_000",
+          "first_usable_s": 18.19859725400056,
+          "median_usable_s": 18.291872013500324,
+          "usable_pool_s": {
+            "pool_000": 18.19859725400056,
+            "pool_001": 18.353050712999902,
+            "pool_002": 18.335976750000555,
+            "pool_003": 18.235469406999982,
+            "pool_004": 18.247767277000094,
+            "pool_005": 18.346539457999825,
+            "pool_006": 18.218584213000213,
+            "pool_007": 18.377588295999885
+          },
+          "max_p96_end_s": 18.032759916999566,
+          "first_generation_publication_s": 6.748956374000045
+        }
+      },
+      "parity": {
+        "fifo": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 24,
+          "total_requests": 24
+        },
+        "length": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 24,
+          "total_requests": 24
+        },
+        "critical": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 24,
+          "total_requests": 24
+        }
+      },
+      "fully_delivered": true,
+      "throughput_pct": {
+        "fifo": -1.5758708437694446,
+        "length": -0.47678485034086115
+      },
+      "passes": false
+    }
+  },
+  "passes": false
+}

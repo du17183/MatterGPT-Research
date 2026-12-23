@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N20,P465,C2 动态状态 GPU 解码执行,PARTIAL_OVERLAP,按已存在合法集合分桶并保序执行，不变更 C2,冻结 SlotKV/B2 对照和 GPU 掩码缓存,批量 16 解码循环降时 +2.96%,—,16.62 秒,16.620 核秒,12 个批次配对，同带 token 与终止逐条相同,HOLD_SYSTEM,局部收益未达到固定资源全流水线的放行依据。

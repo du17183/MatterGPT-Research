@@ -1,0 +1,2379 @@
+{
+  "phase": "independent",
+  "blocks": {
+    "a": {
+      "stats": {
+        "diversity": {
+          "total_s": 12.150985460000811,
+          "reasonable_unique": 22,
+          "cifs_min": 108.6331643096141,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.69321975099956,
+              "property_first": 8.948313442000654,
+              "d4_finished": 12.072979676999239
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.52119616300115,
+              "property_first": 5.168326684000931,
+              "d4_finished": 11.94819474399992
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.088514412000222,
+              "property_first": 8.527616663999652,
+              "d4_finished": 11.954161147001287
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.6913397800017265,
+              "property_first": 8.567917232001491,
+              "d4_finished": 11.972953214000881
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.264607716002502,
+              "property_first": 9.824169130999508,
+              "d4_finished": 12.111619914001494
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.438896135001414,
+              "property_first": 10.020788771002117,
+              "d4_finished": 12.087362125999789
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 11.471799244001886,
+              "property_first": 10.297789375999855,
+              "d4_finished": 12.131302212001174
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 11.513655940001627,
+              "property_first": 10.91750982099984,
+              "d4_finished": 12.15068257600069
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 3.3870603060022404,
+            "generate_exit_s": 5.946054194999306,
+            "p96_finish_s": 11.513655940001627,
+            "first_d4_s": 11.94819474399992,
+            "delivery_by_pool_s": {
+              "pool_000": 12.072979676999239,
+              "pool_001": 11.94819474399992,
+              "pool_002": 11.954161147001287,
+              "pool_003": 11.972953214000881,
+              "pool_004": 12.111619914001494,
+              "pool_005": 12.087362125999789,
+              "pool_006": 12.131302212001174,
+              "pool_007": 12.15068257600069
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 24
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.375331275001372
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.1236106310025207
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7468774850021873
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 12.150985460000811
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 22,
+          "reconstruction_cpu_s": 35.430952516999994,
+          "slowest_wall_service_s": 5.304829407999932,
+          "routed_proposals": {
+            "0": [
+              2,
+              3,
+              5
+            ],
+            "1": [
+              0,
+              1,
+              4
+            ],
+            "2": [
+              0,
+              1,
+              2
+            ],
+            "3": [
+              1,
+              2,
+              5
+            ],
+            "4": [
+              2,
+              3,
+              4
+            ],
+            "5": [
+              0,
+              2,
+              5
+            ],
+            "6": [
+              0,
+              2,
+              5
+            ],
+            "7": [
+              2,
+              3,
+              4
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 47,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 43
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 24
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 24
+          },
+          "reasonable_before_dedup": 24,
+          "duplicate_reasonable": 2,
+          "gpu_seconds": 2.026278542994987
+        },
+        "fixed": {
+          "total_s": 12.42864096500125,
+          "reasonable_unique": 17,
+          "cifs_min": 82.06850635337324,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.77513030800037,
+              "property_first": 8.758157623000443,
+              "d4_finished": 12.282626266998705
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 6.096505924000667,
+              "property_first": 5.169008502001816,
+              "d4_finished": 12.239906523001991
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.28348752400052,
+              "property_first": 8.03621294199911,
+              "d4_finished": 12.249930860001768
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.497248274001322,
+              "property_first": 8.374775521999254,
+              "d4_finished": 12.37760100000014
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 9.858666029998858,
+              "property_first": 9.77595734300121,
+              "d4_finished": 12.392481375998614
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 9.86512347900134,
+              "property_first": 9.46993132499847,
+              "d4_finished": 12.401696338001784
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 10.16527061799934,
+              "property_first": 10.165762489999906,
+              "d4_finished": 12.408117630999186
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 12.22197664399937,
+              "property_first": 10.890816310999071,
+              "d4_finished": 12.428190638001979
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 3.1617709589991136,
+            "generate_exit_s": 5.310145128998556,
+            "p96_finish_s": 12.22197664399937,
+            "first_d4_s": 12.239906523001991,
+            "delivery_by_pool_s": {
+              "pool_000": 12.282626266998705,
+              "pool_001": 12.239906523001991,
+              "pool_002": 12.249930860001768,
+              "pool_003": 12.37760100000014,
+              "pool_004": 12.392481375998614,
+              "pool_005": 12.401696338001784,
+              "pool_006": 12.408117630999186,
+              "pool_007": 12.428190638001979
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 20,
+              "PARAMETERIZED_FAMILY": 2,
+              "NUMERIC_FAILURE": 2
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.402742792000936
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.110215134001919
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7469413740000164
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 12.42864096500125
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 17,
+          "reconstruction_cpu_s": 33.39581793000001,
+          "slowest_wall_service_s": 5.611683095001354,
+          "routed_proposals": {},
+          "proposal": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 1,
+            "topology_eligible": 21
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 1,
+            "topology_eligible": 21
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 20,
+            "PARAMETERIZED_FAMILY": 2,
+            "NUMERIC_FAILURE": 2
+          },
+          "reasonable_before_dedup": 20,
+          "duplicate_reasonable": 3,
+          "gpu_seconds": 1.76615872999173
+        },
+        "s1n6g1": {
+          "total_s": 12.146919898998021,
+          "reasonable_unique": 21,
+          "cifs_min": 103.72999990754325,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.60250605499823,
+              "property_first": 9.016615955999441,
+              "d4_finished": 11.981060441998125
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 5.528956738999113,
+              "property_first": 5.138812774999678,
+              "d4_finished": 11.940252959997451
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.234282236000581,
+              "property_first": 8.540051887997834,
+              "d4_finished": 11.950007093997556
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.96914244599975,
+              "property_first": 8.622476823999023,
+              "d4_finished": 12.068208731998311
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.603604716998234,
+              "property_first": 9.693704016997799,
+              "d4_finished": 12.106034558000829
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.821980542998062,
+              "property_first": 10.115976263998164,
+              "d4_finished": 12.082092351000028
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 11.465316113997687,
+              "property_first": 10.380579893997492,
+              "d4_finished": 12.126230249999935
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 11.61584500599929,
+              "property_first": 11.142186772998684,
+              "d4_finished": 12.146226321998256
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 3.3058280810000724,
+            "generate_exit_s": 5.736140992998116,
+            "p96_finish_s": 11.61584500599929,
+            "first_d4_s": 11.940252959997451,
+            "delivery_by_pool_s": {
+              "pool_000": 11.981060441998125,
+              "pool_001": 11.940252959997451,
+              "pool_002": 11.950007093997556,
+              "pool_003": 12.068208731998311,
+              "pool_004": 12.106034558000829,
+              "pool_005": 12.082092351000028,
+              "pool_006": 12.126230249999935,
+              "pool_007": 12.146226321998256
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 24
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.383240912000474
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.1355958370004373
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7445561360000283
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 12.146919898998021
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 21,
+          "reconstruction_cpu_s": 36.17751122300001,
+          "slowest_wall_service_s": 5.295306356998481,
+          "routed_proposals": {
+            "0": [
+              0,
+              1,
+              2
+            ],
+            "1": [
+              0,
+              1,
+              2
+            ],
+            "2": [
+              0,
+              3,
+              4
+            ],
+            "3": [
+              0,
+              1,
+              2
+            ],
+            "4": [
+              1,
+              2,
+              3
+            ],
+            "5": [
+              0,
+              1,
+              2
+            ],
+            "6": [
+              0,
+              1,
+              2
+            ],
+            "7": [
+              0,
+              1,
+              2
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 47,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 43
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 0,
+            "topology_eligible": 24
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 24
+          },
+          "reasonable_before_dedup": 24,
+          "duplicate_reasonable": 3,
+          "gpu_seconds": 1.8955616850071237
+        }
+      },
+      "throughput_gain_pct": {
+        "diversity": 32.36888197021388,
+        "s1n6g1": 26.394404524555682
+      },
+      "complete": true,
+      "passes": {
+        "diversity": true,
+        "s1n6g1": true
+      },
+      "diversity_route_changes": 11
+    },
+    "b": {
+      "stats": {
+        "fixed": {
+          "total_s": 10.482450711999263,
+          "reasonable_unique": 19,
+          "cifs_min": 108.75319439327693,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 5.190314908999426,
+              "property_first": 5.167705694999313,
+              "d4_finished": 10.278203497000504
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.880616766997264,
+              "property_first": 7.827600018998055,
+              "d4_finished": 10.323896964000596
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.707196491999639,
+              "property_first": 7.590699461998156,
+              "d4_finished": 10.291888753999956
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.295479901000363,
+              "property_first": 8.055731530999765,
+              "d4_finished": 10.303284206998796
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.34634414500033,
+              "property_first": 8.8965538070006,
+              "d4_finished": 10.43870350999714
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.828042635999736,
+              "property_first": 8.30565241899967,
+              "d4_finished": 10.461811691999173
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 8.285251023000455,
+              "property_first": 8.843790980998165,
+              "d4_finished": 10.333561728999484
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.191760804998921,
+              "property_first": 9.288904069999262,
+              "d4_finished": 10.481996084999992
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.75186901699999,
+            "generate_exit_s": 4.646496170997125,
+            "p96_finish_s": 9.191760804998921,
+            "first_d4_s": 10.278203497000504,
+            "delivery_by_pool_s": {
+              "pool_000": 10.278203497000504,
+              "pool_001": 10.323896964000596,
+              "pool_002": 10.291888753999956,
+              "pool_003": 10.303284206998796,
+              "pool_004": 10.43870350999714,
+              "pool_005": 10.461811691999173,
+              "pool_006": 10.333561728999484,
+              "pool_007": 10.481996084999992
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 23,
+              "NUMERIC_FAILURE": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.448895714998798
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.109684159000608
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7051349249995837
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 10.482450711999263
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 19,
+          "reconstruction_cpu_s": 23.196033543000002,
+          "slowest_wall_service_s": 3.976185853000061,
+          "routed_proposals": {},
+          "proposal": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 0,
+            "topology_eligible": 23
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 0,
+            "topology_eligible": 23
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 23,
+            "NUMERIC_FAILURE": 1
+          },
+          "reasonable_before_dedup": 23,
+          "duplicate_reasonable": 4,
+          "gpu_seconds": 1.2538283900030365
+        },
+        "s1n6g1": {
+          "total_s": 10.910943797000073,
+          "reasonable_unique": 20,
+          "cifs_min": 109.98131988636364,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 5.203580888999568,
+              "property_first": 5.195314102998964,
+              "d4_finished": 10.705090070998267
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.0584805739999865,
+              "property_first": 7.741547343997809,
+              "d4_finished": 10.762551923999126
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.743822365999222,
+              "property_first": 7.855029548998573,
+              "d4_finished": 10.717965705000097
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 6.309776063000754,
+              "property_first": 8.096535075001157,
+              "d4_finished": 10.742551360999641
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.617307489999803,
+              "property_first": 8.92849308500081,
+              "d4_finished": 10.853910808000364
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.621890258000349,
+              "property_first": 8.331031759000325,
+              "d4_finished": 10.910407720999501
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 8.607448507998924,
+              "property_first": 8.870375583999703,
+              "d4_finished": 10.867886305000866
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.286038359998201,
+              "property_first": 9.48403894600051,
+              "d4_finished": 10.888247931998194
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.786354158000904,
+            "generate_exit_s": 4.915086392000376,
+            "p96_finish_s": 9.621890258000349,
+            "first_d4_s": 10.705090070998267,
+            "delivery_by_pool_s": {
+              "pool_000": 10.705090070998267,
+              "pool_001": 10.762551923999126,
+              "pool_002": 10.717965705000097,
+              "pool_003": 10.742551360999641,
+              "pool_004": 10.853910808000364,
+              "pool_005": 10.910407720999501,
+              "pool_006": 10.867886305000866,
+              "pool_007": 10.888247931998194
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 24
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.466946479999024
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.172406964000402
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7059830850012077
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 10.910943797000073
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 20,
+          "reconstruction_cpu_s": 24.498021458000007,
+          "slowest_wall_service_s": 4.017990664000536,
+          "routed_proposals": {
+            "0": [
+              0,
+              2,
+              4
+            ],
+            "1": [
+              0,
+              1,
+              2
+            ],
+            "2": [
+              0,
+              1,
+              2
+            ],
+            "3": [
+              0,
+              1,
+              3
+            ],
+            "4": [
+              0,
+              1,
+              2
+            ],
+            "5": [
+              0,
+              1,
+              2
+            ],
+            "6": [
+              1,
+              2,
+              3
+            ],
+            "7": [
+              0,
+              1,
+              2
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 48,
+            "native_strict_duplicates": 4,
+            "topology_eligible": 44
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 0,
+            "topology_eligible": 24
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 24
+          },
+          "reasonable_before_dedup": 24,
+          "duplicate_reasonable": 4,
+          "gpu_seconds": 1.3220982199964055
+        },
+        "diversity": {
+          "total_s": 10.68514674099788,
+          "reasonable_unique": 20,
+          "cifs_min": 112.30543005981524,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 5.167183698998997,
+              "property_first": 5.1435194829973625,
+              "d4_finished": 10.444245620998117
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.781432922998647,
+              "property_first": 7.736527132998162,
+              "d4_finished": 10.519659300000058
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 5.784621020000486,
+              "property_first": 7.8573769129980064,
+              "d4_finished": 10.458347518000664
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 6.301017750000028,
+              "property_first": 8.091437209997821,
+              "d4_finished": 10.484182228999998
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.274500993000402,
+              "property_first": 8.880586088998825,
+              "d4_finished": 10.628366809
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.082358374998876,
+              "property_first": 8.326905575999263,
+              "d4_finished": 10.66479776399865
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.598076123998908,
+              "property_first": 8.822364009000012,
+              "d4_finished": 10.642656340998656
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.285762438998063,
+              "property_first": 9.464783142997476,
+              "d4_finished": 10.684665958997357
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.776636957998562,
+            "generate_exit_s": 5.138443390998873,
+            "p96_finish_s": 9.285762438998063,
+            "first_d4_s": 10.444245620998117,
+            "delivery_by_pool_s": {
+              "pool_000": 10.444245620998117,
+              "pool_001": 10.519659300000058,
+              "pool_002": 10.458347518000664,
+              "pool_003": 10.484182228999998,
+              "pool_004": 10.628366809,
+              "pool_005": 10.66479776399865,
+              "pool_006": 10.642656340998656,
+              "pool_007": 10.684665958997357
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 24
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.427152058997308
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.125139756997669
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.6861449879979773
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 10.68514674099788
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 20,
+          "reconstruction_cpu_s": 24.011447757000003,
+          "slowest_wall_service_s": 3.7497943909984315,
+          "routed_proposals": {
+            "0": [
+              0,
+              1,
+              2
+            ],
+            "1": [
+              0,
+              1,
+              2
+            ],
+            "2": [
+              1,
+              3,
+              5
+            ],
+            "3": [
+              0,
+              1,
+              3
+            ],
+            "4": [
+              2,
+              3,
+              4
+            ],
+            "5": [
+              1,
+              2,
+              4
+            ],
+            "6": [
+              3,
+              4,
+              5
+            ],
+            "7": [
+              0,
+              2,
+              5
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 48,
+            "native_strict_duplicates": 4,
+            "topology_eligible": 44
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 1,
+            "topology_eligible": 24
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 24
+          },
+          "reasonable_before_dedup": 24,
+          "duplicate_reasonable": 4,
+          "gpu_seconds": 1.430342276005831
+        }
+      },
+      "throughput_gain_pct": {
+        "s1n6g1": 1.1292776271430993,
+        "diversity": 3.2663276571836652
+      },
+      "complete": true,
+      "passes": {
+        "s1n6g1": false,
+        "diversity": false
+      },
+      "diversity_route_changes": 9
+    },
+    "c": {
+      "stats": {
+        "s1n6g1": {
+          "total_s": 10.212987724000413,
+          "reasonable_unique": 13,
+          "cifs_min": 76.3733415802516,
+          "full": false,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 5.237880903001496,
+              "property_first": 5.204487999999401,
+              "d4_finished": 10.04338050899969
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "NO_RECONSTRUCTED_CIF",
+              "reasonable": 0,
+              "unique": 0,
+              "last_p96": 4.653429141999368,
+              "property_first": 10.212987724000413,
+              "d4_finished": 4.6741970680013765
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.180617502999667,
+              "property_first": 7.711324824998883,
+              "d4_finished": 10.062084496999887
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 6.586157639998419,
+              "property_first": 8.072714129000815,
+              "d4_finished": 10.080909065000014
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.119259268998576,
+              "property_first": 8.718945344000531,
+              "d4_finished": 10.17201200099953
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 7.3906521089993475,
+              "property_first": 8.649169863998395,
+              "d4_finished": 10.182699125998624
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 7.729145499000879,
+              "property_first": 9.091725543999928,
+              "d4_finished": 10.202578309999808
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 8.563087788999837,
+              "property_first": 9.274311168999702,
+              "d4_finished": 10.212409773001127
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.8006172880013764,
+            "generate_exit_s": 4.851642825000454,
+            "p96_finish_s": 8.563087788999837,
+            "first_d4_s": 10.04338050899969,
+            "delivery_by_pool_s": {
+              "pool_000": 10.04338050899969,
+              "pool_001": 4.6741970680013765,
+              "pool_002": 10.062084496999887,
+              "pool_003": 10.080909065000014,
+              "pool_004": 10.17201200099953,
+              "pool_005": 10.182699125998624,
+              "pool_006": 10.202578309999808,
+              "pool_007": 10.212409773001127
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 21,
+              "NUMERIC_FAILURE": 3
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.471971541999665
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.145301714001107
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7257928299986816
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+            },
+            "span_s": 10.212987724000413
+          },
+          "completed_D4_pools": 7,
+          "d4_unique": 13,
+          "reconstruction_cpu_s": 17.485392549,
+          "slowest_wall_service_s": 2.436137716002122,
+          "routed_proposals": {
+            "0": [
+              0,
+              2,
+              3
+            ],
+            "1": [
+              2,
+              0,
+              1
+            ],
+            "2": [
+              0,
+              1,
+              2
+            ],
+            "3": [
+              0,
+              2,
+              3
+            ],
+            "4": [
+              0,
+              1,
+              2
+            ],
+            "5": [
+              0,
+              1,
+              2
+            ],
+            "6": [
+              0,
+              1,
+              4
+            ],
+            "7": [
+              0,
+              1,
+              2
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 48,
+            "native_strict_duplicates": 11,
+            "topology_eligible": 43
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 0,
+            "topology_eligible": 22
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 21,
+            "NUMERIC_FAILURE": 3
+          },
+          "reasonable_before_dedup": 21,
+          "duplicate_reasonable": 8,
+          "gpu_seconds": 1.2729828450028435
+        },
+        "diversity": {
+          "total_s": 10.227702989002864,
+          "reasonable_unique": 14,
+          "cifs_min": 82.12987812641738,
+          "full": false,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 5.239148974000273,
+              "property_first": 5.227285737000784,
+              "d4_finished": 10.058113723000133
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "NO_RECONSTRUCTED_CIF",
+              "reasonable": 0,
+              "unique": 0,
+              "last_p96": 4.644690370001626,
+              "property_first": 10.227702989002864,
+              "d4_finished": 4.650914525002008
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.168755042002886,
+              "property_first": 7.718961663002119,
+              "d4_finished": 10.075923202002741
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 6.599129849000747,
+              "property_first": 8.085353793001559,
+              "d4_finished": 10.09698560200195
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.242952053002227,
+              "property_first": 8.624492368002393,
+              "d4_finished": 10.11559883100199
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 7.4133106770023005,
+              "property_first": 8.695271499000228,
+              "d4_finished": 10.19418432800012
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.977447643999767,
+              "property_first": 9.071885758999997,
+              "d4_finished": 10.216792208000697
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 8.57635939100146,
+              "property_first": 9.229882806001115,
+              "d4_finished": 10.227390723001008
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.826557598000363,
+            "generate_exit_s": 4.954663071002869,
+            "p96_finish_s": 8.57635939100146,
+            "first_d4_s": 10.058113723000133,
+            "delivery_by_pool_s": {
+              "pool_000": 10.058113723000133,
+              "pool_001": 4.650914525002008,
+              "pool_002": 10.075923202002741,
+              "pool_003": 10.09698560200195,
+              "pool_004": 10.11559883100199,
+              "pool_005": 10.19418432800012,
+              "pool_006": 10.216792208000697,
+              "pool_007": 10.227390723001008
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 21,
+              "NUMERIC_FAILURE": 3
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.4527681630024745
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.124747956000647
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7128622599993832
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+            },
+            "span_s": 10.227702989002864
+          },
+          "completed_D4_pools": 7,
+          "d4_unique": 14,
+          "reconstruction_cpu_s": 18.247398069000006,
+          "slowest_wall_service_s": 2.410645936997753,
+          "routed_proposals": {
+            "0": [
+              0,
+              1,
+              2
+            ],
+            "1": [
+              0,
+              1,
+              2
+            ],
+            "2": [
+              0,
+              4,
+              5
+            ],
+            "3": [
+              2,
+              3,
+              5
+            ],
+            "4": [
+              0,
+              2,
+              3
+            ],
+            "5": [
+              0,
+              1,
+              2
+            ],
+            "6": [
+              0,
+              1,
+              5
+            ],
+            "7": [
+              0,
+              1,
+              2
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 48,
+            "native_strict_duplicates": 11,
+            "topology_eligible": 43
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 1,
+            "topology_eligible": 22
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 21,
+            "NUMERIC_FAILURE": 3
+          },
+          "reasonable_before_dedup": 21,
+          "duplicate_reasonable": 7,
+          "gpu_seconds": 1.3964956349991553
+        },
+        "fixed": {
+          "total_s": 10.02736386900142,
+          "reasonable_unique": 14,
+          "cifs_min": 83.77077076027679,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 5.215020339001057,
+              "property_first": 7.0294951559990295,
+              "d4_finished": 9.87652326099851
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 5.538651758000924,
+              "property_first": 5.065645980001136,
+              "d4_finished": 9.88587612899937
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.935657115998765,
+              "property_first": 7.612119837998762,
+              "d4_finished": 9.903263112999412
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.26096619099917,
+              "property_first": 8.201904822999495,
+              "d4_finished": 9.910442919997877
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.30680663900057,
+              "property_first": 8.430113215999882,
+              "d4_finished": 10.026756549999845
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.836636781998095,
+              "property_first": 8.35741307599892,
+              "d4_finished": 9.916162951998558
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 7.808560973000567,
+              "property_first": 8.588151019001089,
+              "d4_finished": 9.997688747000211
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 8.101381283999217,
+              "property_first": 8.781396868998854,
+              "d4_finished": 10.0083155909997
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.77627473299799,
+            "generate_exit_s": 4.695818460000737,
+            "p96_finish_s": 8.30680663900057,
+            "first_d4_s": 9.87652326099851,
+            "delivery_by_pool_s": {
+              "pool_000": 9.87652326099851,
+              "pool_001": 9.88587612899937,
+              "pool_002": 9.903263112999412,
+              "pool_003": 9.910442919997877,
+              "pool_004": 10.026756549999845,
+              "pool_005": 9.916162951998558,
+              "pool_006": 9.997688747000211,
+              "pool_007": 10.0083155909997
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 23,
+              "NUMERIC_FAILURE": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.465928442001314
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.1177512040012516
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7400372570009495
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+            },
+            "span_s": 10.02736386900142
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 14,
+          "reconstruction_cpu_s": 18.03336039,
+          "slowest_wall_service_s": 2.7595495880013914,
+          "routed_proposals": {},
+          "proposal": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 6,
+            "topology_eligible": 23
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 24,
+            "native_strict_duplicates": 6,
+            "topology_eligible": 23
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 23,
+            "NUMERIC_FAILURE": 1
+          },
+          "reasonable_before_dedup": 23,
+          "duplicate_reasonable": 9,
+          "gpu_seconds": 1.2458015229931334
+        }
+      },
+      "throughput_gain_pct": {
+        "s1n6g1": -8.83056120039063,
+        "diversity": -1.958788989246718
+      },
+      "complete": true,
+      "passes": {
+        "s1n6g1": false,
+        "diversity": false
+      },
+      "diversity_route_changes": 6
+    },
+    "d": {
+      "stats": {
+        "fixed": {
+          "total_s": 10.264007288002176,
+          "reasonable_unique": 15,
+          "cifs_min": 87.68505075517919,
+          "full": false,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.035288582999783,
+              "property_first": 5.530073663001531,
+              "d4_finished": 10.108467897000082
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "NO_RECONSTRUCTED_CIF",
+              "reasonable": 0,
+              "unique": 0,
+              "last_p96": 4.5875216179993,
+              "property_first": 10.264007288002176,
+              "d4_finished": 4.592974717001198
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.957999649999692,
+              "property_first": 7.211252387998684,
+              "d4_finished": 10.11589227800141
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.1648876600011135,
+              "property_first": 8.10960293899916,
+              "d4_finished": 10.151089868999406
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 7.144309270999656,
+              "property_first": 8.206620789998851,
+              "d4_finished": 10.136150180998811
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 8.629851009001868,
+              "property_first": 8.95358772599866,
+              "d4_finished": 10.249163672000577
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.834259688999737,
+              "property_first": 9.041301017001388,
+              "d4_finished": 10.232507028998953
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 8.810791702999268,
+              "property_first": 9.148297619001823,
+              "d4_finished": 10.263615422001749
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.8265203529990686,
+            "generate_exit_s": 4.566878113000712,
+            "p96_finish_s": 8.810791702999268,
+            "first_d4_s": 10.108467897000082,
+            "delivery_by_pool_s": {
+              "pool_000": 10.108467897000082,
+              "pool_001": 4.592974717001198,
+              "pool_002": 10.11589227800141,
+              "pool_003": 10.151089868999406,
+              "pool_004": 10.136150180998811,
+              "pool_005": 10.249163672000577,
+              "pool_006": 10.232507028998953,
+              "pool_007": 10.263615422001749
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 21,
+              "GENERATION_FILTER": 2,
+              "NUMERIC_FAILURE": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.379512669998803
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.115866903001006
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7388471020021825
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 10.264007288002176
+          },
+          "completed_D4_pools": 7,
+          "d4_unique": 15,
+          "reconstruction_cpu_s": 20.881574404,
+          "slowest_wall_service_s": 3.207739066998329,
+          "routed_proposals": {},
+          "proposal": {
+            "rows": 24,
+            "native_valid": 22,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 21
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 22,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 21
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 21,
+            "GENERATION_FILTER": 2,
+            "NUMERIC_FAILURE": 1
+          },
+          "reasonable_before_dedup": 21,
+          "duplicate_reasonable": 6,
+          "gpu_seconds": 1.1894269600052212
+        },
+        "diversity": {
+          "total_s": 10.998071601999982,
+          "reasonable_unique": 17,
+          "cifs_min": 92.74353149460444,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.080812088999664,
+              "property_first": 7.25738536100107,
+              "d4_finished": 10.83053789800033
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 8.378746676000446,
+              "property_first": 8.19459596500019,
+              "d4_finished": 10.953573048998805
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.8900823350013525,
+              "property_first": 5.694327205001173,
+              "d4_finished": 10.837932647998969
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.5264859669987345,
+              "property_first": 8.335411880998436,
+              "d4_finished": 10.852604289000737
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 7.838481044000218,
+              "property_first": 8.61567587600075,
+              "d4_finished": 10.872825868998916
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 8.83808463600144,
+              "property_first": 9.048854920998565,
+              "d4_finished": 10.982468815000175
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.564494911999645,
+              "property_first": 9.368542560998321,
+              "d4_finished": 10.966736919999676
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 9.893387028001598,
+              "property_first": 9.583788474999892,
+              "d4_finished": 10.997626746000606
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.9027190650012926,
+            "generate_exit_s": 5.3081262380001135,
+            "p96_finish_s": 9.893387028001598,
+            "first_d4_s": 10.83053789800033,
+            "delivery_by_pool_s": {
+              "pool_000": 10.83053789800033,
+              "pool_001": 10.953573048998805,
+              "pool_002": 10.837932647998969,
+              "pool_003": 10.852604289000737,
+              "pool_004": 10.872825868998916,
+              "pool_005": 10.982468815000175,
+              "pool_006": 10.966736919999676,
+              "pool_007": 10.997626746000606
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 23,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.397183436998603
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.0970829780017084
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.6775536540008034
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 10.998071601999982
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 17,
+          "reconstruction_cpu_s": 24.670793382000003,
+          "slowest_wall_service_s": 5.348763222002162,
+          "routed_proposals": {
+            "0": [
+              0,
+              2,
+              5
+            ],
+            "1": [
+              0,
+              3,
+              5
+            ],
+            "2": [
+              0,
+              1,
+              2
+            ],
+            "3": [
+              0,
+              1,
+              2
+            ],
+            "4": [
+              2,
+              3,
+              5
+            ],
+            "5": [
+              0,
+              1,
+              5
+            ],
+            "6": [
+              0,
+              2,
+              5
+            ],
+            "7": [
+              0,
+              1,
+              3
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 44,
+            "native_strict_duplicates": 7,
+            "topology_eligible": 44
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 23,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 23
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 23,
+            "GENERATION_FILTER": 1
+          },
+          "reasonable_before_dedup": 23,
+          "duplicate_reasonable": 6,
+          "gpu_seconds": 1.7849039700013236
+        },
+        "s1n6g1": {
+          "total_s": 10.633016331001272,
+          "reasonable_unique": 18,
+          "cifs_min": 101.5704261500274,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.214830584998708,
+              "property_first": 5.564463218997844,
+              "d4_finished": 10.462521131001267
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 6.537229909998132,
+              "property_first": 8.221345352998469,
+              "d4_finished": 10.480309137001314
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 6.99160061099974,
+              "property_first": 8.313122447998467,
+              "d4_finished": 10.488212419000774
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.900897601000906,
+              "property_first": 8.620528360999742,
+              "d4_finished": 10.617258456000854
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 7.870561682000698,
+              "property_first": 8.770500336999248,
+              "d4_finished": 10.574103045000811
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 8.613802389998455,
+              "property_first": 9.439811955999176,
+              "d4_finished": 10.59063544899982
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.73840533099792,
+              "property_first": 9.404772539997794,
+              "d4_finished": 10.602886321001279
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.105505227998947,
+              "property_first": 9.799942118999752,
+              "d4_finished": 10.632498213999497
+            }
+          ],
+          "clock": {
+            "logical_requests": 24,
+            "first_publication_s": 2.93856347199835,
+            "generate_exit_s": 5.291909161998774,
+            "p96_finish_s": 9.105505227998947,
+            "first_d4_s": 10.462521131001267,
+            "delivery_by_pool_s": {
+              "pool_000": 10.462521131001267,
+              "pool_001": 10.480309137001314,
+              "pool_002": 10.488212419000774,
+              "pool_003": 10.617258456000854,
+              "pool_004": 10.574103045000811,
+              "pool_005": 10.59063544899982,
+              "pool_006": 10.602886321001279,
+              "pool_007": 10.632498213999497
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 23,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.448624624998047
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.1674898720011697
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7038813660001324
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 10.633016331001272
+          },
+          "completed_D4_pools": 8,
+          "d4_unique": 18,
+          "reconstruction_cpu_s": 24.014561020000002,
+          "slowest_wall_service_s": 3.4713294899993343,
+          "routed_proposals": {
+            "0": [
+              0,
+              1,
+              2
+            ],
+            "1": [
+              3,
+              5,
+              0
+            ],
+            "2": [
+              0,
+              1,
+              2
+            ],
+            "3": [
+              0,
+              1,
+              2
+            ],
+            "4": [
+              0,
+              1,
+              2
+            ],
+            "5": [
+              0,
+              1,
+              2
+            ],
+            "6": [
+              0,
+              1,
+              2
+            ],
+            "7": [
+              0,
+              1,
+              2
+            ]
+          },
+          "proposal": {
+            "rows": 48,
+            "native_valid": 44,
+            "native_strict_duplicates": 7,
+            "topology_eligible": 44
+          },
+          "selected": {
+            "rows": 24,
+            "native_valid": 23,
+            "native_strict_duplicates": 2,
+            "topology_eligible": 23
+          },
+          "p96_outcomes": {
+            "UNIQUE_CIF": 23,
+            "GENERATION_FILTER": 1
+          },
+          "reasonable_before_dedup": 23,
+          "duplicate_reasonable": 5,
+          "gpu_seconds": 1.663519441997778
+        }
+      },
+      "throughput_gain_pct": {
+        "diversity": 5.768920352853257,
+        "s1n6g1": 15.835510472152015
+      },
+      "complete": true,
+      "passes": {
+        "diversity": false,
+        "s1n6g1": true
+      },
+      "diversity_route_changes": 6
+    }
+  },
+  "complete": true,
+  "totals": {
+    "diversity": {
+      "total_s": 44.06190679200154,
+      "reasonable_before_dedup": 92,
+      "reasonable_unique": 73,
+      "duplicate_reasonable": 19,
+      "d4_unique": 73,
+      "gpu_seconds": 6.638020424001297,
+      "reconstruction_cpu_s": 102.360591725,
+      "cifs_min": 99.40559360438509,
+      "proposal": {
+        "rows": 192,
+        "native_valid": 187,
+        "native_strict_duplicates": 24,
+        "topology_eligible": 174
+      },
+      "selected": {
+        "rows": 96,
+        "native_valid": 95,
+        "native_strict_duplicates": 6,
+        "topology_eligible": 93
+      },
+      "p96_outcomes": {
+        "UNIQUE_CIF": 92,
+        "NUMERIC_FAILURE": 3,
+        "GENERATION_FILTER": 1
+      }
+    },
+    "fixed": {
+      "total_s": 43.20246283400411,
+      "reasonable_before_dedup": 87,
+      "reasonable_unique": 65,
+      "duplicate_reasonable": 22,
+      "d4_unique": 65,
+      "gpu_seconds": 5.455215602993121,
+      "reconstruction_cpu_s": 95.50678626700001,
+      "cifs_min": 90.27263133087773,
+      "proposal": {
+        "rows": 96,
+        "native_valid": 94,
+        "native_strict_duplicates": 9,
+        "topology_eligible": 88
+      },
+      "selected": {
+        "rows": 96,
+        "native_valid": 94,
+        "native_strict_duplicates": 9,
+        "topology_eligible": 88
+      },
+      "p96_outcomes": {
+        "UNIQUE_CIF": 87,
+        "PARAMETERIZED_FAMILY": 2,
+        "NUMERIC_FAILURE": 5,
+        "GENERATION_FILTER": 2
+      }
+    },
+    "s1n6g1": {
+      "total_s": 43.90386775099978,
+      "reasonable_before_dedup": 92,
+      "reasonable_unique": 72,
+      "duplicate_reasonable": 20,
+      "d4_unique": 72,
+      "gpu_seconds": 6.154162192004151,
+      "reconstruction_cpu_s": 102.17548625000002,
+      "cifs_min": 98.39679785163403,
+      "proposal": {
+        "rows": 192,
+        "native_valid": 187,
+        "native_strict_duplicates": 24,
+        "topology_eligible": 174
+      },
+      "selected": {
+        "rows": 96,
+        "native_valid": 95,
+        "native_strict_duplicates": 2,
+        "topology_eligible": 93
+      },
+      "p96_outcomes": {
+        "UNIQUE_CIF": 92,
+        "NUMERIC_FAILURE": 3,
+        "GENERATION_FILTER": 1
+      }
+    }
+  },
+  "effects": {
+    "diversity": {
+      "block_mean_pct": 9.86133524775102,
+      "min_block_pct": -1.958788989246718,
+      "bootstrap_ci": [
+        0.19330287123635603,
+        24.74489080238438
+      ],
+      "pooled_pct": 10.117088799629826
+    },
+    "s1n6g1": {
+      "block_mean_pct": 8.632157855865042,
+      "min_block_pct": -8.83056120039063,
+      "bootstrap_ci": [
+        -2.9072094812903293,
+        21.408000352197586
+      ],
+      "pooled_pct": 8.999589799236784
+    }
+  },
+  "passes": {
+    "diversity": false,
+    "s1n6g1": false
+  },
+  "diversity_route_changes": 32
+}

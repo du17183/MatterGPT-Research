@@ -1,0 +1,56 @@
+# 第 27 轮 50 项中段解码筛查
+
+| 编号 | 策略／强度 | 有机会改变的旧组成 | 可改变的候选 | 旧面板条件数量空间 |
+| --- | --- | ---: | ---: | ---: |
+| 01 | `indexed_lo／0.08` | 3 | 3 | 0 |
+| 02 | `indexed_lo／0.14` | 6 | 7 | 1 |
+| 03 | `indexed_lo／0.20` | 7 | 8 | 3 |
+| 04 | `indexed_lo／0.30` | 10 | 14 | 4 |
+| 05 | `indexed_lo／0.45` | 13 | 17 | 4 |
+| 06 | `indexed_med／0.08` | 2 | 2 | 0 |
+| 07 | `indexed_med／0.14` | 4 | 5 | 1 |
+| 08 | `indexed_med／0.20` | 5 | 6 | 3 |
+| 09 | `indexed_med／0.30` | 7 | 8 | 4 |
+| 10 | `indexed_med／0.45` | 8 | 9 | 4 |
+| 11 | `indexed_hi／0.08` | 1 | 1 | 0 |
+| 12 | `indexed_hi／0.14` | 2 | 2 | 1 |
+| 13 | `indexed_hi／0.20` | 2 | 2 | 1 |
+| 14 | `indexed_hi／0.30` | 4 | 4 | 2 |
+| 15 | `indexed_hi／0.45` | 5 | 5 | 2 |
+| 16 | `quotient_lo／0.08` | 17 | 21 | 1 |
+| 17 | `quotient_lo／0.14` | 26 | 40 | 4 |
+| 18 | `quotient_lo／0.20` | 31 | 57 | 6 |
+| 19 | `quotient_lo／0.30` | 37 | 80 | 6 |
+| 20 | `quotient_lo／0.45` | 41 | 107 | 10 |
+| 21 | `quotient_med／0.08` | 11 | 11 | 1 |
+| 22 | `quotient_med／0.14` | 18 | 22 | 2 |
+| 23 | `quotient_med／0.20` | 24 | 32 | 4 |
+| 24 | `quotient_med／0.30` | 30 | 50 | 5 |
+| 25 | `quotient_med／0.45` | 33 | 67 | 7 |
+| 26 | `quotient_hi／0.08` | 3 | 3 | 0 |
+| 27 | `quotient_hi／0.14` | 7 | 8 | 1 |
+| 28 | `quotient_hi／0.20` | 10 | 11 | 1 |
+| 29 | `quotient_hi／0.30` | 12 | 17 | 2 |
+| 30 | `quotient_hi／0.45` | 15 | 24 | 4 |
+| 31 | `typed_shift／0.08` | 10 | 11 | 0 |
+| 32 | `typed_shift／0.14` | 18 | 26 | 1 |
+| 33 | `typed_shift／0.20` | 24 | 38 | 3 |
+| 34 | `typed_shift／0.30` | 31 | 52 | 4 |
+| 35 | `typed_shift／0.45` | 36 | 77 | 6 |
+| 36 | `typed_degree／0.08` | 11 | 11 | 1 |
+| 37 | `typed_degree／0.14` | 17 | 21 | 2 |
+| 38 | `typed_degree／0.20` | 22 | 29 | 4 |
+| 39 | `typed_degree／0.30` | 26 | 40 | 5 |
+| 40 | `typed_degree／0.45` | 32 | 57 | 7 |
+| 41 | `persistent_idx／0.08` | 0 | 0 | 0 |
+| 42 | `persistent_idx／0.14` | 1 | 1 | 0 |
+| 43 | `persistent_idx／0.20` | 2 | 2 | 0 |
+| 44 | `persistent_idx／0.30` | 3 | 3 | 0 |
+| 45 | `persistent_idx／0.45` | 5 | 5 | 4 |
+| 46 | `persistent_quotient／0.08` | 6 | 8 | 0 |
+| 47 | `persistent_quotient／0.14` | 10 | 13 | 0 |
+| 48 | `persistent_quotient／0.20` | 12 | 17 | 1 |
+| 49 | `persistent_quotient／0.30` | 15 | 21 | 1 |
+| 50 | `persistent_quotient／0.45` | 17 | 25 | 3 |
+
+只在冻结模型可观察的中段状态计算。保持原随机带，对照实际下一动作，并记录触发组成的数量空间。未真实重构的三维结果保持 UNKNOWN。 [逐组原始CPU数据](../raw/screen.json)

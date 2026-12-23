@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N13,P458,全目标残差分支感知 TRF,PARTIAL_OVERLAP,完整排斥残差，分支变化的原目标核验及缩半径,有界 TRF 有限差分与分析 Jacobian,分支法较 B3 降时 +12.73%；较分析 TRF -11.37%,-2.90% 至 +23.76%,0,184.28 核秒,19/19 合理；18/19 结构匹配；回退 4 次,HOLD_ENGINEERING,普通分析 TRF 速度优势更稳定；分支机制增量和几何护栏未过。

@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N16,P461,度量消元与无法分离时的护栏,PARTIAL_OVERLAP,检验 metric 分离性，只允许有可验证原目标的内层消元,有界内层最小二乘及 TRF 回退,精确度量消元 2/6 例适用,—,0,34.03 核秒,保留非可分离情形的原残差；内循环开销高,STOP_PILOT,适用例的重复线性内层抵消局部降维。

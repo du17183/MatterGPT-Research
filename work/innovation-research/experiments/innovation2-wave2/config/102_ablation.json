@@ -1,0 +1,8 @@
+{
+  "question": "After all three CPU services are resident, does endpoint-triggered proxy release still help against pool-triggered proxy release?",
+  "same_resources": "same CPU affinity 0/2/4/6/8/10/12, four P96 lanes, D4 service pinned at 10 in both arms, same generator on GPU and same pool credit",
+  "arms": ["pool-d4-warm", "stream-d4-warm"],
+  "source": "four D_cal targets from 101 with two new seeds, secondary ablation rather than independent chemical cohort",
+  "method": "pair within block, alternate order, 6 candidates per each of four targets, predeclare both complete and output exact",
+  "scope": "report both ratios; no formal 3-seed criterion substituted for 101"
+}

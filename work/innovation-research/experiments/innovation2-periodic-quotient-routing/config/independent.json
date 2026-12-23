@@ -1,0 +1,13 @@
+{
+  "targets_per_block": 8,
+  "primary": "proposed",
+  "comparison": ["shared","fenced","fixed"],
+  "protocol": "Axis/gauge normalized routing is selected from the archived E3 signature screen, not from the six blocks of the primary experiment. Candidate generation and B3 slot caps are identical to primary, and all proposal wall time is included.",
+  "gate": "Each fresh block improves reasonable unique CIF/min by at least 10% relative to every comparator.",
+  "cohorts": {
+    "a": {"weights":9301,"seed":26419301,"order":["fixed","proposed","fenced","shared"]},
+    "b": {"weights":9302,"seed":26419302,"order":["fenced","shared","fixed","proposed"]},
+    "c": {"weights":9303,"seed":26419303,"order":["proposed","fixed","shared","fenced"]},
+    "d": {"weights":9301,"seed":26429301,"order":["shared","fenced","proposed","fixed"]}
+  }
+}

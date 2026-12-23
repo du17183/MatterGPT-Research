@@ -1,0 +1,1358 @@
+{
+ "gate": "PASS",
+ "device": "cpu",
+ "cases": [
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-114549",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 3.606081008911133e-06,
+   "outcome": "VALID_EDIT",
+   "position": 1,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 3,
+     "chosen": "0"
+    },
+    {
+     "legal": 3,
+     "chosen": "2"
+    },
+    {
+     "legal": 23,
+     "chosen": "--o"
+    }
+   ],
+   "prefix_tokens": 21,
+   "proposed_slices": "LOCAL_SHA256_09d0bd55f3208daf9443391b1397135431d03b7c4299b14ad45ec08374f5e856",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-114549",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 10,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 3,
+     "chosen": "1"
+    },
+    {
+     "legal": 3,
+     "chosen": "2"
+    },
+    {
+     "legal": 23,
+     "chosen": "o++"
+    }
+   ],
+   "prefix_tokens": 48,
+   "proposed_slices": "LOCAL_SHA256_9a5a2b96e055f51938353fe2a272f1bbd3a31df4f4b8607d9345987356f5070d",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-20647",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 3,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 2,
+     "chosen": "0"
+    },
+    {
+     "legal": 2,
+     "chosen": "1"
+    },
+    {
+     "legal": 21,
+     "chosen": "o--"
+    }
+   ],
+   "prefix_tokens": 26,
+   "proposed_slices": "LOCAL_SHA256_ad6de4b3e79789a3c3f96850dc1fbf8c7589c683bc4ff31da63c25137ec61913",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-20647",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 2,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 2,
+     "chosen": "0"
+    },
+    {
+     "legal": 2,
+     "chosen": "1"
+    },
+    {
+     "legal": 21,
+     "chosen": "-oo"
+    }
+   ],
+   "prefix_tokens": 23,
+   "proposed_slices": "LOCAL_SHA256_a9caad5b95551db7b57769b01556f05b9cb2e6043e4ec5b63adb0b0f9bbbd90e",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-107136",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 14,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "7"
+    },
+    {
+     "legal": 25,
+     "chosen": "-oo"
+    }
+   ],
+   "prefix_tokens": 67,
+   "proposed_slices": "LOCAL_SHA256_9f24d660feb8768293b3c31b43399470883ff3a013e50f1ce1f76871680e6344",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-107136",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 4.76837158203125e-06,
+   "outcome": "VALID_EDIT",
+   "position": 6,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "0"
+    },
+    {
+     "legal": 10,
+     "chosen": "5"
+    },
+    {
+     "legal": 25,
+     "chosen": "-oo"
+    }
+   ],
+   "prefix_tokens": 43,
+   "proposed_slices": "LOCAL_SHA256_4ac53466f61e9d9aeb5fe9dc777cad8ff2ccd0f09c5c77117c3491e61c022d61",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-100843",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 4.76837158203125e-06,
+   "outcome": "VALID_EDIT",
+   "position": 37,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "5"
+    },
+    {
+     "legal": 8,
+     "chosen": "5"
+    },
+    {
+     "legal": 25,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 126,
+   "proposed_slices": "LOCAL_SHA256_9e23bc6c354dc2022bfce47a5c4e2cdf60f4696b7fb0795c02b323c1ba0643dd",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41110023,
+   "target": "JVASP-100843",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 23,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "1"
+    },
+    {
+     "legal": 8,
+     "chosen": "5"
+    },
+    {
+     "legal": 24,
+     "chosen": "oo+"
+    }
+   ],
+   "prefix_tokens": 84,
+   "proposed_slices": "LOCAL_SHA256_638495e32881eca38026d85feabe07edadde3804721206e73b71e6d7e3104e8f",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-114549",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 2,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 3,
+     "chosen": "0"
+    },
+    {
+     "legal": 3,
+     "chosen": "1"
+    },
+    {
+     "legal": 23,
+     "chosen": "o++"
+    }
+   ],
+   "prefix_tokens": 24,
+   "proposed_slices": "LOCAL_SHA256_9406a909e3f803b8d496e20846258d45c64399c77bad5765cd094425e8e29f94",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-114549",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 2.1457672119140625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 2,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 3,
+     "chosen": "0"
+    },
+    {
+     "legal": 3,
+     "chosen": "2"
+    },
+    {
+     "legal": 23,
+     "chosen": "++o"
+    }
+   ],
+   "prefix_tokens": 24,
+   "proposed_slices": "LOCAL_SHA256_5cc687e4ce219ee4a1b6cc3e1c18d06a9b4a1bbc0eaf36036664942adcc6ac9b",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-20647",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 1,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 2,
+     "chosen": "0"
+    },
+    {
+     "legal": 2,
+     "chosen": "1"
+    },
+    {
+     "legal": 21,
+     "chosen": "o+-"
+    }
+   ],
+   "prefix_tokens": 20,
+   "proposed_slices": "LOCAL_SHA256_95ac6fa005c1f16b8d9c2cf271ed404f74aa5290b3bba3fdf70cf7f322db86de",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-20647",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 5,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 2,
+     "chosen": "0"
+    },
+    {
+     "legal": 2,
+     "chosen": "1"
+    },
+    {
+     "legal": 21,
+     "chosen": "+++"
+    }
+   ],
+   "prefix_tokens": 32,
+   "proposed_slices": "LOCAL_SHA256_60736437d23474728f2ed6781ff534fc15e91295986eda1fa8c76dec057c61bc",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-107136",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 1,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "0"
+    },
+    {
+     "legal": 10,
+     "chosen": "8"
+    },
+    {
+     "legal": 25,
+     "chosen": "+oo"
+    }
+   ],
+   "prefix_tokens": 28,
+   "proposed_slices": "LOCAL_SHA256_e8506800cca8e666aacf4f2429b52d2cc60ce214bf132cb265c7f1de34858738",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-107136",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 26,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "2"
+    },
+    {
+     "legal": 10,
+     "chosen": "5"
+    },
+    {
+     "legal": 26,
+     "chosen": "oo-"
+    }
+   ],
+   "prefix_tokens": 103,
+   "proposed_slices": "LOCAL_SHA256_3e79b3cc9910bb496ac1f78ca8f4d77f4bbf60a34e03ae3cf7e706c457645a86",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-100843",
+   "lane": 0,
+   "checkpoint": 9301,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 25,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "2"
+    },
+    {
+     "legal": 8,
+     "chosen": "5"
+    },
+    {
+     "legal": 24,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 90,
+   "proposed_slices": "LOCAL_SHA256_9a7981ba9c6000adc0a8bc5e1e1954d9bcb9b971fe113dce5b30292c3bd84168",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-a",
+   "seed": 41113733,
+   "target": "JVASP-100843",
+   "lane": 1,
+   "checkpoint": 9301,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 12,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "1"
+    },
+    {
+     "legal": 8,
+     "chosen": "7"
+    },
+    {
+     "legal": 24,
+     "chosen": "o+o"
+    }
+   ],
+   "prefix_tokens": 51,
+   "proposed_slices": "LOCAL_SHA256_fe4692c653f17eee7a96284fc892f4d3b349308d9b3b5b99b41c86c90ac7734d",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-11721",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 3.337860107421875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 13,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "2"
+    },
+    {
+     "legal": 10,
+     "chosen": "5"
+    },
+    {
+     "legal": 26,
+     "chosen": "oo+"
+    }
+   ],
+   "prefix_tokens": 58,
+   "proposed_slices": "LOCAL_SHA256_fa5c7113ed910580672b869c574d6edb7154a6332249ed8003d5c1e47141cf2f",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-11721",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 15,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "3"
+    },
+    {
+     "legal": 10,
+     "chosen": "7"
+    },
+    {
+     "legal": 26,
+     "chosen": "o+o"
+    }
+   ],
+   "prefix_tokens": 64,
+   "proposed_slices": "LOCAL_SHA256_f1715561244fdc1282366ea6eb8947824052884df63825e40123e18fbb56db89",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-61804",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 31,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "2"
+    },
+    {
+     "legal": 16,
+     "chosen": "15"
+    },
+    {
+     "legal": 26,
+     "chosen": "+oo"
+    }
+   ],
+   "prefix_tokens": 116,
+   "proposed_slices": "LOCAL_SHA256_3c144e755d89bd8b7a12d2ff3cd86969a8654592b712e6de15647be24f67ca64",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-61804",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 39,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "2"
+    },
+    {
+     "legal": 16,
+     "chosen": "13"
+    },
+    {
+     "legal": 26,
+     "chosen": "++o"
+    }
+   ],
+   "prefix_tokens": 140,
+   "proposed_slices": "LOCAL_SHA256_484c7515de4317ee2ddfeab10dfee8ff4a442def8bf4d9f244d88d402116e380",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-100980",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 27,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "3"
+    },
+    {
+     "legal": 8,
+     "chosen": "5"
+    },
+    {
+     "legal": 25,
+     "chosen": "+oo"
+    }
+   ],
+   "prefix_tokens": 98,
+   "proposed_slices": "LOCAL_SHA256_3cec6681c4fa3b0c238cb1fe6f6135117578873cff9e7924ca030c3d55ff6c97",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-100980",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 2,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "0"
+    },
+    {
+     "legal": 8,
+     "chosen": "2"
+    },
+    {
+     "legal": 27,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 23,
+   "proposed_slices": "LOCAL_SHA256_3f65036aa73efb497523cb92487228e642d917ed2cf516370a877f1783a366fb",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-55008",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 24,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "1"
+    },
+    {
+     "legal": 16,
+     "chosen": "14"
+    },
+    {
+     "legal": 25,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 95,
+   "proposed_slices": "LOCAL_SHA256_8f0f46d28d3d674020ac83be6f3690f035620339597f4be199cf7deee0af9148",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41214752,
+   "target": "JVASP-55008",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 55,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "8"
+    },
+    {
+     "legal": 16,
+     "chosen": "13"
+    },
+    {
+     "legal": 26,
+     "chosen": "+oo"
+    }
+   ],
+   "prefix_tokens": 188,
+   "proposed_slices": "LOCAL_SHA256_560c94b2bceef39dc756deaa78eb2b9e274a35067f030f42556d6b3b500beb96",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-11721",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 15,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "3"
+    },
+    {
+     "legal": 10,
+     "chosen": "6"
+    },
+    {
+     "legal": 26,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 64,
+   "proposed_slices": "LOCAL_SHA256_ca2a73382257ad59eb94270d44448ae3c46f275aa32136df6d9782b758ae1dd4",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-11721",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 11,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "4"
+    },
+    {
+     "legal": 26,
+     "chosen": "oo-"
+    }
+   ],
+   "prefix_tokens": 52,
+   "proposed_slices": "LOCAL_SHA256_263e2a358262c0773abb33629de30e28464516e141c2ab3f715d723a665b875d",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-61804",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 3.0994415283203125e-06,
+   "outcome": "VALID_EDIT",
+   "position": 57,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "3"
+    },
+    {
+     "legal": 16,
+     "chosen": "8"
+    },
+    {
+     "legal": 26,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 194,
+   "proposed_slices": "LOCAL_SHA256_8ffafab62e346530f16a0ac1805d5396c2a304caca87cb9504b25d23835a3345",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-61804",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 76,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "7"
+    },
+    {
+     "legal": 16,
+     "chosen": "15"
+    },
+    {
+     "legal": 26,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 251,
+   "proposed_slices": "LOCAL_SHA256_7260c2479ace31c599cef63d66dd7fe65098e15f0ad17124ecbf9a3b3ff8854b",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-100980",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 2.5033950805664062e-06,
+   "outcome": "VALID_EDIT",
+   "position": 6,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "0"
+    },
+    {
+     "legal": 8,
+     "chosen": "1"
+    },
+    {
+     "legal": 25,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 35,
+   "proposed_slices": "LOCAL_SHA256_c72ea8a8952c4bd31e07b62bfc824d4d0682c33dc3a98e80c9423da329287732",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-100980",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 11,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "0"
+    },
+    {
+     "legal": 8,
+     "chosen": "1"
+    },
+    {
+     "legal": 24,
+     "chosen": "o-o"
+    }
+   ],
+   "prefix_tokens": 50,
+   "proposed_slices": "LOCAL_SHA256_4a5070bdba816168617564b11bc75494d96feeb8b28a65fbaba923f531df5e8f",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-55008",
+   "lane": 0,
+   "checkpoint": 9302,
+   "max_logits_error": 4.291534423828125e-06,
+   "outcome": "VALID_EDIT",
+   "position": 22,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "2"
+    },
+    {
+     "legal": 16,
+     "chosen": "7"
+    },
+    {
+     "legal": 25,
+     "chosen": "o+o"
+    }
+   ],
+   "prefix_tokens": 89,
+   "proposed_slices": "LOCAL_SHA256_28ef4e2d7c1f397c395bfc25fa473536b35a4253857836dc424c4fd670f3b2ad",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-b",
+   "seed": 41218462,
+   "target": "JVASP-55008",
+   "lane": 1,
+   "checkpoint": 9302,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 24,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 16,
+     "chosen": "1"
+    },
+    {
+     "legal": 16,
+     "chosen": "9"
+    },
+    {
+     "legal": 26,
+     "chosen": "+oo"
+    }
+   ],
+   "prefix_tokens": 95,
+   "proposed_slices": "LOCAL_SHA256_3cf15d381fc317db1f7f2ae8e31a2010de0fbc79c1967f16ca7fe2c2db100149",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-58291",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 14,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "3"
+    },
+    {
+     "legal": 8,
+     "chosen": "6"
+    },
+    {
+     "legal": 26,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 59,
+   "proposed_slices": "LOCAL_SHA256_3531fcc8372f70167f090a4aeb991e6c800f34c02482ef20615f42f94ca469ec",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-58291",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 3.337860107421875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 1,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "0"
+    },
+    {
+     "legal": 8,
+     "chosen": "7"
+    },
+    {
+     "legal": 26,
+     "chosen": "o-o"
+    }
+   ],
+   "prefix_tokens": 20,
+   "proposed_slices": "LOCAL_SHA256_05beb6edabf67f2b74d6e3aeee318f5ede67ce921bbdb613c0dd1cd224832673",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-38969",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 5,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 12,
+     "chosen": "0"
+    },
+    {
+     "legal": 12,
+     "chosen": "2"
+    },
+    {
+     "legal": 25,
+     "chosen": "-oo"
+    }
+   ],
+   "prefix_tokens": 34,
+   "proposed_slices": "LOCAL_SHA256_6bef9408594ceebb29cc6123ed0f355221b33826bcfd41f9de491f60b0d9f750",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-38969",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 34,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 12,
+     "chosen": "2"
+    },
+    {
+     "legal": 12,
+     "chosen": "11"
+    },
+    {
+     "legal": 26,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 121,
+   "proposed_slices": "LOCAL_SHA256_0ea68e4ad8e23d173bc42c236b0baccae4788bda6886cfb36f2150f0709733fb",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-99867",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 34,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "3"
+    },
+    {
+     "legal": 10,
+     "chosen": "7"
+    },
+    {
+     "legal": 26,
+     "chosen": "oo-"
+    }
+   ],
+   "prefix_tokens": 127,
+   "proposed_slices": "LOCAL_SHA256_785e73ddb08628ddee5e608bc45dd01ccd7c96d7319f6519aba5ce55c1ad17c6",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-99867",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 5,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "0"
+    },
+    {
+     "legal": 10,
+     "chosen": "8"
+    },
+    {
+     "legal": 25,
+     "chosen": "oo+"
+    }
+   ],
+   "prefix_tokens": 40,
+   "proposed_slices": "LOCAL_SHA256_2875e8234f66e96de3b0d7e9de5ea0b36c06c4478bde6691bad92c228ba7a17a",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-116591",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 23,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "8"
+    },
+    {
+     "legal": 25,
+     "chosen": "--o"
+    }
+   ],
+   "prefix_tokens": 94,
+   "proposed_slices": "LOCAL_SHA256_041fc29c103d99b9da19a48374dc63c70ff6469d48ff5c41ff2c875e642e7e7f",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41319481,
+   "target": "JVASP-116591",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 3,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "0"
+    },
+    {
+     "legal": 10,
+     "chosen": "5"
+    },
+    {
+     "legal": 25,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 34,
+   "proposed_slices": "LOCAL_SHA256_cf7023df341877d5b7e1b2ff042bf662184c3cb1016aa5464f31c97a6001d284",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-58291",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 2.1457672119140625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 13,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "3"
+    },
+    {
+     "legal": 8,
+     "chosen": "6"
+    },
+    {
+     "legal": 25,
+     "chosen": "-oo"
+    }
+   ],
+   "prefix_tokens": 56,
+   "proposed_slices": "LOCAL_SHA256_724a4714810b1ee949e76945f0f4463e8863be1a4bba4f194e6b86f9ba40edb1",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-58291",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 3.337860107421875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 1,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 8,
+     "chosen": "0"
+    },
+    {
+     "legal": 8,
+     "chosen": "7"
+    },
+    {
+     "legal": 25,
+     "chosen": "o+o"
+    }
+   ],
+   "prefix_tokens": 20,
+   "proposed_slices": "LOCAL_SHA256_46fca76a5574e893f81f52e0b4aee59390c84d04faf3468ac3395ddd3faf2cee",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-38969",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 3.337860107421875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 13,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 12,
+     "chosen": "0"
+    },
+    {
+     "legal": 12,
+     "chosen": "4"
+    },
+    {
+     "legal": 26,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 58,
+   "proposed_slices": "LOCAL_SHA256_b530f562a68cf068c1e391f455e7287336889e054e8a5469360f6cb47e5a2292",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-38969",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 2.86102294921875e-06,
+   "outcome": "VALID_EDIT",
+   "position": 9,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 12,
+     "chosen": "0"
+    },
+    {
+     "legal": 12,
+     "chosen": "9"
+    },
+    {
+     "legal": 26,
+     "chosen": "oo+"
+    }
+   ],
+   "prefix_tokens": 46,
+   "proposed_slices": "LOCAL_SHA256_253d2d3519c1613a69c5b868477c5b607543dd62b60c4acac15c068eed37fee4",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-99867",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 4.0531158447265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 22,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "9"
+    },
+    {
+     "legal": 25,
+     "chosen": "o++"
+    }
+   ],
+   "prefix_tokens": 91,
+   "proposed_slices": "LOCAL_SHA256_1e7ecba94df464a0fe2a410fb62192cb821c1954b1bc94e7973120aca4937084",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-99867",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 3.814697265625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 18,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "7"
+    },
+    {
+     "legal": 25,
+     "chosen": "ooo"
+    }
+   ],
+   "prefix_tokens": 79,
+   "proposed_slices": "LOCAL_SHA256_a59629214763bc933811a91b2c971a21b3508528cab3c43450846768a910867a",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-116591",
+   "lane": 0,
+   "checkpoint": 9303,
+   "max_logits_error": 4.76837158203125e-06,
+   "outcome": "VALID_EDIT",
+   "position": 12,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "8"
+    },
+    {
+     "legal": 25,
+     "chosen": "--o"
+    }
+   ],
+   "prefix_tokens": 61,
+   "proposed_slices": "LOCAL_SHA256_ef89919652862e4252af52be36c5e7dc747bdc77dc7952734266bf6ebc772254",
+   "reason": "READY_NATIVE"
+  },
+  {
+   "group": "dev-c",
+   "seed": 41323191,
+   "target": "JVASP-116591",
+   "lane": 1,
+   "checkpoint": 9303,
+   "max_logits_error": 2.384185791015625e-06,
+   "outcome": "VALID_EDIT",
+   "position": 14,
+   "forward_calls": 3,
+   "choices": [
+    {
+     "legal": 10,
+     "chosen": "1"
+    },
+    {
+     "legal": 10,
+     "chosen": "6"
+    },
+    {
+     "legal": 25,
+     "chosen": "oo+"
+    }
+   ],
+   "prefix_tokens": 67,
+   "proposed_slices": "LOCAL_SHA256_e6374dee42e660429188d0d67d09bd27fb11f8cb372d912b730506660b65fb28",
+   "reason": "READY_NATIVE"
+  }
+ ],
+ "summary": {
+  "VALID_EDIT": 48
+ },
+ "verified_reservation_cases": 46,
+ "post_edit_matches_dense": 48,
+ "untouched_prefix_and_other_lane_pass": 48,
+ "max_logits_error": 4.76837158203125e-06,
+ "forward_calls_total": 144
+}

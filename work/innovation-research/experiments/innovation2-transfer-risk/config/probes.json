@@ -1,0 +1,10 @@
+{
+ "when":"Implementation parameters locked after oracle calculation, before predictor runs. No parameter search.",
+ "source_only":"Only the 256 MP sources of labels on the 1k bank. Evaluate all 512 JARVIS systems. No JARVIS threshold tuning.",
+ "target_oof":"5 folds by hash of target element set, group 9 x 1k library rows within a target. Fit on 4 folds. Never let another row of the same held system enter training or calibration. The 4k variant is excluded.",
+ "arm":"Q, QD, QDP. Train on discordant outcomes with sign as label, no class rebalancing. Net gains on the full denominator including ties. Fixed baselines B1 B2 B3ref U. Neither database ID nor target identity in predictor.",
+ "models":"Univariate net-gain maximizing threshold over the training observations (ties favor always C, then first maximum). Exact 2-level rule from training only. Logistic standardize C=0.1. ExtraTrees 256 estimators, sqrt features per split, minimum leaf 3, seed 151226. Simple chemical cost gate by best cost, and D_gap16 threshold, fitted using only training data. Strict >0.50 for nominal probability and conservative tie fallback.",
+ "risk":"Held calibration fold (testfold+1 mod5), or MP fold zero for source-only. Fit ExtraTrees on remaining folds. Pick first accepted ascending threshold in [0.50,0.65,0.80] requiring one-sided exact positive sign test at 0.05/3 among accepted discordances on calibration First, else always C. Development diagnostic only, no target-domain guarantee.",
+ "uncertainty":"20k target bootstrap paired on fixed predictions. Random bank aggregate averaged within target. Additional score threshold oracle uses labels and cannot qualify for GO.",
+ "gate_readout":"Any predeclared held prediction rule on First may open the next stage if >=197, unlike optimized score cutoffs. No extra methods after predictor outcomes."
+}

@@ -1,0 +1,10 @@
+{
+  "targets_per_block":8,
+  "draws_per_target":3,
+  "gate":"Each block must reach at least 10% cold start to D4 CIF/min improvement over the strongest fixed shared scheduler with standard SDPA attention, with exact paired native parsing, B3 and D4 outcomes",
+  "cohorts":{
+    "a":{"weights":9301,"seed":26219301,"order":["fused","fixed"]},
+    "b":{"weights":9302,"seed":26219302,"order":["fixed","fused"]},
+    "c":{"weights":9303,"seed":26219303,"order":["fixed","fused"]}
+  }
+}

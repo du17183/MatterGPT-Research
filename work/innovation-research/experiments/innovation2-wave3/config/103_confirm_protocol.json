@@ -1,0 +1,21 @@
+{
+  "reference": "frozen",
+  "primary": "linear-local",
+  "independent_action_ablation": "constant-local",
+  "secondary": "linear",
+  "frozen_checkpoint": 9303,
+  "training_rng": 81541,
+  "sampling_rng": 833450,
+  "requests_per_target": 10,
+  "targets": 12,
+  "endpoint": "reasonable_unique_CIF/request",
+  "primary_gain_pp": 3,
+  "require_target_bootstrap_lower_above": 0,
+  "source": "restored test split by reduced composition",
+  "additional_checks": [
+    "native validity",
+    "D4 delivery",
+    "target condition proxy",
+    "throughput"
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "dev-a": {
+    "arms": {
+      "fixed": {
+        "valid": 24,
+        "unique": 19,
+        "joint": 15,
+        "seconds": 12.252956872005598,
+        "model_s": 2.092367365999962,
+        "native_s": 2.797545766006806,
+        "first_b3_enqueue_s": 2.8415744750091108,
+        "last_b3_s": 10.783754010000848,
+        "rate": 93.03876704279966
+      },
+      "native": {
+        "valid": 24,
+        "unique": 19,
+        "joint": 15,
+        "seconds": 12.180751623003744,
+        "model_s": 2.1190496729977895,
+        "native_s": 1.7183395829924848,
+        "first_b3_enqueue_s": 2.715405071998248,
+        "last_b3_s": 10.417100507998839,
+        "rate": 93.59028369374785
+      },
+      "joint": {
+        "valid": 24,
+        "unique": 19,
+        "joint": 15,
+        "seconds": 11.921830446008244,
+        "model_s": 1.5297006809996674,
+        "native_s": 1.7168341090000467,
+        "first_b3_enqueue_s": 2.1836002890049713,
+        "last_b3_s": 11.19251936400542,
+        "rate": 95.62289995339627
+      }
+    },
+    "paired_requests": 24,
+    "identical_cif_result": 24,
+    "throughput_pct_vs_fixed": {
+      "native": 0.5927815559878091,
+      "joint": 2.7774797460588196
+    }
+  },
+  "dev-b": {
+    "arms": {
+      "fixed": {
+        "valid": 21,
+        "unique": 18,
+        "joint": 11,
+        "seconds": 12.261845842003822,
+        "model_s": 2.1359242440084927,
+        "native_s": 2.8307567730080336,
+        "first_b3_enqueue_s": 2.8678671450034017,
+        "last_b3_s": 12.169675641998765,
+        "rate": 88.0780931285552
+      },
+      "native": {
+        "valid": 21,
+        "unique": 18,
+        "joint": 11,
+        "seconds": 12.088919850008097,
+        "model_s": 2.1326058069971623,
+        "native_s": 1.677827576000709,
+        "first_b3_enqueue_s": 2.7242290520080132,
+        "last_b3_s": 11.850894838004024,
+        "rate": 89.3380064885844
+      },
+      "joint": {
+        "valid": 21,
+        "unique": 18,
+        "joint": 11,
+        "seconds": 12.273692739996477,
+        "model_s": 1.5487408050103113,
+        "native_s": 1.6724659470055485,
+        "first_b3_enqueue_s": 2.18598188800388,
+        "last_b3_s": 12.181073479005136,
+        "rate": 87.99307778665396
+      }
+    },
+    "paired_requests": 24,
+    "identical_cif_result": 24,
+    "throughput_pct_vs_fixed": {
+      "native": 1.4304503143480751,
+      "joint": -0.09652268672205588
+    }
+  },
+  "dev-c": {
+    "arms": {
+      "fixed": {
+        "valid": 19,
+        "unique": 14,
+        "joint": 8,
+        "seconds": 11.396934599004453,
+        "model_s": 2.13297664700076,
+        "native_s": 2.8425808460015105,
+        "first_b3_enqueue_s": 2.887099818995921,
+        "last_b3_s": 10.468678232005914,
+        "rate": 73.70402915827698
+      },
+      "native": {
+        "valid": 19,
+        "unique": 14,
+        "joint": 8,
+        "seconds": 11.54588898899965,
+        "model_s": 2.1237387330038473,
+        "native_s": 1.674431359002483,
+        "first_b3_enqueue_s": 2.824061060004169,
+        "last_b3_s": 10.825669048004784,
+        "rate": 72.75316788515032
+      },
+      "joint": {
+        "valid": 19,
+        "unique": 14,
+        "joint": 8,
+        "seconds": 10.429596743997536,
+        "model_s": 1.5646097809949424,
+        "native_s": 1.7023314510006458,
+        "first_b3_enqueue_s": 2.318688162995386,
+        "last_b3_s": 10.122765220992733,
+        "rate": 80.5400266777753
+      }
+    },
+    "paired_requests": 24,
+    "identical_cif_result": 24,
+    "throughput_pct_vs_fixed": {
+      "native": -1.2901075883988922,
+      "joint": 9.274930553414173
+    }
+  }
+}

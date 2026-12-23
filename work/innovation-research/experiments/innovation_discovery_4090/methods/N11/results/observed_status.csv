@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N11,P456,模板检索增强生成,PARTIAL_OVERLAP,外部模板分数经可训练融合层调节完整 AR 输出并应用 C2,完整模板化学计量匹配与重新标记,组成和联合属性检索均有 15/16 个原生通过,—,0,2.760 核秒,开发、检索库化学组成和筛查结构族隔离；融合未跑,HOLD,覆盖足够，缺自回归融合的实际收益。

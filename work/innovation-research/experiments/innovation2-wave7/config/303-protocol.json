@@ -1,0 +1,14 @@
+{
+  "comparison": "fixed conditional distribution and equal submitted draws",
+  "development": {"targets": 8, "per_target": 8, "seed": 971303},
+  "independent": {
+    "targets": 16, "per_target": 8, "seed": 974303, "weights": 9302,
+    "primary": "arithmetic-graph", "transformer_candidate": "arithmetic-hidden",
+    "controls": ["iid", "arithmetic-id", "arithmetic-tour", "arithmetic-learned-state"],
+    "exploratory": ["arithmetic-graph-reflect"]
+  },
+  "acceptance": {"minimum_gain_pp": 3, "paired_target_ci95_lower_above_pp": 0,
+    "compare_to": "each practical baseline under equal proposals, including static arithmetic order",
+    "quality_checks": ["reasonable geometry", "ALIGNN joint", "D4 selected unique"]},
+  "marginal_scope": "adaptive order depends on the lane's own prefix only; resets use fresh randomness"
+}

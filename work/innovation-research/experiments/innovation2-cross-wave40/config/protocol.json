@@ -1,0 +1,12 @@
+{
+  "cotreatment": {"a0": "original six", "a1": "W37 enumeration and ranking without W37 compatibility rejection", "a3": "W37 exact compatibility and action", "shadow": "W37 compatibility decision without applying any splice"},
+  "checkpoint": {"development_groups": 6, "compositions_per_group": 8, "cold_seeds_per_group": 3, "rng_cluster": "composition group with three cold seeds, all retained", "formal_phase": "prepare only after GO, never execute in W40"},
+  "dev_comparison": "a3 versus a0, at least 5% in count and full delivery rate, both all-group pooled",
+  "fixed_control": "historical three-proposal, three-B3 fixed shared fast arm, timing/reference only",
+  "formal": "six distinct groups individually strictly greater than 10% over fixed shared fast",
+  "cpu_numerics": {"logit_atol": 0.0001, "kv_atol": 0.0001, "rtol": 0.0001, "probability_atol": 0.00001, "relative_report_floor": 0.001, "require_top_p_support_equal": true, "matched_tape_draw_required": true},
+  "quality": {"reasonable_count": "not lower", "reasonable_unique_count": "not lower", "joint_attribute_unique_count": "not lower"},
+  "ci": {"samples": 20000, "seed": 400367, "level": 0.95, "unit": "pair-preserving resampling of six composition groups"},
+  "clock": "historical W37 runtime.start through maximum committed D4 pipeline delivery clock; actual d4.end also recorded",
+  "resources": {"generation_cpu": 16, "b3_worker_count": 6, "max_concurrent_w40_runs": 1}
+}

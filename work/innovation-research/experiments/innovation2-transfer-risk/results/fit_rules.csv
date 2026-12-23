@@ -1,0 +1,103 @@
+mode,fold,family,model,rule,training_groups,test_groups
+MP_to_JV,-1,Q,Stump,Q_pairmax > 1.091575,254,512
+MP_to_JV,-1,Q,Tree2,if Q_mendeleev_avg <= 0.5679611650485437 then Q_mendeleev_avg > 0.4271844660194175 else Q_row_avg <= 0.6666666666666666,254,512
+MP_to_JV,-1,Q,Logistic,logit p>0.5,254,512
+MP_to_JV,-1,Q,ExtraTrees,ET p>0.5,254,512
+MP_to_JV,-1,Q,Risk,fallback C,254,512
+MP_to_JV,-1,QD,Stump,Q_pairmax > 1.091575,254,512
+MP_to_JV,-1,QD,Tree2,if Q_group_span <= 0.6470588235294117 then D_gap16 > 0.31994475 else Q_group_avg <= 0.4705882352941177,254,512
+MP_to_JV,-1,QD,D_best,D_best <= 0.5665736666666666,254,512
+MP_to_JV,-1,QD,D_gap16,D_gap16 > 0.17209379999999996,254,512
+MP_to_JV,-1,QD,Logistic,logit p>0.5,254,512
+MP_to_JV,-1,QD,ExtraTrees,ET p>0.5,254,512
+MP_to_JV,-1,QD,Risk,fallback C,254,512
+MP_to_JV,-1,QDP,Stump,P_changed_min <= 0.3323713333333333,254,512
+MP_to_JV,-1,QDP,Tree2,if Q_pairmax <= 2.444586 then D_gap16 > 0.31994475 else P_change_gain > -0.1498328333333333,254,512
+MP_to_JV,-1,QDP,Logistic,logit p>0.5,254,512
+MP_to_JV,-1,QDP,ExtraTrees,ET p>0.5,254,512
+MP_to_JV,-1,QDP,Risk,fallback C,254,512
+JV_OOF,0,Q,Stump,Q_pairmin <= 0.281342,407,105
+JV_OOF,0,Q,Tree2,if Q_electronegativity_avg <= 0.5419047619047618 then Q_dominance <= 0.5 else Q_logradius_avg > 0.21279889015786882,407,105
+JV_OOF,0,Q,Logistic,logit p>0.5,407,105
+JV_OOF,0,Q,ExtraTrees,ET p>0.5,407,105
+JV_OOF,0,Q,Risk,fallback C,407,105
+JV_OOF,0,QD,Stump,Q_pairmin <= 0.281342,407,105
+JV_OOF,0,QD,Tree2,if Q_electronegativity_avg <= 0.5419047619047618 then Q_dominance <= 0.5 else Q_logradius_avg > 0.21279889015786882,407,105
+JV_OOF,0,QD,D_best,D_best <= 0.07065025,407,105
+JV_OOF,0,QD,D_gap16,D_gap16 > 1.2109043999999998,407,105
+JV_OOF,0,QD,Logistic,logit p>0.5,407,105
+JV_OOF,0,QD,ExtraTrees,ET p>0.5,407,105
+JV_OOF,0,QD,Risk,fallback C,407,105
+JV_OOF,0,QDP,Stump,Q_pairmin <= 0.281342,407,105
+JV_OOF,0,QDP,Tree2,if D_support <= 1.2877154159387234 then P_changed_min <= 0.267641 else Q_electronegativity_avg <= 0.5419047619047618,407,105
+JV_OOF,0,QDP,Logistic,logit p>0.5,407,105
+JV_OOF,0,QDP,ExtraTrees,ET p>0.5,407,105
+JV_OOF,0,QDP,Risk,fallback C,407,105
+JV_OOF,1,Q,Stump,Q_pairmin <= 0.279596,421,91
+JV_OOF,1,Q,Tree2,if Q_mendeleev_avg <= 0.6844660194174756 then Q_mendeleev_avg > 0.6472491909385113 else Q_mincoef > 2.0,421,91
+JV_OOF,1,Q,Logistic,logit p>0.5,421,91
+JV_OOF,1,Q,ExtraTrees,ET p>0.5,421,91
+JV_OOF,1,Q,Risk,fallback C,421,91
+JV_OOF,1,QD,Stump,D_sources <= 11.0,421,91
+JV_OOF,1,QD,Tree2,if Q_mendeleev_avg <= 0.6472491909385113 then D_sources > 62.0 else Q_mendeleev_avg <= 0.6844660194174756,421,91
+JV_OOF,1,QD,D_best,always C,421,91
+JV_OOF,1,QD,D_gap16,D_gap16 > 1.2109043999999998,421,91
+JV_OOF,1,QD,Logistic,logit p>0.5,421,91
+JV_OOF,1,QD,ExtraTrees,ET p>0.5,421,91
+JV_OOF,1,QD,Risk,fallback C,421,91
+JV_OOF,1,QDP,Stump,P_worst_at_best <= 0.284421,421,91
+JV_OOF,1,QDP,Tree2,if D_six <= 0.62720925 then Q_electronegativity_avg <= 0.5071428571428571 else P_changed_min <= 0.267641,421,91
+JV_OOF,1,QDP,Logistic,logit p>0.5,421,91
+JV_OOF,1,QDP,ExtraTrees,ET p>0.5,421,91
+JV_OOF,1,QDP,Risk,fallback C,421,91
+JV_OOF,2,Q,Stump,Q_logradius_span <= 0.14384103622589045,409,103
+JV_OOF,2,Q,Tree2,if Q_group_span <= 0.23529411764705882 then Q_pairmax > 1.4967 else Q_logradius_span <= 0.14384103622589045,409,103
+JV_OOF,2,Q,Logistic,logit p>0.5,409,103
+JV_OOF,2,Q,ExtraTrees,ET p>0.5,409,103
+JV_OOF,2,Q,Risk,fallback C,409,103
+JV_OOF,2,QD,Stump,Q_logradius_span <= 0.14384103622589045,409,103
+JV_OOF,2,QD,Tree2,if Q_group_span <= 0.23529411764705882 then Q_pairmax > 1.4967 else Q_logradius_span <= 0.14384103622589045,409,103
+JV_OOF,2,QD,D_best,D_best <= 0.1194672,409,103
+JV_OOF,2,QD,D_gap16,always C,409,103
+JV_OOF,2,QD,Logistic,logit p>0.5,409,103
+JV_OOF,2,QD,ExtraTrees,ET p>0.5,409,103
+JV_OOF,2,QD,Risk,fallback C,409,103
+JV_OOF,2,QDP,Stump,Q_logradius_span <= 0.14384103622589045,409,103
+JV_OOF,2,QDP,Tree2,if Q_group_span <= 0.23529411764705882 then Q_pairmax > 1.4967 else Q_logradius_span <= 0.14384103622589045,409,103
+JV_OOF,2,QDP,Logistic,logit p>0.5,409,103
+JV_OOF,2,QDP,ExtraTrees,ET p>0.5,409,103
+JV_OOF,2,QDP,Risk,fallback C,409,103
+JV_OOF,3,Q,Stump,Q_pairmin <= 0.281342,408,104
+JV_OOF,3,Q,Tree2,if Q_pairmean <= 0.8671956666666666 then Q_group_span > 0.47058823529411764 else Q_pairmax <= 1.285359,408,104
+JV_OOF,3,Q,Logistic,logit p>0.5,408,104
+JV_OOF,3,Q,ExtraTrees,ET p>0.5,408,104
+JV_OOF,3,Q,Risk,fallback C,408,104
+JV_OOF,3,QD,Stump,D_sources <= 27.0,408,104
+JV_OOF,3,QD,Tree2,if Q_pairmean <= 0.8671956666666666 then Q_group_span > 0.47058823529411764 else Q_pairmax <= 1.285359,408,104
+JV_OOF,3,QD,D_best,D_best <= 0.082405,408,104
+JV_OOF,3,QD,D_gap16,D_gap16 > 1.5253885,408,104
+JV_OOF,3,QD,Logistic,logit p>0.5,408,104
+JV_OOF,3,QD,ExtraTrees,ET p>0.5,408,104
+JV_OOF,3,QD,Risk,fallback C,408,104
+JV_OOF,3,QDP,Stump,D_sources <= 27.0,408,104
+JV_OOF,3,QDP,Tree2,if Q_pairmax <= 1.285359 then Q_group_span > 0.29411764705882354 else P_worst_at_best <= 0.380763,408,104
+JV_OOF,3,QDP,Logistic,logit p>0.5,408,104
+JV_OOF,3,QDP,ExtraTrees,ET p>0.5,408,104
+JV_OOF,3,QDP,Risk,fallback C,408,104
+JV_OOF,4,Q,Stump,Q_pairmin <= 0.281342,403,109
+JV_OOF,4,Q,Tree2,if Q_pairmin <= 0.881965 then Q_pairmin <= 0.281342 else Q_pairmean <= 1.3439889999999999,403,109
+JV_OOF,4,Q,Logistic,logit p>0.5,403,109
+JV_OOF,4,Q,ExtraTrees,ET p>0.5,403,109
+JV_OOF,4,Q,Risk,fallback C,403,109
+JV_OOF,4,QD,Stump,Q_pairmin <= 0.281342,403,109
+JV_OOF,4,QD,Tree2,if Q_pairmin <= 0.881965 then Q_pairmin <= 0.281342 else Q_pairmean <= 1.3439889999999999,403,109
+JV_OOF,4,QD,D_best,D_best <= 0.082405,403,109
+JV_OOF,4,QD,D_gap16,D_gap16 > 1.2109043999999998,403,109
+JV_OOF,4,QD,Logistic,logit p>0.5,403,109
+JV_OOF,4,QD,ExtraTrees,ET p>0.5,403,109
+JV_OOF,4,QD,Risk,fallback C,403,109
+JV_OOF,4,QDP,Stump,Q_pairmin <= 0.281342,403,109
+JV_OOF,4,QDP,Tree2,if P_worst_at_best <= 0.444362 then Q_electronegativity_avg <= 0.5442857142857143 else P_relative_support <= 1.514733095084306,403,109
+JV_OOF,4,QDP,Logistic,logit p>0.5,403,109
+JV_OOF,4,QDP,ExtraTrees,ET p>0.5,403,109
+JV_OOF,4,QDP,Risk,fallback C,403,109

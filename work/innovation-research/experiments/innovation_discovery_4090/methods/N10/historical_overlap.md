@@ -1,0 +1,5 @@
+# 历史核查
+
+PARTIAL_OVERLAP
+
+P268–P290 前缀搜索和约束 SMC，P376–P380 M01。

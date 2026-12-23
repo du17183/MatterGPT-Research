@@ -1,0 +1,175 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "six": {
+          "seconds": 11.472250327002257,
+          "valid": 23,
+          "unique": 20,
+          "joint": 15,
+          "rate": 104.60022801067701
+        },
+        "fixed": {
+          "seconds": 10.986734902995522,
+          "valid": 19,
+          "unique": 17,
+          "joint": 12,
+          "rate": 92.83922921648887
+        },
+        "order": {
+          "seconds": 12.482316416004323,
+          "valid": 23,
+          "unique": 20,
+          "joint": 15,
+          "rate": 96.1360023257709
+        }
+      },
+      "checks": {
+        "activated": 8,
+        "changed": 1,
+        "in_b3": 0,
+        "base_native_valid": 44,
+        "base_native_strict_graph_duplicates": 3,
+        "base_topology_eligible": 40,
+        "new_native_valid": 44,
+        "new_native_strict_graph_duplicates": 3,
+        "new_topology_eligible": 40,
+        "pools_intervened": 3,
+        "multi_epoch_pools": 2,
+        "launches_base": 109,
+        "launches_new": 109,
+        "generated_tokens_base": 4074,
+        "generated_tokens_new": 4071
+      },
+      "vs_fixed_pct": 3.5510560967652927,
+      "strict_formal_group": false
+    },
+    "dev-b": {
+      "arms": {
+        "six": {
+          "seconds": 11.213557116003358,
+          "valid": 23,
+          "unique": 19,
+          "joint": 11,
+          "rate": 101.66265603383391
+        },
+        "fixed": {
+          "seconds": 10.611024363999604,
+          "valid": 21,
+          "unique": 16,
+          "joint": 10,
+          "rate": 90.4719438075202
+        },
+        "order": {
+          "seconds": 11.769169325998519,
+          "valid": 23,
+          "unique": 19,
+          "joint": 11,
+          "rate": 96.86325078879602
+        }
+      },
+      "checks": {
+        "base_native_valid": 45,
+        "base_native_strict_graph_duplicates": 9,
+        "base_topology_eligible": 43,
+        "new_native_valid": 45,
+        "new_native_strict_graph_duplicates": 9,
+        "new_topology_eligible": 43,
+        "pools_intervened": 3,
+        "multi_epoch_pools": 3,
+        "launches_base": 121,
+        "launches_new": 121,
+        "generated_tokens_base": 3572,
+        "generated_tokens_new": 3572,
+        "activated": 13,
+        "changed": 0,
+        "in_b3": 0
+      },
+      "vs_fixed_pct": 7.064407718345667,
+      "strict_formal_group": false
+    },
+    "dev-c": {
+      "arms": {
+        "six": {
+          "seconds": 11.54508571200131,
+          "valid": 24,
+          "unique": 19,
+          "joint": 15,
+          "rate": 98.74331195436262
+        },
+        "fixed": {
+          "seconds": 11.579932401000406,
+          "valid": 20,
+          "unique": 15,
+          "joint": 12,
+          "rate": 77.72066095327533
+        },
+        "order": {
+          "seconds": 13.102478311004234,
+          "valid": 24,
+          "unique": 19,
+          "joint": 15,
+          "rate": 87.00644053289986
+        }
+      },
+      "checks": {
+        "activated": 15,
+        "changed": 2,
+        "in_b3": 0,
+        "base_native_valid": 48,
+        "base_native_strict_graph_duplicates": 5,
+        "base_topology_eligible": 43,
+        "new_native_valid": 48,
+        "new_native_strict_graph_duplicates": 5,
+        "new_topology_eligible": 43,
+        "pools_intervened": 4,
+        "multi_epoch_pools": 3,
+        "launches_base": 130,
+        "launches_new": 130,
+        "generated_tokens_base": 5091,
+        "generated_tokens_new": 5091
+      },
+      "vs_fixed_pct": 11.947633313626893,
+      "strict_formal_group": true
+    }
+  },
+  "pooled": {
+    "six": {
+      "valid": 70,
+      "unique": 58,
+      "joint": 41,
+      "seconds": 34.230893155006925,
+      "rate": 101.66255330357873
+    },
+    "fixed": {
+      "valid": 60,
+      "unique": 48,
+      "joint": 34,
+      "seconds": 33.17769166799553,
+      "rate": 86.8053157169508
+    },
+    "order": {
+      "valid": 70,
+      "unique": 58,
+      "joint": 41,
+      "seconds": 37.353964053007076,
+      "rate": 93.16280315154002
+    }
+  },
+  "gate": {
+    "quantity_pct": 0.0,
+    "throughput_pct": -8.360748255709517,
+    "quantity_pass": false,
+    "time_pass": false,
+    "quality": true,
+    "vs_fixed": {
+      "quantity_pct": 20.833333333333325,
+      "throughput_pct": 7.323845759998515,
+      "quantity_pass": true,
+      "time_pass": true,
+      "quality": true
+    },
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "fixed": {
+          "seconds": 12.489910944001167,
+          "valid": 23,
+          "unique": 20,
+          "joint": 12,
+          "rate": 96.07754653978162
+        },
+        "six": {
+          "seconds": 11.500660796999,
+          "valid": 24,
+          "unique": 22,
+          "joint": 13,
+          "rate": 114.77601359605727
+        },
+        "two-view": {
+          "seconds": 11.794973825002671,
+          "valid": 24,
+          "unique": 23,
+          "joint": 13,
+          "rate": 116.99898791421757
+        }
+      },
+      "paired_checks": {
+        "two-view_discarded_completed_proposals": 0,
+        "two-view_matched_prefixes": 48,
+        "two-view_matched_unmodified": 44,
+        "two-view_changed_lanes": 4,
+        "two-view_changed_in_B3": 2,
+        "two-view_pools_triggered": 2,
+        "two-view_discarded_batch_token_slots": 0
+      },
+      "preview": {
+        "attempted": 6,
+        "rejected_before_candidate": 0,
+        "alternate_batch_steps": 64
+      },
+      "fixed_thr_gain_pct": 21.775578298903863,
+      "strict_fixed_threshold": true
+    },
+    "dev-b": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.071995127000264,
+          "valid": 24,
+          "unique": 19,
+          "joint": 10,
+          "rate": 102.96247306142558
+        },
+        "six": {
+          "seconds": 11.0040042239998,
+          "valid": 24,
+          "unique": 19,
+          "joint": 10,
+          "rate": 103.59865161753147
+        },
+        "two-view": {
+          "seconds": 11.655912536007236,
+          "valid": 24,
+          "unique": 19,
+          "joint": 10,
+          "rate": 97.80444014815077
+        }
+      },
+      "paired_checks": {
+        "two-view_discarded_completed_proposals": 0,
+        "two-view_matched_prefixes": 48,
+        "two-view_matched_unmodified": 43,
+        "two-view_changed_lanes": 5,
+        "two-view_changed_in_B3": 1,
+        "two-view_pools_triggered": 3,
+        "two-view_discarded_batch_token_slots": 0
+      },
+      "preview": {
+        "attempted": 12,
+        "rejected_before_candidate": 0,
+        "alternate_batch_steps": 128
+      },
+      "fixed_thr_gain_pct": -5.009624147428571,
+      "strict_fixed_threshold": false
+    },
+    "dev-c": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.447198483001557,
+          "valid": 23,
+          "unique": 20,
+          "joint": 16,
+          "rate": 104.82914241261145
+        },
+        "six": {
+          "seconds": 11.366961410007207,
+          "valid": 24,
+          "unique": 21,
+          "joint": 17,
+          "rate": 110.8475655499917
+        },
+        "two-view": {
+          "seconds": 12.222242682997603,
+          "valid": 24,
+          "unique": 22,
+          "joint": 18,
+          "rate": 107.99981920145112
+        }
+      },
+      "paired_checks": {
+        "two-view_discarded_completed_proposals": 0,
+        "two-view_matched_prefixes": 48,
+        "two-view_matched_unmodified": 45,
+        "two-view_changed_lanes": 3,
+        "two-view_changed_in_B3": 1,
+        "two-view_pools_triggered": 2,
+        "two-view_discarded_batch_token_slots": 0
+      },
+      "preview": {
+        "attempted": 6,
+        "rejected_before_candidate": 0,
+        "alternate_batch_steps": 64
+      },
+      "fixed_thr_gain_pct": 3.0246138772744846,
+      "strict_fixed_threshold": false
+    }
+  },
+  "pooled": {
+    "fixed": {
+      "valid": 70,
+      "unique": 59,
+      "joint": 38,
+      "seconds": 35.00910455400299,
+      "rate": 101.11655368218298
+    },
+    "six": {
+      "valid": 72,
+      "unique": 62,
+      "joint": 40,
+      "seconds": 33.87162643100601,
+      "rate": 109.82643563270764
+    },
+    "two-view": {
+      "valid": 72,
+      "unique": 64,
+      "joint": 41,
+      "seconds": 35.67312904400751,
+      "rate": 107.64404757605797
+    }
+  },
+  "gate": {
+    "quantity_pct": 3.2258064516129004,
+    "throughput_pct": -1.9871245425356676,
+    "contextual_quality": true,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

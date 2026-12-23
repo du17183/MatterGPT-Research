@@ -1,0 +1,35 @@
+{
+  "gate": "PASS",
+  "checks": {
+    "feature_checks_t1": 224,
+    "feature_checks_t3": 223,
+    "graph_roundtrips": 96,
+    "real_full_c2_and_native_roundtrips": 96
+  },
+  "parameters": 501819,
+  "initial_loss": 6.5419769287109375,
+  "endpoint_translation_loss": [
+    3.1625025272369385,
+    3.37947416305542
+  ],
+  "device": "cpu",
+  "downstream_heldout": 24,
+  "shape": [
+    [
+      8,
+      210
+    ],
+    [
+      8,
+      210,
+      27
+    ]
+  ],
+  "phase": "before any model training",
+  "visible_site_label_guarantees": [
+    "undirected reversal",
+    "visible edge order",
+    "multi-edge multiplicity"
+  ],
+  "general_cell_basis_invariance": "UNKNOWN"
+}

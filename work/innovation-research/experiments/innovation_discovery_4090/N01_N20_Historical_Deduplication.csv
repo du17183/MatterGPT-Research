@@ -1,0 +1,21 @@
+id,method,history,old_evidence,project_delta,resource
+N01,拓扑状态感知 kNN-LM,NEW,P106 文献目录、P268–P290 和 P376–P386 未找到冻结隐状态条件插值,C2 状态、余量、目标和晶系参与近邻距离，冻结 C2 屏蔽在后,约 1 GPU 小时，首检更小
+N02,分阶段 FiLM,PARTIAL_OVERLAP,P225–P246 I06 条件适配和 I17 语义阶段,按照冻结 C2 阶段产生属性调制，首检在读出层,约 2 GPU 小时
+N03,动态低秩适配,PARTIAL_OVERLAP,P79/P80 静态 LoRA，P225–P246 I06 条件适配,使用共享低秩基，按属性和组成统计动态门控,约 2 GPU 小时
+N04,组成保持属性引导,PARTIAL_OVERLAP,P28 FUDGE/MBR，P195–P199 属性条件扩散相关,保持组成与晶系，动态阶段属性差值,约 1 GPU 小时
+N05,困难组成拓扑 Group DRO,PARTIAL_OVERLAP,P78/P81 及历史固定重加权，区别在指数更新,用节点数及边密度定义分组，等样本预算对照,约 1 GPU 小时
+N06,C2 阶段 Logit Adjustment,PARTIAL_OVERLAP,P99 端点概率标定，P376–P380 M01 多步边缘监督,按阶段平滑计数，合法候选集合内重新归一,约 0.5 GPU 小时
+N07,C2 合法支持集 R-Drop,NEW,P376–P386 族为 M01 和调度,只在冻结 C2 支持集内保持一致性,约 1 GPU 小时
+N08,失败归因 Unlikelihood,PARTIAL_OVERLAP,P19 端点合法损失与 P57 族，机制需凭故障配对验证,通过配对几何故障定位负边，屏蔽无法归因样本,约 1 GPU 小时
+N09,拓扑支持约束粒子 Gibbs（替代失败 GFlowNet 路径罚项）,DUPLICATE_STOP_REPLACED,P147–P153 N10 已验证标准流处理等价终点，逆路径数额外处罚造成偏差；旧 SMC 不包含 PGAS Markov 核,周期状态仅用作零支持早拒，保留完整前缀模型概率；有限图精确质量校验,约 1 GPU 小时
+N10,周期拓扑 Grammar-Aligned Decoding,PARTIAL_OVERLAP,P268–P290 前缀搜索和约束 SMC，P376–P380 M01,结构累计覆盖、周期秩和长度预算作为方差控制，保留精确前缀,约 2 GPU 小时
+N11,模板检索增强生成,PARTIAL_OVERLAP,P122–P125 结构模板与几何预测相邻机制,外部模板分数经可训练融合层调节完整 AR 输出并应用 C2,约 1 GPU 小时
+N12,保形风险控制主动重建,PARTIAL_OVERLAP,P411–P415 自适应 D4 STOP，替换为有显式风险上界的校准,按目标池损失和回退预算校准，合成风险给定重建资产,CPU，需带完整结果的校准池
+N13,全目标残差分支感知 TRF,PARTIAL_OVERLAP,P343–P347 N11/N12 与 P348–P352 解析梯度。前者为局部下降及边界事件，后者仍用 L-BFGS-B,完整排斥残差，分支变化的原目标核验及缩半径,CPU 秒级算子和 P96
+N14,分支和误差触发 Broyden Jacobian,PARTIAL_OVERLAP,P343–P347 历史 N03/N14 标量梯度预测及割线拒收；P431 曲率可靠性,矩形残差 Jacobian 以排斥签名、误差及拒步触发刷新,CPU
+N15,晶格余循环分块 Gauss–Newton,PARTIAL_OVERLAP,P345 历史 N13 局部盒内 Hessian+Schur，P346 未证实端到端；本轮使用残差模型,显式矩形残差 Jacobian，投影活动界条件下保留或消融耦合项,CPU
+N16,度量消元与无法分离时的护栏,PARTIAL_OVERLAP,P345 历史 N01 metric 射线 Euler 消元；保留据实记录的历史 STOP,检验 metric 分离性，只允许有可验证原目标的内层消元,CPU
+N17,周期拓扑非对角预条件,PARTIAL_OVERLAP,P345 历史 N19/N20 和 P422 度量缩放或整数基变换,从 cycle-cocycle 逆矩阵和路径度量构造，保持物理箱域,CPU
+N18,TorchSim 批量晶体精修,PARTIAL_OVERLAP,P357 普通批量已研究；P359–P362 K11 计算图及精度证据,按活跃结构分桶，保留 NequIP 模型身份及失败回退,最多 4 GPU 小时，有模型前置
+N19,GPU 混合精度批量优化,PARTIAL_OVERLAP,P434 B18 低精度表示 STOP，P429 两维批处理；本轮为解算 FP32/复查 FP64,FP64 原目标和分支核验，失败计入回退,约 2 GPU 小时
+N20,C2 动态状态 GPU 解码执行,PARTIAL_OVERLAP,P107 B2 及 resident 版本已有活跃行和驻留调度，范围限于设备内掩码/执行优化,按已存在合法集合分桶并保序执行，不变更 C2,约 2 GPU 小时

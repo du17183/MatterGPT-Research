@@ -1,0 +1,139 @@
+{
+ "admit": false,
+ "catalog": {
+  "oracle_abstain": 111,
+  "oracle_under_cap": 107,
+  "passes": {
+   "count": true,
+   "guards": false,
+   "seeds": true,
+   "strong": true,
+   "time": false
+  },
+  "seed_net": [
+   4.0,
+   5.0,
+   6.0
+  ],
+  "wins": [
+   "JVASP-119166",
+   "JVASP-47955",
+   "JVASP-14970",
+   "JVASP-42489",
+   "JVASP-93808",
+   "JVASP-37308",
+   "JVASP-112728"
+  ]
+ },
+ "jointPoint": {
+  "oracle_abstain": 107,
+  "oracle_under_cap": 105,
+  "passes": {
+   "count": false,
+   "guards": true,
+   "seeds": true,
+   "strong": false,
+   "time": true
+  },
+  "seed_net": [
+   2.0,
+   3.0,
+   3.0
+  ],
+  "wins": [
+   "JVASP-23439",
+   "JVASP-93808",
+   "JVASP-3426"
+  ]
+ },
+ "jointSwap": {
+  "oracle_abstain": 106,
+  "oracle_under_cap": 105,
+  "passes": {
+   "count": false,
+   "guards": false,
+   "seeds": false,
+   "strong": false,
+   "time": false
+  },
+  "seed_net": [
+   -1.0,
+   1.0,
+   -2.0
+  ],
+  "wins": [
+   "JVASP-42489",
+   "JVASP-112728"
+  ]
+ },
+ "noContext": {
+  "oracle_abstain": 109,
+  "oracle_under_cap": 105,
+  "passes": {
+   "count": false,
+   "guards": true,
+   "seeds": false,
+   "strong": false,
+   "time": true
+  },
+  "seed_net": [
+   3.0,
+   0.0,
+   -1.0
+  ],
+  "wins": [
+   "JVASP-119166",
+   "JVASP-47955",
+   "JVASP-42489",
+   "JVASP-93808",
+   "JVASP-37308"
+  ]
+ },
+ "pilotOnly": {
+  "oracle_abstain": 110,
+  "oracle_under_cap": 107,
+  "passes": {
+   "count": false,
+   "guards": false,
+   "seeds": false,
+   "strong": false,
+   "time": true
+  },
+  "seed_net": [
+   0.0,
+   -1.0,
+   0.0
+  ],
+  "wins": [
+   "JVASP-119166",
+   "JVASP-47955",
+   "JVASP-42489",
+   "JVASP-93808",
+   "JVASP-37308",
+   "JVASP-112728"
+  ]
+ },
+ "setValue": {
+  "oracle_abstain": 109,
+  "oracle_under_cap": 108,
+  "passes": {
+   "count": false,
+   "guards": false,
+   "seeds": true,
+   "strong": false,
+   "time": true
+  },
+  "seed_net": [
+   0.0,
+   1.0,
+   1.0
+  ],
+  "wins": [
+   "JVASP-119166",
+   "JVASP-47955",
+   "JVASP-42489",
+   "JVASP-3426",
+   "JVASP-112728"
+  ]
+ }
+}

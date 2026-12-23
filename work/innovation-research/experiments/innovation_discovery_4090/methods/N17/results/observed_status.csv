@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N17,P462,周期拓扑非对角预条件,PARTIAL_OVERLAP,从 cycle-cocycle 逆矩阵和路径度量构造，保持物理箱域,CG、对角条件和周期非对角预条件,CG 迭代 110 → 96，实测增加局部时间,—,0,0.120 核秒,6 个真实 P96 雅可比；校验 FP64 线性系统,STOP_PILOT,稠密准备成本过高。

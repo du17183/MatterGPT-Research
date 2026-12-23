@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N15,P460,晶格余循环分块 Gauss–Newton,PARTIAL_OVERLAP,显式矩形残差 Jacobian，投影活动界条件下保留或消融耦合项,实残差分块 GN 与稠密和去耦对照,8 个开发组成较 B3 降时 +17.52%,+13.48% 至 +23.83%,0,45.13 核秒,8/8 合理且结构匹配；开发证据,HOLD,未证明 Schur 耦合比同目标稠密求解更优。

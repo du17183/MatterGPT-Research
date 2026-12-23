@@ -1,0 +1,18 @@
+{
+  "policy": "support_fraction|lower_quartile",
+  "cutoff": 0.5,
+  "operator": "<",
+  "scope": "old_wave4_development_only",
+  "parameter_training": false,
+  "pooled_replay": {
+    "pools": 4,
+    "net_unique_delta": 3,
+    "b_preserved": true,
+    "targets": [
+      "JVASP-99645",
+      "JVASP-108973",
+      "JVASP-41954",
+      "JVASP-100589"
+    ]
+  }
+}

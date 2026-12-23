@@ -1,0 +1,337 @@
+{
+  "case": "ext-mc3d-4894fc23-f636-4cb1-91c3-386f48d06726",
+  "index": 25,
+  "arm": "broyden",
+  "input_sha256": "c7dc3f206756324085766e44e016bf2c08d63c960fc3efb6e4aa01008d906115",
+  "input_composition": "Ca:1 Cl:2 N:2",
+  "full_wall_s": 2.3284245330141857,
+  "python_cpu_s": 2.3281699659999995,
+  "result": {
+    "input_sha256": "c7dc3f206756324085766e44e016bf2c08d63c960fc3efb6e4aa01008d906115",
+    "graph_cert_sha256": "056c1fbb5b80458b5ab1162bef61a816566b7eb1cf90fa281f0ec7ec6517d54d",
+    "native_pass": true,
+    "matrix_constructed": true,
+    "matrix_solved": true,
+    "geometry_endpoint": false,
+    "cif": null,
+    "cif_sha256": null,
+    "family": null,
+    "diagnostics": {
+      "exact_rank": 39,
+      "incidence_rank": 9,
+      "edge_residual": 2.4147350785597155e-15,
+      "system_residual": 4.440892098500626e-16,
+      "residual_limit": 1e-09,
+      "scalar_vertex_nullity": 1,
+      "construct_s": 0.0006853180238977075,
+      "solve_s": 0.00032558199018239975,
+      "component_diagnostics": [
+        {
+          "nodes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "edge_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38
+          ],
+          "rank": 39,
+          "incidence_rank": 9,
+          "internal_scalar_nullity": 1,
+          "condition": 8.456636014714517
+        }
+      ],
+      "phase_seconds": {
+        "get_inner_p_target": 0,
+        "get_metric_tensor": 0,
+        "lbfgsb": 0,
+        "relax": 0,
+        "relax_large_cell1": 0,
+        "relax_large_cell2": 0
+      },
+      "legacy_status": "SYNTAX_FAIL",
+      "legacy_error": null,
+      "legacy_traceback": null,
+      "relax_converged": null,
+      "relax_ran": false,
+      "L_BFGS_B": null,
+      "legacy_lattice_return": null,
+      "worker_log": "/PROJECT_ROOT/work/innovation-research/experiments/innovation_discovery_4090/confirmation/p96/h25-broyden/p96/worker_logs/0000.log"
+    },
+    "final_energy_evaluated": false,
+    "components": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    ],
+    "periodic_lift": 1,
+    "voltage_subgroups": [
+      {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "cycles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ],
+        "voltage_generators": [
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            1,
+            0,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            -1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ]
+        ],
+        "smith_invariants": [
+          1,
+          1,
+          1
+        ],
+        "rank": 3,
+        "lift_components": 1,
+        "free_quotient_rank": 0
+      }
+    ],
+    "status": "NUMERIC_FAILURE",
+    "reason": "Reconstruction interrupted, see retained traceback",
+    "wall_s": 0.01715748803690076
+  },
+  "parsed": null,
+  "stages": [],
+  "events": []
+}

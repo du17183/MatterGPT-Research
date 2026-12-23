@@ -1,0 +1,12 @@
+{
+  "development_admission": "either all three development modes deliver matching endpoint hashes and D4 selections or no formal qualification",
+  "roster": "first four entries of existing D_cal.local.json, held out of this adapter development",
+  "blocks": 3,
+  "sampling_ordinal_offset": "1009 * block, block starts at 1; identical within paired block",
+  "draws_per_pool": 6,
+  "modes_rotation": [["warm","proxy-pool","proxy-stream"],["proxy-pool","proxy-stream","warm"],["proxy-stream","warm","proxy-pool"]],
+  "primary_comparison": "proxy stream versus equivalently resident proxy-pool mode",
+  "resources": "RTX 4090 and affinity mask 0,2,4,6,8,10,12 with 4 actual P96 lanes, same GPU C2 generator and backpressure cap=3",
+  "gate": "actual end-to-end reasonable unique CIF/min >=1.10 in all 3 paired blocks against compiled primary comparator, terminal counts and ordered D4 ids unchanged, exact physical endpoint and proxy identities; exploratory if only wall without quality or if different published setting",
+  "scope": "single machine, actual fresh requests, fixed total inputs, timed from generator launch through D4 and verify every terminal"
+}

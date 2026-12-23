@@ -1,0 +1,12 @@
+{
+  "cohorts": {
+    "n": {"weights":9301,"seed":25039301,"order":["cost","shared","fenced"]},
+    "o": {"weights":9302,"seed":25039302,"order":["shared","fenced","cost"]},
+    "p": {"weights":9303,"seed":25039303,"order":["fenced","cost","shared"]},
+    "q": {"weights":9301,"seed":25049301,"order":["shared","cost","fenced"]}
+  },
+  "targets_per_block":12,
+  "requests_per_target":3,
+  "gate":"Every block must beat both strong controls by at least 10% reasonable unique CIF/min with exact outputs",
+  "design":"JARVIS-DFT 3D 2021 independent composition source; the scaled roster is kept out of tuning. Same GPU, affinity, process-cold exact timing and B3 kernel as confirm/refined."
+}

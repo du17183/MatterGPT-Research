@@ -1,0 +1,69 @@
+{
+  "source": "wave12-develop-only",
+  "metric": "tail_hamming",
+  "lanes": [
+    2,
+    3,
+    5
+  ],
+  "cutoff": -2.135826088517206,
+  "feature": "full_logp_gain",
+  "coverage_gate": 1e-07,
+  "evidence": {
+    "lodo": {
+      "totals": {
+        "valid": 64,
+        "unique": 60,
+        "joint": 40
+      },
+      "switched": 10,
+      "targets": [
+        "JVASP-11727",
+        "JVASP-17391",
+        "JVASP-20419",
+        "JVASP-2376",
+        "JVASP-35946",
+        "JVASP-47337",
+        "JVASP-74488",
+        "JVASP-7631",
+        "JVASP-8058",
+        "JVASP-90784"
+      ]
+    },
+    "full": {
+      "totals": {
+        "valid": 64,
+        "unique": 60,
+        "joint": 40
+      },
+      "switched": 10,
+      "targets": [
+        "JVASP-11727",
+        "JVASP-17391",
+        "JVASP-20419",
+        "JVASP-2376",
+        "JVASP-35946",
+        "JVASP-47337",
+        "JVASP-74488",
+        "JVASP-7631",
+        "JVASP-8058",
+        "JVASP-90784"
+      ]
+    },
+    "limit": [
+      -2.6398018108318664,
+      -2.135826088517206,
+      -1.6452174323559223
+    ]
+  },
+  "blend_kind": "anchor_contrast",
+  "alpha": 0.2,
+  "blend_proxy": {
+    "typed_gain": 0.12252528379654226,
+    "pair_gain": 0.7320486760046956,
+    "station_gain": 0.08922005444619836,
+    "tv": 0.10020650228640686,
+    "positive_groups": 3,
+    "different_actions": 23
+  }
+}

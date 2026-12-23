@@ -1,0 +1,12 @@
+{
+  "cohorts": {
+    "d": {"weights":9301,"sample_seed":1011364,"pools":7,"order":["shared","tree","fenced"]},
+    "e": {"weights":9302,"sample_seed":1012364,"pools":7,"order":["tree","fenced","shared"]},
+    "f": {"weights":9303,"sample_seed":1013364,"pools":7,"order":["fenced","shared","tree"]}
+  },
+  "draws":3,
+  "root_change": "P96 retains its frozen model in the CPU root; fork P0 and D4 independently from the same CPU runtime, so they inherit imported dependencies. ALIGNN uses its unchanged independent environment.",
+  "events": "If the model and broker are ready before the first pool, issue P0 and ALIGNN early. Start inherited D4 on the GPU host core after GPU exit. Preserve asynchronous lending and bounded private fallback.",
+  "primary": "each block exceeds both the previous shared and first-pool baselines by at least 10% from cold process startup through final D4; keep all attempts and original byte-level parity",
+  "HoldOut": "three distinct restored validation split composition blocks with no training, pilot, previous-wave, nor 362 composition intersections; scheduling policy has no training or validation outcome access"
+}

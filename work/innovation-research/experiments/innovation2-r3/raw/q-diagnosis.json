@@ -1,0 +1,115 @@
+{
+  "paired_requests": 36,
+  "parity_all_9_runs": true,
+  "scope": "Diagnostic, original gate retained",
+  "runs": {
+    "cost": {
+      "arms": {
+        "fenced": {
+          "total_s": 36.98090500300168,
+          "reasonable_unique": 25,
+          "cifs_min": 40.56147354636798,
+          "telemetry": null
+        },
+        "shared": {
+          "total_s": 16.054836539999087,
+          "reasonable_unique": 25,
+          "cifs_min": 93.42978960034216,
+          "telemetry": null
+        },
+        "cost": {
+          "total_s": 32.441941211000085,
+          "reasonable_unique": 25,
+          "cifs_min": 46.2364440599934,
+          "telemetry": null
+        }
+      },
+      "relative_gain_pct": {
+        "fenced": 13.991036363947828,
+        "shared": -50.512096561732946
+      }
+    },
+    "q-replay1": {
+      "arms": {
+        "fenced": {
+          "total_s": 28.988813040999958,
+          "reasonable_unique": 25,
+          "cifs_min": 51.744098589980005,
+          "telemetry": {
+            "samples": 28,
+            "cpu_pressure_avg10_peak": 9.43,
+            "p_core_median_ghz": 2.600026,
+            "gpu_temp_max_c": 41.3
+          }
+        },
+        "shared": {
+          "total_s": 21.160497291002685,
+          "reasonable_unique": 25,
+          "cifs_min": 70.88680286534621,
+          "telemetry": {
+            "samples": 20,
+            "cpu_pressure_avg10_peak": 7.83,
+            "p_core_median_ghz": 2.7,
+            "gpu_temp_max_c": 40.91
+          }
+        },
+        "cost": {
+          "total_s": 17.13520938599686,
+          "reasonable_unique": 25,
+          "cifs_min": 87.53905284786434,
+          "telemetry": {
+            "samples": 16,
+            "cpu_pressure_avg10_peak": 8.21,
+            "p_core_median_ghz": 2.8,
+            "gpu_temp_max_c": 41.56
+          }
+        }
+      },
+      "relative_gain_pct": {
+        "fenced": 69.1768824528636,
+        "shared": 23.491326042944927
+      }
+    },
+    "q-replay2": {
+      "arms": {
+        "fenced": {
+          "total_s": 25.20047753900144,
+          "reasonable_unique": 25,
+          "cifs_min": 59.52268157135236,
+          "telemetry": {
+            "samples": 25,
+            "cpu_pressure_avg10_peak": 8.86,
+            "p_core_median_ghz": 3.0,
+            "gpu_temp_max_c": 42.3
+          }
+        },
+        "shared": {
+          "total_s": 19.704434623999987,
+          "reasonable_unique": 25,
+          "cifs_min": 76.1249956480863,
+          "telemetry": {
+            "samples": 19,
+            "cpu_pressure_avg10_peak": 13.72,
+            "p_core_median_ghz": 3.2,
+            "gpu_temp_max_c": 41.19
+          }
+        },
+        "cost": {
+          "total_s": 16.803328149999288,
+          "reasonable_unique": 25,
+          "cifs_min": 89.26802991704137,
+          "telemetry": {
+            "samples": 16,
+            "cpu_pressure_avg10_peak": 5.98,
+            "p_core_median_ghz": 2.9320519999999997,
+            "gpu_temp_max_c": 42.02
+          }
+        }
+      },
+      "relative_gain_pct": {
+        "fenced": 49.97313219168733,
+        "shared": 17.26507063424112
+      }
+    }
+  }
+}

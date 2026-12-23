@@ -1,0 +1,56 @@
+# 第 29 轮 50 项　已完成同胞结构的中段约束
+
+| 编号 | 规则／阈值 | 激活旧组成 | 命中未满额组成 | 旧交付上界 |
+| --- | --- | ---: | ---: | ---: |
+| 01 | `indexed_middle／0.010` | 0 | 0 | 0 |
+| 02 | `indexed_middle／0.025` | 0 | 0 | 0 |
+| 03 | `indexed_middle／0.050` | 0 | 0 | 0 |
+| 04 | `indexed_middle／0.100` | 0 | 0 | 0 |
+| 05 | `indexed_middle／0.200` | 0 | 0 | 0 |
+| 06 | `indexed_high／0.010` | 0 | 0 | 0 |
+| 07 | `indexed_high／0.025` | 0 | 0 | 0 |
+| 08 | `indexed_high／0.050` | 0 | 0 | 0 |
+| 09 | `indexed_high／0.100` | 0 | 0 | 0 |
+| 10 | `indexed_high／0.200` | 0 | 0 | 0 |
+| 11 | `indexed_late／0.010` | 0 | 0 | 0 |
+| 12 | `indexed_late／0.025` | 0 | 0 | 0 |
+| 13 | `indexed_late／0.050` | 0 | 0 | 0 |
+| 14 | `indexed_late／0.100` | 0 | 0 | 0 |
+| 15 | `indexed_late／0.200` | 0 | 0 | 0 |
+| 16 | `quotient_middle／0.010` | 0 | 0 | 0 |
+| 17 | `quotient_middle／0.025` | 0 | 0 | 0 |
+| 18 | `quotient_middle／0.050` | 0 | 0 | 0 |
+| 19 | `quotient_middle／0.100` | 0 | 0 | 0 |
+| 20 | `quotient_middle／0.200` | 0 | 0 | 0 |
+| 21 | `quotient_high／0.010` | 0 | 0 | 0 |
+| 22 | `quotient_high／0.025` | 0 | 0 | 0 |
+| 23 | `quotient_high／0.050` | 0 | 0 | 0 |
+| 24 | `quotient_high／0.100` | 0 | 0 | 0 |
+| 25 | `quotient_high／0.200` | 0 | 0 | 0 |
+| 26 | `quotient_late／0.010` | 0 | 0 | 0 |
+| 27 | `quotient_late／0.025` | 0 | 0 | 0 |
+| 28 | `quotient_late／0.050` | 0 | 0 | 0 |
+| 29 | `quotient_late／0.100` | 0 | 0 | 0 |
+| 30 | `quotient_late／0.200` | 0 | 0 | 0 |
+| 31 | `pair_middle／0.010` | 4 | 0 | 0 |
+| 32 | `pair_middle／0.025` | 4 | 0 | 0 |
+| 33 | `pair_middle／0.050` | 4 | 0 | 0 |
+| 34 | `pair_middle／0.100` | 4 | 0 | 0 |
+| 35 | `pair_middle／0.200` | 4 | 0 | 0 |
+| 36 | `pair_high／0.010` | 1 | 0 | 0 |
+| 37 | `pair_high／0.025` | 1 | 0 | 0 |
+| 38 | `pair_high／0.050` | 1 | 0 | 0 |
+| 39 | `pair_high／0.100` | 1 | 0 | 0 |
+| 40 | `pair_high／0.200` | 1 | 0 | 0 |
+| 41 | `early_quotient／0.010` | 1 | 0 | 0 |
+| 42 | `early_quotient／0.025` | 1 | 0 | 0 |
+| 43 | `early_quotient／0.050` | 1 | 0 | 0 |
+| 44 | `early_quotient／0.100` | 1 | 0 | 0 |
+| 45 | `early_quotient／0.200` | 1 | 0 | 0 |
+| 46 | `early_indexed／0.010` | 0 | 0 | 0 |
+| 47 | `early_indexed／0.025` | 0 | 0 | 0 |
+| 48 | `early_indexed／0.050` | 0 | 0 | 0 |
+| 49 | `early_indexed／0.100` | 0 | 0 | 0 |
+| 50 | `early_indexed／0.200` | 0 | 0 | 0 |
+
+[原始逐槽轨迹与数量上界](../raw/screen.json)

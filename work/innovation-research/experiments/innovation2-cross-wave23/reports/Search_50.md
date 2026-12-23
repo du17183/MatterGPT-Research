@@ -1,0 +1,56 @@
+# 第 23 轮 50 项　中段短时解码窗口
+
+| 编号 | 策略／参数 | 触发组成 | 对照未满额组成 | 已知重复／不同 |
+| --- | --- | ---: | ---: | ---: |
+| 01 | `indexed_lo／8` | 25 | 13 | 42／17 |
+| 02 | `indexed_lo／16` | 25 | 13 | 42／17 |
+| 03 | `indexed_lo／24` | 25 | 13 | 42／17 |
+| 04 | `indexed_lo／32` | 25 | 13 | 42／17 |
+| 05 | `indexed_lo／48` | 25 | 13 | 42／17 |
+| 06 | `indexed_med／8` | 20 | 13 | 40／8 |
+| 07 | `indexed_med／16` | 20 | 13 | 40／8 |
+| 08 | `indexed_med／24` | 20 | 13 | 40／8 |
+| 09 | `indexed_med／32` | 20 | 13 | 40／8 |
+| 10 | `indexed_med／48` | 20 | 13 | 40／8 |
+| 11 | `indexed_hi／8` | 18 | 13 | 39／4 |
+| 12 | `indexed_hi／16` | 18 | 13 | 39／4 |
+| 13 | `indexed_hi／24` | 18 | 13 | 39／4 |
+| 14 | `indexed_hi／32` | 18 | 13 | 39／4 |
+| 15 | `indexed_hi／48` | 18 | 13 | 39／4 |
+| 16 | `quotient_lo／8` | 53 | 15 | 58／123 |
+| 17 | `quotient_lo／16` | 53 | 15 | 58／123 |
+| 18 | `quotient_lo／24` | 53 | 15 | 58／123 |
+| 19 | `quotient_lo／32` | 53 | 15 | 58／123 |
+| 20 | `quotient_lo／48` | 53 | 15 | 58／123 |
+| 21 | `quotient_med／8` | 44 | 14 | 58／74 |
+| 22 | `quotient_med／16` | 44 | 14 | 58／74 |
+| 23 | `quotient_med／24` | 44 | 14 | 58／74 |
+| 24 | `quotient_med／32` | 44 | 14 | 58／74 |
+| 25 | `quotient_med／48` | 44 | 14 | 58／74 |
+| 26 | `quotient_hi／8` | 26 | 13 | 58／26 |
+| 27 | `quotient_hi／16` | 26 | 13 | 58／26 |
+| 28 | `quotient_hi／24` | 26 | 13 | 58／26 |
+| 29 | `quotient_hi／32` | 26 | 13 | 58／26 |
+| 30 | `quotient_hi／48` | 26 | 13 | 58／26 |
+| 31 | `typed_shift／8` | 51 | 13 | 52／91 |
+| 32 | `typed_shift／16` | 51 | 13 | 52／91 |
+| 33 | `typed_shift／24` | 51 | 13 | 52／91 |
+| 34 | `typed_shift／32` | 51 | 13 | 52／91 |
+| 35 | `typed_shift／48` | 51 | 13 | 52／91 |
+| 36 | `typed_degree／8` | 44 | 14 | 57／71 |
+| 37 | `typed_degree／16` | 44 | 14 | 57／71 |
+| 38 | `typed_degree／24` | 44 | 14 | 57／71 |
+| 39 | `typed_degree／32` | 44 | 14 | 57／71 |
+| 40 | `typed_degree／48` | 44 | 14 | 57／71 |
+| 41 | `persistent_idx／8` | 15 | 11 | 34／3 |
+| 42 | `persistent_idx／16` | 15 | 11 | 34／3 |
+| 43 | `persistent_idx／24` | 15 | 11 | 34／3 |
+| 44 | `persistent_idx／32` | 15 | 11 | 34／3 |
+| 45 | `persistent_idx／48` | 15 | 11 | 34／3 |
+| 46 | `persistent_quotient／8` | 27 | 11 | 49／28 |
+| 47 | `persistent_quotient／16` | 27 | 11 | 49／28 |
+| 48 | `persistent_quotient／24` | 27 | 11 | 49／28 |
+| 49 | `persistent_quotient／32` | 27 | 11 | 49／28 |
+| 50 | `persistent_quotient／48` | 27 | 11 | 49／28 |
+
+使用旧 Q01 数据按生成时间回放。代理和历史三维配对均不表示改写之后的真实 D4 交付。 [50 项逐组成统计](../raw/screen.json)

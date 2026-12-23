@@ -1,0 +1,72 @@
+{
+  "targets_per_block": 8,
+  "primary": "proposed",
+  "comparison": [
+    "shared",
+    "fenced",
+    "fixed"
+  ],
+  "gate": "Each independent block must improve reasonable unique CIF/min by at least 10% versus each comparator. Report proposal, duplicate, failure and D4 counts independently.",
+  "cohorts": {
+    "a": {
+      "weights": 9301,
+      "seed": 26319301,
+      "order": [
+        "proposed",
+        "shared",
+        "fenced",
+        "fixed"
+      ]
+    },
+    "b": {
+      "weights": 9302,
+      "seed": 26319302,
+      "order": [
+        "shared",
+        "fixed",
+        "proposed",
+        "fenced"
+      ]
+    },
+    "c": {
+      "weights": 9303,
+      "seed": 26319303,
+      "order": [
+        "fenced",
+        "proposed",
+        "fixed",
+        "shared"
+      ]
+    },
+    "d": {
+      "weights": 9303,
+      "seed": 26329303,
+      "order": [
+        "fixed",
+        "fenced",
+        "shared",
+        "proposed"
+      ]
+    },
+    "e": {
+      "weights": 9301,
+      "seed": 26329301,
+      "order": [
+        "fixed",
+        "shared",
+        "proposed",
+        "fenced"
+      ]
+    },
+    "f": {
+      "weights": 9302,
+      "seed": 26329302,
+      "order": [
+        "shared",
+        "fenced",
+        "fixed",
+        "proposed"
+      ]
+    }
+  }
+}

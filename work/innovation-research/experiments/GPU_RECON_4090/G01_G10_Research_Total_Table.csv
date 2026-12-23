@@ -1,0 +1,11 @@
+id,status,evidence,report
+G01,COMPLETE,105 requests across 1/8/32/64; frozen reconstruction plus D4,GPU_RECON_Baseline_Profile.md
+G02,COMPLETE,Same-state precision and CPU/GPU full trajectory on N13; terminal divergence observed,N13_Refinement_Stability_Report.md
+G03,COMPLETE,"Frozen tensor identity, initial numerical comparison, S full optimization",NequIP_GPU_Compatibility.md
+G04,COMPLETE,"GPU 1..64 force scan, native TorchSim and BFGS, backend quality checked",TorchSim_Reproduction_Report.md
+G05,COMPLETE,"Fixed mask, active compaction, refill, size bucket with quality gate",Dynamic_Convergence_Batching_Report.md
+G06,COMPLETE,"Real analytic residual and Jacobian at FP64, FP32 and TF32",GPU_Residual_Jacobian_Report.md
+G07,DEVELOPMENT_ONLY,"Bounded LM, mature CPU analytic TRF, audit of full P96 geometry",GPU_Batched_Solver_Report.md
+G08,DEVELOPMENT_ONLY,Mixed precision control under native objective; no full proxy confirmation,Mixed_Precision_Quality_Report.md
+G09,COMPLETE,Real online queues and predeclared wall-clock budgets,Heterogeneous_Scheduling_Report.md
+G10,NOT_RUN,Data readiness checked; no new training,N01_N02_Data_Readiness.md

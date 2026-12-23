@@ -1,0 +1,12 @@
+{
+  "motivation": "354 A cold geometry worker startup accounted for around 5.7s before each first job; parallel preparation of six private workers delayed the GPU in 336.",
+  "rosters": ["358-prospective-a.json","358-prospective-b.json"],
+  "requests_per_pool": 3,
+  "weights": [9302,9303],
+  "seeds": [995359,995459],
+  "arms": ["lazy","fenced","shared"],
+  "order": [["fenced","shared","lazy"],["lazy","shared","fenced"]],
+  "mechanism": "one CPU-only initialized P96 context at startup, after single-thread check fork a private exact worker per fixed physical core; parent and children share read-only pages by copy-on-write",
+  "criterion": ">=10 percent end-to-end reasonable unique CIF throughput against both exact device baselines in both blocks, full parity and every geometry candidate actually processed by its prepared child in the shared arm",
+  "scope": "the selected two restored-test composition sets do not overlap 303–357, and were never used to fit this implementation; older unrelated decoding may include some compositions"
+}

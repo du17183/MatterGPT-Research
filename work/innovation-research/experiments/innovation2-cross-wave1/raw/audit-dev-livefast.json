@@ -1,0 +1,131 @@
+{
+  "dev-a": {
+    "arms": {
+      "fixed": {
+        "valid": 19,
+        "unique": 15,
+        "joint": 6,
+        "seconds": 10.66099156999553,
+        "edit_cpu_s": 0,
+        "rate": 84.41991479788567
+      },
+      "six": {
+        "valid": 24,
+        "unique": 20,
+        "joint": 10,
+        "seconds": 11.344894942012616,
+        "edit_cpu_s": 0,
+        "rate": 105.77444799035898
+      },
+      "edit": {
+        "valid": 24,
+        "unique": 20,
+        "joint": 10,
+        "seconds": 11.246315291005885,
+        "edit_cpu_s": 0.29028352901514154,
+        "rate": 106.70161461324906
+      }
+    },
+    "comparison": {
+      "fixed": {
+        "count_pct": 33.33333333333333,
+        "throughput_pct": 26.393890432973354
+      },
+      "six": {
+        "count_pct": 0.0,
+        "throughput_pct": 0.8765506608690687
+      }
+    },
+    "counts": {
+      "edits": 4,
+      "edited_pools": 2,
+      "submitted_edits": 4
+    }
+  },
+  "dev-b": {
+    "arms": {
+      "fixed": {
+        "valid": 22,
+        "unique": 20,
+        "joint": 10,
+        "seconds": 11.569559902010951,
+        "edit_cpu_s": 0,
+        "rate": 103.72045351452161
+      },
+      "six": {
+        "valid": 24,
+        "unique": 22,
+        "joint": 12,
+        "seconds": 11.882257014003699,
+        "edit_cpu_s": 0,
+        "rate": 111.09000574927214
+      },
+      "edit": {
+        "valid": 24,
+        "unique": 22,
+        "joint": 12,
+        "seconds": 11.845031702003325,
+        "edit_cpu_s": 0.09205114700307604,
+        "rate": 111.43912766200121
+      }
+    },
+    "comparison": {
+      "fixed": {
+        "count_pct": 10.000000000000009,
+        "throughput_pct": 7.441805242780708
+      },
+      "six": {
+        "count_pct": 0.0,
+        "throughput_pct": 0.3142694163839055
+      }
+    },
+    "counts": {
+      "edits": 1,
+      "edited_pools": 1,
+      "submitted_edits": 1
+    }
+  },
+  "dev-c": {
+    "arms": {
+      "fixed": {
+        "valid": 23,
+        "unique": 13,
+        "joint": 10,
+        "seconds": 11.031527333994745,
+        "edit_cpu_s": 0,
+        "rate": 70.70643768395992
+      },
+      "six": {
+        "valid": 24,
+        "unique": 14,
+        "joint": 11,
+        "seconds": 11.130348680992029,
+        "edit_cpu_s": 0,
+        "rate": 75.46933380753102
+      },
+      "edit": {
+        "valid": 24,
+        "unique": 17,
+        "joint": 14,
+        "seconds": 11.038079146994278,
+        "edit_cpu_s": 0.7952952829946298,
+        "rate": 92.40738233678556
+      }
+    },
+    "comparison": {
+      "fixed": {
+        "count_pct": 30.76923076923077,
+        "throughput_pct": 30.69161078348117
+      },
+      "six": {
+        "count_pct": 21.42857142857142,
+        "throughput_pct": 22.44361739359133
+      }
+    },
+    "counts": {
+      "edits": 10,
+      "edited_pools": 5,
+      "submitted_edits": 8
+    }
+  }
+}

@@ -1,0 +1,51 @@
+id	family	mechanism	paper	source	transfer	falsification	status
+37-01	图约束解码	未结束分支的多边片段交叉	Deaven–Ho cut-and-splice	https://arxiv.org/abs/mtrl-th/9506004	用同组成同胞的四边片段替换活分支后缀，再重新编码该槽	与第1轮完成后双边交换及第24轮整前缀移植区分，先核对图新颖性、C2、下游缺额再测冷到D4	CPU_GPU
+37-02	Transformer推理	整轨迹级双检查点提议组合	BatchEnsemble	https://arxiv.org/abs/2002.06715	冻结9301–9303，各自负责一部分成品候选，绝不改原权重	历史P115同组成三权重的槽级反事实，以同六同三的数量差和潜在双模型时钟筛查	CPU
+37-03	图约束解码	独立均匀分支采样的哈希约束	UniGen	https://arxiv.org/abs/1304.1584	用随机XOR约束划分完整可行图的集合，再在固定六槽内选不同桶	精确均匀抽样忽略冻结Transformer给结构的概率，需要可部署的完整SAT表达和质量证据	EXTERNAL
+37-04	解码搜索	按约束完成度动态分配束	Post–Vilar	https://aclanthology.org/N18-1119/	把六条活路径按已完成图义务分桶，槽在不同完成度间重分配	旧C2已精确覆盖基本义务，缺一个在线可信的额外任务义务及和等前向随机束的对照	EXTERNAL
+37-05	解码搜索	有前瞻启发的约束A星	NeuroLogic A*esque	https://arxiv.org/abs/2112.08726	用最大剩余可接通图规模作为未来分支评价，保留C2动作规则	只在可证明的中段界比C2的简单覆盖界更紧时有意义，当前早期图信号证据不足	EXTERNAL
+37-06	解码搜索	行列式联合束搜索	Determinantal Beam Search	https://aclanthology.org/2021.acl-long.512/	每个分支阶段联合挑选六条部分解，不对完成候选做原P69的后置DPP	核对前缀核能否识别三维重复，而不只是当前标签距离；目前Q07支持不足	EXTERNAL
+37-07	解码搜索	超图上的惰性k优组合	Huang–Chiang k-best parsing	https://aclanthology.org/W05-1506/	把端点对和周期位移的扩展放到惰性候选堆，避免一次枚举所有组合	完整模型下一位移是条件分布，独立轴分解无法保真，缺可用的有界超边近似	EXTERNAL
+37-08	解码搜索	带换边代价的k最短路径	Eppstein k shortest paths	https://doi.org/10.1137/S0097539795290477	在已认证局部图动作的有向图中共享首条最短路径，逐一枚举不同偏离	融合相同图状态需要权重和未来行为等价，W16只证图等价而非Transformer内部状态	EXTERNAL
+37-09	解码搜索	前缀最小贝叶斯风险	Model-Based MBR	https://proceedings.mlr.press/v235/jinnai24a.html	用概率加权的多路径下游损失替代只按最高似然续写	前缀风险欠校准，完成后MBR则落入Q01固定池上界；先证前缀风险排序增益	EXTERNAL
+37-10	解码搜索	逐半淘汰的有限预算搜索	Sequential Halving	https://proceedings.mlr.press/v28/karnin13.html	生成中段给存活轨迹分配相等短窗口，然后逐段淘汰评分可靠的子路径	很早淘汰高潜力但低似然结构会漏解；当前无已校准且可快速测量的回报	EXTERNAL
+37-11	解码搜索	冲突驱动多路径搜索	CBS	https://doi.org/10.1016/j.artint.2014.11.006	对两个活分支的可证重复冲突分别分支，而非共同改温度或随机带	只有已发生、且未来不能解开的同构冲突适合传播，Q07早期标签不足	EXTERNAL
+37-12	解码与验证	多模式自动机增量匹配	Aho–Corasick	https://doi.org/10.1145/360825.360855	用一个自动机同时监听保留的周期位移片段作为干预触发器	与旧前缀Trie排除不同，需先证明片段被命中时对应失败或重复而非合法高频	EXTERNAL
+37-13	图编译	等式饱和及商类提取	egg	https://dl.acm.org/doi/10.1145/3434304	对多个图重写规则共同闭包，提取生成期可复用的等价证书	不允许用周期图等价代替KV等价。作为解析证书单独使用不产生额外交付	EXTERNAL
+37-14	图约束解码	二元决策图压缩可行后缀	Bryant BDD	https://doi.org/10.1109/TC.1986.1676819	把未覆盖站点和图义务编码成可共享的后缀可行函数	需在实际n≤32的前缀状态证明压缩和CUDA延迟优势；只用于可行性且产出不变时作系统组件	EXTERNAL
+37-15	图约束解码	加权文法的增量句法边际	Earley PCFG prefix probabilities	https://aclanthology.org/J95-2002/	按多条结构解释累计前缀兼容性而非只保留一个解析树	C2读取的是近确定性边三元组，找不到带不同可交付后果的局部歧义时退化	EXTERNAL
+37-16	图约束解码	不可满足核心驱动的混合搜索	Core-guided MaxSAT	https://ijcai.org/proceedings/2015/46	利用小的不可行义务集回传到整个活分支搜索，而非修改单词元概率	过去失败样本多表现为候选形成以后才可判，缺在线能合法回传的物理证书	EXTERNAL
+37-17	图约束解码	主问题与周期闭合子问题分解	Benders Decomposition	https://doi.org/10.1007/BF01386316	计算端点骨架的主问题与周期位移闭合子问题交替切割	真实3D可重建性不是当前可求对偶的线性约束，不能从子问题可行推断D4	EXTERNAL
+37-18	图约束解码	因子图和积消息	Frey–Kschischang–Loeliger	https://doi.org/10.1109/18.910572	在边与结点之间传播覆盖需求，为局部图义务给联合置信度	旧C2中覆盖是硬可行，Soft因子需外部标定；精确独立性假设不成立	EXTERNAL
+37-19	结构表示	最大公共子图认证	McSplit	https://www.ijcai.org/proceedings/2017/0099.pdf	在不像同编号但元素相同的活图上寻找可证明的公共周期片段	不同于WL键和直接片段交叉，在线搜索最坏很慢且部分骨架重合未能证明重复	EXTERNAL
+37-20	结构表示	基于关系的Gromov–Wasserstein配准	GW Graph Matching	https://arxiv.org/abs/1901.06003	用成对周期关系做节点软对齐，跨不同编号的局部图比较	和同编号Jaccard比较前缀到3D区分率；Q09模式瓶颈使重型配准缺准入信号	EXTERNAL
+37-21	结构表示	持久同调过滤下的结构指纹	Computing Persistent Homology	https://doi.org/10.1007/s00454-004-1146-y	给部分图连续加入带位移的边，追踪不同尺度同调事件作为生成特征	不能把持久图条形码差异当作三维新颖，需要等组成已验证端点对和稳定过滤定义	EXTERNAL
+37-22	Transformer模块	符号和基不变的谱位置编码	SignNet/BasisNet	https://arxiv.org/abs/2202.13013	在前缀动态图上把谱簇不变特征通过可学嵌入送入Transformer	与旧Graphormer关系偏置不同，但冻结权重没有此输入头，训练未授权	TRAIN
+37-23	Transformer模块	相对层级位置编码	Transformer-XL relative positions	https://arxiv.org/abs/1901.02860	用复用既往状态的相对位置形式允许跨图阶段独立块编码	旧地图的跨段记忆已登记；这里仅筛相对位置转换，现绝对位置权重无法无训练等价变换	TRAIN
+37-24	Transformer模块	多尺度隐式长卷积替代注意力	Hyena	https://proceedings.mlr.press/v202/poli23a.html	用门控长卷积改写作为生成主干计算，接口继续输出同C2词表	替换核心权重需训练或蒸馏，短上下文没有可援用的端到端数据	TRAIN
+37-25	Transformer模块	选择性状态空间替代KV	Mamba	https://arxiv.org/abs/2312.00752	改为按结构事件更新压缩状态，跨长前缀代替逐Token KV	区别于Hyena卷积，输入条件化状态变换无现成可迁移权重	TRAIN
+37-26	Transformer模块	神经层扩散显式传递边作用	Neural Sheaf Diffusion	https://arxiv.org/abs/2202.04579	将周期边传递变换显式接入前缀结构编码，允许异质邻接	需学习边约束映射；历史只做较简单的消息传递，不借其端点结果	TRAIN
+37-27	Transformer模块	多分支串行训练与推理图结构重参数	RepVGG	https://arxiv.org/abs/2101.03697	训练期把多支图滤波在推理期代数合成一个等价算子	已有模型不存在可折叠图支路，允许新模块训练后才可验证	TRAIN
+37-28	Transformer推理	跨初始化检查点的功能对齐后合并	Git Re-Basin	https://arxiv.org/abs/2209.04836	先按真实注意力头及FFN通道对齐，再消除跨权重提议的加载开销	排除P106直接权重平均，当前缺注意力头与残差跨层的功能对齐和损失障碍验证	EXTERNAL
+37-29	Transformer推理	多模型共享基权重的低秩执行	Punica	https://arxiv.org/abs/2310.18547	权重共同基矩阵加不同残差，为六候选中不同权重并行提供下游多样性	三检查点没有可用LoRA权重残差，截断近似须经分布及B3端点评价	EXTERNAL
+37-30	推理框架	检查点分块并行加载	ServerlessLLM	https://www.usenix.org/conference/osdi24/presentation/fu	把验证、读取、拷贝与准备GPU重叠，按真实冷进程时钟测	冻结C2和相同权重输出时只能省时，单独无法达到等预算开发数量门	EXTERNAL
+37-31	推理框架	权重无损压缩冷读	ZipNN	https://arxiv.org/abs/2411.05239	压缩权重浮点编码并实测每次冷启动解压、I/O 和校验总成本	不同于分块加载，检查点约几十MB级且本地页缓存前置，不能预估有系统净收益	EXTERNAL
+37-32	推理框架	长上下文KV分片跨设备卸载	FlexGen	https://proceedings.mlr.press/v202/sheng23a.html	在GPU、主机、SSD间按容量分配物化状态	当前单卡短上下文无显存压力，拷贝与卸载额外开销，实测峰值判无适用性	EXTERNAL
+37-33	推理框架	独立优化长短两种时钟目标	DistServe	https://arxiv.org/abs/2401.09670	把Prefill与逐Token阶段分开设置容量，以隔离激活时钟	和已暂停B3并发控制区分，多GPU拆分需未拥有的第二张卡，单卡无其关键自由度	EXTERNAL
+37-34	推理框架	激活稀疏路由的权重按需取用	PowerInfer	https://arxiv.org/abs/2312.12456	只物化部分预计激活的FFN算子，隔离CPU/GPU神经元搬运	需前缀条件稳定的稀疏可预测性，且GELU非零尾带来近似偏差，暂缺校准	EXTERNAL
+37-35	推理框架	稀疏异常权重单独编码	SpQR	https://arxiv.org/abs/2306.03078	把异常矩阵元素单独保留，其他权重以低位形式派生副本	区分旧统一精度或AWQ通道缩放，当前缺对冻结短网络C2后动作的严格校验	EXTERNAL
+37-36	推理框架	键值按不同维度无微调量化	KIVI	https://arxiv.org/abs/2402.02750	键按通道、值按词元量化，保留一段高精度活窗口	不是旧模型权重量化。当前≤416短KV很小，缺省下需证明带宽及采样偏差	EXTERNAL
+37-37	推理框架	动态稀疏KV预取	InfiniGen	https://arxiv.org/abs/2406.19703	有选择把冷KV从主机预取到GPU	当前KV驻留且不分页到CPU，机制假设缺失。禁止凭公开吞吐外推单卡D4	EXTERNAL
+37-38	推理框架	非前缀块缓存修正	CacheBlend	https://arxiv.org/abs/2405.16444	通过局部重算调和非公共片段的位移与注意力状态	与历史精确公共前缀缓存不同，当前没有固定外部RAG块；任意图片段复用是否精确未知	EXTERNAL
+37-39	推理框架	共享前缀注意力的代数拆解	Hydragen	https://arxiv.org/abs/2402.05099	把重复前缀键值的注意力分子/分母计算与每条后缀分开	不是B2的纯缓存，但当前仅6路短前缀，数量不增时只能作为与生成方法联用的组件	EXTERNAL
+37-40	推理框架	请求中状态迁移与连续服务	Llumnix	https://arxiv.org/abs/2406.03243	按队列重定位正在生成的推理状态	一张4090与固定冷进程内没有独立可迁移实例，当前投入不匹配机制	EXTERNAL
+37-41	推理框架	工作量平衡的注意力执行计划	FlashInfer	https://arxiv.org/abs/2501.01005	按实际活前缀长度对注意力工作块做均衡，不更改原掩码	和旧单步语法表CUDA加速不同，当前6路短上下文需先证明注意力在关键路径占比	EXTERNAL
+37-42	推理框架	内核图基于测量的自动调度	Ansor	https://arxiv.org/abs/2006.06762	搜索固定词表、固定步形状的算子融合和布置	自动调度属于实现级，等输出恒等使孤立机制达不到数量门；不把配置数算创新数	EXTERNAL
+37-43	推理框架	微批之间无激活拷贝的同构打包	Prepacking	https://proceedings.mlr.press/v258/zhao25e.html	在入批前把不等长提示静态打包，由段掩码保证隔离	不同于第19轮单提示并行预填，单组成六候选具有相同提示长度，缺不等长负载	EXTERNAL
+37-44	推理框架	计算图重放的设备条件节点	CUDA Conditional Graphs	https://developer.nvidia.com/blog/dynamic-control-flow-in-cuda-graphs-with-conditional-nodes/	由设备自行决定图块退活和长度终止，减少回主机调度	只改变宿主同步不改生成轨迹，端点数量必须另有机制提供，环境中没有已接入的候选	EXTERNAL
+37-45	可靠性	组条件共形风险控制	Conformal Risk Control	https://arxiv.org/abs/2208.02814	对组成分组后检验可交付风险上界，用于开发上线判定	区别于Q07点预测，但约束现有风险不能创造新轨迹；预测误差所需独立组尚缺	EXTERNAL
+37-46	可靠性	按结构语义等价类计算预测熵	Semantic Entropy	https://www.nature.com/articles/s41586-024-07421-0	对当前活图终态可能落入的等价类赋概率，并置换高风险未结束槽	不同于单Token熵开关，C2前缀不提供已获证的三维语义类，不能直接使用完成后标签	EXTERNAL
+37-47	可靠性	测试时以可证不一致衡量模型分歧	SelfCheckGPT	https://aclanthology.org/2023.emnlp-main.557/	比较六活分支已推出的结构义务，局部冲突触发不额外成品的回溯	和W31仅相似度耦合不同，前置条件是在线能证出真正冲突和明确修复动作	EXTERNAL
+37-48	可靠性	基于隐变量结构的异常统计检验	Mahalanobis Detector	https://arxiv.org/abs/1807.03888	对多层前缀隐状态计算同组成拓扑离群值，检测异常结构走向	与图键和熵诊断分开，归档没有原始隐状态及稳定估计低产出分层所需样本	EXTERNAL
+37-49	主动学习	后验互信息选状态标注	BALD	https://arxiv.org/abs/1112.5745	从未结束前缀中筛真正决策分歧的状态作离线盲标	冻结三B3槽且本轮禁止学习，不允许靠增加高精度标签调用制造收益	TRAIN
+37-50	结构评价	以置换分布检验替代固定阈值宣称	Kernel Two-Sample Test	https://jmlr.org/papers/v13/gretton12a.html	用同组成两组图核的置换差检验诊断质量分布	可做研究诊断，冻结E3/D4及正式交付门，不能作为替换评价或直接加速方法	EXTERNAL

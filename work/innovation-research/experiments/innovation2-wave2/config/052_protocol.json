@@ -1,0 +1,7 @@
+{
+  "primary_hypothesis": "A queue joined by candidate identity can release authenticated P0 and ALIGNN jobs on each valid P96 endpoint, shortening complete D4 delivery beyond equally resident but pool-barrier workers.",
+  "input": "development replay of the same two I07 emitted pools, each 16 requests, pipeline baseline source recorded by SHA",
+  "modes": ["warm P96 with original proxies", "warm P96 and two resident proxies, start scoring only after each pool closes", "warm P96 and same two resident proxies, start on each completed endpoint"],
+  "guard": "P96 statuses, CIF and structure bytes, model receipts with timing excluded, per-candidate P0/ALIGNN outputs and ordered D4 decisions agree. Failed endpoints remain in original queue.",
+  "live_gate": "same fixed workload/CPU/GPU, >10% throughput under complete live replay, at least 3 paired blocks, pre-specified bounds; engineering replay does not establish formal gate"
+}

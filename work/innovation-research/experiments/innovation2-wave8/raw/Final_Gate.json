@@ -1,0 +1,42 @@
+{
+  "outcome": "GO",
+  "blocks": [
+    "g",
+    "h",
+    "i",
+    "j",
+    "k"
+  ],
+  "requests_per_arm": 105,
+  "compositions": 35,
+  "total": {
+    "fenced": {
+      "seconds": 91.57879474000038,
+      "reasonable_unique": 77,
+      "cifs_min": 50.44835994092906
+    },
+    "shared": {
+      "seconds": 74.11057849100325,
+      "reasonable_unique": 77,
+      "cifs_min": 62.33927860326783
+    },
+    "split": {
+      "seconds": 59.31992878100027,
+      "reasonable_unique": 77,
+      "cifs_min": 77.88276376824902
+    }
+  },
+  "throughput_improvement": {
+    "fenced": {
+      "min_pct": 47.608146478912694,
+      "max_pct": 63.01230193330471,
+      "pooled_pct": 54.38116097221677
+    },
+    "shared": {
+      "min_pct": 18.62679123190909,
+      "max_pct": 33.788906117398156,
+      "pooled_pct": 24.93369431478534
+    }
+  },
+  "mask_checks": 47646
+}

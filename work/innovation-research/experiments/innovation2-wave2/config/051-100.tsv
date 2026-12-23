@@ -1,0 +1,51 @@
+id	track	name	original_method	local_experiment	historical_overlap	comparator	primary_result	reference
+51	系统	常驻重建的严格复现	Ray stateful actor	把历史 P96 常驻能力接回同一条在线链路，核对每个结构和下游选择	P95、P401 已实现常驻后端，充当本轮强基线	当前逐请求冷进程与正式审计过的常驻工作进程	实际完整交付吞吐与字节/选择一致	https://www.usenix.org/conference/osdi18/presentation/moritz
+52	系统	边完成边预测的结构流水线	Pathways asynchronous dataflow	结构达到 P96 终点即进入两个常驻代理队列，候选池封闭才调用原 D4	以 I20 的池级队列为对照，核验 P381 跨池先例	同常驻 P96 的池级评价与本级流水线	两阶段重叠与同算力合理唯一 CIF/min	https://arxiv.org/abs/2203.12533
+53	系统	代理持久化的独立消融	Ray resident model actor	P0 和 ALIGNN 分别管理生命周期，用同池比较冷进程重载和同一模型预热	ALIGNN 历史进程池已有，单独给出强对照	代理冷启动与常驻但仍按池派工	首个代理结果和稳定交付用时	https://www.usenix.org/conference/osdi18/presentation/moritz
+54	系统	代理回执与候选池的有序合并	Parsl dataflow futures	按候选身份连接两个不等速预测，保持原候选顺序与完整失败分母	I50 账本为先例，比较在线异步提交	现有池级 barrier 和等待所有 futures	故障条件无串号、D4 选择一致、完成用时	https://arxiv.org/abs/1905.02158
+55	系统	基于进程存活画像的周期重启	Serverless in the Wild warm lifetimes	用 RSS 峰值与任务数联合触发刷新，在有候选结论前初始预登记阈值	P404 记录 RSS，但需核验历史硬超时策略	无限常驻、固定 K 任务重启	长期吞吐及故障后的结果一致性	https://www.usenix.org/conference/atc20/presentation/shahrad
+56	系统	按目标族选择局部状态的重建分配	Ray actor state placement	跨池显式地址并限制每个 lane 的状态量，实测热图解析使用次数	P381 按耗时路由部分接近，需独占本地状态实测	无亲和 LPT、热状态 FIFO	完整交付墙钟、RSS、原始端点	https://www.usenix.org/conference/osdi18/presentation/moritz
+57	系统	异构核上保守的关键路径优先	HEFT upward rank	测 GPU 生成、P 核/E 核重建和代理尾部按实测服务时间排序	P381 已有预测派工，复现 HEFT，核查异构可用范围	固定 P 核、等总资源下按 CPU 工率顺序	跨池 P95、deadline D4 结果与核时	https://disco.ethz.ch/courses/fs14/seminar/paper/Jochen/4.pdf
+58	系统	候选状态集的可增量恢复	FireWorks workflow checkpoints	每完成一个不可变阶段就发布带模型与输入 SHA 的收据，复现受控进程中断	P116 有归档复算，I50 账本已有，核验端点离线重启	整池从头重跑与可追踪阶段恢复	实际丢失工作量及端点全等	https://onlinelibrary.wiley.com/doi/10.1002/cpe.3505
+59	系统	CPU 工作队列的受控重试预算	The Tail at Scale hedged systems	在同总核秒下历史高风险重建只超阈值后重试，比较按截止期终结	P383 多核调度和固定超时重叠，复现对照	固定长超时、短超时、所有重试成本	合理唯一数、P99 与失败代价	https://research.google/pubs/the-tail-at-scale/
+60	系统	审计计算按用途分层交付	FireWorks workflow provenance	验证正式 B3 与附加诊断记录可异步写入，复现实验中列出哪些计时能合法并行	P403 有预算门控，P396 lean 强前例	相同审计全部同步、当前 lean	完整耗时与全部诊断可追溯性	https://onlinelibrary.wiley.com/doi/10.1002/cpe.3505
+61	系统	精确代理结果的内容寻址	Ray immutable object store	用几何 SHA、模型 SHA、预处理配置和任务身份组成联合键，提高跨策略重复调用命中	I07 是 Transformer KV，P111 有结构指纹缓存，明确候选物性路径	同批 JSON 缓存、冷模型预测	确认严格身份复用率与失败注入	https://www.usenix.org/conference/osdi18/presentation/moritz
+62	系统	计算与文件装载的成本归因	Runtime vs Scheduler Dask overhead	同一工作队列比较 Python 导入、模型加载、CRC、日志 fsync，核验真瓶颈	I20/G01 有阶段汇总，补同操作可复核分析	现有汇总计时与更细分的真实探针	按阶段成本分布与重测偏差	https://arxiv.org/abs/2010.11105
+63	系统	多池小批的拓扑感知优先级	Pathways asynchronous pipeline	优先启动预测慢且处于前序池尾候选，比较端点早到后的完整交付	P381、I20 相邻，需直比现有最强 bounded	当前 bounded、最长任务先、估计反向关键路径	合理唯一 CIF/min 与池 P95	https://arxiv.org/abs/2203.12533
+64	系统	代理采样和重建的可抢占核预算	Parsl resource provider	同 CPU 总核数下把空闲预测核临时分给原生重建，测抢占代价	P380 研究运行时，区分固定与实际异步席位	固定分配、一次性静态调参	固定时段完成数量、无饥饿	https://arxiv.org/abs/1905.02158
+65	几何	用带宽规约审计 Stage 2 稀疏填充	Reverse Cuthill-McKee	对真实残差稀疏图做排列并保持原目标，局部实测矩阵带宽和真实回代	P396 对残差排序已有，图置换与独立数值证据	天然顺序、AMD、RCM	填充因子、回代壁钟、精确残差	https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.reverse_cuthill_mckee.html
+66	几何	AMD 作为稀疏重建求解基线	Approximate Minimum Degree	原始 Jacobian 列结构建邻接，避免单纯 LS 黑箱滥称创新	P348 稀疏并行，N14 Jacobian 相邻，需符号/数值收益	历史 B3 与同一稀疏直接解默认 COLAMD	原目标可行性、墙钟、fill 变化	https://people.engr.tamu.edu/davis/publications_files/An_Approximate_Minimum_Degree_Ordering_Algorithm.pdf
+67	几何	对称正规矩阵的稀疏符号复用	SuiteSparse symbolic/numeric separation	匹配解析图时复用符号分析，每次独立更新数值，比较跨同图多起点	P349 解析布局复用相邻，区分稀疏分解	每轮符号+数值、原 dense	首次及重访成本、实际重建精度	https://github.com/DrTimothyAldenDavis/SuiteSparse
+68	几何	有界信赖域中的迭代 LSMR 对照	LSMR	原残差配不同显式稀疏与 LinearOperator，实现并复核原目标	N14 已有 TRF，LSMR 仅作成熟强基线	TRF 默认、精确稠密 QR、相同停止规则	完整 P96 结构和求解成本	https://arxiv.org/abs/1006.0758
+69	几何	构型的周期度量条件估计	Higham one norm estimator	用真实 Jacobian 上三角估计条件数，比较训练确定的解法分层	N14 的分支诊断已有，须目标级独立	直接 cond、对角比、同一求解器无派工	条件分级准确性、最终优化非劣	https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.linalg.onenormest.html
+70	几何	用周期邻域偏差分层选择精度	ALCHEMI neighbor lists	对不改变 cutoff 的参考边集和多个精度候选做同比例压力测试	I46 精确临界判别已有，此项重点物理势邻域 API	原 NequIP 邻域、全部 FP64	力、应力、边一致性和实际精修时间	https://nvidia.github.io/nvalchemi-toolkit-ops/main/docs/userguide/about/performance.html
+71	几何	用低秩修改重用符号邻域	CHOLMOD sparse update	候选边小变化时更新局部因子，接近奇异时回退	周期图恢复和 Stage2 缓存已有，验证更新纯增量	重新分解、rank 更新、原 B3	数值残差一致和真实重建成本	https://github.com/DrTimothyAldenDavis/SuiteSparse
+72	几何	统一力/应力阈值下的无惯性预收敛	ASE optimization	按不同势能尺度估计恒定预缩放，测 force/energy 同时下降	I43 固定晶胞尺度已有，此项专注 P96 后端力归一	相同最大步／fmax 的标准 BFGS	末态匹配、力调用、候选产出	https://ase-lib.org/ase/optimize.html
+73	几何	多级搜索中的浮点区间预拒绝	Robust predicates	只用保守界拒绝不可能的数值态，剩余显式运行同解码器	I10/I46 同族，需区别为 P96 目标盒内数值可行性	原生目标全检、简单启发式	误拒为零、完整端点验证时间	https://www.cs.cmu.edu/~quake/robust.html
+74	几何	隐式稀疏尺度因子的坐标分裂	LSMR and operator preconditioning	使用层级紧凑的残差—梯度算子配对核对，对照明确阶段	Stage2 GPU 分块与 N14 都有相关先例	显式稀疏、密集向量化、无预条件	完整求解步和端点一致性	https://arxiv.org/abs/1006.0758
+75	生成	一次性调度正确的形成能符号空间	Conformal risk control	校准集合管理可预测的不安全区，合法采样仍采用冻结 C2	I09 数值安全边界，N12 有风险控制，区分可观测条件错配	约束校准、统一阈值、原冻结策略	等预算 D4 联合代理及失败率	https://arxiv.org/abs/2208.02814
+76	生成	全局上下文独立的单状态递推	RetNet recurrent interface	把冻结的 C2 前缀与轻量 retention 学生分别测，新训练排除保留组成	I12 单流压缩，差异在持续递推状态；P86 检索	同参数 Causal Attention 学生、冻结教师	质量校准与实际有效 CIF/min	https://arxiv.org/abs/2307.08621
+77	生成	局部注意力加门控循环	Griffin	保留首批属性条件，通过连续层局部注意力与递推交替	检查 P85/P91 的架构先例，I12 压缩近邻	同参数 Transformer 与单递推	同 GPU 训练预算的有效性和吞吐	https://arxiv.org/abs/2402.19427
+78	生成	面向周期跨胞词的门控线性层	Gated Linear Attention	门控响应跨胞图像符号与普通边界，对照通用 GLA	I14 双流深度不相同，查 P92 结构投影	官方 GLA 主体、同宽标准 attention	符号事件预测和独立端点质量	https://proceedings.mlr.press/v235/yang24ab
+79	生成	差分注意力对冲形成能无关前缀	Differential Transformer	测两张注意力图的差分对属性响应及重复端点影响	P90/P92 相关结构建模，先纯复现	相同宽度、同计算预算原生注意力	C2 完整生成与条件干预增益	https://www.microsoft.com/en-us/research/publication/differential-transformer/
+80	生成	卷积局部边语法头	Conformer	在同主干添加因果三词卷积并监测图边合法状态分布	P47 多 token 监督相关，I15 只查强制词	纯卷积、同参数 MLE、冻结 C2 教师	低资源下 valid、不同组成质量与耗时	https://arxiv.org/abs/2005.08100
+81	生成	动态控制任务预算的罕见事件分裂	Adaptive multilevel splitting	按条件验收难度选分裂层，保留估计权和实际形貌验证	P210 前缀引导，I16 修补相邻，偏差校验必需	相同资源的直接采样、固定层分裂	实际代理命中、偏差和唯一端点	https://inria.hal.science/inria-00070307
+82	生成	两阶段生成预算的重要性重加权	Rare event simulation	真实采样日志提供路径似然，比较自适应复用和拒采样	I11 仅共随机数、P381 调度已有	直接 Monte Carlo、统一改温度、按权校准	同实测费用下方差和真实端点	https://www.computer.org/csdl/proceedings-article/wsc/2006/04117599/12OmNB9KHu7
+83	生成	对形成能目标的后验校准	Adaptive online conformal	GPU 继续使用原模型，独立校验集使用在线误差窗作目标调节	P99/P110 校准已立项，区分测到在线覆盖	冻结条件、批温度、静态偏置	未见组成形成能命中与真实交付	https://www.jmlr.org/beta/papers/v25/22-1218.html
+84	材料	分解相同族和异族的可靠性比较	GNoME candidate stability	按公开 DFT 相图和相系分层，预登记化学家族是否 OOD	I21 重建参考凸包已有，加入可靠性的家族交叉	同质平均、同分能量排序、公开数据库	DFT 误差和覆盖面，生成材料另需同能标	https://www.nature.com/articles/s41586-023-06735-9
+85	材料	按化学家族的风险校准	Conformal prediction under shift	对仅有发表真值的合格条目按元素集合分组保留测量	I24/25 代理分歧，多组真值误校不同	普通 split conformal、未经校准原数值	组级覆盖率、区间平均跨度	https://arxiv.org/abs/2106.00170
+86	材料	代理合格后保留多样性上界	Gonzalez k-center	只在真实或代理标记足够的固定候选集做 farthest-first 与上界审计	I38 MaxMin 已有，同受限预算需证明边界	直接 D4、同窗优先分数、最强已运行 MaxMin	被隐藏的覆盖与证据明确的效率	https://www.sciencedirect.com/science/article/pii/0304397585902245
+87	材料	未覆盖相系的选择性停止	Conformal Risk Control	在可验证的已发表相系上先量化.05eV 边界误判，缺相系直接保留未决	I30 覆盖诊断先例，差异是显式拒判风险	任何相都打分、简单固定阈值	对照公示的错误稳定率和覆盖	https://arxiv.org/abs/2208.02814
+88	材料	对比时间序列参考库的穷举新颖性	GNoME public dataset	固定两个可认证快照计算同组成新颖转移并查训练摘要	I37 尚缺固定双快照，作为原计划的独立材料实验	旧本地子库、同一次完整软件环境	现有队列历史身份、未覆盖计数	https://github.com/google-deepmind/materials_discovery
+89	材料	相图决定阈值的代理可迁移性	Matbench Discovery	保留不同能量参考的常数偏置，交叉验证候选重排序是否改变物理结论	I21/I24 已有参考和代理，不混能标，明确复现真值任务	单模型误差、相系分组偏置	每族近阈值精度和已发表能量校验	https://www.nature.com/articles/s42256-025-01055-1
+90	材料	模拟起点选择的风险报告	MatterGen evaluation	比较同一真实结构的 P96/独立短弛豫后局部新颖转移	I31/I40 做过部分，要求更强快照与强真实对照	稳定有标签的固定池、仅末态	完整结构匹配转移，物理标签范围	https://www.nature.com/articles/s41586-025-08628-5
+91	材料	分批组合的最远点索引	Gonzalez k-center	跨池覆盖使用相同 StructureMatcher 严格最终验收，只改变查询顺序	I33 用 PDD 排序已有，此项先做跨 pool 索引消融	每池独立 exact，数据库共享索引	跨池准确调用、净墙钟和同集	https://www.sciencedirect.com/science/article/pii/0304397585902245
+92	材料	周期拓扑距离的去冗余压缩	PDD framework	对严格同一组成评估局部描述与 exact 同源数据的误漏界	I33/I34 已做 PDD/图，联合索引只能以独立对照推进	单 PDD、单图、StructureMatcher 全扫	给定正负覆盖下阳性漏检与总时间	https://proceedings.neurips.cc/paper_files/paper/2022/hash/9c256fa1965318b7fcb9ed104c265540-Abstract-Conference.html
+93	材料	校准候选的组内偏好损失	PLaID++	复现作者开源偏好用法，换成核验稳定和已知结构库的联合标签	I23 同组成偏好已有登记，P374 先核查，公用新基线	作者固定权重、纯 NLL、同小样本 DPO	见证能标真值的有效率和新颖性	https://github.com/andaero/PLaID
+94	训练	只给边界样本偏好权重	Advantage-weighted regression	用同成分近阈值历史结果构造权重，保存无真值的分母	I13 logits 监督和 I22 偏好干预，不能独立用代理假结论	等清单 MLE、全量加权、冻结生成器	公允训练时间、毫无代理泄漏的有效产出	https://arxiv.org/abs/1910.00177
+95	训练	检测短截取课程序列长度偏置	RetNet recurrent comparison	同预算比较保留完整前缀与固定随机截断的条件灵敏度变化	I12 训练只看短序列，前期 curriculum 已有	固定长度、动态长度、完整 CPT	稳定跨长度推理与真实性能	https://arxiv.org/abs/2307.08621
+96	训练	基于结构化拒答的概率差分	Differential Transformer	对合法但罕见的周期事件学习两路差分响应，度量配对置信区间	I13 做形成能差分，I14 深度，区分离散图响应	相同教师和温度普通 KD	冻组准确原生、结构保真和转化	https://www.microsoft.com/en-us/research/publication/differential-transformer/
+97	训练	条件分离的低秩输出更新	Gated Linear Attention	不同条件各训练低秩门并严格同 FLOPs，比较联合表达与冷启动	P79/P80 的 LoRA 与 I04 仿射分解近邻	同秩单小矩阵、冻结线性、同参数分支	多条件独立控性、GPU 训练资源	https://proceedings.mlr.press/v235/yang24ab
+98	训练	用长度加权约束序列损失	Conformer sequence modeling	按边段均衡监督避免长序列主导，保持相同训练 token 数	P30 课程与 P61 联合训练重叠，须分离长度与组成	常规每 token NLL、每序列 NLL、长度分组对照	真实质量、控制性和 loss 严格同集合	https://arxiv.org/abs/2005.08100
+99	评价	以停止时点记录固定期限产出	Dask scheduling overhead	交付时间按真实 D4 结束事件，端点失败留分母，比较两种核验口径	I50 和 P410 已有，作为独立复核脚本	原真实结论与核准的截止事件	同核验收一致和冷/热启动确认	https://arxiv.org/abs/2010.11105
+100	评价	多臂选优的按组成盲化复测	Adaptive conformal separation	跨组成安排预登记复测，公开效应保留失败和区间，把发现和验收分开	P146 冻结不参与开发，I50 有分母审计	一次性同组成选优、重复锁定强基线	可复核组成层效应与真实在线交付	https://arxiv.org/abs/2106.00170

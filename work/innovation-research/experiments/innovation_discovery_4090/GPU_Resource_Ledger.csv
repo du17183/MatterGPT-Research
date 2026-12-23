@@ -1,0 +1,16 @@
+phase,task,gpu,reserved_wall_s,gpu_h,cpu_core_s,exit_code,receipt
+B,冻结 GPU 提示适配探测,RTX4090-0,5.86,0.001627777777777778,5.82,1,baselines/gpu_system_time_prompt_probe.txt
+B,冻结 GPU 批量基线,RTX4090-0,10.02,0.0027833333333333334,10.0,0,baselines/gpu_system_time.txt
+B,连续端到端 GPU 生成,RTX4090-0,6.6,0.0018333333333333333,6.58,0,baselines/online/generation.time
+C,N01–N07 首检，共享特征及数值错误臂,RTX4090-0,7.18,0.0019944444444444445,7.159999999999999,0,pilot/lm/initial_attempt/resource.time
+C,N01–N07 修复后复核，共享特征,RTX4090-0,7.19,0.0019972222222222223,7.17,0,pilot/lm/resource.time
+C,N10 原生前缀短窗口枚举,RTX4090-0,11.79,0.0032749999999999997,11.75,0,pilot/n10/resource.time
+C,N19 真实 P96 线性化 GPU 算子,RTX4090-0,2.06,0.0005722222222222222,1.99,0,pilot/n19/resource.time
+C,N20 B2 KV 掩码配对,RTX4090-0,16.62,0.004616666666666667,16.62,0,pilot/n20/resource.time
+D,N18 compile_single,RTX4090-0,6.03,0.001675,5.93,0,pilot/n18/compile_single.time
+D,N18 single_force,RTX4090-0,8.09,0.002247222222222222,8.049999999999999,0,pilot/n18/single_force.time
+D,N18 batch_ts,RTX4090-0,11.92,0.003311111111111111,10.76,1,pilot/n18/batch_ts.time
+D,N18 compile_batch,RTX4090-0,20.02,0.005561111111111111,24.0,1,pilot/n18/compile_batch.time
+D,N18 batch_shape_probe,RTX4090-0,9.56,0.0026555555555555555,9.53,1,pilot/n18/batch_shape_probe.time
+D,N18 batch_layout_probe,RTX4090-0,12.48,0.003466666666666667,12.15,1,pilot/n18/batch_layout_probe.time
+D,N18 batch_adapter,RTX4090-0,15.02,0.004172222222222222,14.09,0,pilot/n18/batch_adapter.time

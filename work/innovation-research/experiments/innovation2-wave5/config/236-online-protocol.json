@@ -1,0 +1,20 @@
+{
+  "target_blocks": 2,
+  "targets_per_block": 8,
+  "requests_per_pool": 3,
+  "seed_base": 946230,
+  "experimental_arm": "bucket8",
+  "comparison": "host-packed and identical native C2",
+  "mode_order": [
+    "AB",
+    "BA"
+  ],
+  "completion": "from generator process startup to warm P96+proxy+D4 completion",
+  "classification": "pass if each block gains >=10% in reasonable unique CIF/min and all delivered data are equal",
+  "parity": [
+    "generated tokens",
+    "P96 CIF hashes",
+    "P0 and ALIGNN",
+    "D4 selected IDs"
+  ]
+}

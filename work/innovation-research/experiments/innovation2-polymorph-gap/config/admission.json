@@ -1,0 +1,11 @@
+{
+  "encoder": "SLICES v4.0.2 94ef8e079b69c37138159805e3c701b8df87a5d7, strategy 4, EconNN, no relaxation",
+  "native_graph": {"dupli_check": false, "graph_rank_check": true, "rng_seed": 251122},
+  "vocabulary": "Frozen 183 tokens, 415 genuine targets including EOS, max 20 addressable crystal sites",
+  "matcher": {"ltol": 0.2, "stol": 0.3, "angle_tol": 5, "primitive_cell": true, "scale": true, "attempt_supercell": false},
+  "overlap_policy": "Compare same reduced exact stoichiometry, both directions. Quarantine one-direction matches and unresolved valid comparisons. Remove a component that touches frozen val/test from B. Same exact token string across component or held-out is an additional contamination risk, not a proof of structure equality.",
+  "A_policy": "Existing grouped release with MP20 snapshot structure/label receipt and valid native sequence. Engineering label provenance and method-strict admission are separately identified. Per-property DFT task and correction are required for STRICT_METHOD_CLOSED. No external label promotion by formula or ID alone.",
+  "B_policy": "Frozen project train and original published MP20 train only. Full MP20 original val/test used for leakage audit and kept out of the external import. Admit traceable ordered CIF, native sequence, vocabulary and overlap gates. No property columns in B.",
+  "C_policy": "No training. Preserve all unlinked Alex rows and reject reasons. Keep held-out rows and duplicate aliases traceable. Labels unknown at task level remain visibly segregated.",
+  "frozen_targets": {"eform": -1.0, "gap": 2.0, "half_width_eform": 0.35, "half_width_gap": 0.35}
+}

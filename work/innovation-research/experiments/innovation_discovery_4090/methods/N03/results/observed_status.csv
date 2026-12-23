@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N03,P448,动态低秩适配,PARTIAL_OVERLAP,使用共享低秩基，按属性和组成统计动态门控,静态低秩读出,开发 NLL 相对参考 +0.0002，相对 C2 -0.0037,+0.0000 至 +0.0005,0.017 秒；共享特征另计,0.017 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,STOP_DEVELOPMENT,动态门控与静态增量相近。

@@ -1,0 +1,14 @@
+{
+  "cohorts": {
+    "a": {"weights":9301,"sample_seed":1001362,"pools":7,"order":["fenced","adaptive","shared"]},
+    "b": {"weights":9302,"sample_seed":1002362,"pools":7,"order":["adaptive","shared","fenced"]},
+    "c": {"weights":9303,"sample_seed":1003362,"pools":7,"order":["shared","fenced","adaptive"]}
+  },
+  "draws":3,
+  "resource_cores":[0,2,4,6,8,10,12,14,16],
+  "baseline": ["wave7 first-pool triggering (fenced)", "wave7 shared P96 preload plus first-pool triggering"],
+  "adaptive_budget": "six dedicated P96 lanes; borrow a ready and idle proxy lane with lower priority only after device finishes; two private escape lanes after 1.25s of broker lag, all private after 4s or a failed broker; D4 migrates to the freed device host core if not already started",
+  "scope": "fresh process launch to final D4, includes initialization, all attempts and storage; same frozen device bucket8, seeds, proxy functions, reconstruction and selection",
+  "primary": "each block must exceed each strong control by at least 10% reasonable unique CIF/min; all request identities, solver and D4 receipts must match; any no-CIF pool is retained at zero throughput in every arm",
+  "selection": "restored test reduced compositions, absent from training and all previous wave configs; validation split separately sealed for later experiments"
+}

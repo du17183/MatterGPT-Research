@@ -1,0 +1,536 @@
+{
+  "phase": "pilot",
+  "expected": 1,
+  "blocks": {
+    "pilot": {
+      "arms": {
+        "t0v0a0": {
+          "total_s": 13.296152816998074,
+          "reasonable_unique": 11,
+          "cifs_min": 49.638418652667895,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.8214872399985325,
+              "property_first": 7.648674165000557,
+              "d4_finished": 13.160252474001027
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.279469859000528,
+              "property_first": 11.329451941997831,
+              "d4_finished": 13.176580067000032
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.339700280997931,
+              "property_first": 11.856586841000535,
+              "d4_finished": 13.278349304000585
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 11.006945866000024,
+              "property_first": 11.639580340000975,
+              "d4_finished": 13.295583007999085
+            }
+          ],
+          "timeline": {
+            "logical_requests": 12,
+            "first_publication_s": 6.708279266000318,
+            "generate_exit_s": 8.541543477000232,
+            "p96_finish_s": 11.006945866000024,
+            "first_d4_s": 13.160252474001027,
+            "delivery_by_pool_s": {
+              "pool_000": 13.160252474001027,
+              "pool_001": 13.176580067000032,
+              "pool_002": 13.278349304000585,
+              "pool_003": 13.295583007999085
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 11,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.206518916998903
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 13.296152816998074
+          },
+          "d4_selected_unique": 11
+        },
+        "t1v0a0": {
+          "total_s": 13.154932330999145,
+          "reasonable_unique": 11,
+          "cifs_min": 50.17129570820617,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 7.7277374769983,
+              "property_first": 7.593725823000568,
+              "d4_finished": 13.014349345001392
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.161635866999859,
+              "property_first": 11.229056473999663,
+              "d4_finished": 13.031241226999555
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.225730901998759,
+              "property_first": 11.752320100000361,
+              "d4_finished": 13.137060058001225
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 10.814141842998652,
+              "property_first": 11.53665033300058,
+              "d4_finished": 13.15439189999961
+            }
+          ],
+          "timeline": {
+            "logical_requests": 12,
+            "first_publication_s": 6.618188395001198,
+            "generate_exit_s": 8.469339955001487,
+            "p96_finish_s": 10.814141842998652,
+            "first_d4_s": 13.014349345001392,
+            "delivery_by_pool_s": {
+              "pool_000": 13.014349345001392,
+              "pool_001": 13.031241226999555,
+              "pool_002": 13.137060058001225,
+              "pool_003": 13.15439189999961
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 11,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.152902001998882
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 13.154932330999145
+          },
+          "d4_selected_unique": 11
+        },
+        "t0v1a1": {
+          "total_s": 11.397829965997516,
+          "reasonable_unique": 11,
+          "cifs_min": 57.9057594269207,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.52048694000041,
+              "property_first": 5.380318463998265,
+              "d4_finished": 11.136862644998473
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.950662409999495,
+              "property_first": 8.980702466000366,
+              "d4_finished": 11.170267615998455
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.033439349997934,
+              "property_first": 9.499135681999178,
+              "d4_finished": 11.396967894997942
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 7.477889829999185,
+              "property_first": 9.284713244000159,
+              "d4_finished": 11.205550137998216
+            }
+          ],
+          "timeline": {
+            "logical_requests": 12,
+            "first_publication_s": 4.418153677997907,
+            "generate_exit_s": 6.201277738000499,
+            "p96_finish_s": 8.033439349997934,
+            "first_d4_s": 11.136862644998473,
+            "delivery_by_pool_s": {
+              "pool_000": 11.136862644998473,
+              "pool_001": 11.170267615998455,
+              "pool_002": 11.396967894997942,
+              "pool_003": 11.205550137998216
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 11,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {
+              "shared": 12
+            },
+            "actual_routes": {
+              "shared": 11,
+              "differs_from_dispatch": 0
+            },
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "p0-resident/worker-1/ready.json",
+                "ready": 8.40605882899763
+              },
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.372906818000047
+              },
+              {
+                "name": "alignn-resident/worker-1/ready.json",
+                "ready": 9.478976334998151
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 3.811569915000291
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.6548917820000497
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 11.397829965997516
+          },
+          "d4_selected_unique": 11
+        },
+        "t1v1a1": {
+          "total_s": 14.647584682999877,
+          "reasonable_unique": 11,
+          "cifs_min": 45.05862326681082,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.5173506869978155,
+              "property_first": 7.46455416200115,
+              "d4_finished": 10.228702156000509
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.650259940997785,
+              "property_first": 5.212113138000859,
+              "d4_finished": 10.26987666399873
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 14.167313311998441,
+              "property_first": 8.655064783000853,
+              "d4_finished": 14.646779505001177
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 7.103828692997922,
+              "property_first": 8.318838350998703,
+              "d4_finished": 10.31050025299919
+            }
+          ],
+          "timeline": {
+            "logical_requests": 12,
+            "first_publication_s": 2.804848529998708,
+            "generate_exit_s": 4.401153046001127,
+            "p96_finish_s": 14.167313311998441,
+            "first_d4_s": 10.228702156000509,
+            "delivery_by_pool_s": {
+              "pool_000": 10.228702156000509,
+              "pool_001": 10.26987666399873,
+              "pool_002": 14.646779505001177,
+              "pool_003": 10.31050025299919
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 11,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 8,
+            "routes": {
+              "shared": 12
+            },
+            "actual_routes": {
+              "shared": 11,
+              "differs_from_dispatch": 0
+            },
+            "loans": 2,
+            "readiness": [
+              {
+                "name": "p0-resident/worker-1/ready.json",
+                "ready": 7.215809814999375
+              },
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.358386728999903
+              },
+              {
+                "name": "alignn-resident/worker-1/ready.json",
+                "ready": 8.303673299000366
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.1939710740007285
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.6882991929996933
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 14.647584682999877
+          },
+          "d4_selected_unique": 11
+        },
+        "sync": {
+          "total_s": 14.843039523002517,
+          "reasonable_unique": 11,
+          "cifs_min": 44.46528616845536,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.623092516001634,
+              "property_first": 7.40705244900164,
+              "d4_finished": 10.447378439002932
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 5.755304710000928,
+              "property_first": 5.332980669001699,
+              "d4_finished": 10.486353170002985
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 14.375282699002128,
+              "property_first": 8.673625492003339,
+              "d4_finished": 14.84226365900031
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 7.226858851001452,
+              "property_first": 8.298568970003544,
+              "d4_finished": 10.52831356400202
+            }
+          ],
+          "timeline": {
+            "logical_requests": 12,
+            "first_publication_s": 2.8046736620017327,
+            "generate_exit_s": 4.624572456003079,
+            "p96_finish_s": 14.375282699002128,
+            "first_d4_s": 10.447378439002932,
+            "delivery_by_pool_s": {
+              "pool_000": 10.447378439002932,
+              "pool_001": 10.486353170002985,
+              "pool_002": 14.84226365900031,
+              "pool_003": 10.52831356400202
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 11,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 8,
+            "routes": {
+              "shared": 12
+            },
+            "actual_routes": {
+              "shared": 11,
+              "differs_from_dispatch": 0
+            },
+            "loans": 2,
+            "readiness": [
+              {
+                "name": "p0-resident/worker-1/ready.json",
+                "ready": 7.170327838000958
+              },
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.474408560003212
+              },
+              {
+                "name": "alignn-resident/worker-1/ready.json",
+                "ready": 8.322209791000205
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.184579846001725
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.6926093640031468
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+            },
+            "span_s": 14.843039523002517
+          },
+          "d4_selected_unique": 11
+        }
+      },
+      "parity": {
+        "t0v0a0": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 12,
+          "total_requests": 12,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        },
+        "t1v0a0": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 12,
+          "total_requests": 12,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        },
+        "t0v1a1": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 12,
+          "total_requests": 12,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        },
+        "sync": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 12,
+          "total_requests": 12,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        }
+      },
+      "parity_ok": true,
+      "complete": true,
+      "changes_pct": {
+        "t0v0a0": -9.22631201832399,
+        "t1v0a0": -10.190433332896976,
+        "t0v1a1": -22.186283864083446,
+        "sync": 1.3343827274778342
+      },
+      "passes": true
+    }
+  },
+  "complete": true,
+  "passes": true
+}

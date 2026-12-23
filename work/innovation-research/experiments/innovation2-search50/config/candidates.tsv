@@ -1,0 +1,51 @@
+id	track	name	change	overlap	comparator	endpoint	reference
+01	Transformer	条件正交分支预填	属性与晶系流各按自身条件和精确前缀去重再融合	P216 两流重算。普通共享前缀为已有	相同B2增量解码+普通批量因果预填+完整条件去重	配对C2逐词、实际生成墙钟、峰值内存	https://arxiv.org/abs/2402.05099
+02	Transformer	逐步复用等价分支状态	独立状态键贯穿续写，分叉只更新需要的分支	P374 G03 完整条件复用。部分状态范围不同	01仅预填复用与普通B2	配对终止、真实状态命中、生成/交付时延	https://arxiv.org/abs/2312.07104
+03	Transformer	条件前缀长度自适应派工	只在重复系数与长度足够时分支组织预填	P107、P279已有调度基线	无条件分支复用、普通批量预填	未见目标短长混合的总墙钟与P95	https://www.usenix.org/conference/osdi22/presentation/yu
+04	Transformer	条件流融合层的相加分解	将共同前缀的融合仿射写成两个分支各算一次再组合	Hydragen不涉及该权重图。原仿射分解是标准	相同分支复用加原始线性融合	配对logits误差、融合耗时、真实生成安全性	https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html
+05	Transformer	首层条件键的注意力拆分	对不依赖条件的token键值先做因果注意力，再合并单条件键	Hydragen的LSE合并是强先例	01、原始SDPA	预填与KV校验、真实续写速度	https://arxiv.org/abs/2402.05099
+06	Transformer	有限预算分支缓存重访	用模型SHA与分支输入作键，缓存复用贡献按实际命中和字节计	P216快照、P313 COW、P374 G03相邻	完全条件LRU、零复用、01请求内	交错属性扫描队列吞吐与峰值	https://arxiv.org/abs/2311.04934
+07	Transformer	分支共享前缀与私有后缀	每个条件流按独立键保存不可变前缀，后续 token 的 K/V 按请求写到独立缓存	P313 J11按全序列分页COW	立即物化与全条件前缀COW	写字节数、长尾、下一词等价性	https://arxiv.org/abs/2309.06180
+08	生成算法	跨条件的同前缀C2合法集共用	按完整token前缀核验合法集合和选择，私有随机流独立	P282状态规约缓存、J14 SIMD已有	冻结Masks、旧结构键缓存、B2	逐词合法支持、完整host同步时间与质量	https://arxiv.org/abs/2411.15100
+09	生成算法	生成状态的数值脆弱性定位	逐词用logit扰动、FP16/BF16与实际随机分位定位采样边界	J02已测合法Top1。采样和完整轨迹不同	普通低精度、全FP32、固定保守切换	相同随机带输出变化率、有效率、回退秒	https://arxiv.org/abs/2210.17323
+10	生成算法	CDF选择的充分条件验证	仅在候选集合和CDF边界可稳定判定时接受较低精度	J07 exact TopK与J02已有，须区分TopP采样	仅TopK证书、原采样、对照重算	零假接受、证明覆盖、测得耗时	https://www.cs.cmu.edu/~quake/robust.html
+11	生成算法	定点随机带反事实配对	条件变化保留每请求私有随机字，估计属性敏感度方差	P107有独立stream。M04条件干预相邻	独立随机带与共随机数	按组成重复的置信区间与误判	https://www.cs.columbia.edu/~hgs/teaching/ais/1997/StatisticalMethodsForSimulation.pdf
+12	Transformer	双路教师压缩为单流学生	压缩推理骨干，并同时监督晶系与形成能局部响应	P90组件、P260蒸馏、M04反事实已有	同参数普通蒸馏、小MLE、冻结教师	等预算有效唯一产出、控制性、推理墙钟	https://proceedings.neurips.cc/paper/2020/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf
+13	Transformer	双流分阶段敏感度蒸馏	对同一前缀的合法支持做两种条件有限差分监督	P374 M04近邻，须先审核标签可辨识	普通logit蒸馏、只学习一个分支	耗时与属性响应两条轴同时验证	https://arxiv.org/abs/1909.10351
+14	Transformer	双流动态深度的风险校准	按合法词概率质量对某流提前停止，另一流保持完整	J01浅分支失败，属于高风险复验	相同参数静态浅层、CALM、冻结模型	独立组成的合理唯一率、性质和实测Token/s	https://arxiv.org/abs/2207.07061
+15	生成算法	连续强制词的真实预填合块	冻结C2动态单例连续扩展后一次写入KV	T01有先导设想，普通jump-forward已有	逐词执行、仅静态词法压缩	C2原序列和RNG保持、全程CIF/min	https://arxiv.org/abs/2312.07104
+16	生成算法	物理失败的周期图证据定位	限定可解释的秩/分量失败，最短前缀只回滚受证据影响的事件	P370有先导。R01严格增量零，必须新证据	整条重抽、固定窗口恢复、旧证据法	真实失败复验且等预算新增合理唯一CIF	https://arxiv.org/abs/2201.11227
+17	生成算法	周期事件判定的自适应重建	触发可证明拓扑变更时才增加独立解析代价	P285/P286完整核验和边界模糊已有	冻结原生parser、局部验证	端点集合逐条等价、原生验证时间	https://arxiv.org/abs/2407.08103
+18	系统	动态长度成熟无填充解码	实现公开通用库并对比相同条件RTX4090路径	J10无成熟ragged kernel，仅逐行	FlashInfer/padded B2公平比较	固定队列真实生成和端点抽样一致性	https://arxiv.org/abs/2501.01005
+19	系统	单GPU编译条件分支路由	把确切条件索引计划保留在设备端，减少调用同步	P313 J09 PlanBuffer、B2、N20重叠	普通torch与稳定图编译对照	真实请求时间和数值一致性	https://arxiv.org/abs/2411.15100
+20	系统	速率匹配的完整在线交付	重建队列反馈只处理真实属性扫描突发，保留精确请求	P381 S01和G09已做，新增范围限条件族	最强已测staged与bounded、固定容量	固定时间实际合理唯一交付	https://www.usenix.org/conference/osdi22/presentation/yu
+21	稳定性	冻结参考相图的标签接入	同能量口径、版本锁、可分解相系才标研究hull	P117没有形成DFT凸包证据	形成能/P0、版本锁参考、相图一致性	真实候选可复算的hull覆盖和误差	https://docs.materialsproject.org/methodology/materials-methodology/thermodynamic-stability/phase-diagrams-pds
+22	稳定性	竞争相感知Transformer条件	提供低能竞争相集而非仅一个绝对形成能条件	过去形成能引导与P210反馈是强对照	冻结绝对形成能、单hull标量、竞争相条件	新组成等预算稳定唯一及库新颖	https://www.nature.com/articles/s41586-025-08628-5
+23	稳定性	同组成竞争相配对偏好	同一组成的候选匹配近凸包窗口控制训练标签	D408/D409稀缺。不能重命名旧DPO	同教师无条件DPO、只用稳定性偏好	生成质量和新颖联合，独立评价	https://arxiv.org/abs/2305.18290
+24	稳定性	双代理分歧的复核价值	将P0、ALIGNN分歧只作复核排序，对照平凡排序	D403少样本。N12未获得足够校准样本	固定D4、单代理、随机、分歧触发	独立能量或复核结果在真实预算下的收益	https://arxiv.org/abs/2308.14920
+25	稳定性	只复核近分解决策边界	用同能标hull跨模型区间决定高估一臂复核	P117 DFT预算偏大。N12、P415预算同类	固定阈值、TopK、等预算分歧臂	有限标注样本稳定率及误拒含失败	https://arxiv.org/abs/1910.12690
+26	稳定性	预算下双标签的多保真主动查询	一次便宜核验同时估稳定与后弛豫新颖的增益	P415预算已有。本项需新真实联合标签	便宜代理单目标、全部DFT实际子集、统一D4	真实新且稳定/验证分钟	https://proceedings.mlr.press/v70/kandasamy17a.html
+27	稳定性	向稳定能谷的多起点比较	区分普通初态与同模型不同精修策略稳定的末态	N13、G02分叉已有，必须加真实能标或稳定核验	冻结S/BFGS、等预算随机重启	末态稳定覆盖、结构保留与成本	https://arxiv.org/abs/cond-mat/0402136
+28	稳定性	同力阈值后检低曲率	高风险端点上仅做少量近似HVP检测鞍点，选择性回退	P362 HVP已有。端点拟鞍点回退需新证据	不检查、全检查、随机扰动	负曲率检出、复验末态、真实调用数	https://doi.org/10.1063/1.480097
+29	稳定性	离子环境键价预警	键价检查只在覆盖体系作为分层复核提示	传统指标不是原创。避免重复硬阈值稳态主张	最短周期距离、训练全局回归	同组成真复核异常检出、无假硬拒	https://doi.org/10.1107/S0108768190011041
+30	稳定性	同条件参考相失效诊断	按竞争相覆盖率与赝势/能量口径构成可信区分	恢复Alex训练结构映射不全	覆盖足和覆盖不足两类、现有相图接口	报告缺口与候选变化，合格不含未知	https://docs.materialsproject.org/changes/database-versions
+31	新颖性	松弛前后新颖的转移图谱	区别新→同原型、新→新、无匹配但评估失败	P117和P70历史小范围复评	仅末态D4、仅精修前、同参考快照	有效末态且新颖的数量、失败分母	https://www.nature.com/articles/s41586-025-08628-5
+32	新颖性	后弛豫新颖辅助Transformer	由真实配对轨迹生成“新颖留存”训练标签	P210前缀引导已失败于代理。P70定位相关	无aux、简单训练集距离头、只计前新颖	固定预算下保有新颖并达到稳定候选	https://aclanthology.org/2021.naacl-main.276/
+33	新颖性	两级结构新颖查重	同比较库利用PDD或保守不变量排序可疑候选	P111 SHA+双向匹配已有，必须超越现有近邻接口	原P65直接扫，候选内存缓存	零漏检的回归验证，实测CPU时间	https://proceedings.neurips.cc/paper_files/paper/2022/hash/9c256fa1965318b7fcb9ed104c265540-Abstract-Conference.html
+34	新颖性	周期网保留与新颖联合	验证元素着色与整数跨胞边，避免拓扑同异与晶体同异混同	P10/P105/P173 E2已有，局部结构恢复相邻	仅双向StructureMatcher、仅图签名	同组成有标注的末态查重、无误拒	https://doi.org/10.1107/S0108767303012017
+35	新颖性	局部配位相似性的连续评价	用REMatch比较过渡结构，搭配确切匹配进行属性调查	P38/P111多样性已有。历史不确定性新颖	冻结RDF及双向匹配、REMatch	在失配样本上解释物性差异，不替代E3	https://doi.org/10.1039/C6CP00415F
+36	新颖性	融合图最优传输的原型距离	结合同元素与周期图关系，区分相似配位的不同拓扑	P140 D405已有距离学习负例，先匹配效率	周期网、SOAP、冻结RDF	新候选库跨组成原型覆盖和稳定门	https://proceedings.mlr.press/v97/titouan19a.html
+37	新颖性	严格时序快照的库外评估	显式分离公开参考库、训练已校验子集及原型外	旧实验有库外。缺全量Alex身份	旧固定参考、日期锁双快照	支持的库外结论和对照集再现率	https://github.com/google-deepmind/materials_discovery/blob/main/DATASET.md
+38	新颖性	稳定区间内的主动多样选择	同稳定区间选覆盖性，避开将离群高能当奖励	D402/D409/P415同类明显，先做原子分解	冻结D4、固定质量阈值加MaxMin	真稳定区间内每池独特合格结构	https://arxiv.org/abs/2006.05078
+39	新颖性	原型分层的生成条件覆盖	对冻结同组成条件扫描后按已验证构型族统计长尾	P70已有覆盖，使用保守末态标签	同样本均匀采样、旧D4、配位族	超越同机同预算目标级覆盖	https://arxiv.org/abs/2501.16051
+40	新颖性	原型扰动的真实成对验证	在同拓扑下有界扰动晶胞/离子初值，两条流程都全松弛	N13和P117重要重叠，比较数据与评价须新	冻结起点、随机方向、规范等价表示	合理唯一且相对参考新颖的恢复率	https://arxiv.org/abs/2605.14759
+41	几何	小晶胞GPMin原势对照	用同一NequIP的真实能量和力训练局部代理并实测	Packwood已失败，GPMin有独立机制	冻结BFGS和BFGSLineSearch	势调用、真实墙钟、稳定/同族末态	https://arxiv.org/abs/1808.08588
+42	几何	BFGSLineSearch切实对照	统一力/应力阈值、日志及重试，跑独立ASE实现	现代公开强对照，本身不作原创	冻结ASE BFGS、普通L-BFGS	同NequIP势的收敛及稳定终点	https://ase-lib.org/ase/optimize.html
+43	几何	条件数感知的晶胞尺度分离	固定每原子坐标方式，只对晶胞步长/应力施加不同尺度	Pfrommer/Packwood路线，N17是Stage2预条件	统一尺度、固定Pfrommer、冻结BFGS	完整P96重建墙钟与结构/代理	https://www.sciencedirect.com/science/article/pii/S0021999196956120
+44	几何	Niggli等价胞规约后精修	严格同一晶体的整数基规约、坐标折回与重排做压力	Niggli曾作后验去重，G02显示数值分叉	直接精修、普通Niggli、元素规范排序	同晶体多表示的末态一致率和额外成本	https://doi.org/10.1107/S010876730302186X
+45	几何	精修力汇聚的浮点可复现	同模型输入采用固定加法顺序与FP64敏感边路径	B3是Stage2。P362与G02是近邻证据	原GPU/同序归约/FP64保护	同输入重复稳定率与时间	https://doi.org/10.1145/3389360
+46	几何	严格周期截断判定	接近势截断才升级数值几何，先做同输入边集配对	G08是Stage2 cutoff，NequIP边源不同	浮点默认、全FP64、保守区间谓词	分支证书、实际邻居误差与时间	https://www.cs.cmu.edu/~quake/robust.html
+47	几何	轻势热启动与原势信赖域	方向由便宜势提出，原冻结势验证非劣后接收	P362/历史多保真信赖已有，待真实后半程	固定两段、全冻结势、随机早停	真实完整重建耗时及稳定/新颖护栏	https://doi.org/10.1007/BF01197433
+48	几何	对称性约束的阶段释放	只对可信晶系短程投影，终态用原势无硬约束验证	Spglib在历史常用于检测，需与实际约束区分	冻结无约束、全程约束、分阶段释放	对称稳定、破缺样本的保留率	https://arxiv.org/abs/1808.01590
+49	系统	高价值候选的异构资源限额	按稳定性不确定性和新颖取舍安排稀缺复核时段	P381/P410/G09调度已做，不能用回放当新增	固定优先级、最强实时基线、随机预算	实测截止前稳定唯一新候选	https://www.usenix.org/conference/osdi22/presentation/yu
+50	实验方法	生成与验证的新颖性误差归因	跨路径把失败、重复、假新颖、参照不足分配到首环节	D4/P70历史已有部分归因，新增需逐候选因果对照	只看D4分数和单独成功率	合格联合产出和全部分母审计	https://pubs.rsc.org/en/content/articlehtml/2025/mh/d5mh00010f

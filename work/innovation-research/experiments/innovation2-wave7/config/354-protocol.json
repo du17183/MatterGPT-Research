@@ -1,0 +1,12 @@
+{
+  "cohorts": ["354-live-new-a.json","354-live-new-b.json"],
+  "requests_per_pool": 3,
+  "weights": [9303, 9302],
+  "sample_seeds": [987354, 987454],
+  "arm_order": [["lazy-bucket8","fenced-bucket8","lazy-host"],["lazy-host","fenced-bucket8","lazy-bucket8"]],
+  "runtime_policy": "first actual pool entering P96 starts proxy and selector preparation; P96 launches on demand; CPU and GPU affinity match across arms",
+  "relative_to_first_pool_s": {"P0":0,"ALIGNN":0.5,"D4":2},
+  "primary": "compared with lazy-bucket8, at least 10 percent improvement in reasonable unique CIFs/min in both cohorts plus exact receipts for all requests",
+  "secondary": "fenced-bucket8 vs lazy-host; lazy-bucket8 vs lazy-host",
+  "timing": "fresh process startup through frozen D4 result and _all_ pools included"
+}

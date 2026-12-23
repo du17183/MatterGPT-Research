@@ -1,0 +1,13 @@
+{
+  "targets_per_block": 12,
+  "draws_per_target": 3,
+  "gate": "Every new block must achieve >=10% reasonable unique CIF/min against both comparators with exact C2, B3, P0, ALIGNN, CIF and D4 parity",
+  "cohorts": {
+    "a": {"weights":9301,"seed":26019301,"order":["fixed","shared","fenced"]},
+    "b": {"weights":9302,"seed":26019302,"order":["shared","fenced","fixed"]},
+    "c": {"weights":9303,"seed":26019303,"order":["fenced","fixed","shared"]},
+    "d": {"weights":9303,"seed":26029303,"order":["shared","fixed","fenced"]},
+    "e": {"weights":9301,"seed":26029301,"order":["fixed","fenced","shared"]},
+    "f": {"weights":9302,"seed":26029302,"order":["fenced","shared","fixed"]}
+  }
+}

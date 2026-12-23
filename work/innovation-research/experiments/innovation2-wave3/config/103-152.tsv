@@ -1,0 +1,51 @@
+编号	方向	本地机制	对照	相关先例或首要约束
+103	Transformer 输出模块	用冻结隐状态为每个合法动作的图状态增量生成线性权重	冻结 C2、局部线性、打乱特征	Graphormer 的结构编码与 P57 节点记忆，增量在逐动作特征
+104	Transformer 输出模块	静态词表低秩残差	冻结 C2	LoRA、P256
+105	Transformer 输出模块	合法集合内共享状态加法偏置	静态低秩残差	同一 softmax 支持上公共项被抵消
+106	Transformer 输出模块	局部度数、重复边和覆盖特征的非线性头	完整非线性头、冻结 C2	Graphormer、P57
+107	Transformer 输出模块	保留结构特征分布，打乱候选动作对应关系	完整非线性头	输入信息安慰剂
+108	Transformer 输出模块	预测连通分量、重复边和独立周期环变化的非线性头	冻结 C2、局部头、打乱头	Graphormer、P57、P247/P370
+109	Transformer 输出模块	动作增量与词表低秩嵌入逐通道组合	同宽度的普通动作残差	FiLM 与动态权重
+110	Transformer 输出模块	只在端点二和位移相位开启动作头	全阶段残差、冻结 C2	阶段门控
+111	Transformer 输出模块	共享图状态条件化词表权重	同参数静态残差	FiLM、P57
+112	Transformer 输出模块	仅用局部动作特征的线性头	完整线性头	边局部信息消融
+113	Transformer 输出模块	打乱动作对位后的线性头	完整线性头	输入信息安慰剂
+114	Transformer 输出模块	仅用分量合并、图增广和环秩等特征的线性头	完整及局部线性头	全局图增量消融
+115	Transformer 输出模块	移除隐状态的常系数动作打分	上下文条件化线性头	检验学习 Transformer 隐状态的价值
+116	Transformer 输出模块	共享线性动作头加相位相关幅度	固定幅度完整线性头	阶段条件缩放
+117	AI 推理算子	同流三路 QKV 合并，两个条件流各自计算	P107 active KV	FasterTransformer 类常用融合
+118	AI 推理算子	两个条件流共享投影和 SDPA 的批维，保持参数独立	仅合并 QKV、P107 active KV	CUTLASS grouped GEMM、历史 P107
+119	AI 推理算子	高并发全流融合的性能交叉点	相同输入与 P107 active KV、仅合并 QKV	权重访问及主缓存带宽
+120	AI 推理算子	固定满行推理对抗动态 active-row 回收	P107 active KV	相同抽样下诊断批回收代价
+121	AI 推理框架	按当前并发选择分流或融合执行	独立执行、永久融合、固定阈值	PolyGraph、现有 grouped GEMM 与形状路由
+122	AI 推理框架	同一时序 KV 缓存内按存活行切换计算计划	位置一致的固定路由、永久融合	跨执行计划共享缓存语义
+123	AI 推理框架	达到低并发相位后单次紧缩有效 KV	动态逐步 gather、固定批	连续批、P107
+124	AI 推理框架	压缩代价摊销门控与换执行计划	任意阈值和永不压缩	PagedAttention、FlashInfer
+125	神经模型推理	把同流软最大和投影组合进 CUDA Graph	单步图、编译后 Eager	本地 I19、PolyGraph
+126	神经网络输出	按动作支持变化推迟静态词表头计算	稠密头、稀疏行投影	P290 I07、P313 J06
+127	神经采样	连续相同合法集合分组的 Top-P 秩序	原始 Top-K+Top-P、去排序精确采样	P313 J06、FlashInfer
+128	神经约束推理	候选位图和动态计数状态一起放 GPU	Gram2Token、P290 I08	P313 J15，已有直接近邻
+129	神经约束推理	共用覆盖数量和端点类别的文法状态商	完整 C2 缓存、排布位图	P282、Gram2Token
+130	神经约束推理	前缀状态增量只派发受影响支持位	全掩码重算	XGrammar、P282
+131	精确投机解码	训练状态相关树宽控制器	Sequoia 固定硬件表及 EAGLE-2 动态树	P33–P50 家族，缺本地训练草稿强基线
+132	精确投机解码	用可接受质量下界挑选批内统一的前瞻步数	固定步长、训练接受率控制	动态深度投机、Sequoia
+133	精确投机解码	端点事件接受后才提交相应事件的 KV 前缀	逐 token 事务提交、静态 event draft	P46、P216、P57 rollback
+134	精确投机解码	共享随机数约束下的草稿并集证书	单轨草稿和相同请求随机流	P333 前后投机复评、P313 J08、SpecInfer
+135	精确投机解码	相位敏感 n-gram 草稿缓存与无草稿回退	普通 n-gram、Suffix Automaton	NVIDIA SAEnhancer、P37 前缀数据
+136	精确投机解码	可用新节点数上界约束草稿树枝	动态树及全量验证	EAGLE-2、P313 J05
+137	AI 推理压缩	合法集误差护栏下的逐层 KV 混合位宽	KIVI、全精度和固定 bit	P313 J02/J03、第一轮 I09-I11
+138	AI 推理压缩	跨条件流共享部分位置的低秩 KV 基础	两流分开压缩、MLA	P216、第一轮 I07
+139	AI 推理压缩	低频引用按不变量保留 KV	同开销 recent-only、幅度选取	P313 J04、H2O
+140	Transformer 中间层	将因果图状态更新编译为 delta-rule 门控单元	等参数 Gated DeltaNet、纯 dense	P57 基于节点状态的 SSM
+141	Transformer 中间层	局部 attention 配合可学习跨边事件检索记忆	RetNet、P57、短滑窗、等参数 dense	第二轮 local-recurrent、P57
+142	Transformer 中间层	公共 Token Q 与双条件分离 K/V 的训练时重参数化	原双条件流、P216	P216 与第一轮 I07 强近邻
+143	Transformer 中间层	两个条件流之间的事件条件化低秩交换	无交换、随机交换、同参数全连接	P90/P92 与 wave2 split-lora
+144	Transformer 中间层	活跃边上的在线差分 attention 偏置	标准 differential、Graphormer 偏置	第二轮 diff、P127
+145	训练目标	对同一合法集的 logit 偏好以未来质量校准	ASAp、P99、P247	需真实配对反事实和端点预算
+146	训练目标	跨条件对照的因果后缀响应蒸馏	普通 KD、wave2 response-KD	历史 P225 counterfactual 与 wave2
+147	训练目标	以语法相位掩码监督辅助的在线自蒸馏	纯 C2、同样本 MLE	P225 I12/I13、P256–260
+148	生成算法	保留分布形态的逐相位 nucleus 校准	统一 p、典型采样、min-k	典型采样、P99、P195
+149	生成算法	使用可处理概率先验估计合法未来质量	一步掩码、ASAp、tractable proposal	ICML 2026 tractable proposals
+150	生成算法	条件化离散扩散的边块修补	普通 AR、仅 C2、端点图模型	P174–205、P370
+151	生成算法	利用前缀图证书驱动 SMC 重采样	普通 SMC、温度对照	Loula 等 ICLR 2025、P247
+152	生成算法	同图多视图的对象级联合似然	标准增强、ECML、规范序	P103–105 已有直接近邻

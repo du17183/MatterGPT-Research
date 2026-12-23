@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N02,P447,分阶段 FiLM,PARTIAL_OVERLAP,按照冻结 C2 阶段产生属性调制，首检在读出层,标准 FiLM，等参数分阶段对照,开发 NLL 相对参考 +0.0001，相对 C2 -0.0053,-0.0003 至 +0.0005,0.019 秒；共享特征另计,0.019 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,HOLD,分阶段相对普通 FiLM 的增量未确认。

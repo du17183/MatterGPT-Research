@@ -1,0 +1,154 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.028401706003933,
+          "valid": 22,
+          "unique": 20,
+          "joint": 17,
+          "rate": 108.80996467028511
+        },
+        "six": {
+          "seconds": 11.516779421988758,
+          "valid": 23,
+          "unique": 21,
+          "joint": 17,
+          "rate": 109.40558587015282
+        },
+        "prompt-fit": {
+          "seconds": 12.226296545006335,
+          "valid": 23,
+          "unique": 21,
+          "joint": 18,
+          "rate": 103.05655480887464
+        }
+      },
+      "paired_checks": {
+        "prompt-fit_discarded_completed_proposals": 0,
+        "prompt-fit_matched_prefixes": 48,
+        "prompt-fit_matched_unmodified": 34,
+        "prompt-fit_changed_lanes": 14,
+        "prompt-fit_changed_in_B3": 5,
+        "prompt-fit_pools_triggered": 5,
+        "prompt-fit_discarded_batch_token_slots": 0
+      },
+      "prompt_fit": {
+        "kv_copied_lanes": 8,
+        "triggered_pools": 5
+      },
+      "fixed_thr_gain_pct": -5.2875762609099315,
+      "strict_fixed_threshold": false
+    },
+    "dev-b": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.331385622004746,
+          "valid": 22,
+          "unique": 20,
+          "joint": 9,
+          "rate": 105.90055267995515
+        },
+        "six": {
+          "seconds": 11.271699452001485,
+          "valid": 22,
+          "unique": 20,
+          "joint": 9,
+          "rate": 106.4613197956515
+        },
+        "prompt-fit": {
+          "seconds": 12.163822604008601,
+          "valid": 22,
+          "unique": 21,
+          "joint": 10,
+          "rate": 103.58585791811578
+        }
+      },
+      "paired_checks": {
+        "prompt-fit_discarded_completed_proposals": 0,
+        "prompt-fit_matched_prefixes": 48,
+        "prompt-fit_matched_unmodified": 31,
+        "prompt-fit_changed_lanes": 17,
+        "prompt-fit_changed_in_B3": 6,
+        "prompt-fit_pools_triggered": 6,
+        "prompt-fit_discarded_batch_token_slots": 0
+      },
+      "prompt_fit": {
+        "kv_copied_lanes": 6,
+        "triggered_pools": 6
+      },
+      "fixed_thr_gain_pct": -2.1857249119696998,
+      "strict_fixed_threshold": false
+    },
+    "dev-c": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.630975017993478,
+          "valid": 24,
+          "unique": 17,
+          "joint": 10,
+          "rate": 87.69686104750706
+        },
+        "six": {
+          "seconds": 11.771992377005517,
+          "valid": 24,
+          "unique": 17,
+          "joint": 10,
+          "rate": 86.64633541492837
+        },
+        "prompt-fit": {
+          "seconds": 12.536583400011295,
+          "valid": 24,
+          "unique": 22,
+          "joint": 12,
+          "rate": 105.29184530442407
+        }
+      },
+      "paired_checks": {
+        "prompt-fit_discarded_completed_proposals": 0,
+        "prompt-fit_matched_prefixes": 48,
+        "prompt-fit_matched_unmodified": 33,
+        "prompt-fit_changed_lanes": 15,
+        "prompt-fit_changed_in_B3": 7,
+        "prompt-fit_pools_triggered": 5,
+        "prompt-fit_discarded_batch_token_slots": 0
+      },
+      "prompt_fit": {
+        "kv_copied_lanes": 4,
+        "triggered_pools": 5
+      },
+      "fixed_thr_gain_pct": 20.063413954332397,
+      "strict_fixed_threshold": true
+    }
+  },
+  "pooled": {
+    "fixed": {
+      "valid": 68,
+      "unique": 57,
+      "joint": 36,
+      "seconds": 33.99076234600216,
+      "rate": 100.61557211299926
+    },
+    "six": {
+      "valid": 69,
+      "unique": 58,
+      "joint": 36,
+      "seconds": 34.56047125099576,
+      "rate": 100.69307142042324
+    },
+    "prompt-fit": {
+      "valid": 69,
+      "unique": 64,
+      "joint": 40,
+      "seconds": 36.92670254902623,
+      "rate": 103.98978882291948
+    }
+  },
+  "gate": {
+    "quantity_pct": 10.344827586206895,
+    "throughput_pct": 3.2740260635525598,
+    "contextual_quality": true,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

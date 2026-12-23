@@ -1,0 +1,10 @@
+{
+ "purpose":"Separate label acquisition experiment. No rescue of H. All retrieval uses frozen B1 and its six-position signature rule. No neural training.",
+ "scope":"Transductive, known query formulas only, no evaluation coordinates used by acquisition. Replay 1000 observed structures chosen out of 4000 known formulas. Budget counts source CIFs. A 4000-reference readout is context only.",
+ "panel":"JARVIS 2021, exclude prior registered ids and reduced formulas through B15 plus B15 panels and P116 formulas, no shared chemical system with B12 clean train/validation/unopened. Only 2-5 species, reduced total <=20 and all elements in 4k formula catalog. One per element set, 512 smallest SHA256 of prefix G17B.v1/ and jid. Include unsupported stoichiometry in denominator.",
+ "roles":"one role per distinct query element. cost matrix as first task. Best stoichiometric bijection by atom-weighted mean, lexicographic tie break. g=exp(-mean/.2); w_ijr=g*exp(-element_cost/.2), chemical features only. Incompatible patterns give zero.",
+ "arms":{"Random":"8 random 1000 subsets fixed PCG64 seeds 171215-171222","FL":"sum per query maximum g","Multi":"sum per query top-arity g, divided by arity","Six":"sum per query top six g divided by six","Free":"sum per query mean of role maxima, reuse allowed","Match":"sum per query maximum matching weight of roles to distinct reference sources divided by arity","All":"4000 full data reference"},
+ "primary":"Match vs strongest alternative at 1000 observed reference structures, all 512 top6 exact bidirectional matches, also report all first and top3 rates. RNG mean used for Random. No cherry picking.",
+ "gate":"Development lead only if Match top6 >=5% relative over best strong 1000 and target-resampled 95% lower bound difference >0 vs each, top3 at least best top6 baseline top3. Formal thresholds unchanged. Otherwise STOP. No model updates or follow-on variants.",
+ "seed":171215,"draws":20000
+}

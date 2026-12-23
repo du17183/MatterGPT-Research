@@ -1,0 +1,10 @@
+{
+  "candidate": 51,
+  "scope": "reproduce the previously published/historically used resident worker in the frozen online MatterGPT chain",
+  "history": "P95 replay95 and P401-P406 audited CPU pool already reuse the decoder; CPU residency itself is an engineering baseline",
+  "development_source": "two archived I07 emitted 16-candidate queues",
+  "arms": ["per-request subprocess", "same frozen P96 worker body with one geometry workspace context per CPU lane"],
+  "resource": "same four CPU lane cores, same P0/ALIGNN/D4 and stage-overlap policy",
+  "gate": "all logical input SHA, P96 statuses, reasonable count, structure family and D4 IDs preserved; replay timing is exploratory, live randomized repetition separately verifies complete >=10% gate",
+  "seeds": "original sampling and reconstruction seeds from queue bytes"
+}

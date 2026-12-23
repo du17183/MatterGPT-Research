@@ -1,0 +1,1723 @@
+{
+  "phase": "qdiag",
+  "blocks": {
+    "q": {
+      "arms": {
+        "fixed": {
+          "total_s": 12.570133336001163,
+          "reasonable_unique": 25,
+          "cifs_min": 119.33047644800745,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 5.307600209998782,
+              "property_first": 5.222607447998598,
+              "d4_finished": 11.866254520999064
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.87245212400012,
+              "property_first": 7.620785523999075,
+              "d4_finished": 12.048164569001528
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.508731458001421,
+              "property_first": 7.730249621999974,
+              "d4_finished": 11.915553069000453
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 7.500099558998045,
+              "property_first": 8.030170600999554,
+              "d4_finished": 11.94224155700067
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 9.86863835099939,
+              "property_first": 8.973659742001473,
+              "d4_finished": 12.298695738998504
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.233349580001232,
+              "property_first": 8.20088348599893,
+              "d4_finished": 11.98087725699952
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 8.731199309000658,
+              "property_first": 8.50908409999829,
+              "d4_finished": 12.002049907998298
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 9.312559092999436,
+              "property_first": 8.783512671998324,
+              "d4_finished": 12.256772087999707
+            },
+            {
+              "pool": "pool_008",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 10.137691960000666,
+              "property_first": 9.402930814998399,
+              "d4_finished": 12.325817053999344
+            },
+            {
+              "pool": "pool_009",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 11.663478973001475,
+              "property_first": 10.991775688999041,
+              "d4_finished": 12.384992260998843
+            },
+            {
+              "pool": "pool_010",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 11.745654007001576,
+              "property_first": 11.746168884001236,
+              "d4_finished": 12.45049588999973
+            },
+            {
+              "pool": "pool_011",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 12.5044476639996,
+              "property_first": 11.376142327000707,
+              "d4_finished": 12.569433867000043
+            }
+          ],
+          "timeline": {
+            "logical_requests": 36,
+            "first_publication_s": 2.766123432000313,
+            "generate_exit_s": 6.055128872998466,
+            "p96_finish_s": 12.5044476639996,
+            "first_d4_s": 11.866254520999064,
+            "delivery_by_pool_s": {
+              "pool_000": 11.866254520999064,
+              "pool_001": 12.048164569001528,
+              "pool_002": 11.915553069000453,
+              "pool_003": 11.94224155700067,
+              "pool_004": 12.298695738998504,
+              "pool_005": 11.98087725699952,
+              "pool_006": 12.002049907998298,
+              "pool_007": 12.256772087999707,
+              "pool_008": 12.325817053999344,
+              "pool_009": 12.384992260998843,
+              "pool_010": 12.45049588999973,
+              "pool_011": 12.569433867000043
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 32,
+              "PARAMETERIZED_FAMILY": 3,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.4957313039994915
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.092235765998339
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.746795259001374
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 12.570133336001163
+          },
+          "d4_selected_unique": 25
+        },
+        "fixed-sync": {
+          "total_s": 12.572845145001338,
+          "reasonable_unique": 25,
+          "cifs_min": 119.30473832300115,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 5.150330697000754,
+              "property_first": 5.071135107998998,
+              "d4_finished": 11.917295397000998
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.79456171000129,
+              "property_first": 7.690961442000116,
+              "d4_finished": 12.092459694998979
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 6.375972837999143,
+              "property_first": 7.808627162001358,
+              "d4_finished": 11.963994219000597
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 7.333205078000901,
+              "property_first": 8.125746500998503,
+              "d4_finished": 11.989024507998693
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 9.942536086000473,
+              "property_first": 8.901142667000386,
+              "d4_finished": 12.33968051500051
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.199448308998399,
+              "property_first": 8.455418051999004,
+              "d4_finished": 12.028567116998602
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 8.583640320000995,
+              "property_first": 8.619772039000964,
+              "d4_finished": 12.047882995000691
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 9.183861149998847,
+              "property_first": 8.81091582299996,
+              "d4_finished": 12.301377117000811
+            },
+            {
+              "pool": "pool_008",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 10.078485881000233,
+              "property_first": 9.379902164000669,
+              "d4_finished": 12.367730660000234
+            },
+            {
+              "pool": "pool_009",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 11.597474515998329,
+              "property_first": 10.84020903200144,
+              "d4_finished": 12.425215380000736
+            },
+            {
+              "pool": "pool_010",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 11.622470710000925,
+              "property_first": 11.649929098999564,
+              "d4_finished": 12.444331881000835
+            },
+            {
+              "pool": "pool_011",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 12.523377985999105,
+              "property_first": 11.412525881001784,
+              "d4_finished": 12.572223946001031
+            }
+          ],
+          "timeline": {
+            "logical_requests": 36,
+            "first_publication_s": 2.751547471001686,
+            "generate_exit_s": 7.211820673001057,
+            "p96_finish_s": 12.523377985999105,
+            "first_d4_s": 11.917295397000998,
+            "delivery_by_pool_s": {
+              "pool_000": 11.917295397000998,
+              "pool_001": 12.092459694998979,
+              "pool_002": 11.963994219000597,
+              "pool_003": 11.989024507998693,
+              "pool_004": 12.33968051500051,
+              "pool_005": 12.028567116998602,
+              "pool_006": 12.047882995000691,
+              "pool_007": 12.301377117000811,
+              "pool_008": 12.367730660000234,
+              "pool_009": 12.425215380000736,
+              "pool_010": 12.444331881000835,
+              "pool_011": 12.572223946001031
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 32,
+              "PARAMETERIZED_FAMILY": 3,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.348033817001124
+              },
+              {
+                "name": "model_ready.json",
+                "ready": 2.111698709999473
+              },
+              {
+                "name": "validator_ready.json",
+                "ready": 2.7349525069985248
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 12.572845145001338
+          },
+          "d4_selected_unique": 25
+        },
+        "fixed-inline": {
+          "total_s": 15.621664859001612,
+          "reasonable_unique": 25,
+          "cifs_min": 96.02049548103452,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 7.331174669001484,
+              "property_first": 7.235180321000371,
+              "d4_finished": 15.376598477003427
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.044235347002541,
+              "property_first": 11.816451190003136,
+              "d4_finished": 15.429039142003603
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.606856459002302,
+              "property_first": 11.677760404003493,
+              "d4_finished": 15.39702619700256
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 9.601525941001455,
+              "property_first": 12.11142910900162,
+              "d4_finished": 15.408803705002356
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 12.027255625001999,
+              "property_first": 12.670734797000478,
+              "d4_finished": 15.579533322001225
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.426744414002314,
+              "property_first": 12.27303433200359,
+              "d4_finished": 15.44558354700348
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 11.300376925002638,
+              "property_first": 12.535377884003537,
+              "d4_finished": 15.455206890001136
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 11.328895366001234,
+              "property_first": 12.617118026002572,
+              "d4_finished": 15.481032451003557
+            },
+            {
+              "pool": "pool_008",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 11.669422844002838,
+              "property_first": 12.806330579001951,
+              "d4_finished": 15.56212928700188
+            },
+            {
+              "pool": "pool_009",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 15.053381493002234,
+              "property_first": 13.6704077530012,
+              "d4_finished": 15.62124374600171
+            },
+            {
+              "pool": "pool_010",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 13.962420267002017,
+              "property_first": 13.962916833002964,
+              "d4_finished": 15.589103229001921
+            },
+            {
+              "pool": "pool_011",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 14.46292344700123,
+              "property_first": 13.170989002002898,
+              "d4_finished": 15.595403945000726
+            }
+          ],
+          "timeline": {
+            "logical_requests": 36,
+            "first_publication_s": 6.5303326140019635,
+            "generate_exit_s": 10.845897070001229,
+            "p96_finish_s": 15.053381493002234,
+            "first_d4_s": 15.376598477003427,
+            "delivery_by_pool_s": {
+              "pool_000": 15.376598477003427,
+              "pool_001": 15.429039142003603,
+              "pool_002": 15.39702619700256,
+              "pool_003": 15.408803705002356,
+              "pool_004": 15.579533322001225,
+              "pool_005": 15.44558354700348,
+              "pool_006": 15.455206890001136,
+              "pool_007": 15.481032451003557,
+              "pool_008": 15.56212928700188,
+              "pool_009": 15.62124374600171,
+              "pool_010": 15.589103229001921,
+              "pool_011": 15.595403945000726
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 32,
+              "PARAMETERIZED_FAMILY": 3,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.238636306003173
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 15.621664859001612
+          },
+          "d4_selected_unique": 25
+        },
+        "shared": {
+          "total_s": 15.61861963499905,
+          "reasonable_unique": 25,
+          "cifs_min": 96.03921697655782,
+          "full": true,
+          "pools": [
+            {
+              "pool": "pool_000",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 7.382246344001032,
+              "property_first": 7.278016480999213,
+              "d4_finished": 15.378749149000214
+            },
+            {
+              "pool": "pool_001",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 9.746038620000036,
+              "property_first": 11.842881130000023,
+              "d4_finished": 15.430219859001227
+            },
+            {
+              "pool": "pool_002",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 8.646029825998994,
+              "property_first": 11.716805246000149,
+              "d4_finished": 15.398321095999563
+            },
+            {
+              "pool": "pool_003",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 9.562755602000834,
+              "property_first": 12.134589920999133,
+              "d4_finished": 15.409821811001166
+            },
+            {
+              "pool": "pool_004",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 2,
+              "unique": 2,
+              "last_p96": 12.267878663999,
+              "property_first": 12.70990397100104,
+              "d4_finished": 15.576872534998984
+            },
+            {
+              "pool": "pool_005",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 10.424367229999916,
+              "property_first": 12.408108961000835,
+              "d4_finished": 15.446539737000421
+            },
+            {
+              "pool": "pool_006",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 10.968485738001618,
+              "property_first": 12.550718631002383,
+              "d4_finished": 15.455895301001874
+            },
+            {
+              "pool": "pool_007",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 11.344183371002146,
+              "property_first": 12.632544901000074,
+              "d4_finished": 15.481181795999873
+            },
+            {
+              "pool": "pool_008",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 2,
+              "last_p96": 12.216108890999749,
+              "property_first": 12.812978724999994,
+              "d4_finished": 15.559953105999739
+            },
+            {
+              "pool": "pool_009",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 3,
+              "last_p96": 13.756907219001732,
+              "property_first": 13.280420011000388,
+              "d4_finished": 15.60250527700191
+            },
+            {
+              "pool": "pool_010",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 1,
+              "unique": 1,
+              "last_p96": 13.880314763999195,
+              "property_first": 13.880818108998938,
+              "d4_finished": 15.611894659999962
+            },
+            {
+              "pool": "pool_011",
+              "requests": 3,
+              "end_state": "DELIVERED",
+              "reasonable": 3,
+              "unique": 1,
+              "last_p96": 15.095867502001056,
+              "property_first": 13.595574775001296,
+              "d4_finished": 15.617885965999449
+            }
+          ],
+          "timeline": {
+            "logical_requests": 36,
+            "first_publication_s": 6.583191681998869,
+            "generate_exit_s": 10.951717486001144,
+            "p96_finish_s": 15.095867502001056,
+            "first_d4_s": 15.378749149000214,
+            "delivery_by_pool_s": {
+              "pool_000": 15.378749149000214,
+              "pool_001": 15.430219859001227,
+              "pool_002": 15.398321095999563,
+              "pool_003": 15.409821811001166,
+              "pool_004": 15.576872534998984,
+              "pool_005": 15.446539737000421,
+              "pool_006": 15.455895301001874,
+              "pool_007": 15.481181795999873,
+              "pool_008": 15.559953105999739,
+              "pool_009": 15.60250527700191,
+              "pool_010": 15.611894659999962,
+              "pool_011": 15.617885965999449
+            },
+            "request_statuses": {
+              "UNIQUE_CIF": 32,
+              "PARAMETERIZED_FAMILY": 3,
+              "GENERATION_FILTER": 1
+            },
+            "worker_pids": 6,
+            "routes": {},
+            "actual_routes": {},
+            "loans": 0,
+            "readiness": [
+              {
+                "name": "resident_workers/shared/ready.json",
+                "ready": 4.134856049000518
+              }
+            ],
+            "weights": {
+              "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+              "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+              "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+            },
+            "span_s": 15.61861963499905
+          },
+          "d4_selected_unique": 25
+        }
+      },
+      "parity": {
+        "fixed-sync": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 36,
+          "total_requests": 36,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        },
+        "fixed-inline": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 36,
+          "total_requests": 36,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        },
+        "shared": {
+          "new_requests": true,
+          "geometry": true,
+          "proxy": true,
+          "d4": true,
+          "geometry_request_matches": 36,
+          "total_requests": 36,
+          "optimizer_trace": true,
+          "frozen_weights": true
+        }
+      },
+      "parity_ok": true,
+      "complete": true,
+      "changes_pct": {
+        "fixed-sync": 0.02157343066846451,
+        "fixed-inline": 24.27604736905049,
+        "shared": 24.25182150030938
+      },
+      "passes": true,
+      "component_clocks": {
+        "fixed": {
+          "start_to_first_s": 2.766123432000313,
+          "first_to_last_geometry_s": 9.738324231999286,
+          "last_geometry_to_last_d4_s": 0.06568567200156394,
+          "first_native_checked_pool_s": 2.766123432000313,
+          "first_B3_start_s": 2.767185677999805,
+          "geometry_broker_ready_s": 4.4957313039994915,
+          "generation_process_finished_s": 6.055128872998466,
+          "last_B3_s": 12.5044476639996,
+          "last_D4_s": 12.570133336001163,
+          "last_pool": "pool_011",
+          "last_pool_B3_join_s": 12.5044476639996,
+          "last_pool_stages": {
+            "p0": {
+              "start_s": 12.524443790000078,
+              "active_end_s": 12.505653161999362,
+              "wrapper_end_s": 12.525400893999176
+            },
+            "alignn": {
+              "start_s": 12.524918097999034,
+              "active_end_s": 12.562846214001183,
+              "wrapper_end_s": 12.563156972999423
+            },
+            "d4": {
+              "start_s": 12.56362131700007,
+              "active_end_s": 12.569426635000127,
+              "wrapper_end_s": 12.569426635000127
+            }
+          },
+          "last_pool_dispatch_wait_s": 0.0007751029988867231,
+          "p50_geometry_queue_s": 3.5651891475008597,
+          "last_jobs": [
+            {
+              "request": "JVASP-106459-1",
+              "pool": "pool_011",
+              "core": 10,
+              "start_s": 10.143384985000012,
+              "end_s": 12.5044476639996,
+              "service_s": 2.3610626789995877
+            },
+            {
+              "request": "JVASP-106459-2",
+              "pool": "pool_011",
+              "core": 6,
+              "start_s": 11.004769340001076,
+              "end_s": 12.32979641899874,
+              "service_s": 1.325027078997664
+            },
+            {
+              "request": "JVASP-103823-0",
+              "pool": "pool_010",
+              "core": 0,
+              "start_s": 9.584968922998087,
+              "end_s": 11.745654007001576,
+              "service_s": 2.1606850840034895
+            }
+          ]
+        },
+        "fixed-sync": {
+          "start_to_first_s": 2.751547471001686,
+          "first_to_last_geometry_s": 9.771830514997419,
+          "last_geometry_to_last_d4_s": 0.04946715900223353,
+          "first_native_checked_pool_s": 2.751547471001686,
+          "first_B3_start_s": 2.752820828998665,
+          "geometry_broker_ready_s": 4.348033817001124,
+          "generation_process_finished_s": 7.211820673001057,
+          "last_B3_s": 12.523377985999105,
+          "last_D4_s": 12.572845145001338,
+          "last_pool": "pool_011",
+          "last_pool_B3_join_s": 12.523377985999105,
+          "last_pool_stages": {
+            "p0": {
+              "start_s": 12.544785729001887,
+              "active_end_s": 12.524736022001889,
+              "wrapper_end_s": 12.545689267000853
+            },
+            "alignn": {
+              "start_s": 12.545078549999744,
+              "active_end_s": 12.565829103001306,
+              "wrapper_end_s": 12.566137017998699
+            },
+            "d4": {
+              "start_s": 12.566362068999297,
+              "active_end_s": 12.572203741001431,
+              "wrapper_end_s": 12.572203741001431
+            }
+          },
+          "last_pool_dispatch_wait_s": 0.0005329659979906864,
+          "p50_geometry_queue_s": 2.9356291180010885,
+          "last_jobs": [
+            {
+              "request": "JVASP-106459-0",
+              "pool": "pool_011",
+              "core": 10,
+              "start_s": 10.10744355800125,
+              "end_s": 12.523377985999105,
+              "service_s": 2.415934427997854
+            },
+            {
+              "request": "JVASP-106459-2",
+              "pool": "pool_011",
+              "core": 6,
+              "start_s": 10.843302876000962,
+              "end_s": 12.094135047998861,
+              "service_s": 1.2508321719978994
+            },
+            {
+              "request": "JVASP-103823-0",
+              "pool": "pool_010",
+              "core": 0,
+              "start_s": 9.421715511001821,
+              "end_s": 11.622470710000925,
+              "service_s": 2.2007551989991043
+            }
+          ]
+        },
+        "fixed-inline": {
+          "start_to_first_s": 6.5303326140019635,
+          "first_to_last_geometry_s": 8.523048879000271,
+          "last_geometry_to_last_d4_s": 0.5682833659993776,
+          "first_native_checked_pool_s": 6.5303326140019635,
+          "first_B3_start_s": 6.531546939000691,
+          "geometry_broker_ready_s": 4.238636306003173,
+          "generation_process_finished_s": 10.845897070001229,
+          "last_B3_s": 15.053381493002234,
+          "last_D4_s": 15.621664859001612,
+          "last_pool": "pool_009",
+          "last_pool_B3_join_s": 15.053381493002234,
+          "last_pool_stages": {
+            "p0": {
+              "start_s": 15.595734754002478,
+              "active_end_s": 15.259363987002871,
+              "wrapper_end_s": 15.596147437001491
+            },
+            "alignn": {
+              "start_s": 15.595964370000729,
+              "active_end_s": 15.103079218002676,
+              "wrapper_end_s": 15.596554884003126
+            },
+            "d4": {
+              "start_s": 15.596692473001895,
+              "active_end_s": 15.621239150001202,
+              "wrapper_end_s": 15.621239150001202
+            }
+          },
+          "last_pool_dispatch_wait_s": 0.33732848599902354,
+          "p50_geometry_queue_s": 1.359930294998776,
+          "last_jobs": [
+            {
+              "request": "JVASP-112465-0",
+              "pool": "pool_009",
+              "core": 10,
+              "start_s": 11.304143991001183,
+              "end_s": 15.053381493002234,
+              "service_s": 3.7492375020010513
+            },
+            {
+              "request": "JVASP-106459-2",
+              "pool": "pool_011",
+              "core": 6,
+              "start_s": 13.185562494003534,
+              "end_s": 14.46292344700123,
+              "service_s": 1.2773609529976966
+            },
+            {
+              "request": "JVASP-103823-0",
+              "pool": "pool_010",
+              "core": 0,
+              "start_s": 11.660456101002637,
+              "end_s": 13.962420267002017,
+              "service_s": 2.3019641659993795
+            }
+          ]
+        },
+        "shared": {
+          "start_to_first_s": 6.583191681998869,
+          "first_to_last_geometry_s": 8.512675820002187,
+          "last_geometry_to_last_d4_s": 0.5227521329979936,
+          "first_native_checked_pool_s": 6.583191681998869,
+          "first_B3_start_s": 6.5853388930008805,
+          "geometry_broker_ready_s": 4.134856049000518,
+          "generation_process_finished_s": 10.951717486001144,
+          "last_B3_s": 15.095867502001056,
+          "last_D4_s": 15.61861963499905,
+          "last_pool": "pool_011",
+          "last_pool_B3_join_s": 15.095867502001056,
+          "last_pool_stages": {
+            "p0": {
+              "start_s": 15.612198729999363,
+              "active_end_s": 15.097342901000957,
+              "wrapper_end_s": 15.612833859002421
+            },
+            "alignn": {
+              "start_s": 15.612281230001827,
+              "active_end_s": 15.138788999000099,
+              "wrapper_end_s": 15.612813017000008
+            },
+            "d4": {
+              "start_s": 15.612903256002028,
+              "active_end_s": 15.617883417002304,
+              "wrapper_end_s": 15.617883417002304
+            }
+          },
+          "last_pool_dispatch_wait_s": 0.4741142570019292,
+          "p50_geometry_queue_s": 1.26600056299867,
+          "last_jobs": [
+            {
+              "request": "JVASP-106459-1",
+              "pool": "pool_011",
+              "core": 10,
+              "start_s": 12.578452026002196,
+              "end_s": 15.095867502001056,
+              "service_s": 2.5174154759988596
+            },
+            {
+              "request": "JVASP-106459-2",
+              "pool": "pool_011",
+              "core": 6,
+              "start_s": 13.291606441001932,
+              "end_s": 14.52887652299978,
+              "service_s": 1.237270081997849
+            },
+            {
+              "request": "JVASP-103823-0",
+              "pool": "pool_010",
+              "core": 2,
+              "start_s": 11.61274091100131,
+              "end_s": 13.880314763999195,
+              "service_s": 2.2675738529978844
+            }
+          ]
+        }
+      },
+      "time_saved": {
+        "fixed-sync": {
+          "start_to_first_s": -0.014575960998627124,
+          "first_to_last_geometry_s": 0.03350628299813252,
+          "last_geometry_to_last_d4_s": -0.016218512999330414,
+          "total_s": 0.0027118090001749806
+        },
+        "fixed-inline": {
+          "start_to_first_s": 3.7642091820016503,
+          "first_to_last_geometry_s": -1.215275352999015,
+          "last_geometry_to_last_d4_s": 0.5025976939978136,
+          "total_s": 3.051531523000449
+        },
+        "shared": {
+          "start_to_first_s": 3.817068249998556,
+          "first_to_last_geometry_s": -1.2256484119970992,
+          "last_geometry_to_last_d4_s": 0.45706646099642967,
+          "total_s": 3.0484862989978865
+        }
+      }
+    }
+  },
+  "complete": true,
+  "passes": true,
+  "totals": {
+    "fixed": {
+      "seconds": 12.570133336001163,
+      "reasonable_unique": 25,
+      "cifs_min": 119.33047644800745,
+      "d4_unique": 25
+    },
+    "fixed-sync": {
+      "seconds": 12.572845145001338,
+      "reasonable_unique": 25,
+      "cifs_min": 119.30473832300115,
+      "d4_unique": 25
+    },
+    "fixed-inline": {
+      "seconds": 15.621664859001612,
+      "reasonable_unique": 25,
+      "cifs_min": 96.02049548103452,
+      "d4_unique": 25
+    },
+    "shared": {
+      "seconds": 15.61861963499905,
+      "reasonable_unique": 25,
+      "cifs_min": 96.03921697655782,
+      "d4_unique": 25
+    }
+  },
+  "effect": {
+    "fixed-sync": {
+      "pooled_pct": 0.02157343066846451,
+      "block_bootstrap_ci_pct": [
+        0.02157343066846451,
+        0.02157343066846451
+      ],
+      "mean_timing_s": {
+        "start_to_first_s": -0.014575960998627124,
+        "first_to_last_geometry_s": 0.03350628299813252,
+        "last_geometry_to_last_d4_s": -0.016218512999330414,
+        "total_s": 0.0027118090001749806
+      }
+    },
+    "fixed-inline": {
+      "pooled_pct": 24.27604736905049,
+      "block_bootstrap_ci_pct": [
+        24.27604736905049,
+        24.27604736905049
+      ],
+      "mean_timing_s": {
+        "start_to_first_s": 3.7642091820016503,
+        "first_to_last_geometry_s": -1.215275352999015,
+        "last_geometry_to_last_d4_s": 0.5025976939978136,
+        "total_s": 3.051531523000449
+      }
+    },
+    "shared": {
+      "pooled_pct": 24.25182150030938,
+      "block_bootstrap_ci_pct": [
+        24.25182150030938,
+        24.25182150030938
+      ],
+      "mean_timing_s": {
+        "start_to_first_s": 3.817068249998556,
+        "first_to_last_geometry_s": -1.2256484119970992,
+        "last_geometry_to_last_d4_s": 0.45706646099642967,
+        "total_s": 3.0484862989978865
+      }
+    }
+  },
+  "independent_confirmation": false,
+  "Q_timeline": {
+    "cost original": {
+      "clock": {
+        "start_to_first_s": 4.932898748997104,
+        "first_to_last_geometry_s": 27.149909857002058,
+        "last_geometry_to_last_d4_s": 0.3591326050009229,
+        "first_native_checked_pool_s": 4.932898748997104,
+        "first_B3_start_s": 8.98133583699746,
+        "geometry_broker_ready_s": 8.97657450099723,
+        "generation_process_finished_s": 9.014222154997697,
+        "last_B3_s": 32.08280860599916,
+        "last_D4_s": 32.441941211000085,
+        "last_pool": "pool_007",
+        "last_pool_B3_join_s": 32.08280860599916,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 32.14427819999764,
+            "active_end_s": 32.34791933700035,
+            "wrapper_end_s": 32.34839308299706
+          },
+          "alignn": {
+            "start_s": 32.14496200699796,
+            "active_end_s": 32.16370968899719,
+            "wrapper_end_s": 32.16399245699722
+          },
+          "d4": {
+            "start_s": 32.34875160899901,
+            "active_end_s": 32.44074001300032,
+            "wrapper_end_s": 32.44074001300032
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.0008322719986608718,
+        "p50_geometry_queue_s": 17.43972419149941,
+        "last_jobs": [
+          {
+            "request": "JVASP-18739-2",
+            "pool": "pool_007",
+            "core": 6,
+            "start_s": 30.933223743999406,
+            "end_s": 32.08280860599916,
+            "service_s": 1.149584861999756
+          },
+          {
+            "request": "JVASP-18739-1",
+            "pool": "pool_007",
+            "core": 10,
+            "start_s": 30.826936645000387,
+            "end_s": 32.04564197400032,
+            "service_s": 1.2187053289999312
+          },
+          {
+            "request": "JVASP-18739-0",
+            "pool": "pool_007",
+            "core": 8,
+            "start_s": 30.82664499800012,
+            "end_s": 31.997536124999897,
+            "service_s": 1.170891126999777
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 18594.623753891,
+        "worker_sequence": 1,
+        "end": 18611.420210691,
+        "worker_pid": 99737,
+        "returncode": 0,
+        "worker_max_rss_kib": 574080,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 2,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 16.736529452002287,
+        "process_cpu_s": 16.735986397,
+        "stage_s": {
+          "get_inner_p_target": 11.822105780000129,
+          "lbfgsb": 1.3633726359985303,
+          "relax": 2.243014724001114
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "shared original": {
+      "clock": {
+        "start_to_first_s": 6.605466921999323,
+        "first_to_last_geometry_s": 8.95064364100108,
+        "last_geometry_to_last_d4_s": 0.49872597699868493,
+        "first_native_checked_pool_s": 6.605466921999323,
+        "first_B3_start_s": 6.606542885998351,
+        "geometry_broker_ready_s": 4.151935170997604,
+        "generation_process_finished_s": 11.326701112997398,
+        "last_B3_s": 15.556110563000402,
+        "last_D4_s": 16.054836539999087,
+        "last_pool": "pool_011",
+        "last_pool_B3_join_s": 15.556110563000402,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 16.04839777899906,
+            "active_end_s": 15.557966196000052,
+            "wrapper_end_s": 16.04899145499803
+          },
+          "alignn": {
+            "start_s": 16.048561495998,
+            "active_end_s": 15.597697544999392,
+            "wrapper_end_s": 16.049119913997856
+          },
+          "d4": {
+            "start_s": 16.049193844999536,
+            "active_end_s": 16.054335839999112,
+            "wrapper_end_s": 16.054335839999112
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.4514963000001444,
+        "p50_geometry_queue_s": 1.8300676649996603,
+        "last_jobs": [
+          {
+            "request": "JVASP-106459-1",
+            "pool": "pool_011",
+            "core": 10,
+            "start_s": 12.881832482999016,
+            "end_s": 15.556110563000402,
+            "service_s": 2.674278080001386
+          },
+          {
+            "request": "JVASP-106459-2",
+            "pool": "pool_011",
+            "core": 6,
+            "start_s": 13.594045313999231,
+            "end_s": 14.87993398099934,
+            "service_s": 1.2858886670001084
+          },
+          {
+            "request": "JVASP-103823-0",
+            "pool": "pool_010",
+            "core": 2,
+            "start_s": 12.144430157997704,
+            "end_s": 14.417424016999576,
+            "service_s": 2.272993859001872
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 18575.307105751,
+        "worker_sequence": 4,
+        "end": 18579.09081754,
+        "worker_pid": 99607,
+        "returncode": 0,
+        "worker_max_rss_kib": 574348,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 0,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 3.7509996269982366,
+        "process_cpu_s": 3.750280243,
+        "stage_s": {
+          "get_inner_p_target": 2.1764001000010467,
+          "lbfgsb": 0.35110594099751324,
+          "relax": 0.5381836199994723
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "cost repeat 1": {
+      "clock": {
+        "start_to_first_s": 3.3606435149995377,
+        "first_to_last_geometry_s": 13.701304411999445,
+        "last_geometry_to_last_d4_s": 0.07326145899787662,
+        "first_native_checked_pool_s": 3.3606435149995377,
+        "first_B3_start_s": 5.482745523997437,
+        "geometry_broker_ready_s": 5.469445171998814,
+        "generation_process_finished_s": 6.723045628998079,
+        "last_B3_s": 17.061947926998982,
+        "last_D4_s": 17.13520938599686,
+        "last_pool": "pool_000",
+        "last_pool_B3_join_s": 17.061947926998982,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 17.084164425999916,
+            "active_end_s": 17.108276338996802,
+            "wrapper_end_s": 17.10855654199986
+          },
+          "alignn": {
+            "start_s": 17.084643957998196,
+            "active_end_s": 17.09206804399946,
+            "wrapper_end_s": 17.092278390999127
+          },
+          "d4": {
+            "start_s": 17.108737157999713,
+            "active_end_s": 17.134296395997808,
+            "wrapper_end_s": 17.134296395997808
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.0004608190029102843,
+        "p50_geometry_queue_s": 8.751126127499447,
+        "last_jobs": [
+          {
+            "request": "JVASP-115540-2",
+            "pool": "pool_000",
+            "core": 12,
+            "start_s": 14.12333628599663,
+            "end_s": 17.061947926998982,
+            "service_s": 2.9386116410023533
+          },
+          {
+            "request": "JVASP-115540-0",
+            "pool": "pool_000",
+            "core": 4,
+            "start_s": 16.062076700000034,
+            "end_s": 16.84861505999652,
+            "service_s": 0.7865383599964844
+          },
+          {
+            "request": "JVASP-18739-2",
+            "pool": "pool_007",
+            "core": 0,
+            "start_s": 15.855117752998922,
+            "end_s": 16.60741094900004,
+            "service_s": 0.7522931960011192
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 18763.790809993,
+        "worker_sequence": 1,
+        "end": 18770.424484121,
+        "worker_pid": 101781,
+        "returncode": 0,
+        "worker_max_rss_kib": 573720,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 0,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 6.6012386360016535,
+        "process_cpu_s": 6.600572096,
+        "stage_s": {
+          "get_inner_p_target": 4.093442998997489,
+          "lbfgsb": 0.6827485199974035,
+          "relax": 1.1286600880011974
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "cost repeat 2": {
+      "clock": {
+        "start_to_first_s": 3.184505064997211,
+        "first_to_last_geometry_s": 13.42977707600221,
+        "last_geometry_to_last_d4_s": 0.1890460089998669,
+        "first_native_checked_pool_s": 3.184505064997211,
+        "first_B3_start_s": 5.315805473997898,
+        "geometry_broker_ready_s": 5.294777999999496,
+        "generation_process_finished_s": 6.63930500999777,
+        "last_B3_s": 16.61428214099942,
+        "last_D4_s": 16.803328149999288,
+        "last_pool": "pool_000",
+        "last_pool_B3_join_s": 16.61428214099942,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 16.776121117000002,
+            "active_end_s": 16.760128414000064,
+            "wrapper_end_s": 16.777119810998556
+          },
+          "alignn": {
+            "start_s": 16.776292707996618,
+            "active_end_s": 16.6464797669978,
+            "wrapper_end_s": 16.777025035997212
+          },
+          "d4": {
+            "start_s": 16.777209412997763,
+            "active_end_s": 16.802687461997266,
+            "wrapper_end_s": 16.802687461997266
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.01708099899769877,
+        "p50_geometry_queue_s": 8.268330745500862,
+        "last_jobs": [
+          {
+            "request": "JVASP-115540-2",
+            "pool": "pool_000",
+            "core": 12,
+            "start_s": 12.6454972979991,
+            "end_s": 16.61428214099942,
+            "service_s": 3.9687848430003214
+          },
+          {
+            "request": "JVASP-18739-1",
+            "pool": "pool_007",
+            "core": 14,
+            "start_s": 15.431669052999496,
+            "end_s": 16.45443551399876,
+            "service_s": 1.0227664609992644
+          },
+          {
+            "request": "JVASP-18739-2",
+            "pool": "pool_007",
+            "core": 6,
+            "start_s": 15.639218947999325,
+            "end_s": 16.35301377599899,
+            "service_s": 0.7137948279996635
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 18784.31855873,
+        "worker_sequence": 1,
+        "end": 18790.407991681,
+        "worker_pid": 101926,
+        "returncode": 0,
+        "worker_max_rss_kib": 573928,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 0,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 6.056754089000606,
+        "process_cpu_s": 6.056072644,
+        "stage_s": {
+          "get_inner_p_target": 3.591610696999851,
+          "lbfgsb": 0.6615799040009733,
+          "relax": 1.1144918440004403
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "fixed": {
+      "clock": {
+        "start_to_first_s": 2.766123432000313,
+        "first_to_last_geometry_s": 9.738324231999286,
+        "last_geometry_to_last_d4_s": 0.06568567200156394,
+        "first_native_checked_pool_s": 2.766123432000313,
+        "first_B3_start_s": 2.767185677999805,
+        "geometry_broker_ready_s": 4.4957313039994915,
+        "generation_process_finished_s": 6.055128872998466,
+        "last_B3_s": 12.5044476639996,
+        "last_D4_s": 12.570133336001163,
+        "last_pool": "pool_011",
+        "last_pool_B3_join_s": 12.5044476639996,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 12.524443790000078,
+            "active_end_s": 12.505653161999362,
+            "wrapper_end_s": 12.525400893999176
+          },
+          "alignn": {
+            "start_s": 12.524918097999034,
+            "active_end_s": 12.562846214001183,
+            "wrapper_end_s": 12.563156972999423
+          },
+          "d4": {
+            "start_s": 12.56362131700007,
+            "active_end_s": 12.569426635000127,
+            "wrapper_end_s": 12.569426635000127
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.0007751029988867231,
+        "p50_geometry_queue_s": 3.5651891475008597,
+        "last_jobs": [
+          {
+            "request": "JVASP-106459-1",
+            "pool": "pool_011",
+            "core": 10,
+            "start_s": 10.143384985000012,
+            "end_s": 12.5044476639996,
+            "service_s": 2.3610626789995877
+          },
+          {
+            "request": "JVASP-106459-2",
+            "pool": "pool_011",
+            "core": 6,
+            "start_s": 11.004769340001076,
+            "end_s": 12.32979641899874,
+            "service_s": 1.325027078997664
+          },
+          {
+            "request": "JVASP-103823-0",
+            "pool": "pool_010",
+            "core": 0,
+            "start_s": 9.584968922998087,
+            "end_s": 11.745654007001576,
+            "service_s": 2.1606850840034895
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 19319.944808899,
+        "worker_sequence": 4,
+        "end": 19323.301131744,
+        "worker_pid": 103488,
+        "returncode": 0,
+        "worker_max_rss_kib": 576128,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 4,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 3.3339552549987275,
+        "process_cpu_s": 3.333927269,
+        "stage_s": {
+          "get_inner_p_target": 1.9831459380002343,
+          "lbfgsb": 0.35218645200075116,
+          "relax": 0.5298986179986969
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "fixed-sync": {
+      "clock": {
+        "start_to_first_s": 2.751547471001686,
+        "first_to_last_geometry_s": 9.771830514997419,
+        "last_geometry_to_last_d4_s": 0.04946715900223353,
+        "first_native_checked_pool_s": 2.751547471001686,
+        "first_B3_start_s": 2.752820828998665,
+        "geometry_broker_ready_s": 4.348033817001124,
+        "generation_process_finished_s": 7.211820673001057,
+        "last_B3_s": 12.523377985999105,
+        "last_D4_s": 12.572845145001338,
+        "last_pool": "pool_011",
+        "last_pool_B3_join_s": 12.523377985999105,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 12.544785729001887,
+            "active_end_s": 12.524736022001889,
+            "wrapper_end_s": 12.545689267000853
+          },
+          "alignn": {
+            "start_s": 12.545078549999744,
+            "active_end_s": 12.565829103001306,
+            "wrapper_end_s": 12.566137017998699
+          },
+          "d4": {
+            "start_s": 12.566362068999297,
+            "active_end_s": 12.572203741001431,
+            "wrapper_end_s": 12.572203741001431
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.0005329659979906864,
+        "p50_geometry_queue_s": 2.9356291180010885,
+        "last_jobs": [
+          {
+            "request": "JVASP-106459-0",
+            "pool": "pool_011",
+            "core": 10,
+            "start_s": 10.10744355800125,
+            "end_s": 12.523377985999105,
+            "service_s": 2.415934427997854
+          },
+          {
+            "request": "JVASP-106459-2",
+            "pool": "pool_011",
+            "core": 6,
+            "start_s": 10.843302876000962,
+            "end_s": 12.094135047998861,
+            "service_s": 1.2508321719978994
+          },
+          {
+            "request": "JVASP-103823-0",
+            "pool": "pool_010",
+            "core": 0,
+            "start_s": 9.421715511001821,
+            "end_s": 11.622470710000925,
+            "service_s": 2.2007551989991043
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 19334.931254381,
+        "worker_sequence": 4,
+        "end": 19338.449412046,
+        "worker_pid": 103647,
+        "returncode": 0,
+        "worker_max_rss_kib": 575700,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 2,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 3.4953126890031854,
+        "process_cpu_s": 3.495298306,
+        "stage_s": {
+          "get_inner_p_target": 2.1105710979973082,
+          "lbfgsb": 0.365837425000791,
+          "relax": 0.5218673859999399
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "fixed-inline": {
+      "clock": {
+        "start_to_first_s": 6.5303326140019635,
+        "first_to_last_geometry_s": 8.523048879000271,
+        "last_geometry_to_last_d4_s": 0.5682833659993776,
+        "first_native_checked_pool_s": 6.5303326140019635,
+        "first_B3_start_s": 6.531546939000691,
+        "geometry_broker_ready_s": 4.238636306003173,
+        "generation_process_finished_s": 10.845897070001229,
+        "last_B3_s": 15.053381493002234,
+        "last_D4_s": 15.621664859001612,
+        "last_pool": "pool_009",
+        "last_pool_B3_join_s": 15.053381493002234,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 15.595734754002478,
+            "active_end_s": 15.259363987002871,
+            "wrapper_end_s": 15.596147437001491
+          },
+          "alignn": {
+            "start_s": 15.595964370000729,
+            "active_end_s": 15.103079218002676,
+            "wrapper_end_s": 15.596554884003126
+          },
+          "d4": {
+            "start_s": 15.596692473001895,
+            "active_end_s": 15.621239150001202,
+            "wrapper_end_s": 15.621239150001202
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.33732848599902354,
+        "p50_geometry_queue_s": 1.359930294998776,
+        "last_jobs": [
+          {
+            "request": "JVASP-112465-0",
+            "pool": "pool_009",
+            "core": 10,
+            "start_s": 11.304143991001183,
+            "end_s": 15.053381493002234,
+            "service_s": 3.7492375020010513
+          },
+          {
+            "request": "JVASP-106459-2",
+            "pool": "pool_011",
+            "core": 6,
+            "start_s": 13.185562494003534,
+            "end_s": 14.46292344700123,
+            "service_s": 1.2773609529976966
+          },
+          {
+            "request": "JVASP-103823-0",
+            "pool": "pool_010",
+            "core": 0,
+            "start_s": 11.660456101002637,
+            "end_s": 13.962420267002017,
+            "service_s": 2.3019641659993795
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 19352.356189466,
+        "worker_sequence": 2,
+        "end": 19355.659068318,
+        "worker_pid": 103808,
+        "returncode": 0,
+        "worker_max_rss_kib": 575160,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 8,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 3.280420822000451,
+        "process_cpu_s": 3.28004947,
+        "stage_s": {
+          "get_inner_p_target": 1.9371131660009269,
+          "lbfgsb": 0.3457006659991748,
+          "relax": 0.5178096439994988
+        },
+        "b3_evaluations": 10976
+      }
+    },
+    "shared": {
+      "clock": {
+        "start_to_first_s": 6.583191681998869,
+        "first_to_last_geometry_s": 8.512675820002187,
+        "last_geometry_to_last_d4_s": 0.5227521329979936,
+        "first_native_checked_pool_s": 6.583191681998869,
+        "first_B3_start_s": 6.5853388930008805,
+        "geometry_broker_ready_s": 4.134856049000518,
+        "generation_process_finished_s": 10.951717486001144,
+        "last_B3_s": 15.095867502001056,
+        "last_D4_s": 15.61861963499905,
+        "last_pool": "pool_011",
+        "last_pool_B3_join_s": 15.095867502001056,
+        "last_pool_stages": {
+          "p0": {
+            "start_s": 15.612198729999363,
+            "active_end_s": 15.097342901000957,
+            "wrapper_end_s": 15.612833859002421
+          },
+          "alignn": {
+            "start_s": 15.612281230001827,
+            "active_end_s": 15.138788999000099,
+            "wrapper_end_s": 15.612813017000008
+          },
+          "d4": {
+            "start_s": 15.612903256002028,
+            "active_end_s": 15.617883417002304,
+            "wrapper_end_s": 15.617883417002304
+          }
+        },
+        "last_pool_dispatch_wait_s": 0.4741142570019292,
+        "p50_geometry_queue_s": 1.26600056299867,
+        "last_jobs": [
+          {
+            "request": "JVASP-106459-1",
+            "pool": "pool_011",
+            "core": 10,
+            "start_s": 12.578452026002196,
+            "end_s": 15.095867502001056,
+            "service_s": 2.5174154759988596
+          },
+          {
+            "request": "JVASP-106459-2",
+            "pool": "pool_011",
+            "core": 6,
+            "start_s": 13.291606441001932,
+            "end_s": 14.52887652299978,
+            "service_s": 1.237270081997849
+          },
+          {
+            "request": "JVASP-103823-0",
+            "pool": "pool_010",
+            "core": 2,
+            "start_s": 11.61274091100131,
+            "end_s": 13.880314763999195,
+            "service_s": 2.2675738529978844
+          }
+        ]
+      },
+      "heavy_request": {
+        "start": 19370.688058373,
+        "worker_sequence": 4,
+        "end": 19374.125883773,
+        "worker_pid": 103980,
+        "returncode": 0,
+        "worker_max_rss_kib": 574352,
+        "worker_error": null,
+        "request": "JVASP-119472-2",
+        "pool": "pool_004",
+        "cpu_core": 0,
+        "outcome": "UNIQUE_CIF",
+        "full_wall_s": 3.415904875000706,
+        "process_cpu_s": 3.4154057669999998,
+        "stage_s": {
+          "get_inner_p_target": 2.0490127539997047,
+          "lbfgsb": 0.3531036200001836,
+          "relax": 0.5447743210024782
+        },
+        "b3_evaluations": 10976
+      }
+    }
+  }
+}

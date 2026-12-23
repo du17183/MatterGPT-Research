@@ -1,0 +1,10 @@
+编号	改动	验证范围	证据
+353	不同提示长度的绝对位置 C2 批处理	4090 开发、独立完整交付、常驻强对照	reports/grouped.md
+354	首池到达时触发代理和选择器驻留	两组新组成，三臂完整交付	reports/systems.md
+355	完成池移出，精确迁移现存行及 KV 前缀	两组 GPU 常驻强对照，四次交替随机带	reports/grouped.md
+356	首个有效 CIF 的交付对照	两组新组成，三臂独立完整交付	reports/systems.md
+357	图代价预测与下游池依赖的几何队列	两组持出、匹配固定 P96 和 GPU 资源	reports/schedule.md
+358	只预加载代理和 D4	356 的强对照已实测，预置的新确认因跨块信号不足未运行	reports/systems.md
+359	单次 CPU 模型装载与继承上下文	两组新组成，匹配全部执行进程和结果	reports/shared_geometry.md
+360	共享单次装载与选择性按阶段提前准备	两组新组成，三臂独立完整交付	reports/shared_geometry.md
+361	冷启动时按需捕获较窄图并压缩	两组独立 RTX 4090 全链对照	reports/grouped.md

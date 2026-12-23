@@ -1,0 +1,5 @@
+# 历史核查
+
+PARTIAL_OVERLAP
+
+P28 FUDGE/MBR，P195–P199 属性条件扩散相关。

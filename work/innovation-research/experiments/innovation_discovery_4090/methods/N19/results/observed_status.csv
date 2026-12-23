@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N19,P464,GPU 混合精度批量优化,PARTIAL_OVERLAP,FP64 原目标和分支核验，失败计入回退,RTX4090 FP32 解算和 FP64 检查/回退,B128 0.87 → 1.80 ms；回退 640/640,—,2.06 秒,1.990 核秒,6 个真实线性化；FP64 正规方程残差,STOP_PILOT,当前护栏下回退抵消 FP32 优势，完整 P96 未运行。

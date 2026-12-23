@@ -1,0 +1,119 @@
+{
+  "passing_groups": 3,
+  "formal_pass": false,
+  "cohort": {
+    "fixed": {
+      "valid": 122,
+      "unique": 112,
+      "joint": 70,
+      "seconds": 67.63852470899292,
+      "rate": 99.35166429061009
+    },
+    "six": {
+      "valid": 139,
+      "unique": 128,
+      "joint": 79,
+      "seconds": 70.57980571399094,
+      "rate": 108.81299434460762
+    },
+    "edit": {
+      "valid": 139,
+      "unique": 130,
+      "joint": 81,
+      "seconds": 71.58699603099376,
+      "rate": 108.95833646411104
+    }
+  },
+  "groups": {
+    "formal-a": {
+      "comparison": {
+        "fixed": {
+          "count_pct": 29.41176470588236,
+          "throughput_pct": 22.607447959647196
+        },
+        "six": {
+          "count_pct": 0.0,
+          "throughput_pct": -0.04966855973117523
+        }
+      },
+      "slots_required": 20,
+      "max_full_delivery_seconds": 14.130116645134684,
+      "passed": true
+    },
+    "formal-b": {
+      "comparison": {
+        "fixed": {
+          "count_pct": 22.222222222222232,
+          "throughput_pct": 10.615860923018339
+        },
+        "six": {
+          "count_pct": 0.0,
+          "throughput_pct": 0.298421026800777
+        }
+      },
+      "slots_required": 22,
+      "max_full_delivery_seconds": 13.37357841211611,
+      "passed": true
+    },
+    "formal-c": {
+      "comparison": {
+        "fixed": {
+          "count_pct": 4.545454545454541,
+          "throughput_pct": 0.7895552057293864
+        },
+        "six": {
+          "count_pct": 0.0,
+          "throughput_pct": -1.3220097971025635
+        }
+      },
+      "slots_required": 26,
+      "max_full_delivery_seconds": 12.385064727272683,
+      "passed": false
+    },
+    "formal-d": {
+      "comparison": {
+        "fixed": {
+          "count_pct": 15.789473684210531,
+          "throughput_pct": 9.651236499872805
+        },
+        "six": {
+          "count_pct": 0.0,
+          "throughput_pct": 0.661584606113963
+        }
+      },
+      "slots_required": 23,
+      "max_full_delivery_seconds": 13.827131710619035,
+      "passed": false
+    },
+    "formal-e": {
+      "comparison": {
+        "fixed": {
+          "count_pct": 25.0,
+          "throughput_pct": 13.598376489805354
+        },
+        "six": {
+          "count_pct": 11.111111111111116,
+          "throughput_pct": 1.4482460504711359
+        }
+      },
+      "slots_required": 20,
+      "max_full_delivery_seconds": 13.825085049551985,
+      "passed": true
+    },
+    "formal-f": {
+      "comparison": {
+        "fixed": {
+          "count_pct": 5.000000000000004,
+          "throughput_pct": 4.781283823367399
+        },
+        "six": {
+          "count_pct": 0.0,
+          "throughput_pct": 0.17821294405986343
+        }
+      },
+      "slots_required": 23,
+      "max_full_delivery_seconds": 11.921247416720938,
+      "passed": false
+    }
+  }
+}

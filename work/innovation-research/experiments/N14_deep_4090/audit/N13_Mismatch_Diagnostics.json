@@ -1,0 +1,140 @@
+{
+  "b3": {
+    "initial_identical_to_B3": true,
+    "initial_f": 346.29483102043804,
+    "optimizer_f": 259.5574708525688,
+    "x_difference_norm": null,
+    "native_topology_certificate": "056c1fbb5b80458b5ab1162bef61a816566b7eb1cf90fa281f0ec7ec6517d54d",
+    "relax_converged": false,
+    "b3_match_before": true,
+    "b3_match_after": true,
+    "loose_match_after": true,
+    "pre": {
+      "lattice_abc": [
+        4.369189062762244,
+        4.560236996482647,
+        4.310959327504029
+      ],
+      "lattice_angles": [
+        87.0168397425378,
+        90.48869743504852,
+        99.4328020195509
+      ],
+      "volume": 84.61763367862734,
+      "min_dist": 1.4090585165486533,
+      "sg": "P1"
+    },
+    "post": {
+      "lattice_abc": [
+        12.12462697,
+        4.30706394,
+        18.33772893
+      ],
+      "lattice_angles": [
+        95.70681829,
+        43.65688182000002,
+        61.402951490000014
+      ],
+      "volume": 393.33361129353693,
+      "min_dist": 1.101052287657513,
+      "sg": "P1"
+    },
+    "proxy": {}
+  },
+  "trf_jac": {
+    "initial_identical_to_B3": true,
+    "initial_f": 346.29483102043804,
+    "optimizer_f": 259.5574711784297,
+    "x_difference_norm": 0.00035329181695634257,
+    "native_topology_certificate": "056c1fbb5b80458b5ab1162bef61a816566b7eb1cf90fa281f0ec7ec6517d54d",
+    "relax_converged": false,
+    "b3_match_before": true,
+    "b3_match_after": false,
+    "loose_match_after": false,
+    "pre": {
+      "lattice_abc": [
+        4.369189062762245,
+        4.560236996482647,
+        4.310959327504029
+      ],
+      "lattice_angles": [
+        87.0168397425378,
+        90.48869743504852,
+        99.4328020195509
+      ],
+      "volume": 84.61763367862736,
+      "min_dist": 1.409032312564646,
+      "sg": "P1"
+    },
+    "post": {
+      "lattice_abc": [
+        26.147643590000005,
+        17.71043141,
+        4.20633435
+      ],
+      "lattice_angles": [
+        125.40921468,
+        125.75813114,
+        13.987677570000022
+      ],
+      "volume": 381.31469627891767,
+      "min_dist": 1.1157938862061054,
+      "sg": "P1"
+    },
+    "proxy": {
+      "case": "ext-mc3d-4894fc23-f636-4cb1-91c3-386f48d06726",
+      "arm": "trf_jac",
+      "diff_P0_eV_per_atom": "0.8520564898807841",
+      "diff_ALIGNN_eform_eV_per_atom": "0.46923208236694336",
+      "diff_ALIGNN_gap_eV": "-0.9751564264297485"
+    }
+  },
+  "guarded": {
+    "initial_identical_to_B3": true,
+    "initial_f": 346.29483102043804,
+    "optimizer_f": 259.55747063692127,
+    "x_difference_norm": 9.291625814762665e-05,
+    "native_topology_certificate": "056c1fbb5b80458b5ab1162bef61a816566b7eb1cf90fa281f0ec7ec6517d54d",
+    "relax_converged": null,
+    "b3_match_before": true,
+    "b3_match_after": false,
+    "loose_match_after": false,
+    "pre": {
+      "lattice_abc": [
+        4.369189062762244,
+        4.560236996482647,
+        4.310959327504029
+      ],
+      "lattice_angles": [
+        87.0168397425378,
+        90.48869743504852,
+        99.4328020195509
+      ],
+      "volume": 84.61763367862734,
+      "min_dist": 1.4090390824441148,
+      "sg": "P1"
+    },
+    "post": {
+      "lattice_abc": [
+        6.71487901,
+        6.49498077,
+        6.90926476
+      ],
+      "lattice_angles": [
+        64.75150941,
+        87.45866599,
+        67.75742001
+      ],
+      "volume": 249.7851441444092,
+      "min_dist": 1.1153219444554359,
+      "sg": "P1"
+    },
+    "proxy": {
+      "case": "ext-mc3d-4894fc23-f636-4cb1-91c3-386f48d06726",
+      "arm": "guarded",
+      "diff_P0_eV_per_atom": "0.8388422846200019",
+      "diff_ALIGNN_eform_eV_per_atom": "0.5333821773529053",
+      "diff_ALIGNN_gap_eV": "-1.991741418838501"
+    }
+  }
+}

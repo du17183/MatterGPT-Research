@@ -1,0 +1,12 @@
+mode,requests,wall_s,converged,fallback,peak_bytes,criterion
+cpu_bfgs_1,32,10.40623187899996,32,3,,
+cpu_bfgs_4,32,8.181827258000112,32,3,,
+gpu_single_1,32,13.489199525999993,32,6,29758464,
+fixed_masked_8,32,6.231799339999952,32,6,74925056,
+compact_8,32,6.143320490000178,32,6,74925056,
+fifo_refill_8,32,5.9148840329999075,32,6,74925056,
+bucket_refill_8,32,5.761698003999982,32,6,44823552,
+fixed_masked_16,32,5.5554675190001035,31,6,86949376,
+bucket_refill_16,32,5.509660739000083,32,6,59798528,
+torchsim_cell_fire_auto_False,32,1.244225140999788,31,,119860736,TorchSim FIRE force and cell force
+torchsim_cell_fire_auto_True,32,7.311673536999933,31,,21092738560,TorchSim FIRE force and cell force

@@ -1,0 +1,17 @@
+{
+  "pilot_per_target": 4,
+  "targets": 20,
+  "blocks": 2,
+  "budget_per_block": 60,
+  "min_total_per_target": 5,
+  "max_total_per_target": 8,
+  "generator_seed": 9302,
+  "pilot_tape": 960253,
+  "second_tape": 961253,
+  "strong_comparators": [
+    "uniform",
+    "gt"
+  ],
+  "primary": "spectrum",
+  "criterion": "reasonable-unique gain at fixed total budget; require both independent blocks improve against GT; primary 95% paired target interval crosses no zero and gain >= 3pp"
+}

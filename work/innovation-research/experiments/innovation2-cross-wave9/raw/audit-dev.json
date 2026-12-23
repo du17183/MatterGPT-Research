@@ -1,0 +1,154 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "fixed": {
+          "seconds": 10.27270698400389,
+          "valid": 20,
+          "unique": 17,
+          "joint": 9,
+          "rate": 99.2922315012284
+        },
+        "six": {
+          "seconds": 10.754392804010422,
+          "valid": 23,
+          "unique": 20,
+          "joint": 11,
+          "rate": 111.58231077002394
+        },
+        "prefill": {
+          "seconds": 11.881657304998953,
+          "valid": 23,
+          "unique": 20,
+          "joint": 11,
+          "rate": 100.99601168391935
+        }
+      },
+      "paired_checks": {
+        "prefill_discarded_completed_proposals": 0,
+        "prefill_matched_prefixes": 48,
+        "prefill_matched_unmodified": 45,
+        "prefill_changed_lanes": 3,
+        "prefill_changed_in_B3": 0,
+        "prefill_pools_triggered": 1,
+        "prefill_discarded_batch_token_slots": 0
+      },
+      "prefill": {
+        "reprefilled_lanes": 6,
+        "triggered_pools": 1
+      },
+      "fixed_thr_gain_pct": 1.715924959013404,
+      "strict_fixed_threshold": false
+    },
+    "dev-b": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.584635375009384,
+          "valid": 21,
+          "unique": 18,
+          "joint": 11,
+          "rate": 93.22693076122175
+        },
+        "six": {
+          "seconds": 12.138487839998561,
+          "valid": 24,
+          "unique": 20,
+          "joint": 13,
+          "rate": 98.859101382116
+        },
+        "prefill": {
+          "seconds": 12.796653309007525,
+          "valid": 24,
+          "unique": 20,
+          "joint": 13,
+          "rate": 93.77451830747995
+        }
+      },
+      "paired_checks": {
+        "prefill_discarded_completed_proposals": 0,
+        "prefill_matched_prefixes": 48,
+        "prefill_matched_unmodified": 42,
+        "prefill_changed_lanes": 6,
+        "prefill_changed_in_B3": 0,
+        "prefill_pools_triggered": 2,
+        "prefill_discarded_batch_token_slots": 0
+      },
+      "prefill": {
+        "reprefilled_lanes": 12,
+        "triggered_pools": 2
+      },
+      "fixed_thr_gain_pct": 0.5873705610460522,
+      "strict_fixed_threshold": false
+    },
+    "dev-c": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.318009448004887,
+          "valid": 22,
+          "unique": 18,
+          "joint": 6,
+          "rate": 95.42313999308244
+        },
+        "six": {
+          "seconds": 11.799984993005637,
+          "valid": 23,
+          "unique": 19,
+          "joint": 6,
+          "rate": 96.61029235848413
+        },
+        "prefill": {
+          "seconds": 11.85571956601052,
+          "valid": 23,
+          "unique": 19,
+          "joint": 6,
+          "rate": 96.15612056718147
+        }
+      },
+      "paired_checks": {
+        "prefill_discarded_completed_proposals": 0,
+        "prefill_matched_prefixes": 48,
+        "prefill_matched_unmodified": 48,
+        "prefill_changed_lanes": 0,
+        "prefill_changed_in_B3": 0,
+        "prefill_pools_triggered": 0,
+        "prefill_discarded_batch_token_slots": 0
+      },
+      "prefill": {
+        "reprefilled_lanes": 0,
+        "triggered_pools": 0
+      },
+      "fixed_thr_gain_pct": 0.7681371354497202,
+      "strict_fixed_threshold": false
+    }
+  },
+  "pooled": {
+    "fixed": {
+      "valid": 63,
+      "unique": 53,
+      "joint": 26,
+      "seconds": 33.17535180701816,
+      "rate": 95.85429624071926
+    },
+    "six": {
+      "valid": 70,
+      "unique": 59,
+      "joint": 30,
+      "seconds": 34.69286563701462,
+      "rate": 102.03827026105022
+    },
+    "prefill": {
+      "valid": 70,
+      "unique": 59,
+      "joint": 30,
+      "seconds": 36.534030180017,
+      "rate": 96.89596199918486
+    }
+  },
+  "gate": {
+    "quantity_pct": 0.0,
+    "throughput_pct": -5.039587841610304,
+    "contextual_quality": true,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

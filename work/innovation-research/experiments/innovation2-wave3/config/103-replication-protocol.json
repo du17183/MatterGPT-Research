@@ -1,0 +1,22 @@
+{
+  "targets": 32,
+  "requests_per_target": 8,
+  "train_seed": 81031,
+  "training_steps": 240,
+  "base_seed": 9301,
+  "request_seed": 885523,
+  "primary": "linear-local",
+  "hard_controls": [
+    "frozen",
+    "constant-local"
+  ],
+  "metric": "reasonable unique CIF / all submitted requests",
+  "primary_min_pp": 3,
+  "ci95_lower_above_pp": 0,
+  "check": [
+    "native valid",
+    "ALIGNN joint hitting",
+    "D4 E3 unique",
+    "generation wall"
+  ]
+}

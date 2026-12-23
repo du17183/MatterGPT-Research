@@ -1,0 +1,12 @@
+{
+  "cohorts": [8,8],
+  "requests_per_pool": 3,
+  "weights": [9303,9302],
+  "seeds": [981336,981436],
+  "arms": ["lazy-host", "lazy-bucket8", "staged-host", "staged-bucket8"],
+  "preload_stagger_s": {"P96":0, "proxy":2, "D4":4.5},
+  "timing": "initialization and actual frozen response selection included",
+  "criterion": "at least 10 percent in both independent blocks; compare device-on-staged directly with host-on-staged; also report complete package versus original host-on-lazy",
+  "parity": ["tokens", "P96 CIF and trace", "proxy", "D4"],
+  "controls": "same CPU lane, geometry, proxy and selection; stage initialization alone and device execution alone both shown"
+}

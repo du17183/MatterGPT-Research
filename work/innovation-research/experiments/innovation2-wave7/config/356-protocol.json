@@ -1,0 +1,14 @@
+{
+  "motivation": "354 block A showed first usable delivery at 18.12s vs 24.25s, with very similar last delivery; independent confirmation targets the observable first-delivery benefit",
+  "rosters": ["356-live-new-a.json", "356-live-new-b.json"],
+  "pools_per_block": 8,
+  "requests_per_pool": 3,
+  "weights": [9302,9303],
+  "sample_seeds": [989356,989456],
+  "arms": ["lazy","proxy-eager","fenced"],
+  "order": [["lazy","fenced","proxy-eager"],["proxy-eager","fenced","lazy"]],
+  "fixed_gpu": "same source and seeds, serial device bucket8; P96 always native resident-on-demand",
+  "primary": "first actual D4-delivered pool with a reasonable selected CIF; at least 20 percent faster vs lazy and at least 10 percent faster vs proxy-eager in each fresh cohort",
+  "guardrails": "at most 5 percent throughput loss vs either baseline in each cohort; every candidate's token, CIF, proxies and D4 decision identical",
+  "additional": "median per-target delivery, last D4 delivery and first GPU publication all reported; preload and CUDA model launch included"
+}

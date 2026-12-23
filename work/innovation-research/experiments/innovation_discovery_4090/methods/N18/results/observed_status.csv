@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N18,P463,TorchSim 批量晶体精修,PARTIAL_OVERLAP,按活跃结构分桶，保留 NequIP 模型身份及失败回退,官方 OAM-S 权重及 TorchSim 批量与 FIRE,八晶体力评估 31.96 → 4.42 ms；动态首轮 4.80 s,—,83.12 秒,14.090 核秒,批量最大力差 4.5e-06 eV/Å；仅短程 FIRE,HOLD_SYSTEM,批量算子有效，自动估算冷启动代价明显；正式 P96 的 BFGS 流程没有同资源替换证据。

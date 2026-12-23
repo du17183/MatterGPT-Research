@@ -1,0 +1,13 @@
+{
+  "rosters": ["358-prospective-a.json","358-prospective-b.json"],
+  "requests_per_pool": 3,
+  "weights": [9302,9303],
+  "seeds": [993358,993458],
+  "arms": ["lazy","fenced","proxy-eager"],
+  "candidate": "proxy-eager",
+  "order": [["proxy-eager","fenced","lazy"],["lazy","fenced","proxy-eager"]],
+  "selection_note": "Selective warm-up signal from 356 A against both controls. This lock vests only in newly executed independent cohorts, never in 356. P96 stays lazy in every arm.",
+  "external_scope": "Subjects from the restored test split, excluding all prior 303–357 rosters, may have appeared in prior unrelated decoding work.",
+  "primary": ">=10 percent increase in reasonable-unique CIF/min against each baseline in both blocks, all stages and startup counted",
+  "guardrails": "same generation sequence and tape, P96 CIF and trace, exact proxy data, D4 result per request"
+}

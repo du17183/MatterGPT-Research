@@ -1,0 +1,12 @@
+{
+  "cohorts": {
+    "j": {"weights":9301,"sample_seed":1031399,"pools":7,"order":["shared","pressure-split","fenced"]},
+    "k": {"weights":9302,"sample_seed":1032399,"pools":7,"order":["pressure-split","fenced","shared"]},
+    "l": {"weights":9303,"sample_seed":1033399,"pools":7,"order":["fenced","shared","pressure-split"]}
+  },
+  "primary": "each independent block requires at least 10 percent end-to-end throughput lift versus both prior strong baselines, under original endpoint equality",
+  "adaptation": "in addition to six dedicated slots, admit up to three low-priority shared P96 workers only after GPU completion and then according to realized proxy backlog, D4 state and available geometry work. Core count and accelerator are unchanged.",
+  "diagnostic": "pilot compares corresponding always-admit-after-GPU-exit policy, which has the same maximum width and low priority. No duplicated reconstruction or proxy request is permitted.",
+  "architecture": "use the already verified split native parser if it preserves every output; otherwise use the original exact CUDA graph generator with a readiness marker",
+  "dataset": "three new validation compositions groups sealed independently of 362, 364, 378 development and confirmation"
+}

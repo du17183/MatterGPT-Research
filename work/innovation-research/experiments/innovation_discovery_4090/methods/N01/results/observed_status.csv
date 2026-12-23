@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N01,P446,拓扑状态感知 kNN-LM,NEW,C2 状态、余量、目标和晶系参与近邻距离，冻结 C2 屏蔽在后,普通 kNN-LM,开发 NLL 相对参考 +0.0001，相对 C2 +0.0077,-0.0059 至 +0.0057,0.015 秒；共享特征另计,0.016 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,STOP_DEVELOPMENT,拓扑重排与 kNN 均未改善冻结开发 NLL。

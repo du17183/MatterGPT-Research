@@ -1,0 +1,53 @@
+id	state	evidence	finding
+51	真实复现	raw/051-replay-warm/runtime.json	归档队列 32/32 完全配对，重建至 D4 63.98→34.56s。历史常驻 P96 强基线
+52	完整在线	raw/052-live-3-proxy-stream/runtime.json	同代理常驻的池屏障基线 3 轮增益 14.8%、6.6%、12.7%。按预设门槛未放行
+53	完整在线	raw/052-live-3-proxy-pool/runtime.json	相对原冷代理，常驻代理三个块均有收益。通用常驻机制有直接历史前例
+54	故障先导	raw/054-061-062-099-receipts/054_join_identity.csv	真实的每池双代理输出反转顺序后归并全等。损坏 CIF 哈希均被拒
+55	真实测量	raw/055-060-observed/055_resident_max_RSS.csv	记录连续常驻进程 RSS 和负载，实际按阈值重启未运行
+56	真实轨迹回放	raw/056-057-063-064-schedule/schedule_modes.csv	亲和排序在实测服务时长回放中没有独立提速
+57	真实轨迹回放	raw/056-057-063-064-schedule/schedule_modes.csv	留一现场块的代价预测关键路径派工，与 FIFO 配对回放
+58	真实故障恢复	raw/058-recovery/finished.json	真实 D4 执行两池后中断，恢复仅补跑另两池，选择与原结果一致
+59	真实轨迹回放	raw/059-hedging/059_paired_hedge_replay.csv	使用两组真实服务时间复现空闲才重试的策略，p85 条件在本队列没有触发。原生进程竞速未执行
+60	真实测量	raw/055-060-observed/060_per_job_audit_times.csv	真任务的重复核验中位约 7.45 ms，移出该审计未运行
+61	真实轨迹回放	raw/054-061-062-099-receipts/061_cache_hit_audit.csv	根据模型/CIF/结构哈希核查 344 个已评分项，同路径出现 32 次可复用命中
+62	真实测量	raw/054-061-062-099-receipts/062_stage_wall.csv	P96 外层减内部时长中位约 2.95s→0.022s，细分开销待单独识别
+63	真实轨迹回放	raw/056-057-063-064-schedule/schedule_modes.csv	完成 3 个真实块的关键路径和估计排序回放，未证实优于 FIFO
+64	真实轨迹回放	raw/056-057-063-064-schedule/schedule_modes.csv	借用评价空闲核作反事实测量，额外核时单列
+65	真实线性化先导	raw/065-074-sparse-lab/065-067_sparse_order.csv	真实 P96 Jacobian 正规矩阵实测 RCM 带宽与稀疏分解
+66	真实线性化先导	raw/065-074-sparse-lab/065-067_sparse_order.csv	同一残差样本复现 MMD 和 COLAMD 公开强对照
+67	真实线性化先导	raw/065-074-sparse-lab/065-067_sparse_order.csv	相同稀疏模式下核验不同对角阻尼的符号排列不变。独立符号分解复用未接入
+68	真实线性化先导	raw/065-074-sparse-lab/068-074_lsmr.csv	稀疏 LSMR 与稠密最小二乘配对
+69	真实线性化先导	raw/065-074-sparse-lab/069_condition.csv	六实例的一范数条件估计/显式值比为约 0.96–1.00
+70	真实几何先导	raw/070-neighbor-compare/070_neighbor_edges.csv	96 个真快照与半径/精度配对的 ASE 和 pymatgen 邻居边多集一致
+71	受控线性化先导	raw/065-074-sparse-lab/071_rank_one.csv	真快照单列阻尼变化上实际 Woodbury 修正匹配完整分解
+72	真实几何先导	raw/072-secant/072_secant_geometry.csv	运行 8 条冻结势能优化轨迹。割线尺度没有显著收敛收益，结构匹配 2/4
+73	受控线性化先导	raw/073-interval-box/073_linearized_box.csv	192 个受控盒全部通过抽样一致性，共 111 个线性代理盒可被下界拒绝
+74	真实线性化先导	raw/065-074-sparse-lab/068-074_lsmr.csv	真实 J 比较原生、对角尺度与隐式 LinearOperator LSMR 
+75	公开基准先导	raw/075-089-wbm-final/075_simultaneous_risk_gate.csv	对实际 WBM 真值实施同时置信风险门，化学组内相关性下只作诊断。冻结 C2 未接入
+76	真实训练先导	raw/076-080-098-architectures-v3/076-080-098_architecture_metrics.csv	衰减 retention 原型和同参数 attention 对照，实际训练及 native 生成
+77	真实训练先导	raw/076-080-098-architectures-v3/076-080-098_architecture_metrics.csv	局部+门控递推原型实做，独立有效 CIF 未全流程评价
+78	真实训练先导	raw/076-080-098-architectures-v3/076-080-098_architecture_metrics.csv	门控线性注意机制同预算实做，完整作者架构未声称复现
+79	真实训练先导	raw/076-080-098-architectures-v3/076-080-098_architecture_metrics.csv	差分子头真训练与真实生成，native 7/8 对基线 8/8
+80	真实训练先导	raw/076-080-098-architectures-v3/076-080-098_architecture_metrics.csv	卷积头较低 NLL，native 6/8 对基线 8/8
+81	公开基准先导	raw/081-094-offline-pilots/081-082_offline_rare_event.csv	在公开 DFT 标签上做已知分层的条件采样，减少查询估计方差。未进行 C2 祖先在线分裂
+82	公开基准先导	raw/081-094-offline-pilots/081-082_offline_rare_event.csv	同 256 次真值读取做带完全支持的重要性混合，方差由 6.70e-05 降至 5.29e-05
+83	公开基准复现	raw/075-089-wbm-final/083_online_coverage.csv	WBM 五轮依次发布真值，计算 ACI 覆盖与区间，未进行实时生成目标更新
+84	公开基准复现	raw/084-089-wbm/084-085-087_calibration.csv	公开 DFT 标签按元素集合划分五万条持出真值，真实计算家族差异
+85	公开基准复现	raw/084-089-wbm/084-085-087_calibration.csv	比较整体和按元素数分组的 conformal 覆盖
+86	真实结构复现	raw/086-088-geometry-database/086_kcenter.csv	冻池穷举验证 farthest-first 半径和 D4 的同空间结果
+87	公开基准复现	raw/084-089-wbm/084-085-087_calibration.csv	真实 DFT 标签的选择性拒答校验，缺对项目生成结构的可信映射
+88	公开基准复现	raw/086-088-geometry-database/088_snapshot_columns.csv	两个公开快照 256963 条共同 ID 原型字段一致，项目训练库未映射
+89	公开基准复现	raw/084-089-wbm/089_hull_column_agreement.csv	同 ID 的两个已出版 hull 字段阈值一致性
+90	真实结构复评	raw/090-092-novelty/090_post_relax_reference.csv	24 个确实完成计算的松弛分支重新与本机相同组成参考比较，未使用新 DFT 端点
+91	真实轨迹回放	raw/090-092-novelty/091_cross_pool_identity.csv	跨真实候选池按内容 SHA 核验可重用的明确匹配，未做上线加速
+92	真实结构先导	raw/090-092-novelty/092_joint_ranking.csv	80 个平移阳性对照中，PDD 与 PDD 加接触图同为 80 次，完整顺序为119次。组合无额外节省
+93	公开基准先导	raw/081-094-offline-pilots/093-094_proxy_pair_rank.csv	WBM同组成双对齐的 Bradley–Terry 近邻复现，1846 持出对，未运行官方 PLaID++
+94	公开基准先导	raw/081-094-offline-pilots/093-094_proxy_pair_rank.csv	同组实际 DFT 能量加权回归，排序准确率 69.6% 对普通 71.2%。未作用于真实生成器
+95	真实训练先导	raw/095-097-extensions/095-097_extensions.csv	同样的训练批次只改顺序，短到长 1.6998 NLL 对乱序 1.5859，native 7/8 对 8/8
+96	真实训练先导	raw/096-response-kd/096_response_kd.csv	用冻结教师同时监督形成能与晶系差分。晶系响应 MSE 0.3416→0.3300，native 8/8→7/8
+97	真实训练先导	raw/095-097-extensions/095-097_extensions.csv	同一冻结小模型共享和分开低秩各训练 2048 参数，NLL 差不足 .0004，双方 native 8/8
+98	真实训练先导	raw/076-080-098-architectures-v3/076-080-098_architecture_metrics.csv	同模型每 token 与每序列加权对照，生成 native 数相同
+99	真实轨迹回放	raw/054-061-062-099-receipts/099_deadline_replay.csv	依据真实 D4 时间归档截止计数。未实际提前停止
+100	审计已执行	reports/pipeline_audit.json	冻结配对序列、质量与门槛，失败块完整保留
+101	完整在线达门	reports/pipeline_audit.json	三个固定资源在线块相对同流式调度的冷 D4 提升 38.9%、43.6%、44.7%。整链路证据通过
+102	完整在线辅助消融	reports/pipeline_audit.json	两侧都常驻 D4，逐条代理相对按池两轮分别提升 19.8%、19.9%，48 条严格配对

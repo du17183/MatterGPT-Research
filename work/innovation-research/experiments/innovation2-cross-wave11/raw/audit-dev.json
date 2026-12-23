@@ -1,0 +1,154 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "fixed": {
+          "seconds": 12.37656095100101,
+          "valid": 20,
+          "unique": 16,
+          "joint": 12,
+          "rate": 77.56597360128184
+        },
+        "six": {
+          "seconds": 14.206164182003704,
+          "valid": 23,
+          "unique": 19,
+          "joint": 15,
+          "rate": 80.24685519572878
+        },
+        "reserve": {
+          "seconds": 12.623954994996893,
+          "valid": 22,
+          "unique": 18,
+          "joint": 14,
+          "rate": 85.55163579306358
+        }
+      },
+      "paired_checks": {
+        "reserve_discarded_completed_proposals": 0,
+        "reserve_matched_prefixes": 48,
+        "reserve_matched_unmodified": 33,
+        "reserve_changed_lanes": 15,
+        "reserve_changed_in_B3": 3,
+        "reserve_pools_triggered": 8,
+        "reserve_discarded_batch_token_slots": 0
+      },
+      "reserve": {
+        "alternate_admitted": 3,
+        "routing_interventions": 3
+      },
+      "fixed_thr_gain_pct": 10.29531613028032,
+      "strict_fixed_threshold": true
+    },
+    "dev-b": {
+      "arms": {
+        "fixed": {
+          "seconds": 9.996793212005286,
+          "valid": 19,
+          "unique": 12,
+          "joint": 10,
+          "rate": 72.0230962800493
+        },
+        "six": {
+          "seconds": 10.624807681000675,
+          "valid": 23,
+          "unique": 17,
+          "joint": 12,
+          "rate": 96.00173769017657
+        },
+        "reserve": {
+          "seconds": 10.832339614004013,
+          "valid": 22,
+          "unique": 16,
+          "joint": 12,
+          "rate": 88.62351386757807
+        }
+      },
+      "paired_checks": {
+        "reserve_discarded_completed_proposals": 0,
+        "reserve_matched_prefixes": 48,
+        "reserve_matched_unmodified": 32,
+        "reserve_changed_lanes": 16,
+        "reserve_changed_in_B3": 4,
+        "reserve_pools_triggered": 8,
+        "reserve_discarded_batch_token_slots": 0
+      },
+      "reserve": {
+        "alternate_admitted": 4,
+        "routing_interventions": 2
+      },
+      "fixed_thr_gain_pct": 23.048741924369544,
+      "strict_fixed_threshold": true
+    },
+    "dev-c": {
+      "arms": {
+        "fixed": {
+          "seconds": 12.134820609993767,
+          "valid": 20,
+          "unique": 15,
+          "joint": 10,
+          "rate": 74.1667329848119
+        },
+        "six": {
+          "seconds": 13.04082878200279,
+          "valid": 24,
+          "unique": 18,
+          "joint": 12,
+          "rate": 82.8168223089066
+        },
+        "reserve": {
+          "seconds": 11.988534295000136,
+          "valid": 23,
+          "unique": 19,
+          "joint": 13,
+          "rate": 95.09085697618944
+        }
+      },
+      "paired_checks": {
+        "reserve_discarded_completed_proposals": 0,
+        "reserve_matched_prefixes": 48,
+        "reserve_matched_unmodified": 33,
+        "reserve_changed_lanes": 15,
+        "reserve_changed_in_B3": 3,
+        "reserve_pools_triggered": 8,
+        "reserve_discarded_batch_token_slots": 0
+      },
+      "reserve": {
+        "alternate_admitted": 3,
+        "routing_interventions": 4
+      },
+      "fixed_thr_gain_pct": 28.21227678407037,
+      "strict_fixed_threshold": true
+    }
+  },
+  "pooled": {
+    "fixed": {
+      "valid": 59,
+      "unique": 43,
+      "joint": 32,
+      "seconds": 34.508174773000064,
+      "rate": 74.76489315855231
+    },
+    "six": {
+      "valid": 70,
+      "unique": 54,
+      "joint": 39,
+      "seconds": 37.87180064500717,
+      "rate": 85.55178113579201
+    },
+    "reserve": {
+      "valid": 67,
+      "unique": 53,
+      "joint": 39,
+      "seconds": 35.44482890400104,
+      "rate": 89.71689519542409
+    }
+  },
+  "gate": {
+    "quantity_pct": -1.851851851851849,
+    "throughput_pct": 4.868529917595743,
+    "contextual_quality": false,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

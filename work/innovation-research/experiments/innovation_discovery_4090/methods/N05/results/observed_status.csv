@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N05,P450,困难组成拓扑 Group DRO,PARTIAL_OVERLAP,用节点数及边密度定义分组，等样本预算对照,Group DRO 的指数权重更新,开发 NLL 相对参考 -0.0003，相对 C2 -0.0041,-0.0025 至 +0.0019,0.032 秒；共享特征另计,0.032 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,HOLD,单种子轻量读出，缺困难组生成终点。

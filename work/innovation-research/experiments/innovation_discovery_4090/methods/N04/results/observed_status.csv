@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N04,P449,组成保持属性引导,PARTIAL_OVERLAP,保持组成与晶系，动态阶段属性差值,固定弱属性对比,开发 NLL 相对参考 +0.0006，相对 C2 +0.0002,-0.0012 至 +0.0025,0.000 秒；共享特征另计,0.000 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,HOLD,均值替代弱属性，没有训练空属性模型。

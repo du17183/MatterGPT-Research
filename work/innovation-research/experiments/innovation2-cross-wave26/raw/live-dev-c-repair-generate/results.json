@@ -1,0 +1,289 @@
+{
+  "measurements": [
+    {
+      "target": "JVASP-26336",
+      "seed": 1712201129,
+      "mode": "bucket8",
+      "wall_s": 0.0948486179986503,
+      "start": 98136.380978899,
+      "end": 98136.475827517,
+      "capture_s": 0.46096763700188603,
+      "native_and_result_readback_s": 0.0003264480037614703,
+      "launches": 5,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98136.478735328,
+      "native_check_finished": 98137.522053356,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 1
+      }
+    },
+    {
+      "target": "JVASP-10666",
+      "seed": 1712201130,
+      "mode": "bucket8",
+      "wall_s": 0.24884051398839802,
+      "start": 98136.479252756,
+      "end": 98136.72809327,
+      "capture_s": 1.5819998225197196e-05,
+      "native_and_result_readback_s": 0.0003634429886005819,
+      "launches": 20,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [
+        {
+          "lane": 1,
+          "position_without_bos": 53,
+          "old": "ooo",
+          "new": "+oo"
+        },
+        {
+          "lane": 5,
+          "position_without_bos": 62,
+          "old": "ooo",
+          "new": "oo-"
+        },
+        {
+          "lane": 2,
+          "position_without_bos": 86,
+          "old": "+oo",
+          "new": "o+o"
+        },
+        {
+          "lane": 3,
+          "position_without_bos": 110,
+          "old": "ooo",
+          "new": "oo-"
+        }
+      ],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.523044273,
+      "native_check_finished": 98137.619772595,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-110857",
+      "seed": 1712201131,
+      "mode": "bucket8",
+      "wall_s": 0.12459823999961372,
+      "start": 98136.729061876,
+      "end": 98136.853660116,
+      "capture_s": 1.5416997484862804e-05,
+      "native_and_result_readback_s": 0.00028958100301679224,
+      "launches": 9,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.621629342,
+      "native_check_finished": 98137.649049166,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 3
+      }
+    },
+    {
+      "target": "JVASP-65540",
+      "seed": 1712201132,
+      "mode": "bucket8",
+      "wall_s": 0.13384615399991162,
+      "start": 98136.854355489,
+      "end": 98136.988201643,
+      "capture_s": 1.5868994523771107e-05,
+      "native_and_result_readback_s": 0.0002712190034799278,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [
+        {
+          "lane": 2,
+          "position_without_bos": 57,
+          "old": "o+o",
+          "new": "++o"
+        },
+        {
+          "lane": 1,
+          "position_without_bos": 72,
+          "old": "++o",
+          "new": "+++"
+        }
+      ],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.650146563,
+      "native_check_finished": 98137.694059765,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-9252",
+      "seed": 1712201133,
+      "mode": "bucket8",
+      "wall_s": 0.26411364700470585,
+      "start": 98136.990174233,
+      "end": 98137.25428788,
+      "capture_s": 1.5448997146449983e-05,
+      "native_and_result_readback_s": 0.00030870799673721194,
+      "launches": 23,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [
+        {
+          "lane": 1,
+          "position_without_bos": 78,
+          "old": "ooo",
+          "new": "++o"
+        },
+        {
+          "lane": 2,
+          "position_without_bos": 102,
+          "old": "ooo",
+          "new": "+oo"
+        },
+        {
+          "lane": 0,
+          "position_without_bos": 105,
+          "old": "ooo",
+          "new": "oo-"
+        }
+      ],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.695171775,
+      "native_check_finished": 98137.775051692,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-107805",
+      "seed": 1712201134,
+      "mode": "bucket8",
+      "wall_s": 0.20008808800776023,
+      "start": 98137.256386304,
+      "end": 98137.456474392,
+      "capture_s": 1.520701334811747e-05,
+      "native_and_result_readback_s": 0.0003062030009459704,
+      "launches": 14,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.78051268,
+      "native_check_finished": 98137.807044891,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 5
+      }
+    },
+    {
+      "target": "JVASP-99650",
+      "seed": 1712201135,
+      "mode": "bucket8",
+      "wall_s": 0.21214398699521553,
+      "start": 98137.457278379,
+      "end": 98137.669422366,
+      "capture_s": 1.575599890202284e-05,
+      "native_and_result_readback_s": 0.00030091700318735093,
+      "launches": 18,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [
+        {
+          "lane": 3,
+          "position_without_bos": 82,
+          "old": "o-o",
+          "new": "ooo"
+        }
+      ],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.808750656,
+      "native_check_finished": 98137.891054474,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-98460",
+      "seed": 1712201136,
+      "mode": "bucket8",
+      "wall_s": 0.32241114700445905,
+      "start": 98137.670217026,
+      "end": 98137.992628173,
+      "capture_s": 1.6120000509545207e-05,
+      "native_and_result_readback_s": 0.0003374819934833795,
+      "launches": 28,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "repeat_edits": [
+        {
+          "lane": 2,
+          "position_without_bos": 108,
+          "old": "oo+",
+          "new": "o-o"
+        }
+      ],
+      "repair_mode": "wide_top",
+      "ratio": 0.05,
+      "native_check_started": 98137.992983513,
+      "native_check_finished": 98138.299322249,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    }
+  ],
+  "weights": {
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+  },
+  "device": "NVIDIA GeForce RTX 4090"
+}

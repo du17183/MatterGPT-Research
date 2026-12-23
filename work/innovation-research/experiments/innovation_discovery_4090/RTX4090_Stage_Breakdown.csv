@@ -1,0 +1,88 @@
+request,device,stage,observed_wall_s,wall_kind,cpu_core_s,notes,work
+batch1,RTX4090,generation,0.37991838104790077,token_loop,0.3827010279999996,,"{""eos"": ""1"", ""native"": ""1""}"
+batch1,RTX4090,forward,0.33431872141361235,cuda_event,,overlaps host masks,{}
+batch1,host,C2 mask plus masked-logit dispatch,0.08620095805963501,host_interval,,may overlap device forward,{}
+batch1,host,input copies and output sync,0.005120519315823913,host_interval,,,{}
+batch2,RTX4090,generation,0.4653882840066217,token_loop,0.4685043929999999,,"{""eos"": ""2"", ""native"": ""2""}"
+batch2,RTX4090,forward,0.4057073290348053,cuda_event,,overlaps host masks,{}
+batch2,host,C2 mask plus masked-logit dispatch,0.11249801295343786,host_interval,,may overlap device forward,{}
+batch2,host,input copies and output sync,0.0070902673760429025,host_interval,,,{}
+batch4,RTX4090,generation,0.5871119549847208,token_loop,0.590611,,"{""eos"": ""4"", ""native"": ""4""}"
+batch4,RTX4090,forward,0.5208045742511749,cuda_event,,overlaps host masks,{}
+batch4,host,C2 mask plus masked-logit dispatch,0.24061810120474547,host_interval,,may overlap device forward,{}
+batch4,host,input copies and output sync,0.006841388007160276,host_interval,,,{}
+batch8,RTX4090,generation,0.8591936759767123,token_loop,0.8646207779999999,,"{""eos"": ""8"", ""native"": ""8""}"
+batch8,RTX4090,forward,0.7659410259723664,cuda_event,,overlaps host masks,{}
+batch8,host,C2 mask plus masked-logit dispatch,0.4776155363069847,host_interval,,may overlap device forward,{}
+batch8,host,input copies and output sync,0.01011960644973442,host_interval,,,{}
+batch16,RTX4090,generation,1.3533373539685272,token_loop,1.360675434000001,,"{""eos"": ""16"", ""native"": ""16""}"
+batch16,RTX4090,forward,1.2215339846611022,cuda_event,,overlaps host masks,{}
+batch16,host,C2 mask plus masked-logit dispatch,0.969085626420565,host_interval,,may overlap device forward,{}
+batch16,host,input copies and output sync,0.011733919673133641,host_interval,,,{}
+P446-cif_1578-0,CPU,P96,1.1855042920215055,entrypoint_wall_adjusted,3.312425839,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-0,CPU,native_check,0.020868768042419106,observed_nested,,,{}
+P446-cif_1578-0,CPU,topology_embedding,0.022002612939104438,observed_nested,,,{}
+P446-cif_1578-0,CPU,gfnff_target,0.6415552169783041,observed_nested,,,{}
+P446-cif_1578-0,CPU,nequip_refine,0.2931947779725306,observed_nested,,,{}
+P446-cif_1578-0,CPU,graph solve,0.0010323559981770813,observed_nested,,,{}
+P446-cif_1578-0,CPU,Stage 2 B3,0.0128180289757438,solver_wall,,,"{""variables"": 24, ""residuals"": 53, ""active_pairs"": 3, ""physical_calls"": 425, ""iterations"": 16, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 1623.7064635241572, ""transaction_counts"": {""line_search_evaluations"": 400, ""gradient_requests"": 17}}"
+P446-cif_1578-0,CPU,CIF parse,0.0015122030163183808,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-1,CPU,P96,1.146739415009506,entrypoint_wall_adjusted,3.107950363,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-1,CPU,native_check,0.024565890023950487,observed_nested,,,{}
+P446-cif_1578-1,CPU,topology_embedding,0.0260796791408211,observed_nested,,,{}
+P446-cif_1578-1,CPU,gfnff_target,0.6544962399639189,observed_nested,,,{}
+P446-cif_1578-1,CPU,nequip_refine,0.23383922694483772,observed_nested,,,{}
+P446-cif_1578-1,CPU,graph solve,0.0010382639593444765,observed_nested,,,{}
+P446-cif_1578-1,CPU,Stage 2 B3,0.017392834997735918,solver_wall,,,"{""variables"": 24, ""residuals"": 58, ""active_pairs"": 1, ""physical_calls"": 600, ""iterations"": 22, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 2379.876400044823, ""transaction_counts"": {""line_search_evaluations"": 575, ""gradient_requests"": 24}}"
+P446-cif_1578-1,CPU,CIF parse,0.0014215770061127841,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-2,CPU,P96,1.1149628120474517,entrypoint_wall_adjusted,3.0807779890000004,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-2,CPU,native_check,0.021796488028485328,observed_nested,,,{}
+P446-cif_1578-2,CPU,topology_embedding,0.023632479133084416,observed_nested,,,{}
+P446-cif_1578-2,CPU,gfnff_target,0.6676639879588038,observed_nested,,,{}
+P446-cif_1578-2,CPU,nequip_refine,0.212457585032098,observed_nested,,,{}
+P446-cif_1578-2,CPU,graph solve,0.0009289830341003835,observed_nested,,,{}
+P446-cif_1578-2,CPU,Stage 2 B3,0.012986027984879911,solver_wall,,,"{""variables"": 24, ""residuals"": 56, ""active_pairs"": 0, ""physical_calls"": 450, ""iterations"": 16, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 1328.32518929367, ""transaction_counts"": {""line_search_evaluations"": 425, ""gradient_requests"": 18}}"
+P446-cif_1578-2,CPU,CIF parse,0.0015395740047097206,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-3,CPU,P96,1.0864760369295254,entrypoint_wall_adjusted,3.1277862259999996,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-3,CPU,native_check,0.019591422053053975,observed_nested,,,{}
+P446-cif_1578-3,CPU,topology_embedding,0.01993834099266678,observed_nested,,,{}
+P446-cif_1578-3,CPU,gfnff_target,0.6664690930047072,observed_nested,,,{}
+P446-cif_1578-3,CPU,nequip_refine,0.18982891098130494,observed_nested,,,{}
+P446-cif_1578-3,CPU,graph solve,0.0009669249993748963,observed_nested,,,{}
+P446-cif_1578-3,CPU,Stage 2 B3,0.009770507051143795,solver_wall,,,"{""variables"": 24, ""residuals"": 52, ""active_pairs"": 3, ""physical_calls"": 325, ""iterations"": 12, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 1210.4933543054403, ""transaction_counts"": {""line_search_evaluations"": 300, ""gradient_requests"": 13}}"
+P446-cif_1578-3,CPU,CIF parse,0.0014731090050190687,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-4,CPU,P96,1.0866580289439298,entrypoint_wall_adjusted,3.13959124,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-4,CPU,native_check,0.022158981999382377,observed_nested,,,{}
+P446-cif_1578-4,CPU,topology_embedding,0.02390174992615357,observed_nested,,,{}
+P446-cif_1578-4,CPU,gfnff_target,0.6214031240087934,observed_nested,,,{}
+P446-cif_1578-4,CPU,nequip_refine,0.2131579609704204,observed_nested,,,{}
+P446-cif_1578-4,CPU,graph solve,0.0010145370033569634,observed_nested,,,{}
+P446-cif_1578-4,CPU,Stage 2 B3,0.013837996986694634,solver_wall,,,"{""variables"": 24, ""residuals"": 56, ""active_pairs"": 3, ""physical_calls"": 450, ""iterations"": 16, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 1910.1909384208009, ""transaction_counts"": {""line_search_evaluations"": 425, ""gradient_requests"": 18}}"
+P446-cif_1578-4,CPU,CIF parse,0.0015286129782907665,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-5,CPU,P96,1.0989957609563135,entrypoint_wall_adjusted,3.149556205,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-5,CPU,native_check,0.02139670797623694,observed_nested,,,{}
+P446-cif_1578-5,CPU,topology_embedding,0.022680148016661406,observed_nested,,,{}
+P446-cif_1578-5,CPU,gfnff_target,0.6101050099823624,observed_nested,,,{}
+P446-cif_1578-5,CPU,nequip_refine,0.23690075002377853,observed_nested,,,{}
+P446-cif_1578-5,CPU,graph solve,0.0009481669985689223,observed_nested,,,{}
+P446-cif_1578-5,CPU,Stage 2 B3,0.014601630973629653,solver_wall,,,"{""variables"": 24, ""residuals"": 52, ""active_pairs"": 4, ""physical_calls"": 500, ""iterations"": 16, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 1633.8379715267329, ""transaction_counts"": {""line_search_evaluations"": 475, ""gradient_requests"": 20}}"
+P446-cif_1578-5,CPU,CIF parse,0.0015344060375355184,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-6,CPU,P96,1.1542876230087131,entrypoint_wall_adjusted,3.204679783,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-6,CPU,native_check,0.02425906201824546,observed_nested,,,{}
+P446-cif_1578-6,CPU,topology_embedding,0.027072783967014402,observed_nested,,,{}
+P446-cif_1578-6,CPU,gfnff_target,0.7161357990116812,observed_nested,,,{}
+P446-cif_1578-6,CPU,nequip_refine,0.18252329499227926,observed_nested,,,{}
+P446-cif_1578-6,CPU,graph solve,0.0010534910252317786,observed_nested,,,{}
+P446-cif_1578-6,CPU,Stage 2 B3,0.011232131975702941,solver_wall,,,"{""variables"": 24, ""residuals"": 58, ""active_pairs"": 0, ""physical_calls"": 375, ""iterations"": 14, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 2149.748648192799, ""transaction_counts"": {""line_search_evaluations"": 350, ""gradient_requests"": 15}}"
+P446-cif_1578-6,CPU,CIF parse,0.0015322900144383311,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+P446-cif_1578-7,CPU,P96,1.1921711689792573,entrypoint_wall_adjusted,3.2727357730000004,,"{""status"": ""UNIQUE_CIF""}"
+P446-cif_1578-7,CPU,native_check,0.021746593120042235,observed_nested,,,{}
+P446-cif_1578-7,CPU,topology_embedding,0.023083923908416182,observed_nested,,,{}
+P446-cif_1578-7,CPU,gfnff_target,0.5954511089948937,observed_nested,,,{}
+P446-cif_1578-7,CPU,nequip_refine,0.34591837698826566,observed_nested,,,{}
+P446-cif_1578-7,CPU,graph solve,0.000975792994722724,observed_nested,,,{}
+P446-cif_1578-7,CPU,Stage 2 B3,0.013592826027888805,solver_wall,,,"{""variables"": 24, ""residuals"": 55, ""active_pairs"": 1, ""physical_calls"": 450, ""iterations"": 17, ""exit"": ""CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"", ""f_end"": 2360.1986888769443, ""transaction_counts"": {""line_search_evaluations"": 425, ""gradient_requests"": 18}}"
+P446-cif_1578-7,CPU,CIF parse,0.0014993050135672092,observed_nested,,export and geometric validation together in legacy postprocessing,{}
+8-request pool,CPU,p0,5.54,process_including_startup,5.53,,"{""exit"": ""0""}"
+8-request pool,CPU,alignn,4.82,process_including_startup,4.88,,"{""exit"": ""0""}"
+8-request pool,CPU,d4,3.45,process_including_startup,3.44,,"{""exit"": ""0""}"

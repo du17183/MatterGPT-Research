@@ -1,0 +1,994 @@
+{
+  "baseline": "208-independent-p96-incidence-reject",
+  "arms": {
+    "208-independent-p96-incidence-reject": {
+      "name": "208-independent-p96-incidence-reject",
+      "totals": {
+        "requests": 96,
+        "native": 94,
+        "reasonable": 85,
+        "unique": 49,
+        "selected_unique": 28,
+        "alignn_joint": 76,
+        "selected_joint": 33
+      },
+      "pools": [
+        {
+          "target": "wave5-blind-191",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 7,
+          "unique": 6,
+          "selected_unique": 3,
+          "alignn_joint": 7,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 7,
+            "PARAMETERIZED_FAMILY": 1
+          },
+          "seeds": [
+            950208,
+            950208,
+            950208,
+            950208,
+            950208,
+            950208,
+            950208,
+            950208
+          ],
+          "source_tapes": [
+            "3416f8711cc8a4180c61d5e6b7d46cc24de02b1d6ec86abbcf9b740acb630921",
+            "5d142e475f755ce9bf7dbe16a0f2a4e04fb489f4fbb48aa6c1f54e5c0df3fa7f",
+            "c1d5c76210bbe8c9e94aeeeedad06596ddef1e3286fb509c821671f12a74e4d6",
+            "720e2adf78f86730331a7189d9623c9b651e2581d4ab69c5fe77a500f4d7b601",
+            "30e9f619a27f67d43e5d5393fec1b13c4b34c93f5dedc0f1894fff36bc723689",
+            "e0f3972b0f124c7f6354fe8190fc4958a4d7a34f0e3a9a3176ac5b35609f1115",
+            "a3e6b725831aef1a84c12cb5fb11c8fcc73d32a933810e05d3f1641ea820635b",
+            "be9018a26a352da9b9c3e431d1430c9a9a42f0d94de403a2e901d548a924a5d2"
+          ]
+        },
+        {
+          "target": "wave5-blind-221",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 1,
+          "selected_unique": 1,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950209,
+            950209,
+            950209,
+            950209,
+            950209,
+            950209,
+            950209,
+            950209
+          ],
+          "source_tapes": [
+            "e71a9d9b38f4f9f5d1ccfffbbce7706077a5ef121859ba512a7051549041100c",
+            "74c2023e3981714626e97ad60fd8a66a4be8069c9f6e7fc14c78dbd8bf3e7be3",
+            "55b4d2fe4bd18693faea7650f6e933f8859291f6ef402ac0a4f2ae5b024f433d",
+            "271889fd2f51071a8964e399edb8337d5f11f8d0bbeb528855e609d1ee5ff822",
+            "925665e0125c173dcd8b119208587583f95d00c51228ab6fa29b4d7e3cfed1b2",
+            "4868816dff63fb207c0a53c37c4bcf1a6e1ea01613ce813c2f90341486536a12",
+            "05bcadd47221c5d55d9fb86d4eb54d2edf27e77ef417e04dac36f007a8e94f3b",
+            "493ac3b17e80585b0489afb271068854e4bbe5ff222c7c7323a14d9648849ea6"
+          ]
+        },
+        {
+          "target": "wave5-blind-215",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 3,
+          "unique": 3,
+          "selected_unique": 3,
+          "alignn_joint": 3,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 3,
+            "PARAMETERIZED_FAMILY": 5
+          },
+          "seeds": [
+            950210,
+            950210,
+            950210,
+            950210,
+            950210,
+            950210,
+            950210,
+            950210
+          ],
+          "source_tapes": [
+            "9e3a78400e871897dfa03159568f392849568ef220687ce455f8741170c1f287",
+            "568a5ba18783df453f3a4db5c00046cde13052c869fc7ac22402d1a9386c75d2",
+            "5b0439ade3b3e4fa3a2cc7e398e729cd98715cb0ae326633b2f35138f3ecd3e3",
+            "3fae6d9aadc853f0da1bac21480ee4395968b4966524b7d5515f192b7d72d01a",
+            "baf8e08ff5475971a6584a96e090b9dc2f38f137e6b2febafb86d52e39f47022",
+            "c61605f50889cce7eaf9fdc7b403be653f361cabefbec56a69b7e0586dfbdbfa",
+            "5cfa46b730a2be753eace7fa2b3c9473622876fe4cd58f4283b804d6213fd001",
+            "0a4a709a6c5d343740117097728c108fb9a1778bca3aac67dc642516f62bdec7"
+          ]
+        },
+        {
+          "target": "wave5-blind-175",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 2,
+          "selected_unique": 2,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950211,
+            950211,
+            950211,
+            950211,
+            950211,
+            950211,
+            950211,
+            950211
+          ],
+          "source_tapes": [
+            "0658606cd2d24fd92585b665b43e86c27d9b75dba6ce5ad67dabc2e4f8d5995c",
+            "b69ee39e703dfe251fa33e75492a70ef252722a60711398587c3ffb9a338ee23",
+            "8ef7ad2c4f2e82c1e9dd636290c31f6817bc39e79fab0625a50a8e6d5a996992",
+            "e8de3c9684dd222baf20b014cab08420d90cb38990f8a80818dfe1182c9b39fc",
+            "c7c961a2e78dadc55e53544a553281015acb23b738b90a69294d0039cb7e553b",
+            "9c5a5dec99ab8c4708f669b67b7cae4b9528d6db63d2b43eaa5ebb853e78dbc1",
+            "dfbc828bba28df5ad1e0ca4ed7a755c35c1bdbb3e9274e16f5fc6db6542e83bc",
+            "4b161a0f984cb6f0181d419a3579e74fac9715f22f7aa974272070a69cebe197"
+          ]
+        },
+        {
+          "target": "wave5-blind-19",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 4,
+          "selected_unique": 3,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950212,
+            950212,
+            950212,
+            950212,
+            950212,
+            950212,
+            950212,
+            950212
+          ],
+          "source_tapes": [
+            "d83e84b2021c457dac0d6e750987501b48f63ddb5fa61e671999052a4ea2fa99",
+            "08b33f3bde5f585b938269146a4800a74d9734515daa57e6baadf50450608b1b",
+            "0c56fe5b05e9555c794093ef446866f3814da417445fdb6bda9b73c304044bfd",
+            "af86d28e709445c67f5fcef9d8b33b4a1c408e87eb04a3938bc23db5bfdf0ffe",
+            "033311362f84fa63d6954105431d10dc698b4f1b37280a136cf77505b624505d",
+            "538531753f0870d71806804a8135cffef09759ebb0d6df42b31c8be65e7e5c3e",
+            "93d4421107b54217f940580ef779ceced77cac17cb939b213ce4177a40300eb8",
+            "50f454749440a5a691b03cd1fc2837264d02ee12e68e2c2ef9807a4903406c9e"
+          ]
+        },
+        {
+          "target": "wave5-blind-41",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 6,
+          "unique": 6,
+          "selected_unique": 3,
+          "alignn_joint": 6,
+          "selected_joint": 3,
+          "count_status": {
+            "PARAMETERIZED_FAMILY": 2,
+            "UNIQUE_CIF": 6
+          },
+          "seeds": [
+            950213,
+            950213,
+            950213,
+            950213,
+            950213,
+            950213,
+            950213,
+            950213
+          ],
+          "source_tapes": [
+            "940d3932476b7acdd58c5a31f1c2f97ce8e486a95e1652160026f93ca4bec25c",
+            "7c10bc8149e61db862cf46b954930603b936f28bcc84ae78b5fadc701bd4c13a",
+            "ce17628ed1cb2e068e618eac67cd9c8ac9e4aaaf040a9fef289104b65fc7ac2b",
+            "b4245093b2d219d8e1b08673dbca53da53f367a766bb5a3385c6eecbdda185d6",
+            "001cb12387992e0b48e0634967fa65a8b392eede81f4a048a3b6fa98113bad7b",
+            "7b692de09644f049d98e80643b234b0ff5a09b2de85d4786f95307ad271c961f",
+            "a7675d6508bf6a65480599aa09fe635d9c74d131fa4d13f00543c41710202702",
+            "3c34afb31fe2526c5fda77f574b875ad66661c75415cff934c5e45d0a5b45f40"
+          ]
+        },
+        {
+          "target": "wave5-blind-9",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 8,
+          "selected_unique": 3,
+          "alignn_joint": 2,
+          "selected_joint": 1,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950214,
+            950214,
+            950214,
+            950214,
+            950214,
+            950214,
+            950214,
+            950214
+          ],
+          "source_tapes": [
+            "17528289f5078016afe5714335f90040a1ed4cac0006e705999cd586047fce98",
+            "4c686bff24b393f779154444c407d591216691c7ced9b0879da8d3453d2bf4c8",
+            "14347927827d7ce452bee98b616a408fcf4a49f31a10f90c32af27f8907a36c9",
+            "87ef74faa14598f0c8be3a83e4852cd2af2f303d41a14f9b94255aed5b65cd14",
+            "9b3761eccd6f7be645de94799f9a51b17a8dd26b4db1606baa434fe4f706aa22",
+            "3f9250eb848b8bd1514630e2715749c4c66402ae58861bca2646f469d9daf662",
+            "6006d4bea2a021746b44b9a89e79fbfc3099dd078efbe63e9eb36ac4eec9bca6",
+            "9feac27988ebafb88d3f571a3bffe161a9180b26d008f8b9fec214d46e6bcd6f"
+          ]
+        },
+        {
+          "target": "wave5-blind-64",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 8,
+          "selected_unique": 3,
+          "alignn_joint": 7,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950215,
+            950215,
+            950215,
+            950215,
+            950215,
+            950215,
+            950215,
+            950215
+          ],
+          "source_tapes": [
+            "ecd5ad3b094fd2f64822363f6200bd793195b813d5a28cc3b6b8c61f3428765f",
+            "443655bcf3a9694f3ed27551a544c2bf04d12b709a46cd83a6acb9e7c4932889",
+            "4fcc59820685b3c051b71010a0abb6ea7a7c09fdc9e610ffaa16e986d12251ee",
+            "50d4004e5d32040bf3b732cac93df8c2c023b9435a3719b27e2c4a7723e8d857",
+            "114c072e7be9d4d9f2ee35b8535e13201ded541510eb1485ddf038cc1b5aa148",
+            "389a2e54948a1847c6c06b193c525b767ab20d9c2c19bd075f8f39d36c011307",
+            "d73c0134a51062b7fd29c39325e52e58b782e9f150bfe39bf86724818faa10dc",
+            "99aa7716b2479b2b012f06a3a058fbe1c51d2b0e76705fdeac58ba932360d1b6"
+          ]
+        },
+        {
+          "target": "wave5-blind-79",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 2,
+          "selected_unique": 1,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950216,
+            950216,
+            950216,
+            950216,
+            950216,
+            950216,
+            950216,
+            950216
+          ],
+          "source_tapes": [
+            "49078017a414d24740045497ea6154d3afe509939eae87c2679e519a06cdc45c",
+            "52e5c7c4cd94c5d171391a248808145c973782f49e0430d3bcabec2c9457ff59",
+            "c35e97c389008342775bccc5fdcedf6ffef86f8e1ec91f63d5cc79a153745000",
+            "201e420f2cb834fac81bfcbd944e024cb867655b004155ab0e06505f566f9d0c",
+            "24d744b31223d4d856a8ae65f604d275b6a6682fdd4b2ea6f3bb122457456639",
+            "f527787dc82564fc2f7b7ea221a512ab0bdef84f923c82e0aedf61953a11913b",
+            "afbd016d346b6c2b8b64216eb650ee8d63ae1f8b487f6290e3312885356968fd",
+            "d817fc98a289898bbf4a09dfa555d3954c763c0f72714ac6068237d5ce8ca144"
+          ]
+        },
+        {
+          "target": "wave5-blind-44",
+          "requests": 8,
+          "native": 6,
+          "pool_status": "DELIVERED",
+          "reasonable": 5,
+          "unique": 5,
+          "selected_unique": 3,
+          "alignn_joint": 3,
+          "selected_joint": 2,
+          "count_status": {
+            "UNIQUE_CIF": 5,
+            "GENERATION_FILTER": 2,
+            "PARAMETERIZED_FAMILY": 1
+          },
+          "seeds": [
+            950217,
+            950217,
+            950217,
+            950217,
+            950217,
+            950217,
+            950217,
+            950217
+          ],
+          "source_tapes": [
+            "1b46dc1780eba511346b2af35afce3c9e869557e431dbae896b5ff80f07c4791",
+            "037fc1d9b294fd6f53d94a199c6aee4a2fc1c35c3b317baf17f13e0e87c9736c",
+            "f812cec17c80e1a38ddd58ec41cf80682067dd9876e0a75fe712efa6c38fd740",
+            "eb7be216e1d7e5a35215b5fd853cf4e715bbb89c5def103d73d5752a8162cbfb",
+            "41cde0c30e5532c71410786bc6c8b3bdc11d8efbc4f97f4779f18842046e763c",
+            "b39c0fb3c2a82e5d3b475800acaf575023ddf425cc65596f49228b4d03cba14d",
+            "e153a27aed580460a98f930c0f809f7bc2c3f372566c32ac33609c096ec11661",
+            "d653189aaa6f47b62667f79acce0022fad900708032193eb9671476db102e8fc"
+          ]
+        },
+        {
+          "target": "wave5-blind-65",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 2,
+          "selected_unique": 2,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950218,
+            950218,
+            950218,
+            950218,
+            950218,
+            950218,
+            950218,
+            950218
+          ],
+          "source_tapes": [
+            "1fa31538f506fe57269a7885fb00b123b50ca8709c139b4aa6a85237576a3443",
+            "3a2e84d7a29fc3a942280e82e9f32c7d367f7e41e6de41093e2b1946c6e0f43b",
+            "66a56eb428ca2bf784b99bab692306c463a98b447f1756d1badbdf5558b283bf",
+            "9b7a6e87e2ed19aa84a11c4c5f036b2cdfb450f1d4a389468cd4ab2a86cb1dd0",
+            "136cfc43766fa93ea3e3405a48797f2aec7fc92ae6b4e6b52867dcda14c63352",
+            "ece5d276a56de98b5322ec59ea8cd0c57879aa8cad0c9b12cb419cdd6f8fae77",
+            "9e1066d80403fcbc3a59c18e23418fcb9834f6c2377599f050ef4a93d8278a05",
+            "02998623d9b388897be0d2574aef0a0cc66525d68980170149d08dec38f2d653"
+          ]
+        },
+        {
+          "target": "wave5-blind-204",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 2,
+          "selected_unique": 1,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950219,
+            950219,
+            950219,
+            950219,
+            950219,
+            950219,
+            950219,
+            950219
+          ],
+          "source_tapes": [
+            "2a035569c6aaabe7f277d4159020be3d3cd57bf5b4e2cf90f8ae13730fa0cb41",
+            "2fc8f4a55a324dd582055f65a1c91c475fcbfa714505017c057357ee9f1d7c05",
+            "f740628b2a41e7c757668f64e273559141d026d6fdecc9491de7e85325cfd848",
+            "a3c3e6ece1bfd9765427280f5eb93af7c6cdd4eba419300939ebb8a10377cd64",
+            "0cf496595d839d0b23971d225c7ae2a023ab00357df5a3756eb25c4af61c3a88",
+            "c2b79487caca73654f8de91e9353ad834a1db540ae428e1fa20f821fdc3b98c6",
+            "bcc969080b0a514c0ee06a5f0ddf404bf8e747f2819c93ecbc296b1710838b12",
+            "db8973248ae817d698b0e29bdd3dbab8d073742c2d806ba0599f50a93edf0fd5"
+          ]
+        }
+      ],
+      "evaluation_wall_s": 60.77123828999902,
+      "measured_online": false
+    },
+    "208-independent-p96-incidence": {
+      "name": "208-independent-p96-incidence",
+      "totals": {
+        "requests": 96,
+        "native": 94,
+        "reasonable": 85,
+        "unique": 54,
+        "selected_unique": 31,
+        "alignn_joint": 75,
+        "selected_joint": 33
+      },
+      "pools": [
+        {
+          "target": "wave5-blind-191",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 7,
+          "unique": 6,
+          "selected_unique": 3,
+          "alignn_joint": 7,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 7,
+            "PARAMETERIZED_FAMILY": 1
+          },
+          "seeds": [
+            950208,
+            950208,
+            950208,
+            950208,
+            950208,
+            950208,
+            950208,
+            950208
+          ],
+          "source_tapes": [
+            "3416f8711cc8a4180c61d5e6b7d46cc24de02b1d6ec86abbcf9b740acb630921",
+            "5d142e475f755ce9bf7dbe16a0f2a4e04fb489f4fbb48aa6c1f54e5c0df3fa7f",
+            "c1d5c76210bbe8c9e94aeeeedad06596ddef1e3286fb509c821671f12a74e4d6",
+            "720e2adf78f86730331a7189d9623c9b651e2581d4ab69c5fe77a500f4d7b601",
+            "30e9f619a27f67d43e5d5393fec1b13c4b34c93f5dedc0f1894fff36bc723689",
+            "e0f3972b0f124c7f6354fe8190fc4958a4d7a34f0e3a9a3176ac5b35609f1115",
+            "a3e6b725831aef1a84c12cb5fb11c8fcc73d32a933810e05d3f1641ea820635b",
+            "be9018a26a352da9b9c3e431d1430c9a9a42f0d94de403a2e901d548a924a5d2"
+          ]
+        },
+        {
+          "target": "wave5-blind-221",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 1,
+          "selected_unique": 1,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950209,
+            950209,
+            950209,
+            950209,
+            950209,
+            950209,
+            950209,
+            950209
+          ],
+          "source_tapes": [
+            "e71a9d9b38f4f9f5d1ccfffbbce7706077a5ef121859ba512a7051549041100c",
+            "74c2023e3981714626e97ad60fd8a66a4be8069c9f6e7fc14c78dbd8bf3e7be3",
+            "55b4d2fe4bd18693faea7650f6e933f8859291f6ef402ac0a4f2ae5b024f433d",
+            "271889fd2f51071a8964e399edb8337d5f11f8d0bbeb528855e609d1ee5ff822",
+            "925665e0125c173dcd8b119208587583f95d00c51228ab6fa29b4d7e3cfed1b2",
+            "4868816dff63fb207c0a53c37c4bcf1a6e1ea01613ce813c2f90341486536a12",
+            "05bcadd47221c5d55d9fb86d4eb54d2edf27e77ef417e04dac36f007a8e94f3b",
+            "493ac3b17e80585b0489afb271068854e4bbe5ff222c7c7323a14d9648849ea6"
+          ]
+        },
+        {
+          "target": "wave5-blind-215",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 3,
+          "unique": 3,
+          "selected_unique": 3,
+          "alignn_joint": 3,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 3,
+            "PARAMETERIZED_FAMILY": 5
+          },
+          "seeds": [
+            950210,
+            950210,
+            950210,
+            950210,
+            950210,
+            950210,
+            950210,
+            950210
+          ],
+          "source_tapes": [
+            "9e3a78400e871897dfa03159568f392849568ef220687ce455f8741170c1f287",
+            "568a5ba18783df453f3a4db5c00046cde13052c869fc7ac22402d1a9386c75d2",
+            "5b0439ade3b3e4fa3a2cc7e398e729cd98715cb0ae326633b2f35138f3ecd3e3",
+            "3fae6d9aadc853f0da1bac21480ee4395968b4966524b7d5515f192b7d72d01a",
+            "baf8e08ff5475971a6584a96e090b9dc2f38f137e6b2febafb86d52e39f47022",
+            "c61605f50889cce7eaf9fdc7b403be653f361cabefbec56a69b7e0586dfbdbfa",
+            "5cfa46b730a2be753eace7fa2b3c9473622876fe4cd58f4283b804d6213fd001",
+            "0a4a709a6c5d343740117097728c108fb9a1778bca3aac67dc642516f62bdec7"
+          ]
+        },
+        {
+          "target": "wave5-blind-175",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 3,
+          "selected_unique": 3,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950211,
+            950211,
+            950211,
+            950211,
+            950211,
+            950211,
+            950211,
+            950211
+          ],
+          "source_tapes": [
+            "0658606cd2d24fd92585b665b43e86c27d9b75dba6ce5ad67dabc2e4f8d5995c",
+            "b69ee39e703dfe251fa33e75492a70ef252722a60711398587c3ffb9a338ee23",
+            "8ef7ad2c4f2e82c1e9dd636290c31f6817bc39e79fab0625a50a8e6d5a996992",
+            "e8de3c9684dd222baf20b014cab08420d90cb38990f8a80818dfe1182c9b39fc",
+            "c7c961a2e78dadc55e53544a553281015acb23b738b90a69294d0039cb7e553b",
+            "9c5a5dec99ab8c4708f669b67b7cae4b9528d6db63d2b43eaa5ebb853e78dbc1",
+            "dfbc828bba28df5ad1e0ca4ed7a755c35c1bdbb3e9274e16f5fc6db6542e83bc",
+            "4b161a0f984cb6f0181d419a3579e74fac9715f22f7aa974272070a69cebe197"
+          ]
+        },
+        {
+          "target": "wave5-blind-19",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 5,
+          "selected_unique": 3,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950212,
+            950212,
+            950212,
+            950212,
+            950212,
+            950212,
+            950212,
+            950212
+          ],
+          "source_tapes": [
+            "d83e84b2021c457dac0d6e750987501b48f63ddb5fa61e671999052a4ea2fa99",
+            "08b33f3bde5f585b938269146a4800a74d9734515daa57e6baadf50450608b1b",
+            "0c56fe5b05e9555c794093ef446866f3814da417445fdb6bda9b73c304044bfd",
+            "af86d28e709445c67f5fcef9d8b33b4a1c408e87eb04a3938bc23db5bfdf0ffe",
+            "033311362f84fa63d6954105431d10dc698b4f1b37280a136cf77505b624505d",
+            "538531753f0870d71806804a8135cffef09759ebb0d6df42b31c8be65e7e5c3e",
+            "93d4421107b54217f940580ef779ceced77cac17cb939b213ce4177a40300eb8",
+            "50f454749440a5a691b03cd1fc2837264d02ee12e68e2c2ef9807a4903406c9e"
+          ]
+        },
+        {
+          "target": "wave5-blind-41",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 6,
+          "unique": 6,
+          "selected_unique": 3,
+          "alignn_joint": 6,
+          "selected_joint": 3,
+          "count_status": {
+            "PARAMETERIZED_FAMILY": 2,
+            "UNIQUE_CIF": 6
+          },
+          "seeds": [
+            950213,
+            950213,
+            950213,
+            950213,
+            950213,
+            950213,
+            950213,
+            950213
+          ],
+          "source_tapes": [
+            "940d3932476b7acdd58c5a31f1c2f97ce8e486a95e1652160026f93ca4bec25c",
+            "7c10bc8149e61db862cf46b954930603b936f28bcc84ae78b5fadc701bd4c13a",
+            "ce17628ed1cb2e068e618eac67cd9c8ac9e4aaaf040a9fef289104b65fc7ac2b",
+            "b4245093b2d219d8e1b08673dbca53da53f367a766bb5a3385c6eecbdda185d6",
+            "001cb12387992e0b48e0634967fa65a8b392eede81f4a048a3b6fa98113bad7b",
+            "7b692de09644f049d98e80643b234b0ff5a09b2de85d4786f95307ad271c961f",
+            "a7675d6508bf6a65480599aa09fe635d9c74d131fa4d13f00543c41710202702",
+            "3c34afb31fe2526c5fda77f574b875ad66661c75415cff934c5e45d0a5b45f40"
+          ]
+        },
+        {
+          "target": "wave5-blind-9",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 8,
+          "selected_unique": 3,
+          "alignn_joint": 2,
+          "selected_joint": 1,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950214,
+            950214,
+            950214,
+            950214,
+            950214,
+            950214,
+            950214,
+            950214
+          ],
+          "source_tapes": [
+            "17528289f5078016afe5714335f90040a1ed4cac0006e705999cd586047fce98",
+            "4c686bff24b393f779154444c407d591216691c7ced9b0879da8d3453d2bf4c8",
+            "14347927827d7ce452bee98b616a408fcf4a49f31a10f90c32af27f8907a36c9",
+            "87ef74faa14598f0c8be3a83e4852cd2af2f303d41a14f9b94255aed5b65cd14",
+            "9b3761eccd6f7be645de94799f9a51b17a8dd26b4db1606baa434fe4f706aa22",
+            "3f9250eb848b8bd1514630e2715749c4c66402ae58861bca2646f469d9daf662",
+            "6006d4bea2a021746b44b9a89e79fbfc3099dd078efbe63e9eb36ac4eec9bca6",
+            "9feac27988ebafb88d3f571a3bffe161a9180b26d008f8b9fec214d46e6bcd6f"
+          ]
+        },
+        {
+          "target": "wave5-blind-64",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 8,
+          "selected_unique": 3,
+          "alignn_joint": 7,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950215,
+            950215,
+            950215,
+            950215,
+            950215,
+            950215,
+            950215,
+            950215
+          ],
+          "source_tapes": [
+            "ecd5ad3b094fd2f64822363f6200bd793195b813d5a28cc3b6b8c61f3428765f",
+            "443655bcf3a9694f3ed27551a544c2bf04d12b709a46cd83a6acb9e7c4932889",
+            "4fcc59820685b3c051b71010a0abb6ea7a7c09fdc9e610ffaa16e986d12251ee",
+            "50d4004e5d32040bf3b732cac93df8c2c023b9435a3719b27e2c4a7723e8d857",
+            "114c072e7be9d4d9f2ee35b8535e13201ded541510eb1485ddf038cc1b5aa148",
+            "389a2e54948a1847c6c06b193c525b767ab20d9c2c19bd075f8f39d36c011307",
+            "d73c0134a51062b7fd29c39325e52e58b782e9f150bfe39bf86724818faa10dc",
+            "99aa7716b2479b2b012f06a3a058fbe1c51d2b0e76705fdeac58ba932360d1b6"
+          ]
+        },
+        {
+          "target": "wave5-blind-79",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 5,
+          "selected_unique": 3,
+          "alignn_joint": 7,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950216,
+            950216,
+            950216,
+            950216,
+            950216,
+            950216,
+            950216,
+            950216
+          ],
+          "source_tapes": [
+            "49078017a414d24740045497ea6154d3afe509939eae87c2679e519a06cdc45c",
+            "52e5c7c4cd94c5d171391a248808145c973782f49e0430d3bcabec2c9457ff59",
+            "c35e97c389008342775bccc5fdcedf6ffef86f8e1ec91f63d5cc79a153745000",
+            "201e420f2cb834fac81bfcbd944e024cb867655b004155ab0e06505f566f9d0c",
+            "24d744b31223d4d856a8ae65f604d275b6a6682fdd4b2ea6f3bb122457456639",
+            "f527787dc82564fc2f7b7ea221a512ab0bdef84f923c82e0aedf61953a11913b",
+            "afbd016d346b6c2b8b64216eb650ee8d63ae1f8b487f6290e3312885356968fd",
+            "d817fc98a289898bbf4a09dfa555d3954c763c0f72714ac6068237d5ce8ca144"
+          ]
+        },
+        {
+          "target": "wave5-blind-44",
+          "requests": 8,
+          "native": 6,
+          "pool_status": "DELIVERED",
+          "reasonable": 5,
+          "unique": 5,
+          "selected_unique": 3,
+          "alignn_joint": 3,
+          "selected_joint": 2,
+          "count_status": {
+            "UNIQUE_CIF": 5,
+            "GENERATION_FILTER": 2,
+            "PARAMETERIZED_FAMILY": 1
+          },
+          "seeds": [
+            950217,
+            950217,
+            950217,
+            950217,
+            950217,
+            950217,
+            950217,
+            950217
+          ],
+          "source_tapes": [
+            "1b46dc1780eba511346b2af35afce3c9e869557e431dbae896b5ff80f07c4791",
+            "037fc1d9b294fd6f53d94a199c6aee4a2fc1c35c3b317baf17f13e0e87c9736c",
+            "f812cec17c80e1a38ddd58ec41cf80682067dd9876e0a75fe712efa6c38fd740",
+            "eb7be216e1d7e5a35215b5fd853cf4e715bbb89c5def103d73d5752a8162cbfb",
+            "41cde0c30e5532c71410786bc6c8b3bdc11d8efbc4f97f4779f18842046e763c",
+            "b39c0fb3c2a82e5d3b475800acaf575023ddf425cc65596f49228b4d03cba14d",
+            "e153a27aed580460a98f930c0f809f7bc2c3f372566c32ac33609c096ec11661",
+            "d653189aaa6f47b62667f79acce0022fad900708032193eb9671476db102e8fc"
+          ]
+        },
+        {
+          "target": "wave5-blind-65",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 2,
+          "selected_unique": 2,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950218,
+            950218,
+            950218,
+            950218,
+            950218,
+            950218,
+            950218,
+            950218
+          ],
+          "source_tapes": [
+            "1fa31538f506fe57269a7885fb00b123b50ca8709c139b4aa6a85237576a3443",
+            "3a2e84d7a29fc3a942280e82e9f32c7d367f7e41e6de41093e2b1946c6e0f43b",
+            "66a56eb428ca2bf784b99bab692306c463a98b447f1756d1badbdf5558b283bf",
+            "9b7a6e87e2ed19aa84a11c4c5f036b2cdfb450f1d4a389468cd4ab2a86cb1dd0",
+            "136cfc43766fa93ea3e3405a48797f2aec7fc92ae6b4e6b52867dcda14c63352",
+            "ece5d276a56de98b5322ec59ea8cd0c57879aa8cad0c9b12cb419cdd6f8fae77",
+            "9e1066d80403fcbc3a59c18e23418fcb9834f6c2377599f050ef4a93d8278a05",
+            "02998623d9b388897be0d2574aef0a0cc66525d68980170149d08dec38f2d653"
+          ]
+        },
+        {
+          "target": "wave5-blind-204",
+          "requests": 8,
+          "native": 8,
+          "pool_status": "DELIVERED",
+          "reasonable": 8,
+          "unique": 2,
+          "selected_unique": 1,
+          "alignn_joint": 8,
+          "selected_joint": 3,
+          "count_status": {
+            "UNIQUE_CIF": 8
+          },
+          "seeds": [
+            950219,
+            950219,
+            950219,
+            950219,
+            950219,
+            950219,
+            950219,
+            950219
+          ],
+          "source_tapes": [
+            "2a035569c6aaabe7f277d4159020be3d3cd57bf5b4e2cf90f8ae13730fa0cb41",
+            "2fc8f4a55a324dd582055f65a1c91c475fcbfa714505017c057357ee9f1d7c05",
+            "f740628b2a41e7c757668f64e273559141d026d6fdecc9491de7e85325cfd848",
+            "a3c3e6ece1bfd9765427280f5eb93af7c6cdd4eba419300939ebb8a10377cd64",
+            "0cf496595d839d0b23971d225c7ae2a023ab00357df5a3756eb25c4af61c3a88",
+            "c2b79487caca73654f8de91e9353ad834a1db540ae428e1fa20f821fdc3b98c6",
+            "bcc969080b0a514c0ee06a5f0ddf404bf8e747f2819c93ecbc296b1710838b12",
+            "db8973248ae817d698b0e29bdd3dbab8d073742c2d806ba0599f50a93edf0fd5"
+          ]
+        }
+      ],
+      "evaluation_wall_s": 60.861103471001115,
+      "measured_online": false
+    }
+  },
+  "paired": {
+    "208-independent-p96-incidence": {
+      "native": {
+        "gain_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "target_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "reasonable": {
+        "gain_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "target_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "unique": {
+        "gain_pp": 5.208333333333333,
+        "ci95_pp": [
+          0.0,
+          12.5
+        ],
+        "target_counts": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ]
+      },
+      "selected_unique": {
+        "gain_pp": 3.125,
+        "ci95_pp": [
+          0.0,
+          7.291666666666667
+        ],
+        "target_counts": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0,
+          0
+        ]
+      },
+      "alignn_joint": {
+        "gain_pp": -1.0416666666666667,
+        "ci95_pp": [
+          -3.125,
+          0.0
+        ],
+        "target_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ]
+      },
+      "selected_joint": {
+        "gain_pp": 0.0,
+        "ci95_pp": [
+          0.0,
+          0.0
+        ],
+        "target_counts": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "cluster": "target"
+}

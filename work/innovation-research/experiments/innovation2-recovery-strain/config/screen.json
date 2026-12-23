@@ -1,0 +1,9 @@
+{
+ "date":"2026-12-15",
+ "study":"Estimate missing absolute scale of one reconstructed lattice by robust joint consensus of unlabeled local shell profiles in an independent chemistry library. Freeze species, order, fractional coordinates, angles and aspect ratios; no new output slots, energies, training or reconstruction. Do not rerun D, P1.7/1.8 orbit fitting, P121 graph self-loss, P124 true/GFN length LS, P125 network or cross-composition candidate transfer.",
+ "primary":"Strict absolute 3D recovery count of historical JARVIS originals from A3 (frozen B3) native endpoints by P120/P125 bidirectional StructureMatcher(ltol=.05,stol=.10,angle_tol=2,primitive_cell=True,scale=False,attempt_supercell=False,ElementComparator), all targets included. This is a separate reconstruction diagnostic, not a replacement for the six-group formal system test.",
+ "grid":"49 possible isotropic length multipliers 1+k/200, k=-24..24. Finite oracle by both directional matches to reference. Strongest of no change, best one constant on W45, and pymatgen DLS both direct and grid. Record P65 reference match, log volume error, geometry.",
+ "release":"CPU W45 all 48 native original A3. Only if exact finite Oracle count is at least 5 percent higher than strongest control and adds at least two structures, test an independent W46 cohort of all 84 with one output per input. No W46 outcome used to choose methods. No W47 as it duplicates W46.",
+ "conditional_test":"If released, before scoring W46 freeze one new scale estimator and controls including no change, DLS, W45 best constant, robust single scale and local proposals without joint consensus. Require relative strict matches +5% vs strongest control and positive paired lower 95% bootstrap bound, no losses in P65 count, geometric validity or mean absolute log-volume accuracy against B3. Isolate mechanism vs simpler version. Research only. No user-approved new formal criterion. No new study if failed.",
+ "seed":151225
+}

@@ -1,0 +1,24 @@
+{
+  "seed": 874220,
+  "targets": 16,
+  "requests_per_target": 8,
+  "frozen_seed": 9302,
+  "primary": "rotation-ordered",
+  "ablations": [
+    "rotation-pair"
+  ],
+  "strong_baselines": [
+    "arithmetic-id",
+    "arithmetic-tour"
+  ],
+  "ordinary_baseline": "frozen",
+  "primary_outcome": "reasonable_unique_CIF_per_submitted_request",
+  "gain_floor_pp": 3,
+  "target_paired_bootstrap_lower_floor_pp": 0,
+  "guardrails": [
+    "native valid",
+    "joint ALIGNN proxy",
+    "D4 unique selection",
+    "sampling wall"
+  ]
+}

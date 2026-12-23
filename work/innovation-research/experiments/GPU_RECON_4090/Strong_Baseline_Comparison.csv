@@ -1,0 +1,40 @@
+scope,method,n,seconds,evidence,contract
+paired_frozen_stage2,D01_serial_fd,1,0.17993797200006156,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_0356-0
+paired_frozen_stage2,B3_frozen,1,0.04363690900004258,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_0356-0
+paired_frozen_stage2,B3_frozen,1,0,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_2377-0
+paired_frozen_stage2,D01_serial_fd,1,0,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_2377-0
+paired_frozen_stage2,D01_serial_fd,1,0.06572141000015108,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_1972-0
+paired_frozen_stage2,B3_frozen,1,0.020055117000083555,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_1972-0
+paired_frozen_stage2,B3_frozen,1,0.16997762900018643,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_0910-0
+paired_frozen_stage2,D01_serial_fd,1,0.6234136519999538,stage4_gpu_solver/d01-b3/d01_b3_pairs.csv,P481-cif_0910-0
+stage2_resident_solver,cpu_trf_1,24,0.38781871700007287,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,cpu_trf_1,24,0.3906488149998495,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,cpu_trf_4,24,0.49216894000005595,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,cpu_trf_4,24,0.4932776460000241,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M0_fp64_chol,24,0.08235425699990628,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,fp64_compact,24,0.08543274299995574,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,fp64_qr,24,0.3234630440001638,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,fp64_svd,24,5.337077181000041,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M1_fp32,24,0.10272454200003267,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M2_fixed,24,0.12391614800003481,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M3_periodic,24,0.12507883499984018,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M4_error,24,0.12839289499993356,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M5_branch,24,0.12884505400006674,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M6_joint,24,0.12523908599996503,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M7_guarded,24,0.12782239100010884,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+stage2_resident_solver,M8_mixed_chol_refine,24,0.09101348800004416,stage4_gpu_solver/full/solver_timings.csv,native Stage2
+pre_relax_optimization,cpu_bfgs_1,32,10.40623187899996,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,cpu_bfgs_4,32,8.181827258000112,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,gpu_single_1,32,13.489199525999993,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,fixed_masked_8,32,6.231799339999952,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,compact_8,32,6.143320490000178,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,fifo_refill_8,32,5.9148840329999075,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,bucket_refill_8,32,5.761698003999982,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,fixed_masked_16,32,5.5554675190001035,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,bucket_refill_16,32,5.509660739000083,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,torchsim_cell_fire_auto_False,32,1.244225140999788,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+pre_relax_optimization,torchsim_cell_fire_auto_True,32,7.311673536999933,stage3_batch_refinement/native-graph-parity/optimizer_runs.csv,per-structure convergence incl fallback
+full_realtime_C2_P96_D4,staged,48,109.29689441099993,Real_End_to_End_Throughput.csv,"fixed B3, D4 delivered"
+full_realtime_C2_P96_D4,best-barrier,48,142.2957481740001,Real_End_to_End_Throughput.csv,"fixed B3, D4 delivered"
+full_realtime_C2_P96_D4,overlap,48,121.848820466,Real_End_to_End_Throughput.csv,"fixed B3, D4 delivered"
+full_realtime_C2_P96_D4,bounded,48,107.60246649999999,Real_End_to_End_Throughput.csv,"fixed B3, D4 delivered"

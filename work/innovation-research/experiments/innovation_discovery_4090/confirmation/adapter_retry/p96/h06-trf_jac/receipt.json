@@ -1,0 +1,220 @@
+{
+  "case": "ext-mc3d-9877aa81-0d5b-49e4-b840-3d290c803248",
+  "index": 6,
+  "arm": "trf_jac",
+  "input_sha256": "de5a220f1d8f0ad85ee32c4c10b02e4af4a6746181610a0a2262680a1415eb84",
+  "input_composition": "Br:4 N:4 Pt:1",
+  "full_wall_s": 2.2390436879941262,
+  "python_cpu_s": 2.238853466,
+  "result": {
+    "input_sha256": "de5a220f1d8f0ad85ee32c4c10b02e4af4a6746181610a0a2262680a1415eb84",
+    "graph_cert_sha256": "63ff07ff49e439566e059323646110cc9d823c8786bb6a95bacd611a62e2d550",
+    "native_pass": true,
+    "matrix_constructed": true,
+    "matrix_solved": true,
+    "geometry_endpoint": false,
+    "cif": null,
+    "cif_sha256": null,
+    "family": null,
+    "diagnostics": {
+      "exact_rank": 22,
+      "incidence_rank": 8,
+      "edge_residual": 1.6653345369377348e-15,
+      "system_residual": 2.220446049250313e-16,
+      "residual_limit": 1e-09,
+      "scalar_vertex_nullity": 1,
+      "construct_s": 0.0003893739776685834,
+      "solve_s": 0.00022709998302161694,
+      "component_diagnostics": [
+        {
+          "nodes": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "edge_slots": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21
+          ],
+          "rank": 22,
+          "incidence_rank": 8,
+          "internal_scalar_nullity": 1,
+          "condition": 4.372970137125564
+        }
+      ],
+      "phase_seconds": {
+        "get_inner_p_target": 0,
+        "get_metric_tensor": 0,
+        "lbfgsb": 0,
+        "relax": 0,
+        "relax_large_cell1": 0,
+        "relax_large_cell2": 0
+      },
+      "legacy_status": "SYNTAX_FAIL",
+      "legacy_error": null,
+      "legacy_traceback": null,
+      "relax_converged": null,
+      "relax_ran": false,
+      "L_BFGS_B": null,
+      "legacy_lattice_return": null,
+      "worker_log": "/PROJECT_ROOT/work/innovation-research/experiments/innovation_discovery_4090/confirmation/p96/h06-trf_jac/p96/worker_logs/0000.log"
+    },
+    "final_energy_evaluated": false,
+    "components": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    ],
+    "periodic_lift": "COUNTABLY_INFINITE",
+    "voltage_subgroups": [
+      {
+        "nodes": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "cycles": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "voltage_generators": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            -1,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            -1,
+            -1
+          ],
+          [
+            0,
+            -1,
+            -1
+          ]
+        ],
+        "smith_invariants": [
+          1,
+          1
+        ],
+        "rank": 2,
+        "lift_components": "COUNTABLY_INFINITE",
+        "free_quotient_rank": 1
+      }
+    ],
+    "status": "NUMERIC_FAILURE",
+    "reason": "Reconstruction interrupted, see retained traceback",
+    "wall_s": 0.008075468998868018
+  },
+  "parsed": null,
+  "stages": [],
+  "events": []
+}

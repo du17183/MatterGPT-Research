@@ -1,0 +1,51 @@
+id	family	mechanism	paper	source	transfer	falsification	status
+39-01	Transformer推理	按图重复触发的在线检查点迁移	RouteLLM	https://arxiv.org/abs/2406.18665	从冻结主权重继续六个提议，在高重复时将仍活跃的一部分切到另一冻结权重，重建对应KV	区别于37-02完整轨迹静态组合。先验证在线变更触及低产出组，再用固定6和3的真实冷启动对照	CPU_GPU
+39-02	Transformer推理	按剩余层不确定性提前返回	CALM	https://arxiv.org/abs/2207.07061	确认中间层已可稳定识别合法路径判定时早退出	没有原模型已校准的中间读出，忠实原C2候选分布的准确度不明	TRAIN
+39-03	Transformer模块	共享变换递归加深	Universal Transformers	https://arxiv.org/abs/1807.03819	图状态可在同一参数层多次演化，按闭合状态分配更新次数	与逐层退出不同，需要共享层重新训练与图深度校准，本轮没训练	TRAIN
+39-04	Transformer模块	跨注意力层累积原始分数	RealFormer	https://aclanthology.org/2021.findings-acl.81/	使周期结构证据在层间累积而非只经值向量传递	不可把W38残差方向或旧注意力遮蔽换名，累积分数仍需要独立训练	TRAIN
+39-05	Transformer模块	差分对消的注意力生成	Differential Transformer	https://arxiv.org/abs/2410.05258	相减两张注意力图对消已重复结构模式的噪声	旧模型无配对分布学习，训练不足时无法用常量相减替代	TRAIN
+39-06	Transformer模块	傅里叶基替代隐状态混合	FNet	https://arxiv.org/abs/2105.03824	将全局词元混合作为结构频谱特征候选	替代已有注意力会产生任务和权重差，当前不能在等配置下验证	TRAIN
+39-07	Transformer模块	无需查询键乘积的位置加权	AFT	https://arxiv.org/abs/2105.14103	对边位移用解耦位置权重混合活前缀	与FNet全局FFT不同，仍需训练位置权重，不能替换当前评分	TRAIN
+39-08	Transformer模块	时间衰减的加权键值递推	RWKV	https://arxiv.org/abs/2305.13048	支持C2三阶段分别设置递归状态读取	与选择性SSM不同，但没有兼容冻结权重和同语法条件的读出	TRAIN
+39-09	Transformer模块	多跳消息传递的可解释路径代理	Neural Bellman-Ford Networks	https://arxiv.org/abs/2106.06935	预测当前图上的可达缺口后以图事件为单位指导自回归	旧GNN路由无证据。路径代理训练要获得新的前缀/终态配对标签	TRAIN
+39-10	Transformer模块	潜变量交叉读取的前缀压缩	Perceiver IO	https://arxiv.org/abs/2107.14795	用固定一组可学习查询压缩可见边再交给冻结主干	不同于8192 KV压缩和词元合并，但研究需要训练查询和对齐维度	TRAIN
+39-11	Transformer模块	每层固定算力的词元深度门控	Mixture-of-Depths	https://arxiv.org/abs/2404.02258	仅让困难图事件占用深层计算容量	与CALM已确认后早退出不同，以每层固定容量选词元，当前无可用路由头	TRAIN
+39-12	Transformer模块	既有输入特征产生参数	HyperNetworks	https://arxiv.org/abs/1609.09106	把图边关系映射到生成另一个小模块的参数	冻结C2和权重源无法直接计算被调的参数，需单独训练适配关系	TRAIN
+39-13	Transformer模块	序列池化后逐级恢复	Funnel Transformer	https://arxiv.org/abs/2006.03236	阶段内池化完整边，再恢复到该边的三个词元槽	与W38已有词元配对合并不同。不能译出逐位C2支持时有破坏候选的风险	TRAIN
+39-14	Transformer模块	内容与位置的分离注意	DeBERTa	https://arxiv.org/abs/2006.03654	分开接收节点角色与边阶段位置评分	冻结模型缺少两个独立通道，改权重及训练需求未满足	TRAIN
+39-15	Transformer模块	沿序列的空间门控	Pay Attention to MLPs	https://arxiv.org/abs/2105.08050	用空间门控跨边传递前缀信息以替代部分注意力混合	训练或蒸馏才能建立基线，现有415长度无法用理论复杂度担保收益	TRAIN
+39-16	图约束解码	有效电阻驱动的骨架稀疏化	Graph Sparsification by Effective Resistances	https://arxiv.org/abs/0803.0929	找高有效电阻的关键边作为前缀状态监测，区分新拓扑与标签变化	在周期位移和多重边上需可证延伸，稀疏化本身不能作B3输入	EXTERNAL
+39-17	图约束解码	可回滚的并查集连通性	Disjoint Set Union with Backtracking	https://doi.org/10.1137/0218001	推理分支撤回时按差分快速复原连通状态，而非重扫邻接	只能提高部分图更新效率，且当前高耗部分在Transformer与B3，缺数量增量	EXTERNAL
+39-18	图约束解码	单趟桥边检测	Depth-First Search and Linear Graph Algorithms	https://doi.org/10.1137/0201010	只接受能修复不可靠桥接风险的活分支探索	桥不等于周期位移异常，需要真实三维风险关联，旧拓扑代理证据不足	EXTERNAL
+39-19	图约束解码	重要路径的分层缩点索引	Contraction Hierarchies	https://doi.org/10.1007/978-3-540-68552-4_24	重复查询多个活图的低成本路径时加上线性层索引	晶体前缀快速改变，反复预处理可能比至多32个结点原扫描还慢	EXTERNAL
+39-20	图约束解码	删边与缩边子问题的可靠性计算	A Combinatorial Interpretation of the Tutte Polynomial	https://doi.org/10.1016/0012-365X(77)90073-7	将剩余边不确定性表示成多个连通性可靠度子问题，优先试可靠新增结构	独立边先验不成立，Transformer概率对历史依赖，可靠度未能给B3证书	EXTERNAL
+39-21	图约束解码	二阶谱聚类的图分区	On Spectral Clustering	https://papers.nips.cc/paper/2001/hash/801272ee79cfde7fa5960571fee36b9b-Abstract.html	将不完备周期图的局部块作候选结构诊断	区别于W38多级粗化，需证谱分区联系低产出重复，而非引入新的不稳定标签	EXTERNAL
+39-22	图约束解码	符号化约束的最小化信息传播	AC-3	https://doi.org/10.1016/0004-3702(77)90007-8	让多个未来节点选择互相传播支持信息而不是做完整重构	缺C2之外可独立认证的物理约束，不能自行把合法动作设为不合法	EXTERNAL
+39-23	图约束解码	动态拓扑排序与非预期回路维护	Pearce–Kelly	https://doi.org/10.1145/1187436.1210590	对生成事件依赖DAG省去每次全重排序，动态验证阶段资源	候选晶体图自身允许环路，只能用于事件依赖图且无直接数量收益	EXTERNAL
+39-24	图约束解码	随机游走下的吸收概率评估	Absorbing Markov Chains	https://math.dartmouth.edu/~prob/prob/prob.pdf	把局部候选终态视为吸收路径，估计在剩余预算内填满结构义务的概率	真实Transformer长期历史不满Markov简化，需对真实C2概率核对误差	EXTERNAL
+39-25	图约束解码	小图图元计数的分枝鉴别	Network Motifs	https://doi.org/10.1126/science.298.5594.824	按短时3节点和4节点事件控制不同活分支的探索	未建立基于图元的独立同组成3D端点对照，计数本身不代表结构新	EXTERNAL
+39-26	图约束解码	图匹配的欠约束块分解	Dulmage–Mendelsohn	https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/coverings-of-bipartite-graphs/413735C5888AB542B92D0C4F402800B1	分解结点角色与可达边义务的二分图以发现未满足的覆盖块	匹配欠约束只能作为前缀诊断，当前没有配对证据证明修复后交付提高	EXTERNAL
+39-27	图约束解码	树宽相关的袋式精确分解	Courcelle Graph Theorem	https://doi.org/10.1016/0890-5401(90)90043-H	按图的树分解处理图约束状态，避免空补全候选	周期位移和长环路可能使树宽较高，C2下界与额外成本待测	EXTERNAL
+39-28	图生成验证	随机投影的局部近邻查询	Similarity Estimation Techniques from Rounding Algorithms	https://doi.org/10.1145/509907.509965	给逐候选图特征构建角相似性索引以加速重复风险检测	旧生成池去重失败不可复用。近邻查询只作活前缀诊断，本批6槽开销小	EXTERNAL
+39-29	图生成验证	线性草图统计重复重边	Count-Min Sketch	https://doi.org/10.1016/j.jalgor.2003.12.001	设备上跟踪频繁图动作的状态计数，验证是否能提早预报重复	对小候选集合精确统计可行，哈希偏差可能直接压缩低频结构	EXTERNAL
+39-30	图生成验证	固定内存的集合交集估计	MinHash	https://doi.org/10.1109/SEQUEN.1997.607178	快速统计不同活图的边集合交集以便检测早期收敛	仅提供触发特征。W31–36已停止把近邻结果直接用来调采样带，不能沿用旧控制器	EXTERNAL
+39-31	推理框架	Hopper异步流水的精确注意力	FlashAttention-3	https://arxiv.org/abs/2407.08608	利用线程组专用和低精非对称流水缩短注意力	4090属Ada，Hopper专有指令和TMA优化不能直接获同样收益	EXTERNAL
+39-32	推理框架	轮转量子避免长请求阻塞	Virtual Token Counter	https://arxiv.org/abs/2401.00588	按实际已消耗Token划分全局公平性计量	不把多租户吞吐等效成本单组成的冷启动时钟，冻结流水线没有用户级公平需求	EXTERNAL
+39-33	推理框架	柱状存储字形的预测式差分压缩	Gorilla	https://www.vldb.org/pvldb/vol8/p1816-teller.pdf	对输出日志按实际Token事件做精确XOR差分降低写放大	只优化I/O留痕，不能提高六槽的合理唯一交付数量	EXTERNAL
+39-34	推理框架	迭代式相似组合搜索的变量宽度索引	FAISS GPU Search	https://arxiv.org/abs/1702.08734	把不等长的前缀库检查放在GPU批查询	当前批六候选的O(36)配对很小，跨组库又容易泄漏组成	EXTERNAL
+39-35	推理框架	精确布尔检测的空间分层Bloom缓存	Bloom	https://doi.org/10.1145/362686.362692	用快速存在性证据避免重复原生检查，并对可能命中做精确验证	不能把过滤器误报当重复，既有候选字节重复本轮不足以达到数量门	EXTERNAL
+39-36	推理框架	多阶段GPU显存动态池CUDA内存复用	Stream-ordered CUDA allocator	https://developer.nvidia.com/blog/using-cuda-stream-ordered-memory-allocator-part-1/	启动时把临时前缀和缓存块的资源释放排序，不引入全局同步	量化框架仅维护显存；当前已有图捕获，未证常量尺寸分配为时钟瓶颈	EXTERNAL
+39-37	推理框架	残差层索引缓存	IndexCache	https://arxiv.org/abs/2603.12201	缓存层间重复的稀疏索引而不是重复物化拓扑	冻结模型当前是稠密注意力，无法在不改分布的前提下强行接入稀疏缓存	EXTERNAL
+39-38	推理框架	访存可比较的编排框架静态峰值估计	Roofline	https://doi.org/10.1145/1498765.1498785	用实际FP32内核算术强度核对是否受GEMM带宽限制	性能分析与算法替换分别记录，不能把Kernel上界当交付收益	EXTERNAL
+39-39	推理框架	可并行的随机化数值因子计算	Randomized Matrix Decompositions	https://doi.org/10.1137/090771806	在副本构建小秩基以估计冻结检查点切换能否共享计算	与W38直接正交旋转切片不同，低秩拟合误差需要独立成品验收	EXTERNAL
+39-40	推理框架	自动归并并行前向的设备端线性积分	vmap vectorization transform	https://docs.pytorch.org/docs/stable/generated/torch.vmap.html	把每条没共享权重的检查点子路由合并成同一次广播调用	权重相同的批已经冻结，跨权重合并需新CUDA布局，纯系统方向不能扩量	EXTERNAL
+39-41	推理框架	逐层计算与通信重叠的张量并行	Megatron-LM	https://arxiv.org/abs/1909.08053	两设备并行切分不同检查点层以隔离第二模型启动	当前只有一张4090，不将多卡新资源作为收益	EXTERNAL
+39-42	推理框架	基于故障临界区的无锁工作窃取	Scheduling Multithreaded Computations by Work Stealing	https://doi.org/10.1145/324133.324234	仅为不同长度的原生验证完成回执平衡固定CPU核	已暂停的B3并发调度未计入；原生检查并行已有强基线，缺独立净收益	EXTERNAL
+39-43	可靠性	单调校准的相对置信排序	Isotonic Regression	https://doi.org/10.1214/aoms/1177704472	将候选过度置信的排序映射成可验证的概率	旧失败检测近随机时校准不能造出有序信息，候选缺少分组可校准对照	EXTERNAL
+39-44	可靠性	二次损失分解的风险审计	Probability Forecasts and Brier Score	https://doi.org/10.1175/1520-0493(1950)078%3C0001%3AVOFEIT%3E2.0.CO%3B2	把模型分歧的可靠性与分辨率分开，决定是否放行冻结检查点路由	只是诊断，不能将Brier分数改进替代实际D4端点	EXTERNAL
+39-45	可靠性	能量距离分解的图分布比较	Energy Statistics	https://doi.org/10.1016/j.jspi.2013.03.018	比较不同分支生成分布是否仍收敛在同一结构簇	与均值和严格图键并用，仍须冻结E3/D4，诊断数值不是正式验收	EXTERNAL
+39-46	可靠性	多分布公平的群体稳健最优化	Group DRO	https://arxiv.org/abs/1911.08731	把高失败组成子组纳入最坏组目标训练	本轮不训练且低产出群体不具备在线标签，不能用事后划分设计正式结果	TRAIN
+39-47	可靠性	覆盖不确定集的实验优化	D-optimal design	https://doi.org/10.1090/S0002-9947-1960-0124432-5	按设计矩阵信息量制订独立开发组成采样，减少同质性	正式组成预封存，机制的开发样本效率与生成效果须分别估计	EXTERNAL
+39-48	可靠性	分层多重检验的发现率控制	Benjamini–Hochberg	https://www.jstor.org/stable/2346101	在50项探索中核对真阳性与选择偏差，不重用正式分组	统计校正不属于产生额外CIF的算法，正式逐组门槛仍单列	EXTERNAL
+39-49	可靠性	对扰动集合做随机化平滑	Randomized Smoothing	https://proceedings.mlr.press/v97/cohen19c.html	以合法的前缀等价扰动作预测一致性鲁棒性检查	当前无固定原始前缀不变性证书，正式每组成最多六输出	EXTERNAL
+39-50	可靠性	随机化留一组的反事实敏感性	Randomization Inference	https://academic.oup.com/jrsssb/article/85/5/1471/7246293	将候选模型与组成的随机分配用于寻找强基线下稳定提升	不能事后交换已观测最强结果。严格隔离实际D4和CPU对照假设	EXTERNAL

@@ -1,0 +1,9 @@
+{
+ "kind":"Supplemental transfer diagnostic after MP20 and acquisition readout. Same external queries, reused panel, not a clean confirmatory test. No H, no Match, no tuning, no new mechanisms.",
+ "question":"Does the unmodified whole-orbit baseline U outperform B1, voting B2 and slot-fill B3ref (not B3) away from the MP20 validation set under limited reference data?",
+ "queries":"Reuse all 512 JARVIS systems, including 18 unsupported by bijections. Queries formula-only. Conditional paired comparison.",
+ "banks":"First 1000 and 4000 exactly as A, and all eight already committed random 1000 subsets from B with equal weight.",
+ "readout":"Unrelaxed bidirectional match at 6, all slots counted including empty. Report at 1 and 3. Paired bootstrap across systems, average over eight draws within system, also show each draw.",
+ "interpretation":"Screen out a fragile signal if no directional improvement over every control at both fixed sizes or average of random 1k, or if 1k results rely on filling empty slots. This readout cannot promote U to GO. No additional search.",
+ "seed":171216,"draws":20000
+}

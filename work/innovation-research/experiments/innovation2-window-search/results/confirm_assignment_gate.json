@@ -1,0 +1,82 @@
+{
+ "split": "confirm",
+ "blocks": 36,
+ "budget": 648,
+ "summary": {
+  "opt": {
+   "hits": 90,
+   "served": 63,
+   "same_order": 58,
+   "same_order_bound": 66,
+   "fix_mapping": 107,
+   "fix_choices": 182,
+   "oracle": 203
+  },
+  "residual": {
+   "hits": 114,
+   "served": 77,
+   "same_order": 62,
+   "same_order_bound": 66,
+   "fix_mapping": 120,
+   "fix_choices": 192,
+   "oracle": 203
+  },
+  "RF": {
+   "hits": 125,
+   "served": 84,
+   "same_order": 62,
+   "same_order_bound": 66,
+   "fix_mapping": 133,
+   "fix_choices": 193,
+   "oracle": 203
+  },
+  "ET": {
+   "hits": 123,
+   "served": 81,
+   "same_order": 62,
+   "same_order_bound": 66,
+   "fix_mapping": 132,
+   "fix_choices": 192,
+   "oracle": 203
+  },
+  "HGB": {
+   "hits": 127,
+   "served": 81,
+   "same_order": 63,
+   "same_order_bound": 66,
+   "fix_mapping": 134,
+   "fix_choices": 192,
+   "oracle": 203
+  },
+  "mix": {
+   "hits": 134,
+   "served": 88,
+   "same_order": 62,
+   "same_order_bound": 66,
+   "fix_mapping": 144,
+   "fix_choices": 193,
+   "oracle": 203
+  },
+  "emp": {
+   "hits": 131,
+   "served": 84,
+   "same_order": 63,
+   "same_order_bound": 66,
+   "fix_mapping": 145,
+   "fix_choices": 192,
+   "oracle": 203
+  },
+  "blend": {
+   "hits": 137,
+   "served": 90,
+   "same_order": 62,
+   "same_order_bound": 66,
+   "fix_mapping": 148,
+   "fix_choices": 193,
+   "oracle": 203
+  }
+ },
+ "best": "blend",
+ "require": 144,
+ "release": true
+}

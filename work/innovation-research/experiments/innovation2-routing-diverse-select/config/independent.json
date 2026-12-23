@@ -1,0 +1,12 @@
+{
+  "targets_per_block":8,
+  "main_baseline":"fixed",
+  "gate":"At least 10% better reasonable unique CIF per minute against the fixed parallel-parser baseline in every fresh block. Output slots and policy C2/B3 are frozen.",
+  "policy":"Use all three-of-six subsets; prefer topology eligibility, native validity, normalized graph distinctness, and then pairwise graph edge distances. No latency training data or tuned threshold is used.",
+  "cohorts":{
+    "a":{"weights":9301,"seed":26619301,"order":["diversity","fixed","s1n6g1"]},
+    "b":{"weights":9302,"seed":26619302,"order":["fixed","s1n6g1","diversity"]},
+    "c":{"weights":9303,"seed":26619303,"order":["s1n6g1","diversity","fixed"]},
+    "d":{"weights":9302,"seed":26629302,"order":["fixed","diversity","s1n6g1"]}
+  }
+}

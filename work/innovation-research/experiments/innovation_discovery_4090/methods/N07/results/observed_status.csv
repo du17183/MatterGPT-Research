@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N07,P452,C2 合法支持集 R-Drop,NEW,只在冻结 C2 支持集内保持一致性,全域双 dropout 对称 KL,开发 NLL 相对参考 +0.0000，相对 C2 -0.0039,-0.0000 至 +0.0000,0.031 秒；共享特征另计,0.031 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,STOP_DEVELOPMENT,合法域 KL 未改善普通 R-Drop。

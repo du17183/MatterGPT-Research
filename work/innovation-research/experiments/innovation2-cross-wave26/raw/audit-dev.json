@@ -1,0 +1,138 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "six": {
+          "seconds": 11.632007487001829,
+          "valid": 21,
+          "unique": 16,
+          "joint": 10,
+          "rate": 82.53089598444213
+        },
+        "fixed": {
+          "seconds": 11.200678791006794,
+          "valid": 20,
+          "unique": 14,
+          "joint": 8,
+          "rate": 74.99545479997602
+        },
+        "repair": {
+          "seconds": 12.496359700991889,
+          "valid": 21,
+          "unique": 16,
+          "joint": 10,
+          "rate": 76.82237251251665
+        }
+      },
+      "checks": {
+        "changed_lanes": 6,
+        "altered_native": 5,
+        "in_b3": 1,
+        "pools_intervened": 4,
+        "edits": 6
+      },
+      "vs_fixed_pct": 2.4360379137819743,
+      "strict_formal_group": false
+    },
+    "dev-b": {
+      "arms": {
+        "six": {
+          "seconds": 14.757772349010338,
+          "valid": 24,
+          "unique": 19,
+          "joint": 12,
+          "rate": 77.2474309157133
+        },
+        "fixed": {
+          "seconds": 12.443989829000202,
+          "valid": 22,
+          "unique": 17,
+          "joint": 10,
+          "rate": 81.96728011002809
+        },
+        "repair": {
+          "seconds": 13.355505394007196,
+          "valid": 24,
+          "unique": 19,
+          "joint": 12,
+          "rate": 85.35805769742971
+        }
+      },
+      "checks": {
+        "changed_lanes": 11,
+        "altered_native": 11,
+        "in_b3": 5,
+        "pools_intervened": 5,
+        "edits": 11
+      },
+      "vs_fixed_pct": 4.1367452754929035,
+      "strict_formal_group": false
+    },
+    "dev-c": {
+      "arms": {
+        "six": {
+          "seconds": 11.929155291989446,
+          "valid": 24,
+          "unique": 20,
+          "joint": 17,
+          "rate": 100.59387866346351
+        },
+        "fixed": {
+          "seconds": 11.419762049990823,
+          "valid": 23,
+          "unique": 19,
+          "joint": 16,
+          "rate": 99.82694867104662
+        },
+        "repair": {
+          "seconds": 12.24898454399954,
+          "valid": 24,
+          "unique": 20,
+          "joint": 18,
+          "rate": 97.9673046112095
+        }
+      },
+      "checks": {
+        "pools_intervened": 5,
+        "edits": 11,
+        "changed_lanes": 11,
+        "altered_native": 11,
+        "in_b3": 8
+      },
+      "vs_fixed_pct": -1.862867777282351,
+      "strict_formal_group": false
+    }
+  },
+  "pooled": {
+    "six": {
+      "valid": 69,
+      "unique": 55,
+      "joint": 39,
+      "seconds": 38.31893512800161,
+      "rate": 86.11930339338998
+    },
+    "fixed": {
+      "valid": 65,
+      "unique": 50,
+      "joint": 34,
+      "seconds": 35.06443066999782,
+      "rate": 85.55678625539157
+    },
+    "repair": {
+      "valid": 69,
+      "unique": 55,
+      "joint": 40,
+      "seconds": 38.100849638998625,
+      "rate": 86.61224175489886
+    }
+  },
+  "gate": {
+    "quantity_pct": 0.0,
+    "throughput_pct": 0.5723900938412685,
+    "quantity_pass": false,
+    "time_pass": false,
+    "quality": true,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "rosters": ["360-prospective-a.json","360-prospective-b.json"],
+  "selection_note": "The two rosters were not used in 353 or 355. New generation streams, fixed event-triggered CPU startup; the entire 360 group concerned CPU preparation.",
+  "requests_per_pool": 3,
+  "weights": [9302,9303],
+  "seeds": [999361,999461],
+  "arms": ["bucket8","grouped","compacted"],
+  "order": [["grouped","compacted","bucket8"],["bucket8","compacted","grouped"]],
+  "primary": "at least 10 percent more reasonable unique CIF/min in both independent groups vs both serial and grouped device engines, including model startup and narrower graph capture",
+  "parity": "original request tape, output and native check, P96 receipts and CIF, both proxies, D4"
+}

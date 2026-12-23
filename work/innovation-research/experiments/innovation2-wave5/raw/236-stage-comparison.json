@@ -1,0 +1,148 @@
+{
+  "236-exact-device-dev": {
+    "bucket8": {
+      "requests": 64,
+      "diffs": [],
+      "total_model_loop_s": 3.039627547997952,
+      "capture_setup_s": 0.3454655039986392,
+      "speedup": 6.112044694829151,
+      "speedup_including_capture": 5.488280275793178,
+      "median_ratio": 5.863811891005096,
+      "min_ratio": 4.596418072390654
+    },
+    "eager1": {
+      "requests": 64,
+      "diffs": [],
+      "total_model_loop_s": 23.383884348004358,
+      "capture_setup_s": 0.0003487549984129146,
+      "speedup": 0.7944932994240945,
+      "speedup_including_capture": 0.794481450264528,
+      "median_ratio": 0.839686709155999,
+      "min_ratio": 0.6326379526271783
+    },
+    "graph1": {
+      "requests": 64,
+      "diffs": [],
+      "total_model_loop_s": 3.3291008200012584,
+      "capture_setup_s": 0.042901997003355063,
+      "speedup": 5.580587802381546,
+      "speedup_including_capture": 5.509585975227851,
+      "median_ratio": 5.412884853720543,
+      "min_ratio": 4.224967486593062
+    },
+    "graph4": {
+      "requests": 64,
+      "diffs": [],
+      "total_model_loop_s": 3.2598939779982175,
+      "capture_setup_s": 0.09312192599645641,
+      "speedup": 5.699062470861616,
+      "speedup_including_capture": 5.540784762417559,
+      "median_ratio": 5.531629166884402,
+      "min_ratio": 4.339098672103266
+    },
+    "graph8": {
+      "requests": 64,
+      "diffs": [],
+      "total_model_loop_s": 3.242268967002019,
+      "capture_setup_s": 0.1691085690017644,
+      "speedup": 5.730042639298979,
+      "speedup_including_capture": 5.445993365706685,
+      "median_ratio": 5.624284031311225,
+      "min_ratio": 4.4058120223145565
+    },
+    "host": {
+      "requests": 64,
+      "diffs": [],
+      "total_model_loop_s": 18.578339428997424,
+      "capture_setup_s": 0,
+      "speedup": 1.0,
+      "speedup_including_capture": 1.0,
+      "median_ratio": 1.0,
+      "min_ratio": 1.0
+    }
+  },
+  "236-device-held-b3": {
+    "adaptive": {
+      "requests": 24,
+      "diffs": [],
+      "total_model_loop_s": 2.2440325759980624,
+      "capture_setup_s": 0.1626258720025362,
+      "speedup": 4.832473011751358,
+      "speedup_including_capture": 4.505926825641034,
+      "median_ratio": 4.779899657837557,
+      "min_ratio": 3.821551888407372
+    },
+    "bucket8": {
+      "requests": 24,
+      "diffs": [],
+      "total_model_loop_s": 2.234330555998895,
+      "capture_setup_s": 0.25819833999594266,
+      "speedup": 4.8534568136689265,
+      "speedup_including_capture": 4.350692534969904,
+      "median_ratio": 4.764201807808661,
+      "min_ratio": 3.7204280550453204
+    },
+    "graph1": {
+      "requests": 24,
+      "diffs": [],
+      "total_model_loop_s": 2.5690393580025557,
+      "capture_setup_s": 0.10691983800279559,
+      "speedup": 4.221121341415715,
+      "speedup_including_capture": 4.052463459528712,
+      "median_ratio": 4.087166577163647,
+      "min_ratio": 3.3690306472929525
+    },
+    "host": {
+      "requests": 24,
+      "diffs": [],
+      "total_model_loop_s": 10.844226861001516,
+      "capture_setup_s": 0,
+      "speedup": 1.0,
+      "speedup_including_capture": 1.0,
+      "median_ratio": 1.0,
+      "min_ratio": 1.0
+    }
+  },
+  "236-device-held-b12": {
+    "adaptive": {
+      "requests": 96,
+      "diffs": [],
+      "total_model_loop_s": 1.5298139429996809,
+      "capture_setup_s": 0.1599925010013976,
+      "speedup": 3.7412232567183814,
+      "speedup_including_capture": 3.3870006368603964,
+      "median_ratio": 3.6632032988188916,
+      "min_ratio": 2.3232063440189674
+    },
+    "bucket8": {
+      "requests": 96,
+      "diffs": [],
+      "total_model_loop_s": 1.5257117199980712,
+      "capture_setup_s": 0.27292398999452416,
+      "speedup": 3.7512823864325364,
+      "speedup_including_capture": 3.182064867391083,
+      "median_ratio": 3.5916019050541084,
+      "min_ratio": 2.428595168582394
+    },
+    "graph1": {
+      "requests": 96,
+      "diffs": [],
+      "total_model_loop_s": 1.8778888780034322,
+      "capture_setup_s": 0.10413660599806462,
+      "speedup": 3.047771126951631,
+      "speedup_including_capture": 2.887639714120917,
+      "median_ratio": 2.94952639845107,
+      "min_ratio": 1.9796415427519094
+    },
+    "host": {
+      "requests": 96,
+      "diffs": [],
+      "total_model_loop_s": 5.723375502002455,
+      "capture_setup_s": 0,
+      "speedup": 1.0,
+      "speedup_including_capture": 1.0,
+      "median_ratio": 1.0,
+      "min_ratio": 1.0
+    }
+  }
+}

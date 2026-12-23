@@ -1,0 +1,12 @@
+{
+  "hypothesis": "Orthogonal conditional prefix reuse with suffix-private attention reduces measured cache size and can admit more actual, exact paired continuations under the same cache cap.",
+  "workloads": ["natural", "completion", "late"],
+  "primary_workload": "late (resume a supplied partial SLICES sequence at its fixed edge boundary)",
+  "primary_kv_cap_mib": 320,
+  "secondary_kv_cap_mib": 512,
+  "logical_grid": [4, 4],
+  "control_arms": ["B2-style dense token continuation", "branch-shared compute with full exclusive cache", "branch-shared compute and compact immutable prefix"],
+  "independence": "11 locally screened unrun reserve compositions, outside this experiment's development pools; not claimed as an external download or a P116/P406 independent confirmation",
+  "quality": ["exact same output, terminal, RNG identity for the paired comparison", "frozen native graph success counts", "separate P96 audit on emitted paired candidates"],
+  "frozen_thesis_decision_changes_only_on_new_endpoints": true
+}

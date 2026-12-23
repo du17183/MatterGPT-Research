@@ -1,0 +1,2 @@
+id,experiment,method,history,novelty,reference_reproduction,measured,ci95,gpu_wall,cpu_cost,guardrails,decision,why
+N06,P451,C2 阶段 Logit Adjustment,PARTIAL_OVERLAP,按阶段平滑计数，合法候选集合内重新归一,全局先验 logit 调整,开发 NLL 相对参考 +0.0007，相对 C2 +0.0026,-0.0008 至 +0.0021,0.000 秒；共享特征另计,0.000 核秒,32 个开发组成，960 个位置，冻结 C2 支持集；未测生成终点,STOP_DEVELOPMENT,阶段先验未改善配对读出。

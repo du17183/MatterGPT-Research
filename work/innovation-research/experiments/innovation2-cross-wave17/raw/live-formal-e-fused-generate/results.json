@@ -1,0 +1,676 @@
+{
+  "measurements": [
+    {
+      "target": "JVASP-58223",
+      "seed": 1017845918,
+      "mode": "bucket8",
+      "wall_s": 0.318088865999016,
+      "start": 96494.439921398,
+      "end": 96494.758010264,
+      "capture_s": 0.42609675400308333,
+      "native_and_result_readback_s": 0.0037681490066461265,
+      "launches": 26,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 1.113111939775485,
+        "typed_pair_gain": 6.311784167185559,
+        "typed_js": 0.2233517313947669,
+        "physical_coverage": 0.8666589267008584,
+        "physical_pair_gain": 1.321638460597078,
+        "physical_js": 0.37953659681991847,
+        "element_coverage": 1.113111939775485,
+        "element_pair_gain": 6.311784167185559,
+        "element_js": 0.2233517313947669,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -3.0049099922180176,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          13,
+          12,
+          11,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "3": [
+          0,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "5": [
+          0,
+          10,
+          11,
+          12,
+          13,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "probe_prefixes": [
+        "+ x n OOO f OOO o Ba Mn Mn Mn Mn Zn O O O O O O O O 0",
+        "+ x n OOO f OOO o Ba Mn Mn Mn Mn Zn O O O O O O O O 0",
+        "+ x n OOO f OOO o Ba Mn Mn Mn Mn Zn O O O O O O O O 0",
+        "+ x n OOO f OOO o Ba Mn Mn Mn Mn Zn O O O O O O O O 0",
+        "+ x n OOO f OOO o Ba Mn Mn Mn Mn Zn O O O O O O O O 0",
+        "+ x n OOO f OOO o Ba Mn Mn Mn Mn Zn O O O O O O O O 0"
+      ],
+      "native_check_started": 96494.758240093,
+      "native_check_finished": 96495.20806887,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-16933",
+      "seed": 1017845919,
+      "mode": "bucket8",
+      "wall_s": 0.12264109699754044,
+      "start": 96494.758622325,
+      "end": 96494.881263422,
+      "capture_s": 1.5543002518825233e-05,
+      "native_and_result_readback_s": 0.001381410998874344,
+      "launches": 9,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.606832074176753,
+        "typed_pair_gain": 3.5761819807200865,
+        "typed_js": 0.1029237789617879,
+        "physical_coverage": 0.6733546326567823,
+        "physical_pair_gain": 2.1369039474194995,
+        "physical_js": 0.19182238410917787,
+        "element_coverage": 0.606832074176753,
+        "element_pair_gain": 3.5761819807200865,
+        "element_js": 0.1029237789617879,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -2.7020299434661865,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          2,
+          3,
+          4,
+          1
+        ],
+        "3": [
+          0,
+          3,
+          4,
+          1,
+          2
+        ],
+        "5": [
+          0,
+          4,
+          1,
+          2,
+          3
+        ]
+      },
+      "probe_prefixes": [
+        "+ v b OOO c OOO d OOO e OOO o Ti Al O O O 0",
+        "+ v b OOO c OOO d OOO e OOO o Ti Al O O O 0",
+        "+ v b OOO c OOO d OOO e OOO o Ti Al O O O 0",
+        "+ v b OOO c OOO d OOO e OOO o Ti Al O O O 0",
+        "+ v b OOO c OOO d OOO e OOO o Ti Al O O O 0",
+        "+ v b OOO c OOO d OOO e OOO o Ti Al O O O 0"
+      ],
+      "native_check_started": 96495.210076149,
+      "native_check_finished": 96495.243050774,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-38639",
+      "seed": 1017845920,
+      "mode": "bucket8",
+      "wall_s": 0.11973009700886905,
+      "start": 96494.882808603,
+      "end": 96495.0025387,
+      "capture_s": 1.59070041263476e-05,
+      "native_and_result_readback_s": 0.0002937800018116832,
+      "launches": 9,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [
+        2,
+        3
+      ],
+      "prefill_alternatives": [
+        2,
+        3
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.2556091610561648,
+        "typed_pair_gain": 1.8803198007924102,
+        "typed_js": 0.1478222879427224,
+        "physical_coverage": 1.116253739458064,
+        "physical_pair_gain": 5.292135807373397,
+        "physical_js": 0.4687860639028366,
+        "element_coverage": 0.2556091610561648,
+        "element_pair_gain": 1.8803198007924102,
+        "element_js": 0.1478222879427224,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -2.0151727199554443,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "3": [
+          0,
+          3,
+          1,
+          2
+        ]
+      },
+      "probe_prefixes": [
+        "+ v a DDD b OOO g OOO c OOO o Ni Ni Ni Au 0",
+        "+ v a DDD b OOO g OOO c OOO o Ni Ni Ni Au 0",
+        "+ v a DDD b OOO g OOO c OOO o Ni Ni Ni Au 0",
+        "+ v a DDD b OOO g OOO c OOO o Ni Ni Ni Au 0",
+        "+ v a DDD b OOO g OOO c OOO o Ni Ni Ni Au 0",
+        "+ v a DDD b OOO g OOO c OOO o Ni Ni Ni Au 0"
+      ],
+      "native_check_started": 96495.24411826,
+      "native_check_finished": 96495.253026858,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 5
+      }
+    },
+    {
+      "target": "JVASP-39768",
+      "seed": 1017845921,
+      "mode": "bucket8",
+      "wall_s": 0.1472263970063068,
+      "start": 96495.002968032,
+      "end": 96495.150194429,
+      "capture_s": 1.530601002741605e-05,
+      "native_and_result_readback_s": 0.0015200140041997656,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.9042339351313662,
+        "typed_pair_gain": 3.762090377777274,
+        "typed_js": 0.4022900968149412,
+        "physical_coverage": 0.9042339351313662,
+        "physical_pair_gain": 3.762090377777274,
+        "physical_js": 0.4022900968149412,
+        "element_coverage": 0.9042339351313662,
+        "element_pair_gain": 3.762090377777274,
+        "element_js": 0.4022900968149412,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -4.0634002685546875,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "3": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "5": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      "probe_prefixes": [
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Lu Lu Cu Os 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Lu Lu Cu Os 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Lu Lu Cu Os 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Lu Lu Cu Os 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Lu Lu Cu Os 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Lu Lu Cu Os 0"
+      ],
+      "native_check_started": 96495.253976141,
+      "native_check_finished": 96495.303042065,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 1
+      }
+    },
+    {
+      "target": "JVASP-114576",
+      "seed": 1017845922,
+      "mode": "bucket8",
+      "wall_s": 0.1486376469983952,
+      "start": 96495.151266835,
+      "end": 96495.299904482,
+      "capture_s": 1.5519006410613656e-05,
+      "native_and_result_readback_s": 0.001263320998987183,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.17475158659596435,
+        "typed_pair_gain": 0.7706059221505424,
+        "typed_js": 0.038255562887899,
+        "physical_coverage": 0.17475158659596435,
+        "physical_pair_gain": 0.7706059221505424,
+        "physical_js": 0.038255562887899,
+        "element_coverage": 0.17475158659596435,
+        "element_pair_gain": 0.7706059221505424,
+        "element_js": 0.038255562887899,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -3.223642349243164,
+      "site_permutation_lanes": [
+        2,
+        3,
+        5
+      ],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          3,
+          1,
+          2
+        ],
+        "3": [
+          0,
+          2,
+          3,
+          1
+        ],
+        "5": [
+          0,
+          3,
+          2,
+          1
+        ]
+      },
+      "probe_prefixes": [
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Ba Ba Ni O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Ba Ba Ni O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Ba Ba Ni O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Ba Ba Ni O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Ba Ba Ni O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Ba Ba Ni O 0"
+      ],
+      "native_check_started": 96495.304243391,
+      "native_check_finished": 96495.355049082,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 1
+      }
+    },
+    {
+      "target": "JVASP-112109",
+      "seed": 1017845923,
+      "mode": "bucket8",
+      "wall_s": 0.450729064992629,
+      "start": 96495.3008948,
+      "end": 96495.751623865,
+      "capture_s": 1.5489000361412764e-05,
+      "native_and_result_readback_s": 0.00031830799707677215,
+      "launches": 42,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [
+        2,
+        3,
+        5
+      ],
+      "prefill_alternatives": [
+        2,
+        3,
+        5
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.6879323285021375,
+        "typed_pair_gain": 2.4009527813035074,
+        "typed_js": 0.17337734797920715,
+        "physical_coverage": 0.5928673170634715,
+        "physical_pair_gain": 0.8167608893273766,
+        "physical_js": 0.272298700853216,
+        "element_coverage": 0.6879323285021375,
+        "element_pair_gain": 2.4009527813035074,
+        "element_js": 0.17337734797920715,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -0.6939100027084351,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "3": [
+          0,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          1,
+          2,
+          3,
+          4
+        ],
+        "5": [
+          0,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1,
+          18,
+          17,
+          16,
+          15,
+          14,
+          13,
+          12,
+          11,
+          10
+        ]
+      },
+      "probe_prefixes": [
+        "+ z o Ca H H H H H H H H C C C C C C O O O O 0",
+        "+ z o Ca H H H H H H H H C C C C C C O O O O 0",
+        "+ z o Ca H H H H H H H H C C C C C C O O O O 0",
+        "+ z o Ca H H H H H H H H C C C C C C O O O O 0",
+        "+ z o Ca H H H H H H H H C C C C C C O O O O 0",
+        "+ z o Ca H H H H H H H H C C C C C C O O O O 0"
+      ],
+      "native_check_started": 96495.751804448,
+      "native_check_finished": 96495.981709603,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 5,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-16493",
+      "seed": 1017845924,
+      "mode": "bucket8",
+      "wall_s": 0.08109637099551037,
+      "start": 96495.752210572,
+      "end": 96495.833306943,
+      "capture_s": 1.5926998457871377e-05,
+      "native_and_result_readback_s": 0.00024736099294386804,
+      "launches": 3,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [],
+      "prefill_alternatives": [],
+      "first_action_scores": {
+        "typed_coverage": 0.0,
+        "typed_pair_gain": 0.0,
+        "typed_js": 0.0,
+        "physical_coverage": 0.0,
+        "physical_pair_gain": 0.0,
+        "physical_js": 0.0,
+        "element_coverage": 0.0,
+        "element_pair_gain": 0.0,
+        "element_js": 0.0,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": null,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {},
+      "probe_prefixes": [
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Pr O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Pr O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Pr O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Pr O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Pr O 0",
+        "+ t a ODD a DOD b OOO c OOO d OOO e OOO o Pr O 0"
+      ],
+      "native_check_started": 96495.983820562,
+      "native_check_finished": 96495.991211286,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 5
+      }
+    },
+    {
+      "target": "JVASP-118701",
+      "seed": 1017845925,
+      "mode": "bucket8",
+      "wall_s": 0.09619910099718254,
+      "start": 96495.833731352,
+      "end": 96495.929930453,
+      "capture_s": 1.4841993106529117e-05,
+      "native_and_result_readback_s": 0.00027995700656902045,
+      "launches": 7,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "probe_launches": 0,
+      "probe_depth": 0,
+      "discarded_probe_rows": 0,
+      "finished_probe_lanes": [],
+      "prefill_calls": 1,
+      "kv_copied_lanes": [
+        2
+      ],
+      "prefill_alternatives": [
+        2
+      ],
+      "first_action_scores": {
+        "typed_coverage": 0.12190567406114772,
+        "typed_pair_gain": 1.3103616434898964,
+        "typed_js": 0.15227024149716045,
+        "physical_coverage": 0.12190567406114772,
+        "physical_pair_gain": 1.3103616434898964,
+        "physical_js": 0.15227024149716045,
+        "element_coverage": 0.12190567406114772,
+        "element_pair_gain": 1.3103616434898964,
+        "element_js": 0.15227024149716045,
+        "loop_reduction": 0.0
+      },
+      "prompt_logp_gain": -0.6254396438598633,
+      "site_permutation_lanes": [],
+      "alternative_site_orders": {
+        "2": [
+          0,
+          2,
+          1
+        ]
+      },
+      "probe_prefixes": [
+        "o w n OOO i OOO k OOO o Mg Sb O 0",
+        "o w n OOO i OOO k OOO o Mg Sb O 0",
+        "o w n OOO i OOO k OOO o Mg Sb O 0",
+        "o w n OOO i OOO k OOO o Mg Sb O 0",
+        "o w n OOO i OOO k OOO o Mg Sb O 0",
+        "o w n OOO i OOO k OOO o Mg Sb O 0"
+      ],
+      "native_check_started": 96495.991865232,
+      "native_check_finished": 96496.049205852,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 5,
+        "topology_eligible": 5,
+        "native_strict_graph_duplicates": 0
+      }
+    }
+  ],
+  "weights": {
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+  },
+  "device": "NVIDIA GeForce RTX 4090"
+}

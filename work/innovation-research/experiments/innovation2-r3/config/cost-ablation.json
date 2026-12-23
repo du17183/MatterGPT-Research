@@ -1,0 +1,10 @@
+{
+  "cohorts": {
+    "r":{"weights":9301,"seed":25119301,"order":["t0v0a0","t1v1a1","t0v1a0","t1v0a1","t1v0a0","t0v1a1","t1v1a0","t0v0a1","sync"]},
+    "s":{"weights":9302,"seed":25119302,"order":["t1v1a1","t0v0a0","t1v0a1","t0v1a0","t0v1a1","t1v0a0","t0v0a1","t1v1a0","sync"]},
+    "t":{"weights":9303,"seed":25119303,"order":["t0v1a0","t1v0a1","t1v1a0","t0v0a1","t0v0a0","t1v1a1","t0v1a1","t1v0a0","sync"]}
+  },
+  "targets_per_block":8,
+  "requests_per_target":3,
+  "factor_definition":"Same as ablation.json, with cost_runtime replacing readiness_runtime for all A=1 arms. The external rosters are disjoint from the confirmation and from the initial factorial ablation."
+}

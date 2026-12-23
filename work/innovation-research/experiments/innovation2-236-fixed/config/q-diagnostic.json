@@ -1,0 +1,6 @@
+{
+  "targets_per_block":12,
+  "draws_per_target":3,
+  "purpose":"Same Q targets, weight and tape. Compare asynchronous and synchronous validation under fixed shared scheduling, inline validation with the same table, and the original strong shared baseline. This cohort is not independent confirmation.",
+  "cohorts":{"q":{"weights":9301,"seed":25049301,"order":["fixed","fixed-sync","fixed-inline","shared"]}}
+}

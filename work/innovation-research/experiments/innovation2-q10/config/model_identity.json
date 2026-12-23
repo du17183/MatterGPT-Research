@@ -1,0 +1,186 @@
+{
+  "audited_seed_checkpoints": {
+    "9301": {
+      "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+      "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+      "mattergpt-p115-mle-seed9301-step2000.pt": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191"
+    },
+    "9302": {
+      "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+      "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+      "mattergpt-p115-mle-seed9302-step2000.pt": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa"
+    },
+    "9303": {
+      "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+      "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+      "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+    }
+  },
+  "installed_model": {
+    "source_commit": "94ef8e079b69c37138159805e3c701b8df87a5d7",
+    "n_layer_per_causal_stream": 8,
+    "n_head": 8,
+    "n_embd": 512,
+    "n_streams": 2,
+    "vocab_size": 183,
+    "positions": 415,
+    "sym_dim": 7,
+    "num_props": 1,
+    "condition_order": [
+      "formation_energy_per_atom"
+    ],
+    "temperature": 0.9,
+    "top_k": 50,
+    "top_p": 0.9,
+    "c2": true,
+    "cuda_visible": false
+  },
+  "archived_p141": {
+    "dual": [
+      {
+        "seed": 42,
+        "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/baseline.pt",
+        "sha256": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+        "params": {
+          "n_layer": 8,
+          "n_head": 8,
+          "n_embd": 512,
+          "sym_dim": 7,
+          "vocab_size": 183,
+          "block_size": 415,
+          "num_props": 2
+        },
+        "parameters": 51371008,
+        "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed42/config.yaml",
+        "config_sha256": "51e79848118a84c6bd184015ad6b14efb4e8a66f8a07a3e94e1d991d9cd8e51d",
+        "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+      },
+      {
+        "seed": 43,
+        "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed43/baseline.pt",
+        "sha256": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+        "params": {
+          "n_layer": 8,
+          "n_head": 8,
+          "n_embd": 512,
+          "sym_dim": 7,
+          "vocab_size": 183,
+          "block_size": 415,
+          "num_props": 2
+        },
+        "parameters": 51371008,
+        "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed43/config.yaml",
+        "config_sha256": "1a678242f5b3235bd1eaf1b9a9fb98233214ff52685976e36f695bca49a8f9e2",
+        "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+      },
+      {
+        "seed": 44,
+        "path": "@PROJECT_ROOT@/experiments/baseline_joint_seed44/baseline.pt",
+        "sha256": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+        "params": {
+          "n_layer": 8,
+          "n_head": 8,
+          "n_embd": 512,
+          "sym_dim": 7,
+          "vocab_size": 183,
+          "block_size": 415,
+          "num_props": 2
+        },
+        "parameters": 51371008,
+        "config_path": "@PROJECT_ROOT@/experiments/baseline_joint_seed44/config.yaml",
+        "config_sha256": "138bb46c4ffbb1dd6eb2c498b139ebe7e2e3f20e2be3706485f0348d7ede99c8",
+        "vocab_sha256": "f7af0c7561c7b4699b78b0cbe99db65f4371b7631c6db243e3654831027401fd"
+      }
+    ],
+    "current_p116": [
+      {
+        "training_seed": 9301,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9301/training/MLE/step_2000.pt",
+        "sha256": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+        "step": 2000,
+        "tokens": 9203010,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.85175063705445,
+        "step_wall_s": 116.40852920943871
+      },
+      {
+        "training_seed": 9302,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9302/training/MLE/step_2000.pt",
+        "sha256": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+        "step": 2000,
+        "tokens": 9201316,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 110.88403167724601,
+        "step_wall_s": 118.19682479929179
+      },
+      {
+        "training_seed": 9303,
+        "method": "MLE",
+        "path": "@PROJECT_ROOT@/experiments/P93_pra_k2_synergy_validation/runs/9303/training/MLE/step_2000.pt",
+        "sha256": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c",
+        "step": 2000,
+        "tokens": 9202382,
+        "auxiliary_tokens": 0,
+        "exposures": 64000,
+        "gpu_event_s": 109.89825696182257,
+        "step_wall_s": 116.63813432212919
+      }
+    ],
+    "c2_path": "@PROJECT_ROOT@/experiments/P30_constrained_curriculum/src/mask30.py",
+    "c2_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f"
+  },
+  "archived_p141_arm_receipts": {
+    "CURRENT_C2": {
+      "seed": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+      "requests": 96,
+      "filename": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/CURRENT_C2_outputs.json",
+      "sha256": "6638c8978171e5c2f4386481137b5bd5feb9e35cafe37cd845f0744286c44d56",
+      "local_raw_exists": false
+    },
+    "DUAL_CENTER": {
+      "seed": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "requests": 96,
+      "filename": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/DUAL_CENTER_outputs.json",
+      "sha256": "4e903ed0dc6bb502cc6bd6e5bcf5d161b5806e31c922f4a2bf4ce21a758209b5",
+      "local_raw_exists": false
+    },
+    "HH": {
+      "seed": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "requests": 96,
+      "filename": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/HH_outputs.json",
+      "sha256": "4a0df9ab1bfc769070ea9ebc1a9a61a5fca537a50358d496e5db1def30347aa6",
+      "local_raw_exists": false
+    },
+    "HL": {
+      "seed": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "requests": 96,
+      "filename": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/HL_outputs.json",
+      "sha256": "95d48a6c33edafa4f3d65bbd6ba78089d063af21f7b7581acf926e601fb448a8",
+      "local_raw_exists": false
+    },
+    "LH": {
+      "seed": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "requests": 96,
+      "filename": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/LH_outputs.json",
+      "sha256": "29f949ab8ad00fc197172324956108d4b0528d60562231f568f34064bfb1999a",
+      "local_raw_exists": false
+    },
+    "LL": {
+      "seed": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "requests": 96,
+      "filename": "@PROJECT_ROOT@/experiments/P141_P145_transformer_property_learning/data/baseline_response/LL_outputs.json",
+      "sha256": "e4d2c551f069ac7de0efe6714702c9a2e0082bf1b7d644e5a67c9102d13d53e4",
+      "local_raw_exists": false
+    }
+  },
+  "p17_native": [
+    "baseline_eform_seed{42,43,44}",
+    "baseline_bandgap_seed{42,43,44}",
+    "baseline_joint_seed{42,43,44}"
+  ],
+  "p17_archival_model_contract": "P17_checkpoint_compatibility.md"
+}

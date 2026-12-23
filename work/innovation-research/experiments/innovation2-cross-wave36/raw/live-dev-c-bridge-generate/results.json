@@ -1,0 +1,777 @@
+{
+  "measurements": [
+    {
+      "target": "JVASP-22287",
+      "seed": 1206151623,
+      "mode": "bucket8",
+      "wall_s": 0.3599229399987962,
+      "start": 99727.252872151,
+      "end": 99727.612795091,
+      "capture_s": 0.414105935007683,
+      "native_and_result_readback_s": 0.0003534380084602162,
+      "launches": 30,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 32,
+          "position": 55,
+          "groups": [
+            [
+              2,
+              3
+            ]
+          ],
+          "changed_lanes": [
+            3
+          ],
+          "end": 78,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 79,
+          "groups": [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            3,
+            5
+          ],
+          "end": 102,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "058ff13ac720c4bff02e49add9e19b939149c3cff33c3b5a6ab5938d2d8c8616",
+        "3b59cded40a7a386caaa6b7007ead8bc2c53c5b01b8e9da43cc43dbf4ed0d3d0",
+        "a2ef9114a1fea6d4dd2c7b425aa1a77eb59a8d836ce9b5f07aca30756135d939",
+        "dc8349aa597bd3590df7bc88ddc77fb584db9b5b62806cca61b3cce25498bb16",
+        "228d799693a79436cd5d1f4c445f34b20d0922a2f546d9eec20e442c07985362",
+        "ce6f932480678c1fb8f21906b0153554cbab306313ed21e9279ce7cb43bb6dac"
+      ],
+      "native_check_started": 99727.613070666,
+      "native_check_finished": 99728.766064864,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-86462",
+      "seed": 1206151624,
+      "mode": "bucket8",
+      "wall_s": 0.18178306600020733,
+      "start": 99727.613600568,
+      "end": 99727.795383634,
+      "capture_s": 1.6303994925692677e-05,
+      "native_and_result_readback_s": 0.0003232930030208081,
+      "launches": 14,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 28,
+          "groups": [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            3,
+            4
+          ],
+          "end": 51,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 52,
+          "groups": [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            3,
+            4
+          ],
+          "end": 75,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 76,
+          "groups": [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            3
+          ],
+          "end": 99,
+          "n_live": 6
+        },
+        {
+          "offset": 80,
+          "position": 100,
+          "groups": [
+            [
+              0,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            3
+          ],
+          "end": 123,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "d49d2ccccca6d2857600117331825f66330fdfbd74a070d41002f0faf8722a56",
+        "b0f4dca1adbf3afc07a42ee340e8e0c51a5023de1d9209abdb051655406f0e7c",
+        "0d2b48e2b4c513c85b88e3f7e820ee8cb3366a6725062c43c09ab5ae6d916174",
+        "652e069233a7a1a8da948ecac4b9561ec4536d096d825f17549326494639e94b",
+        "9f9b98c3aba2f9c440a73bd808aac51ee6247bb5ffe4a422d1664f115eea50bf",
+        "a075654769dc88e6337d13e5628ba6bf8abd10bee10a7b71aa8b898403cc4eb9"
+      ],
+      "native_check_started": 99728.768725416,
+      "native_check_finished": 99728.835889364,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-90419",
+      "seed": 1206151625,
+      "mode": "bucket8",
+      "wall_s": 0.13873963500373065,
+      "start": 99727.796930564,
+      "end": 99727.935670199,
+      "capture_s": 1.7090991605073214e-05,
+      "native_and_result_readback_s": 0.000279341998975724,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 23,
+          "groups": [
+            [
+              0,
+              1,
+              3,
+              4,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            3,
+            4,
+            5
+          ],
+          "end": 46,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 47,
+          "groups": [
+            [
+              0,
+              1
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "changed_lanes": [
+            3
+          ],
+          "end": 70,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "1f8a2dee16fb87bf88092728e21430aef7b1c82d7bc7c462b8de5ecdc3ce705c",
+        "5504bed56216018ce3e035376b41d68ea55a4a56fe91c9758e625721e808b5ed",
+        "6005269e931f4b5ec3fce316f0dfe0737c211018bb957fab0ea8daf2b6c807e0",
+        "52e73989251ca4730525661a1e9be88c84bb7aae1ab468b41716991d6c6c5396",
+        "cbed11c0a22abb5d6d7e567b29065de6d4aa25987101736f89a847d82f54b846",
+        "bee4d5e5f203bf15f88c352c33310cb21bcd67f012a705939de141e7c0637663"
+      ],
+      "native_check_started": 99728.837290631,
+      "native_check_finished": 99728.875056242,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-16528",
+      "seed": 1206151626,
+      "mode": "bucket8",
+      "wall_s": 0.17953173100249842,
+      "start": 99727.936545676,
+      "end": 99728.116077407,
+      "capture_s": 1.6574005712755024e-05,
+      "native_and_result_readback_s": 0.00030320200312417,
+      "launches": 15,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 25,
+          "groups": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            2,
+            4,
+            5
+          ],
+          "end": 48,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 49,
+          "groups": [
+            [
+              0,
+              1,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            5,
+            4
+          ],
+          "end": 72,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 73,
+          "groups": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            4,
+            3
+          ],
+          "end": 96,
+          "n_live": 6
+        },
+        {
+          "offset": 80,
+          "position": 97,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            2,
+            4
+          ],
+          "end": 120,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "a38d15fb6fa27f191cfc3a144ee0e1ba2e33dcb8897babae56a889c0ef98c059",
+        "9ab141f16b329248c6adf513ef4194c4f70c3326f096cea478c6e3ad8e14357f",
+        "beafe7ca1d85d76ce629acddd9def0643eb134a2aca859eebf6d8e9347e8215a",
+        "6f58781f019ea1884fdf647816bd3199abad372872dc418c2efaac8e1b08a8ed",
+        "0e649bdfc7cd38dea9bd7f69ca91da66c326762507adc6489f61b8404eae5b3a",
+        "4cc2ff9eac3eca6bedf0738aab7401751a6133fd5f44b6c24efcfcc96773865f"
+      ],
+      "native_check_started": 99728.876188378,
+      "native_check_finished": 99728.954072949,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-37795",
+      "seed": 1206151627,
+      "mode": "bucket8",
+      "wall_s": 0.1588820369943278,
+      "start": 99728.11692529,
+      "end": 99728.275807327,
+      "capture_s": 1.690899080131203e-05,
+      "native_and_result_readback_s": 0.00021736200142186135,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 29,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "end": 52,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 53,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "end": 76,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 77,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "end": 100,
+          "n_live": 6
+        },
+        {
+          "offset": 80,
+          "position": 101,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "end": 124,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "ba2940f60a3a93e780589e7a5a3a850de2d5dc7d53dfd0e3ba969ce2d9d3639e",
+        "57c6e273a9a455422a6dc1407f80feaeeb9e0d6b95ee22778c8a8fe88cefe122",
+        "34c3bb8fa655ee4ac5179892619dc9950ce0d2ebf47de78fdca3f05b7b5ff141",
+        "42ac6704eb00b72bdc6383583eb629ffbc18a332e3ff9d84014429787e157d73",
+        "b7cd3940889fd7daa893db46d3bdd24b50876e47c16c0d1b88cea2f35e599028",
+        "5188a1b3d62a35719516a20b593f96c550c104dc2961dcd97a0f6161b059829d"
+      ],
+      "native_check_started": 99728.956816461,
+      "native_check_finished": 99729.013849375,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 1
+      }
+    },
+    {
+      "target": "JVASP-120411",
+      "seed": 1206151628,
+      "mode": "bucket8",
+      "wall_s": 0.30841409000277054,
+      "start": 99728.276248083,
+      "end": 99728.584662173,
+      "capture_s": 1.648699981160462e-05,
+      "native_and_result_readback_s": 0.00032103300327435136,
+      "launches": 26,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [],
+      "effective_tape_sha": [
+        "e792f08b5ce9ac454c7448ac9814414cd0ca5184211a7b09c334883801602994",
+        "9b4a9edbcd0d5a643e257bafe83a09f496d17b6594f44a5874f03a2c6d28cb7e",
+        "dcf4bef89b437fc84e9d5dbdffe5462ce536dbd94e79352ba4c33219999b60ab",
+        "c792daccaffbb61bd22a1fcf93166ab0a382cf143a68fed39713664b76e99695",
+        "5c730e644c17424c355897ca7f7acc3c90b46bf754a67de0ee43d9caba64b694",
+        "aecf4b913e979bbc1bca85d5fa8c9dbf0b919d18cf2cfcd382171d08516a9087"
+      ],
+      "native_check_started": 99729.015228752,
+      "native_check_finished": 99729.102051176,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-104931",
+      "seed": 1206151629,
+      "mode": "bucket8",
+      "wall_s": 0.13331034399743658,
+      "start": 99728.585283199,
+      "end": 99728.718593543,
+      "capture_s": 1.6345991753041744e-05,
+      "native_and_result_readback_s": 0.00028177299827802926,
+      "launches": 11,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 8,
+          "position": 22,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "end": 45,
+          "n_live": 6
+        },
+        {
+          "offset": 32,
+          "position": 46,
+          "groups": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "changed_lanes": [
+            2,
+            3,
+            4
+          ],
+          "end": 69,
+          "n_live": 6
+        },
+        {
+          "offset": 56,
+          "position": 70,
+          "groups": [
+            [
+              1,
+              2,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            4,
+            5
+          ],
+          "end": 93,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "23aae53f3db919d50e0ea6ae317b65bc1ddcdc741819b691dd4891ec72286039",
+        "d9f29854806d9e8f7a3408b6ecdbbdb2247a4ea7102f4a1488d92f0c10908f9b",
+        "d8726097cbffa58e9a2f94d238a24976d2c14123f9d9ca12f7b3f20d480cb3fd",
+        "223fdf9ed49e48746d03efe13399d4078294100fe691b3e5e0a758f20664774a",
+        "3ada19c8a07c26340dee46a8aa439b8c476632b4cd617cd4539fe8063fb0dc61",
+        "b698e5fb861ebc761b6d7945d73d8eeb91d54b3e92af90b8e095e1d9b3e6ea2f"
+      ],
+      "native_check_started": 99729.103643907,
+      "native_check_finished": 99729.153056682,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    },
+    {
+      "target": "JVASP-21538",
+      "seed": 1206151630,
+      "mode": "bucket8",
+      "wall_s": 0.5595001440087799,
+      "start": 99728.719400465,
+      "end": 99729.278900609,
+      "capture_s": 1.8709994037635624e-05,
+      "native_and_result_readback_s": 0.0004562030080705881,
+      "launches": 49,
+      "chunk": 8,
+      "short_blocks": 0,
+      "requests": 3,
+      "native": 3,
+      "block_policy": {
+        "signal": "quotient",
+        "design": "temporal24",
+        "points": [
+          8,
+          32,
+          56,
+          80
+        ],
+        "pattern": "opposite_ends",
+        "coordination": "independent",
+        "guard": "diverse2"
+      },
+      "block_epochs": [
+        {
+          "offset": 56,
+          "position": 85,
+          "groups": [
+            [
+              0,
+              5
+            ]
+          ],
+          "changed_lanes": [
+            5
+          ],
+          "end": 108,
+          "n_live": 6
+        }
+      ],
+      "effective_tape_sha": [
+        "01c19b948c0a08a7d79ed01c485dd8c73c663b3a9ca078b22a0d22c8939cce0e",
+        "3c7995dd657f8bf8b11b9be2174d0402e25e3ccd8a0db0207f2b9e8c6be5d12e",
+        "6fe3f8ae782748b27da01c84c2f0e3aeddeb89fa30a4f880b47ddb6935621c04",
+        "7f08f5cb30a2c0aeea0d9c0e5a34f3c6cfcd4e597b4ae8064bddc963b047437a",
+        "7b4b09bbcb43eb12231d61357f25cb6fd15b5d87d52ef7e5151d6513bc128666",
+        "f9bd3843c504c04d0f94bc52302bf160eeade0942e5e1a5893ef719d1bea5f0c"
+      ],
+      "native_check_started": 99729.279065535,
+      "native_check_finished": 99730.152888533,
+      "gpu_proposals": 6,
+      "proposal_counts": {
+        "native_valid": 6,
+        "topology_eligible": 6,
+        "native_strict_graph_duplicates": 0
+      }
+    }
+  ],
+  "weights": {
+    "vocabulary.json": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "model.py": "706e9651c0bf704d001d508593deec5cb0b85416605f2553738e3bf7745464cc",
+    "mattergpt-p115-mle-seed9303-step2000.pt": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+  },
+  "device": "NVIDIA GeForce RTX 4090"
+}

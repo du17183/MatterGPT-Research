@@ -1,0 +1,154 @@
+{
+  "blocks": {
+    "dev-a": {
+      "arms": {
+        "fixed": {
+          "seconds": 11.034594438999193,
+          "valid": 21,
+          "unique": 18,
+          "joint": 12,
+          "rate": 97.87400941379346
+        },
+        "six": {
+          "seconds": 11.344115182000678,
+          "valid": 23,
+          "unique": 20,
+          "joint": 12,
+          "rate": 105.78171860455006
+        },
+        "coverage": {
+          "seconds": 12.106696381000802,
+          "valid": 23,
+          "unique": 20,
+          "joint": 12,
+          "rate": 99.11869945654009
+        }
+      },
+      "paired_checks": {
+        "coverage_discarded_completed_proposals": 0,
+        "coverage_matched_prefixes": 48,
+        "coverage_matched_unmodified": 33,
+        "coverage_changed_lanes": 15,
+        "coverage_changed_in_B3": 1,
+        "coverage_pools_triggered": 5,
+        "coverage_discarded_batch_token_slots": 0
+      },
+      "coverage": {
+        "kv_copied_lanes": 8,
+        "triggered_pools": 5
+      },
+      "fixed_thr_gain_pct": 1.2717268355527445,
+      "strict_fixed_threshold": false
+    },
+    "dev-b": {
+      "arms": {
+        "fixed": {
+          "seconds": 10.051913502000389,
+          "valid": 23,
+          "unique": 17,
+          "joint": 9,
+          "rate": 101.4732169946562
+        },
+        "six": {
+          "seconds": 10.595566989999497,
+          "valid": 24,
+          "unique": 18,
+          "joint": 10,
+          "rate": 101.92942020180189
+        },
+        "coverage": {
+          "seconds": 11.205697215991677,
+          "valid": 24,
+          "unique": 18,
+          "joint": 10,
+          "rate": 96.37954508165092
+        }
+      },
+      "paired_checks": {
+        "coverage_discarded_completed_proposals": 0,
+        "coverage_matched_prefixes": 48,
+        "coverage_matched_unmodified": 42,
+        "coverage_changed_lanes": 6,
+        "coverage_changed_in_B3": 0,
+        "coverage_pools_triggered": 2,
+        "coverage_discarded_batch_token_slots": 0
+      },
+      "coverage": {
+        "kv_copied_lanes": 17,
+        "triggered_pools": 2
+      },
+      "fixed_thr_gain_pct": -5.019720536970384,
+      "strict_fixed_threshold": false
+    },
+    "dev-c": {
+      "arms": {
+        "fixed": {
+          "seconds": 12.540518091002014,
+          "valid": 21,
+          "unique": 17,
+          "joint": 10,
+          "rate": 81.3363525014061
+        },
+        "six": {
+          "seconds": 11.99917040100263,
+          "valid": 23,
+          "unique": 21,
+          "joint": 12,
+          "rate": 105.00725949309934
+        },
+        "coverage": {
+          "seconds": 12.50874115100305,
+          "valid": 23,
+          "unique": 21,
+          "joint": 12,
+          "rate": 100.72956061601475
+        }
+      },
+      "paired_checks": {
+        "coverage_discarded_completed_proposals": 0,
+        "coverage_matched_prefixes": 48,
+        "coverage_matched_unmodified": 39,
+        "coverage_changed_lanes": 9,
+        "coverage_changed_in_B3": 3,
+        "coverage_pools_triggered": 3,
+        "coverage_discarded_batch_token_slots": 0
+      },
+      "coverage": {
+        "kv_copied_lanes": 15,
+        "triggered_pools": 3
+      },
+      "fixed_thr_gain_pct": 23.84322325527617,
+      "strict_fixed_threshold": true
+    }
+  },
+  "pooled": {
+    "fixed": {
+      "valid": 65,
+      "unique": 52,
+      "joint": 31,
+      "seconds": 33.627026032001595,
+      "rate": 92.78251359578488
+    },
+    "six": {
+      "valid": 70,
+      "unique": 59,
+      "joint": 34,
+      "seconds": 33.938852573002805,
+      "rate": 104.3052351986687
+    },
+    "coverage": {
+      "valid": 70,
+      "unique": 59,
+      "joint": 34,
+      "seconds": 35.82113474799553,
+      "rate": 98.82434001335177
+    }
+  },
+  "gate": {
+    "quantity_pct": 0.0,
+    "throughput_pct": -5.25466931250147,
+    "contextual_quality": true,
+    "pass_development": false,
+    "pass_formal": false
+  }
+}

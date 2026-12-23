@@ -1,0 +1,36 @@
+{
+  "rosters": [
+    "357-live-new-a.json",
+    "357-live-new-b.json"
+  ],
+  "requests_per_pool": 3,
+  "weights": [
+    9303,
+    9302
+  ],
+  "seeds": [
+    991357,
+    991457
+  ],
+  "arms": [
+    "fifo",
+    "length",
+    "critical"
+  ],
+  "order": [
+    [
+      "fifo",
+      "critical",
+      "length"
+    ],
+    [
+      "length",
+      "critical",
+      "fifo"
+    ]
+  ],
+  "fixed_stages": "same serial device bucket8, first-pool-triggered preparation and six resident threads for exact P96, same proxy and D4",
+  "primary": "at least 10 percent better end-to-end reasonable unique CIF throughput vs both FIFO and longest-token-count first in both cohorts with receipt parity",
+  "additional": "first usable delivery and worst P96 finish are recorded",
+  "independence": "The restored test split has too few never-used reduced compositions. Reuse the 16-composition 303 quality roster, excluded from this scheduling model's fitting and screening, with new generation seeds and online executions."
+}
