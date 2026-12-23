@@ -1,0 +1,20 @@
+I01	子空间门控注意力 Gated Subspace Attention	Attention	P1	单步融合态中的通道无选择地直接投影	把 h 切为 8×64，以 8 个子空间做键值，逐块门控回写	A=softmax(QKᵀ/4), h′=h+0.1σ(g)O(AV)	新增 64→49 与 16→64 投影	同位置交互，避免 W28 的时序遮罩，也不同于原文序列 SDPA	通道分组无物理语义	8²×16
+I02	词类平衡原型注意力 Typed Prototype Cross-Attention	Attention	B	原子与平移码词表大小悬殊	查询共享输出词向量，编号、位移、EOS、其余各给等质量后残差融合	h′=h+3 mean_g softmax_g(qKᵀ/√32)W	共享词典双投影	词表内部跨注意力，仅用当前隐态，区别 W39 的双图对消	平均分配放大无关词类	4V×32
+I03	双线性读出 Bilinear Interaction Head	混合模块	B	线性读出不能显式建模条件交互	双通道乘积并行预测词残差	z=Wh+0.15U(Ah⊙Bh)	两路 48 维和线性融合	读出二阶交互，区别 PRA 节点指针	共线特征叠加噪声	96D+48V
+I04	一致性投票胶囊 Agreement Capsules	混合模块	B	子预测器的冲突没有独立处理	四个向量胶囊按当前证据余弦一致性迭代两轮	s=Σsoftmax(a)ᵢeᵢ, aᵢ←aᵢ+cos(eᵢ,s)	四个 12 维预测器共用读出	单词内部迭代，无候选替换或多模型切换	同质投票坍缩	48D+12V
+I05	词类共享尺度的方向适配 Type-Tied Directional Readout	混合模块	P2	小样本 MLE 的方向和幅值可能一起漂移	冻结原权重，用类别共享的四个增益，独立低秩方向修正	W′ᵢ=exp(g_class)‖Wᵢ‖ normalize(Wᵢ+uᵢV)	秩 8 和 4 个尺度	区别逐向量 DoRA，按 SLICES 词类共享范数增量，不用 Q08 图模式	增益共享可能限制端点细调	8VD 可离线折叠，本轮在线
+I06	边内困难度损失 Edge Block Risk	损失	B	单词均值会掩盖一条边内的局部困难	按边聚合负对数似然并加平滑阈值风险	L=CE+0.2 mean_e softplus(mean_e ℓ−2)	仅优化读出	监督完整边风险，非 Q07 在线调权	罕见噪声边支配梯度	T
+I07	尾部组成风险 Tail Composition Risk	损失	B	短序列困难组成的贡献偏低	每批按序列平均损失选最差四分之一	L=0.75 CE+0.25 mean_top25%(mean_t ℓ)	仅优化读出	按组成风险优化，不引入 Q09 图标签	高难样本梯度方差	B log B
+I08	三轴边际似然 Axis Marginal Likelihood	损失	B	平移标签整词预测丢失部分正确的信息	对完整词分布按各坐标值分别边际化	L=CE−0.2 mean_a log Σ_{v_a=y_a}p(v)	固定三轴词典矩阵	按轴反传，区别 W18 首边校准	非平移码映射到负向桶会偏置边际	9V
+I09	读出缺失通道去噪 Interleaved Latent Inpainting	自监督	B	局部隐藏通道受扰后输出漂移	每四通道留三，通过完整分布自蒸馏	L=CE+0.2 KL(stopgrad p ∥ p_mask)	仅训练时额外读出	隐空间缺失重建，无图编辑和双向输入	教师受自身偏差限制	额外 TVD
+I10	同语法位置对比 Role-Matched Contrast	自监督	B	合法平移步骤的读出方向混淆	同一位置的两次 dropout 为正，同角色异位置为负	L=CE+0.12 InfoNCE(z₁,z₂,0.08)	读出共享两视图	在活跃角色内选对比项，区别 Q09 完整图类别	同值平移可能互为假负	M²V, M≤128
+I11	提示末层依赖裁剪 Last-Block Prompt Liveness	加速	B	提示中间位置仅需持久 KV	非最后提示在最后层写 KV 后提前退出，最后提示正常计算	if d<d_prompt then exit after KV	替换局部 Packed.forward 执行路径	区别 W19 并行预填，逐 Token 保序且删除无消费者算子	删除的层只占提示小部分	少 P 次末层注意力及 FFN
+I12	联合缓存写入 Joint KV Scatter	加速	B	双流每层分别索引写回 K 和 V	沿现有 KV 维打包散写	cache.index_copy_(4,i+1,stack(K,V))	替换单步写回	区别 W24 跨分支移植，不交换任何路径状态	临时栈复制多于节省的启动	每层两次写变一次加一次堆叠
+I13	读出子网分布搜索 Cross-Entropy Subnetwork Search	搜索	B	继续训练可能损伤某些通道	在 16 个不重叠通道组上采样保留掩码，以训练集似然扣稀疏代价作反馈	r=−NLL−0.005 mean(a), p←0.4p+0.6 mean(elite)	MLE 残差组选择	优化参数动作，不操作 W31 的随机带	小规模精英样本偏差	6×4 次读出评价
+I14	奇异方向贪心追踪 Singular Residual Pursuit	搜索	B	梯度更新中弱方向可能干扰生成	从空子集出发逐步接受收益最高的一个正增益方向	r=−NLL−0.02 mean((z−z₀)²), ΔW=Σsᵢuᵢvᵢᵀ	MLE 增量奇异分量	连续增量的正交分解，区别 W39 整权重切换和 I13 通道搜索	最佳组合可能必须联合加入	一次 SVD 加至多 24 次读出
+I15	声明径向风险核 Prompt RBF Critic	可靠性	B	稀有组成可能出现局部失败热点	由元素与头声明直方图到四个可学习中心的距离估计失败概率	p=σ(b+wᵀexp(−‖Ax−c‖²))	独立径向基网络	只用生成前信息，区别事后结构去重	罕见失败中心不稳定	24V
+I16	声明共享权重集成 Prompt Shared Ensemble	可靠性	P3	单个风险头可能过拟合少量失败	共享隐藏投影，五个成员的输入输出尺度及投票向量独立	p=mean_k σ(wₖᵀSiLU((W(x⊙rₖ))⊙sₖ)−3.5)	五头共享 MLP	借鉴 TabM，在生成前声明上处理稀有事件，不用成品图	多个成员相关错误	5×24V
+I17	声明二阶风险分解 Prompt Factorized Interactions	可靠性	B	单元素风险遗漏共现关系	显式减去二阶自交互，只保留声明间成对作用	logit p=b+wᵀx+0.5Σ[(Ax)²−(A²)(x²)]	秩 8 因子分解	输入仅头声明，无 Q10 双属性标签	稀有组合缺乏支持	16V
+I18	残差原型记忆 Residual Prototype Memory	检索	B	相似隐状态可能出现系统性预测残差	在训练态上做球面聚类，检索平滑的局部 onehot 与冻结概率之差	z=Wh+2 softmax(20 normalize(h)Cᵀ)R	48 个只读中心和残差	非整原型移植，不以图键检索成品	跨组成近邻误导	48(D+V)
+I19	多尺度差分幅度 Haar Detail Readout	表示	B	单一尺度难表示局部特征差异	64 块均值逐级配对，提取六尺度的绝对高频系数	z=Wh+0.12U concat_s(abs(a_s−b_s))	63 维多尺度读出	沿通道提取差值，区别 W39 全序列傅里叶混合	序列表示不保证通道相邻	D+63V
+I20	冗余奇偶码词典 Parity-Coded Vocabulary	表示	B	整词分类器缺少冗余监督	Gray 编号及 31 个校验位投票，位预测与词预测联合拟合	z=Wh+0.1 tanh(Ah)Cᵀ/√41, L=CE+0.2 BCE	41 位并联读出	预测冗余码，保持原 SLICES 分词及 C2	词编号的邻域可能无意义	41(D+V)

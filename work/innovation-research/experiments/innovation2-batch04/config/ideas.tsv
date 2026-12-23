@@ -1,0 +1,20 @@
+I01	差分注意力 Differential Channel Attention	Attention	B	读出共享方向偏强	通道切片分八组反向分布相减	z=Wh+O(softmax QKᵀ−softmax −QKᵀ)V	局部 QKV 和读出	抵消共同值成分，非此前双线性头	差值噪声	8²×16
+I02	单纯形稀疏注意力 Simplex Projection Attention	Attention	B	低响应键仍参与	排序后求概率单纯形投影	s=max(0,u−τ), ∑s=1	稀疏寻址头	阈值来自可变支撑集，非固定 K	死键	32 log32
+I03	梯度分域低秩读出 Split-Gradient LoRA	Module	P7	随机低秩初值未利用任务信息	首批续写梯度奇异分解	W′=W+0.25(BA−B₀A₀)	冻结 W，只学习 A 和 B	在读出内部保留原权重与首批补偿	单批偏差	8(D+V) 和一次 SVD
+I04	深度卷积极值融合 Depthwise Extremum Fusion	Hybrid	B	读出难表局部通道突峰	八组深度卷积后融合极值与均值	Wh+O[max Conv h,mean Conv h]	分组卷积	聚合的是隐通道局部峰，非词元序列	通道顺序任意	5D+16V
+I05	正弦递归读出 Iterated Sine Readout	Module	B	固定线性读出欠拟合	三次共享权重状态迭代	u′=u+.2 sin(Gh+u)	归一化和双投影	共享迭代状态无键检索	非线性欠稳	96D+48V
+I06	困难位置配分损失 Hard-Position Partition Penalty	Loss	B	不确定词元对数配分过大	仅对 CE 大于 0.1 的位置约束配分	MLE+.0002 E[1hard log²Z]	读出	约束绝对配分，非概率校准	抵消标签梯度	TV
+I07	边端点软对齐 Soft Endpoint Assignment	Loss	B	反向边声明有歧义	仅作局部辅助，直接和互换两端分数边缘化	MLE−.025 E log(exp p+exp q)	读出	保留原图监督，不认定交换即等价	未同步反转平移	TV
+I08	角色校准矩 Role Calibration Moment	Loss	B	位置置信度与正确率错配	按边角色惩罚置信度均差	MLE+.1 mean_r(mean_r(conf−correct))²	读出	分组矩约束区别逐词得分	抵消子群误差	TV
+I09	跨位置隐态预见 Delayed State Prediction	SSL	B	边首预测缺少后续状态监督	以边末位置隐态压缩作训练目标	MLE+.02 mean(1−cos(Az_t,pool h_{t+2}))	辅助投影训练后弃用	跨时预测仅训练有教师状态	边内噪声	16TV
+I10	切空间对抗增强 Tangent Adversarial Training	SSL	B	小扰动改变读出	沿与 h 正交的交叉熵梯度归一化扰动	MLE+.08 CE(h+.03 norm(P⊥∇))	读出	局部最坏方向区别混合样本	多一遍计算	TDV
+I11	跨进程导入依赖裁剪 Multi-Process Import Cut	Speed	B	同一冷依赖多入口触发	统计调用链，按消费者延迟绘图与分析导入，评测进程选择无图形分支	ΔT=max_j C_j−max_j C′_j	不改模型	前批执行子图和进程复用均有独立对照，本项处理可选依赖多入口	导入副作用	启动依赖扫描
+I12	因果掩码块查表 Causal Tile Bank	Speed	B	单步反复生成因果掩码	按缓存深度和列号预构造三角表	Mij=1[j≤i+1]	SDPA 输入准备	不改语法表和嵌入	访存大于算术	417² 位点
+I13	凸线搜索读出 Likelihood Line Search	Search	B	单次优化步长未达最佳	首 32 个训练组成似然导数二分	a∈[0,2], W=W₀+aΔ	读出增量	凸截线，非退火	训练子集过拟合	12TV
+I14	置信上界通道删减 UCB Block Removal	Search	B	负迁移来自特定通道组	按移除各组后的训练收益分配观测	a=argmax(μ+.002/(√n+.01))	16 组读出	动作是禁止某组更新而非行量化	动作间依赖	24TDV
+I15	前缀谱风险 Spectral Prefix Critic	Verifier	B	线性风险边界过硬	多频余弦投影后训练拒绝分数	σ(w cos(ωAx))	谱层	无径向中心	频率混叠	16V
+I16	收缩判别校正 Shrunk Density Critic	Verifier	B	罕见失败类别方差不同	分组估计方差和均值叠加残差	σ(w x+.05 clip(d0−d1))	线性校正	显式利用类别条件二次密度	相关特征重复计数	2V
+I17	输入梯度正则敏感性 Jacobian Critic	Verifier	B	邻近前缀分数突变	训练中约束输入 Jacobian	BCE+.025 E‖∂s/∂x‖²	MLP 和二阶导	约束敏感性，非类别损失	欠拟合	20V
+I18	隐通道相关表示 Channel Autocorrelation	Representation	B	缺少局部相对符号	分段环移一格计算标准化自相关	c=〈h,roll h〉/(‖h‖²+ε)	相关旁路	非多尺度幅值	局部性不足	D+32V
+I19	训练态近邻投票 Nearest-State Vote	Retrieval	B	稀有状态表示不足	训练索引 128 个真实隐态并查五邻居	Wh+α∑ softmax(10cos)onehot(y)	近邻库与标量	逐实例投票区别原型残差	近邻身份偏差	128D+5V
+I20	周期平移轴对词表 Axis-Pair Codebook	Representation	B	三轴联合偏差	每个周期词映射三个相邻轴对码	Wh+M27Ah	固定码本和学习映射	轴对交互不改损失或图	低阶编码不够	27(D+V)

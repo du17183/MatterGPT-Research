@@ -1,0 +1,27 @@
+{
+  "batch": "Batch03",
+  "parent": "41f92d2fdc311c3d0663b8c28c2cdfe71b65ff10",
+  "model_seed": 9301,
+  "fit_seed": 59001,
+  "fit": "W41 train only, deterministic distinct compositions 192+64, full suffix labels after first zero incl EOS; frozen backbone; AdamW lr=0.0005 batch=8 24 updates, independent checkpoints, no selection on test",
+  "arms": {
+    "fixed": "3 shared-fast",
+    "six": "6 s0n6g1",
+    "mle": "6 readout MLE",
+    "I01-I10": "quality",
+    "I11-I12": "speed",
+    "I13-I14": "quality search",
+    "I15-I17": "reliability",
+    "I18-I20": "quality"
+  },
+  "cpu": "each 2 updates or short deterministic search, gradient & interface; reuse cached FP32 causal states",
+  "screen": "One CUDA block with same dev-a tape. Quality: validate NLL <= frozen AND MLE, native and topology eligible no lower than six, real routed change. Only then access dev B3. I11 and I12 require same KV and texts as six, full physical equivalence. Reliability prefix = first 2 edges, predict eventual topology/native rejection. Cal balanced >0.6, Brier strictly better than prevalence and recall >=70% required before intervention. No use of blind for selection.",
+  "dev": "2 blocks x 8 targets x two paired tapes, 3 B3 each, interleaved arms. Dev seed0 block a is also initial screen. Reuse draws. No extra B3. Compare six, fixed, MLE. Sum delivery and wall per paired condition. Quality gate: unique >=1.05x EACH six and MLE, E3 reasonable and unique joint count not down, eform and gap hit rates over all slots not down, throughput >=95% vs six, each tape no quantity decline vs six. Speed: exact C2, token and KV equivalence; unique and quality >= six; rate >=1.05x six and fixed. Reliability also requires actual D4 quality gate. If after a completed block even all remaining slots cannot pass, futility stop. No claims from proxies.",
+  "confirm": "fresh confirm-a/b both tapes same gates; if passed six formal a-f one preregistered tape each seed[0]. Each formal group rate >1.10 fixed AND guards vs fixed, also own primary quality goal vs six for quality. No pooled formal GO.",
+  "budget": "one 4090 serial. Per method <=24 readout or 24 verifier updates or <=24 search rounds. One eight-composition decode screen, at most 4 dev +4 confirmation +6 formal data blocks each 24 B3 per arm. Runtime timeout 180s per live block. No updates to original files.",
+  "blind": "No tuning, no model/arm selection by test. historical verification labels do not include formal panels. For JARVIS conditioning pass only header, element declarations, phase, requested scalar and fixed first index 0.",
+  "system": "I11 joint P0 energy-only backward slicing + existing shared selector. Explicit six: neither, ancestor: shared selector only, energy: P0 only. 24 slots per dev block per arm. Use unchanged s0n6g1 exact. Compare I11 speed vs six and fixed. Exact selected P0/eform/gap/CIF/3D distance/D4 mandatory. I12 remove dominated topk. Independent rerun only development passers. Do not claim novelty from prior sharing alone.",
+  "search": "I13 eight Lloyd steps and I14 24 Metropolis actions",
+  "data": "Fit same sealed W41 192 training and 64 validation rows as controls. W40–42 raw six-candidate pipelines: two-edge prefix to terminal eligibility flag, split by reduced formula. No test input for selection.",
+  "ablation": "two additional arms only on development. I11 is the primary predeclared joint intervention. frozen reference and exact P0 outputs mandatory. Formal group >= quality fixed and >10% fixed. Do not conflate same-budget speed and higher yield against three."
+}

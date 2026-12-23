@@ -1,0 +1,14 @@
+{
+ "name": "缺席词证据 Bernoulli Absence Critic",
+ "id": "Batch05-I17",
+ "area": "风险",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "按训练类别估计平滑的出现和缺席概率，学习似然比温度与偏置",
+ "rule": "校准集平衡准确率 >60%、失败召回 ≥70%、Brier 小于拟合阳性率常数，三项缺一不干预。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://cdn.aaai.org/Workshops/1998/WS-98-05/WS98-05-007.pdf",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

@@ -1,0 +1,14 @@
+{
+ "name": "替换词鉴别 Replaced-Token Auxiliary",
+ "id": "Batch05-I10",
+ "area": "自监督",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "训练时用当前分布替换教师目标，检测替换结果是否真实改变",
+ "rule": "验证 NLL 不高于冻结和普通 MLE，至少一套种子原生和拓扑合格不降且改变路由结果，才可晋级。开发合理唯一数须同时提高 ≥5%，并满足配对、耗时和质量护栏。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/2003.10555",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

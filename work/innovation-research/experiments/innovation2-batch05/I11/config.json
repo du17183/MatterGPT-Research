@@ -1,0 +1,14 @@
+{
+ "name": "按需捕获与状态恢复 Transactional Bucket Capture",
+ "id": "Batch05-I11",
+ "area": "推理",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "首桶预捕获，首次跨桶保存设备状态及预热会触及的 KV 行，捕获后原址恢复",
+ "rule": "两带 Token 及全层有效 KV 一致，再以同输出完整吞吐超过开发三对照至少 5% 为目标。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/2604.06664",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 0
+}

@@ -1,0 +1,14 @@
+{
+ "name": "乘积键专家检索 Product-Key Experts",
+ "id": "Batch05-I18",
+ "area": "检索表示",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "两个 12 键表联合索引 144 个单神经元专家，保留 8 个响应",
+ "rule": "验证 NLL 不高于冻结和普通 MLE，至少一套种子原生和拓扑合格不降且改变路由结果，才可晋级。开发合理唯一数须同时提高 ≥5%，并满足配对、耗时和质量护栏。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/2407.04153",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

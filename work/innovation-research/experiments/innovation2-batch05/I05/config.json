@@ -1,0 +1,14 @@
+{
+ "name": "置换块矩阵 Monarch Channel Mixer",
+ "id": "Batch05-I05",
+ "area": "混合模块",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "16 个 32 维块后对每一列使用不同的 16 维混合",
+ "rule": "验证 NLL 不高于冻结和普通 MLE，至少一套种子原生和拓扑合格不降且改变路由结果，才可晋级。开发合理唯一数须同时提高 ≥5%，并满足配对、耗时和质量护栏。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/2310.12109",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

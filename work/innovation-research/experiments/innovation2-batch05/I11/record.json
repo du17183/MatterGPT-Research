@@ -1,0 +1,180 @@
+{
+ "analysis": {
+  "id": "I11",
+  "title": "按需捕获与状态恢复 Transactional Bucket Capture",
+  "area": "推理",
+  "source": "https://arxiv.org/pdf/2604.06664",
+  "params": 0,
+  "gpu_steps": 0,
+  "fit_peak_MB": 88.111104,
+  "fit_prepare_s": null,
+  "forward_s": null,
+  "backward_s": null,
+  "val_nll": null,
+  "cal_balanced": null,
+  "cal_brier": null,
+  "screen_proposals": 96,
+  "screen_EOS": 96,
+  "native": 96,
+  "topology": 93,
+  "strict_duplicate": 18,
+  "quotient_duplicate": 30,
+  "changed_selected_positions": 0,
+  "tokens": 12069,
+  "scheduled_steps": 2844,
+  "decode_s": 2.797574938973412,
+  "capture_s": 0.09779234495363198,
+  "screen_peak_MB": 926.191616,
+  "KV_equal": 16,
+  "charged_slots": 96,
+  "valid": 88,
+  "unique": 63,
+  "cold_s": 36.388254095974844,
+  "rate": 103.87967474422281,
+  "gain_vs_same_stack_pct": -0.6133050472366341,
+  "decision": "开发 STOP",
+  "why": "完整吞吐相对同底座 -0.61%，低于 5%。"
+ },
+ "cpu": {
+  "params": 0,
+  "steps": 0,
+  "misses": 2,
+  "restored": true,
+  "device": "CPU",
+  "peak_MB": null
+ },
+ "cuda": {
+  "params": 0,
+  "steps": 0,
+  "misses": 2,
+  "restored": true,
+  "device": "NVIDIA GeForce RTX 4090",
+  "peak_MB": 88.111104
+ },
+ "screen": [
+  {
+   "native_valid": 48,
+   "topology_eligible": 46,
+   "native_strict_graph_duplicates": 9,
+   "peak_MB": 926.191616,
+   "changes": 0,
+   "routed_changes": 0,
+   "wall_s": 1.2693438719725236,
+   "capture_s": 0.049040336947655305,
+   "tokens": 5895,
+   "steps": 1314,
+   "equal_kv": 8,
+   "admit": true
+  },
+  {
+   "native_valid": 48,
+   "topology_eligible": 47,
+   "native_strict_graph_duplicates": 9,
+   "peak_MB": 926.191616,
+   "changes": 0,
+   "routed_changes": 0,
+   "wall_s": 1.5282310670008883,
+   "capture_s": 0.04875200800597668,
+   "tokens": 6174,
+   "steps": 1530,
+   "equal_kv": 8,
+   "admit": true
+  }
+ ],
+ "paired": {
+  "fixed": {
+   "gain": 25.624122558161176,
+   "panels": [
+    23.48188182682367,
+    21.382235946226746,
+    22.705393290922938,
+    41.490157345612765
+   ],
+   "median": 23.093637558873304,
+   "resampling95": [
+    21.895262121608106,
+    34.59883471020686
+   ],
+   "wins": 4
+  },
+  "rawsix": {
+   "gain": 17.383938840138356,
+   "panels": [
+    18.980399256333456,
+    16.11549611877756,
+    21.43920550526921,
+    12.937311637470582
+   ],
+   "median": 17.547947687555506,
+   "resampling95": [
+    14.60385263934656,
+    20.13730608453541
+   ],
+   "wins": 4
+  },
+  "six": {
+   "gain": -0.6133050472366341,
+   "panels": [
+    0.3401119930645846,
+    -2.7989579738526005,
+    -0.17694205990893552,
+    0.4285156400072099
+   ],
+   "median": 0.08158496657782455,
+   "resampling95": [
+    -2.0869570107421076,
+    0.38137646432827577
+   ],
+   "wins": 2
+  },
+  "S2": {
+   "gain": -0.48018478572218193,
+   "panels": [
+    0.7770375097577276,
+    -2.1157167245743347,
+    -0.04991189417956621,
+    -0.42709118655698264
+   ],
+   "median": -0.23850154036827442,
+   "resampling95": [
+    -1.6546268947253417,
+    0.5050471962668279
+   ],
+   "wins": 1
+  },
+  "mle": {
+   "gain": 3.0679374916939617,
+   "panels": [
+    6.355500384118984,
+    5.43407304234631,
+    -0.5510783487176041,
+    0.19965810363513636
+   ],
+   "median": 2.8168655729907233,
+   "resampling95": [
+    -0.17853061749006915,
+    5.8877793601527895
+   ],
+   "wins": 3
+  }
+ },
+ "elapsed": {
+  "seconds": 36.388254095974844,
+  "valid": 88,
+  "unique": 63,
+  "joint": 52,
+  "gap": 83,
+  "eform": 80,
+  "reconstructed": 88,
+  "native": 186,
+  "proposals": 192,
+  "tok": 18003,
+  "steps": 4282,
+  "gen": 5.530614909919677,
+  "capture": 1.465099294000538,
+  "b3": 119.387904047966,
+  "full": 14,
+  "count": 4,
+  "rate": 103.87967474422281
+ }
+}

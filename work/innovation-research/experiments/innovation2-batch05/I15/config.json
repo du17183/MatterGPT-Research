@@ -1,0 +1,14 @@
+{
+ "name": "多实例前缀危险率 Noisy-OR Prefix Risk",
+ "id": "Batch05-I15",
+ "area": "风险",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "将出现词视为危险事件，学习并联失败概率",
+ "rule": "校准集平衡准确率 >60%、失败召回 ≥70%、Brier 小于拟合阳性率常数，三项缺一不干预。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/1804.01146",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

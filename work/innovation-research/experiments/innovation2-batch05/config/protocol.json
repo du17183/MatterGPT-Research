@@ -1,0 +1,15 @@
+{
+  "batch": "Batch05",
+  "budget": "192 train + 64 separate validation from archived W41 train split, 24 updates, seed 59001. Frozen backbone/9301/C2/B3/E3/D4. No training on dev or confirmation. 6 draws, 3 B3 slots per formula. fixed historical 3/3 solely as control. Each arm 180s per panel. One RTX 4090 serial.",
+  "arms": {
+    "fixed": "shared fast historical 3",
+    "rawsix": "original six",
+    "six": "same six with W48 auto (Batch04-I11)",
+    "mle": "same stack with MLE head",
+    "trial": "each candidate uses W48 auto; Batch05 I11 different from Batch04-I11"
+  },
+  "screen": "dev-a both tapes. Full promotion for quality if NLL <= both and eligible/native >=six and routed change on at least one tape. Additional diagnostic B3 panels for top two distinct non-admitted quality mechanisms with >=six native total and changed routing, ranked by sum of native - duplicate, then topology, then lower NLL. Cannot promote from diagnostics. Speed mandatory exact KV and text both tapes. Prefix diagnostic only if Cal Brier < constant and balanced>0.6 and recall>=.70, no blind selection, no changes to six-slot router.",
+  "dev": "dev-a,dev-b x2 paired seeds with all controls. Same for independent confirm if passed. No panel reuse outside dev. Seeded balanced interleaving. Use sum(unique)*60/sum(cold to last D4) and paired effects. Dev quality gain >=5% unique vs six and MLE, no panel loss vs six, all reasonable, gap, eform, joint counts >= both. Throughput >=95% vs six, additionally require 5% throughput gain vs six and fixed for acceleration claim. Speed exact output and >=5% throughput vs maximum of fixed,rawsix,six. No pooling formal acceptance.",
+  "formal": "Only after confirm. Six formal a-f seed[0], throughput strictly >1.10 x fixed in EVERY group and guards not down; quality also >=5% unique vs six per group. No relaxing prior acceptance.",
+  "order": "Shuffle once via random.Random(572892), cyclic permutations by paired panel, seeded once for each phase. No retries for slow panels. Frozen logs remain authoritative."
+}

@@ -1,0 +1,20 @@
+I01	迭代联想注意力 Iterative Associative Attention	Attention	B	单步读出缺少模式回忆能力	通过键内积将查询第一次命中的分布反馈到第二次键寻址	a=softmax(Kh), z=Wh+Vᵀsoftmax(Kh+KKᵀa)	32 个可学习键值对	两步检索动态不使用 Batch01 的静态聚类标签	反馈集中于少量键	32(D+V)+32²D
+I02	柯西核头混合 Cauchy Kernel Attention	Attention	B	局部头相互作用的点积易饱和	从隐态预测正查询与正键，建立递减核并行归一	Aᵢⱼ∝1/(1+qᵢ+kⱼ)	柯西核输出适配层	非 Softmax 差分和双随机传输	方向表达能力有限	16D+8²×64
+I03	克罗内克通道适配 Kronecker Adapter	混合模块	B	稠密更新参数多	在 16×32 重排后的融合张量上做双边映射	H′=H+AHB	两个共享因子矩阵	不限制成对旋转和正交性	低分离秩带来偏差	16×32×48
+I04	稀疏赢家神经头 K-Winner Residual	混合模块	B	密集残差叠加干扰	只保留投影中最大幅值的五个坐标并回投	z=Wh+0.08U TopAbs₅(Ah)	32 维竞争层	隐藏特征竞争，不操作可选 Token 集	排名不稳定	32(D+V)
+I05	张量列车残差 Tensor-Train Residual	混合模块	B	高阶特征交互成本高	输入投影为六段，依次收缩共享三阶核	sᵢ=tanh(sᵢ₋₁+sᵢ₋₁ᵀG hᵢ)	6 维张量链	沿同位置特征收缩，不回写 KV	串行收缩慢	6×6²×8
+I06	置信残差聚焦 Focal Residual Risk	损失	B	简单位置稀释少量不确定步骤	以真实标签的概率残差连续加权	L=mean ℓ(1+0.3(1−p_y)²)	读出更新	按真词置信度反传，不分组筛候选	持续鼓励噪声	TV
+I07	原型几何漂移惩罚 Soft Gram Retention	损失	B	输出词关系随继续训练改变	对全词典内积矩阵变化施加软惩罚	L=CE+2‖WWᵀ−W₀W₀ᵀ‖²/V	保留原矩阵以求导	与正交网络不同，允许在损失支持下改变词间关系	可能过度保守	V²D
+I08	端点累积分布风险 Endpoint CDF Risk	损失	B	编号词误差没有距离信息	将编号位置分布归一后对齐目标阶跃函数	L=CE+0.12 mean(F(i)−1[i≥y])²	索引位置损失	按顺序监督，不是独立端点分类头	编号距离未必对应空间距离	20T
+I09	次序自辨别 Relative Order Probe	自监督	B	端点顺序可能在读出分布中混淆	相邻完整端点自标注先后，用投影差学习排序	L=CE+0.1 softplus(mean(Qp_pre−Qp_post))	辅助 16 维投影	学习相邻有序关系，非单词角色分类	语法捷径	T×16V
+I10	同角色半样本矩对齐 Split-Moment Matching	自监督	B	不同训练位置分布波动	将角色内奇偶子样本的二阶矩拉近	L=CE+0.1Σ‖UᵀU/n−VᵀV/m‖²	读出分布正则	不需要对比正负对，也不插值	降低真实异质性	TV²
+I11	按输出需求裁剪能量求导 Output-Selective Energy Execution	加速	P6	P0 仅读取能量，却计算应力和力	只在 P0 的单结构路径执行原权重的能量子图，与现有共享选择器构成四臂实验	E=F_θ(G), omit ∂E/∂r and ∂E/∂ε when unused	保留 B3 原求导，P0 只调用 TorchScript 能量部分	贡献候选是输出需求的精确特化，原共享不计新方法	省下的求导可能被几何尾部覆盖	原前向加一次模型装载
+I12	基于支持上限的排序消除 Support-Bounded Top-K Elision	加速	B	强制组成后合法集小于 Top-k	证明各阶段合法数最多 27，直接省去第 50 大值查询和二次掩码	max(20+1,27)<50	仅跳过恒等算子，Top-p 与 C2 不变	不更改采样分布或合规集	单个算子未必可测	每步省一次 topk
+I13	残差字典量化搜索 Residual Quantizer Search	搜索	B	更新噪声存在冗余	在增量上交替求离散指派和九个码字，按误差收敛	r=−mean(ΔW−c_q)²	离线查表后折叠	与 Batch02 词表树不同，按值聚合跨行标量	折叠后不会直接加速	8×9VD
+I14	行增量退火搜索 Vocabulary Row Annealing	搜索	B	继续训练并非每个输出都应当更新	依照训练词频采样输出行，翻转原始或更新状态，以退火准则接受	r=CE_old−CE_new, accept=min(1,exp(r/T))	折叠 24 次离散搜索	搜索对象为输出词行，与通道选择和奇异方向不同	轨迹短且动作不充分	24 次增量评价
+I15	前缀序列扫描风险 GRU Histogram Critic	可靠性	B	图合法性风险可能依赖多个词的组合	循环扫描前两条边和声明的频率向量	σ(wᵀGRU(hist)−2)	16 维 GRU 风险网络	预测最终拓扑准入，非 B3 或原生单标签	特征次序是词典次序	16²V
+I16	局部卷积风险 Convolutional Eligibility Critic	可靠性	B	局部连续词类组合可能提示拓扑风险	两层一维卷积和全局最大池化	p=σ(W max Conv₂(tanh(Conv₁(hist)))−2)	3 与 5 点卷积	在频率特征上识别模式，不修改 Transformer 注意力	词典邻近不表示物理邻近	8×16×5V
+I17	非对称风险预测 Asymmetric Eligibility Loss	可靠性	B	可通过样本占多数	为正负类使用不同的难度指数	L=BCE × (y(1−p)^1.5+(1−y)p^2.5)	双层软加网络	按标签非对称抑制易负例，无事后重排	概率可能偏高	32V
+I18	协方差白化读出 Shrunk Whitening	表示	B	相关通道可能主导输出	训练集估计带岭项的逆平方根协方差	h′=0.97h+0.03(C+0.5I)^−1/2 h	训练统计矩阵	无目标标签的白化，不是闭式监督记忆	放大冗余方向	D³ 拟合
+I19	符号哈希记忆 Hyperplane Hash Memory	检索	B	隐态全距离检索开销高	七个随机超平面将训练态分到 128 个桶并检索平滑频率	b=sgn(Rh), z=Wh+0.25log(1+p_b)	离散检索表	不聚类，按二进制地址固定访问	哈希碰撞	7D+V
+I20	双曲词典残差 Hyperbolic Prototype Readout	表示	B	词表间关系可能呈层次	将隐态与原型映射到球内并使用庞加莱距离扣分	z=Wh−α d_ball(h,v)	32 维双曲词原型	通过非欧距离表达层次，不指定结构模式	缺少层次监督	32(D+V)

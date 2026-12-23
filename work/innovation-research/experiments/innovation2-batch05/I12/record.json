@@ -1,0 +1,178 @@
+{
+ "analysis": {
+  "id": "I12",
+  "title": "跨层缓存地址公共式提升 Cross-Layer KV Address Hoist",
+  "area": "推理",
+  "source": "https://arxiv.org/pdf/2101.01332",
+  "params": 0,
+  "gpu_steps": 0,
+  "fit_peak_MB": 88.141824,
+  "fit_prepare_s": null,
+  "forward_s": null,
+  "backward_s": null,
+  "val_nll": null,
+  "cal_balanced": null,
+  "cal_brier": null,
+  "screen_proposals": 96,
+  "screen_EOS": 96,
+  "native": 96,
+  "topology": 93,
+  "strict_duplicate": 18,
+  "quotient_duplicate": 30,
+  "changed_selected_positions": 0,
+  "tokens": 12069,
+  "scheduled_steps": 2844,
+  "decode_s": 2.746841383021092,
+  "capture_s": 0.09470433794194832,
+  "screen_peak_MB": 926.191616,
+  "KV_equal": 16,
+  "charged_slots": 96,
+  "valid": 88,
+  "unique": 63,
+  "cold_s": 36.02909896403435,
+  "rate": 104.91519656856653,
+  "gain_vs_same_stack_pct": 0.3774286254128567,
+  "decision": "开发 STOP",
+  "why": "完整吞吐相对同底座 +0.38%，低于 5%。"
+ },
+ "cpu": {
+  "params": 0,
+  "steps": 0,
+  "positions": 415,
+  "device": "CPU",
+  "peak_MB": null
+ },
+ "cuda": {
+  "params": 0,
+  "steps": 0,
+  "positions": 415,
+  "device": "NVIDIA GeForce RTX 4090",
+  "peak_MB": 88.141824
+ },
+ "screen": [
+  {
+   "native_valid": 48,
+   "topology_eligible": 46,
+   "native_strict_graph_duplicates": 9,
+   "peak_MB": 926.191616,
+   "changes": 0,
+   "routed_changes": 0,
+   "wall_s": 1.2548277319874614,
+   "capture_s": 0.047925015969667584,
+   "tokens": 5895,
+   "steps": 1314,
+   "equal_kv": 8,
+   "admit": true
+  },
+  {
+   "native_valid": 48,
+   "topology_eligible": 47,
+   "native_strict_graph_duplicates": 9,
+   "peak_MB": 926.191616,
+   "changes": 0,
+   "routed_changes": 0,
+   "wall_s": 1.4920136510336306,
+   "capture_s": 0.04677932197228074,
+   "tokens": 6174,
+   "steps": 1530,
+   "equal_kv": 8,
+   "admit": true
+  }
+ ],
+ "paired": {
+  "fixed": {
+   "gain": 26.87640334257171,
+   "panels": [
+    25.277436343352267,
+    23.98325130829275,
+    22.93122026082348,
+    41.468193110145094
+   ],
+   "median": 24.630343825822507,
+   "resampling95": [
+    23.43231371146828,
+    35.11770798896845
+   ],
+   "wins": 4
+  },
+  "rawsix": {
+   "gain": 18.554077568389914,
+   "panels": [
+    20.71049755174732,
+    18.603654182636696,
+    21.662702183539608,
+    12.919779805204445
+   ],
+   "median": 19.657075867192006,
+   "resampling95": [
+    15.04564603901244,
+    21.16151425711039
+   ],
+   "wins": 4
+  },
+  "six": {
+   "gain": 0.3774286254128567,
+   "panels": [
+    1.7991611961760468,
+    -0.7161045682617218,
+    0.006772266708887642,
+    0.4129256116506719
+   ],
+   "median": 0.20984893917977976,
+   "resampling95": [
+    -0.4628627326029755,
+    1.3855699646837527
+   ],
+   "wins": 3
+  },
+  "S2": {
+   "gain": 0.5118758927771028,
+   "panels": [
+    2.242440062634188,
+    -0.01822261829512728,
+    0.13403621871808102,
+    -0.4425483947219089
+   ],
+   "median": 0.05790680021147687,
+   "resampling95": [
+    -0.29698853122046565,
+    1.6671879192739159
+   ],
+   "wins": 2
+  },
+  "mle": {
+   "gain": 4.095367534438488,
+   "panels": [
+    7.902019567720209,
+    7.693346333289974,
+    -0.36805258241621175,
+    0.1841036019958997
+   ],
+   "median": 3.938724967642937,
+   "resampling95": [
+    -0.09377369475754849,
+    7.796448899523978
+   ],
+   "wins": 3
+  }
+ },
+ "elapsed": {
+  "seconds": 36.02909896403435,
+  "valid": 88,
+  "unique": 63,
+  "joint": 52,
+  "gap": 83,
+  "eform": 80,
+  "reconstructed": 88,
+  "native": 186,
+  "proposals": 192,
+  "tok": 18003,
+  "steps": 4282,
+  "gen": 5.46403048207867,
+  "capture": 1.5169856059656013,
+  "b3": 118.18713889093488,
+  "full": 14,
+  "count": 4,
+  "rate": 104.91519656856653
+ }
+}

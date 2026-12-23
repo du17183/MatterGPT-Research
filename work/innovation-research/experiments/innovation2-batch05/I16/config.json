@@ -1,0 +1,14 @@
+{
+ "name": "逐词形状函数 Neural Additive Risk",
+ "id": "Batch05-I16",
+ "area": "风险",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "逐特征用独立 6 通道非线性后减去零点，汇总为风险",
+ "rule": "校准集平衡准确率 >60%、失败召回 ≥70%、Brier 小于拟合阳性率常数，三项缺一不干预。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/2004.13912",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

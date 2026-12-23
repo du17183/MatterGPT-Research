@@ -1,0 +1,14 @@
+{
+ "name": "潜分支最大后验分配 Latent Expert Decoder",
+ "id": "Batch05-I13",
+ "area": "搜索解码",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "三个专家共享底座，训练内搜索目标词最优专家并加边际损失，在线精确边际化",
+ "rule": "验证 NLL 不高于冻结和普通 MLE，至少一套种子原生和拓扑合格不降且改变路由结果，才可晋级。开发合理唯一数须同时提高 ≥5%，并满足配对、耗时和质量护栏。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/1711.03953",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

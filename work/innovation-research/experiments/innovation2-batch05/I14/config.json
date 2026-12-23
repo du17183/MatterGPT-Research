@@ -1,0 +1,14 @@
+{
+ "name": "最短加权码树解码 Huffman Mass Decoder",
+ "id": "Batch05-I14",
+ "area": "搜索解码",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "仅用拟合集频率贪心合并最小两节点；修正子树概率比并沿路径还原全词表",
+ "rule": "验证 NLL 不高于冻结和普通 MLE，至少一套种子原生和拓扑合格不降且改变路由结果，才可晋级。开发合理唯一数须同时提高 ≥5%，并满足配对、耗时和质量护栏。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/1310.4546",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 24
+}

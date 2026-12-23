@@ -1,0 +1,14 @@
+{
+ "name": "跨层缓存地址公共式提升 Cross-Layer KV Address Hoist",
+ "id": "Batch05-I12",
+ "area": "推理",
+ "fit_seed": 59001,
+ "base_seed": 9301,
+ "method": "在不可变索引作用域内提取公共整数表达式，使掩码与所有层读写共享",
+ "rule": "两带 Token 及全层有效 KV 一致，再以同输出完整吞吐超过开发三对照至少 5% 为目标。",
+ "protocol": "../config/protocol.json",
+ "paper": "https://arxiv.org/pdf/2101.01332",
+ "draws": 6,
+ "B3": 3,
+ "training_updates": 0
+}
