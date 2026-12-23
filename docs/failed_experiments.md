@@ -1,0 +1,295 @@
+# 停止与负结果
+
+原决定逐条保留。每个阶段的 GO 只对应当时问题，不改变后续 STOP。未明确标注的阶段请查阅[全目录](algorithm_catalog.md)。
+
+- Early-p10 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_mattergpt_p10/reports/P10_Cost_and_Decision.md) · STOP · STOP 作为独立筛选加速算法。 【由数据推断】E2 可作为归档去重工具。现有候选中，绝大部分重复验证已由原串收据复用覆盖。E2 新增机会很少，回放也未增加可核查的代理合格产出。
+- Early-p14 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_mattersim_p14/reports/P14_GO_STOP_Decision.md) · STOP · STOP。MatterSim 1M 固定晶胞 56/64，联合 53/64。5M 联合 47/64，OAM-S 联合 55/64。
+- Early-p3 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_pgcd_p3/reports/GO_STOP_Decision.md) · STOP · STOP，停止在周期秩策略准入。 不启动统一模型训练或正式四臂 GPU 对照。宿主检查时 GPU 3 空闲，阻塞来自算法合同。
+- Early-p4 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_pgcd_p4/reports/P4_GO_STOP_Decision.md) · STOP · STOP 周期秩条件生成，GPU 3 不申请。
+- Early-p5 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_pgcd_p5/reports/P5_GO_STOP_Decision.md) · STOP · STOP。归档 RAPG，不进入 MatterGPT 四臂生成。
+- Early-p7 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_sli2cry_p7/reports/P7_GO_STOP_Decision.md) · STOP · STOP 本版 SGAL。归档 CPU 原型和鞍点证据。
+- Early-p8 · [依据](../slices-inverse-generation/archive/early/20261121_compute-1_sli2cry_p8/reports/P8_GO_STOP_Decision.md) · STOP · STOP NCAO 作为独立优化算法。 这是一项机制收益否证，解析梯度、矩阵自由 HVP 的工程和数值证据保留。
+- P17 · [依据](../slices-inverse-generation/archive/project/experiments/P17_cross_attention/reports/P17_decision.md) · STOP · STOP。 判定适用于当前插层、残差初始化、500 步预算和验证合同。
+- P18 · [依据](../slices-inverse-generation/archive/project/experiments/P18_graph_attention_cpu/reports/P18_decision.md) · STOP · STOP。 当前 CPU 证据不足以启动此 Graph Bias 的 GPU Pilot。
+- P19 · [依据](../slices-inverse-generation/archive/project/experiments/P19_legal_endpoint_loss/reports/P19_decision.md) · STOP · STOP。冻结主干 CPU 结果未证明动态合法集合损失优于普通端点加权。
+- P20 · [依据](../slices-inverse-generation/archive/project/experiments/P20_multiview_contrastive_cpu/reports/P20_decision.md) · STOP · STOP 当前多视图对比学习线。 本轮的周期图和三维等价审计支持构造有效的正例。额外收益与条件生成数据支持没有通过总体放行。
+- P22 · [依据](../slices-inverse-generation/archive/project/experiments/P22_rbf_eos_curriculum/reports/P22_decision.md) · STOP · RBF 不优于简单等预算对照，不能归因为非零带隙局部条件改善。本轮不进入生成评价，未出现可验证的带隙生成误差、性质命中或结构成功率变化。EOS 的新增特征适用于读取已知完整训练序列的难度打分。首次合法前缀的在线诊断没有可信改善。
+- P24 · [依据](../slices-inverse-generation/archive/project/experiments/P24_nlp_training_algorithms/reports/P24_decision.md) · STOP · 1. I2 经过 0.6、0.3、0 课程比例，到第 150 步自然停止。相对固定更新 I0/I1，长序列 NLL 分别改善 0.007870/0.014463 nat/token，配对区间支持小幅改善。较冻结 M1 起点的长序列 NLL 仍上升。按原方法…
+- P25 · [依据](../slices-inverse-generation/archive/project/experiments/P25_data_selection_unlikelihood/reports/P25_decision.md) · STOP · 1. LESS 可在规模 1,903 的 MatterGPT 数据上做 optimizer-aware 缓存与交叉拟合。结论限于两 head warmup 快照、256 维和一阶实测一步 head 变化。较强简单基线及稳定性失败后，D 线没有真实子集延训、…
+- P27 · [依据](../slices-inverse-generation/archive/project/experiments/P27_pretrain_transfer/reports/P27_decision.md) · STOP · STOP_BEFORE_FORMAL。 仅在 seed 42 上检验有界训练。三 seed 正式结论和物性科学结论都不由本轮替代。
+- P35 · [依据](../slices-inverse-generation/archive/project/experiments/P35_factorized_structured_head/reports/P35_decision.md) · STOP · STOP。 语法、序列化、概率路由和因果合同通过。真实冻结主干上，U/V 指针在三个种子均明显弱于普通端点分类，完整结构头也弱于原始头和近等参数平坦头。
+- P36 · [依据](../slices-inverse-generation/archive/project/experiments/P36_constrained_decoding_distillation/reports/P36_decision.md) · STOP · STOP_AFTER_PILOT。 形成能单训练 seed 42，完整 K0–K4 对照。以 96 请求和 24 验证条件组的配对结果判定。Hard KD FAIL，Soft KD FAIL，替代直接 C2 FAIL。
+- P37 · [依据](../slices-inverse-generation/archive/project/experiments/P37_on_policy_distillation/reports/P37_decision.md) · STOP · STOP_AFTER_PILOT。 这是 Seed 42 单次 Pilot，在每臂、每种解码 128 请求上作出的放行判断。CPU、同前缀监督和冻结教师合同通过。以等监督 Token、等更新的 K4 对比 K1–K3，并计在线前向和抽样成本。正式三 See…
+- P39 · [依据](../slices-inverse-generation/archive/project/experiments/P39_eos_boundary_branching/reports/P39_decision.md) · STOP · STOP。 本判定只覆盖训练 seed 42 的新前缀独立 Pilot。每臂各 256 条，涉及三个任务，按父请求配对。
+- P41 · [依据](../slices-inverse-generation/archive/project/experiments/P41_coarse_to_fine_generation/reports/P41_decision.md) · STOP · STOP。保留粗结构计划的离线预测结果。冻结生成 Pilot 与 P42 训练均未放行。
+- P48 · [依据](../slices-inverse-generation/archive/project/experiments/P48_mtp_auxiliary_task_optimization/reports/P48_decision.md) · STOP · STOP，未进入新算法的独立 Pilot。 固定权重敏感性和真实梯度诊断已完成。两种机制均未同时满足各自的冻结放行条件。
+- P49 · [依据](../slices-inverse-generation/archive/project/experiments/P49_sequential_mtp/reports/P49_decision.md) · STOP · STOP 。Seed 42，7 个权重 × 两个 C0/C2 单元 × 每单元 500 条。
+- P54 · [依据](../slices-inverse-generation/archive/project/experiments/P54_incremental_periodic_relation/reports/P54_decision.md) · STOP · STOP。P55 GPU Pilot 不放行。 旧早期门 FAIL。R2 相对强基线没有通过任何固定位置的预写效应门，当前增量关系监督路线停止。 历史 P53、P46 判定均保留。
+- P55 · [依据](../slices-inverse-generation/archive/project/experiments/P55_constraint_triggered_mtp/reports/P55_decision.md) · STOP · STOP。P56 新算法训练未放行。 已测证据没有同时支持三个 Seed 的独立约束交互及特异 H2 转移。关闭当前 CTAP-MTP 路线。 P46 的三 Seed C2 局部增益和冻结 INCONCLUSIVE 保留。
+- P58 · [依据](../slices-inverse-generation/archive/project/experiments/P58_adaptive_compute_allocation/reports/P58_decision.md) · STOP · STOP。历史日志不支持固定实测 GPU 预算的 Prefix 闭环回放，不放行 P59。
+- P59 · [依据](../slices-inverse-generation/archive/project/experiments/P59_flowllm_crystalflow_adaptation/reports/P59_decision.md) · STOP · STOP。冻结本轮证据，P60 GPU Pilot 不放行。 已完成真配对与官方最小 CPU 复现。独立决定项为严格配对不足、原子映射常见多解、原生提图中间实证换边、官方接口缺固定 SLICES 周期边，以及相对已有几何精修未得到独立机制证据。0 GPU·…
+- P60 · [依据](../slices-inverse-generation/archive/project/experiments/P60_structure_aware_discrete_diffusion/reports/P60_decision.md) · STOP · STOP。P61 三 Seed 未放行。 已完成真实单 Seed 端到端训练、4,000 条正式主/诊断生成、同后端结构评价和配对统计。累计 0.104313 GPU·h。弱证据不外推为离散扩散整体结论。
+- P71 · [依据](../slices-inverse-generation/archive/project/experiments/P71_composition_topology_geometry_diagnosis/reports/P71_root_cause_decision.md) · INCONCLUSIVE · 【已直接核查】上述新增结构均相对所观察的 C0 目录作定义。完整 C0 作主对照，同条件同节点是支持更窄的敏感性。两臂总成功数不同，因此不能将经验未见等同于在 C0 生成分布上概率为零。
+- P73 · [依据](../slices-inverse-generation/archive/project/experiments/P73_c2_failure_mechanism_audit/reports/P73_final_decision.md) · STOP · STOP 把通用 FFAD 作为 P74 主线。GO 仅限 CPU 图—重构接口根因研究。 历史中明确有 34 条 C2 合法动作引发的 EOS 不可达路径。精确检查足以给出最小修正。主体失败是下游图—重构接口，其中 145 个通过原生检查的断连商图全部重…
+- P76 · [依据](../slices-inverse-generation/archive/project/experiments/P76X_bsp_exploratory_pilot/reports/P76X_final_decision.md) · INCONCLUSIVE · INCONCLUSIVE。 完成 4 个单 Seed 训练臂、6 个正式生成臂和 4 个等算力臂。总计 0.8488 GPU·h。
+- P76 · [依据](../slices-inverse-generation/archive/project/experiments/P76_bidirectional_structure_property_mattergpt/reports/P76_final_decision.md) · STOP · STOP 在独立评价准入。 BSP 小规模 CPU 接口通过，训练、生成和 P77 均未启动。历史 C2 的固定请求效率证据保留。
+- P78 · [依据](../slices-inverse-generation/archive/project/experiments/P78_independent_early_stopping_validation/reports/P78_final_decision.md) · STOP · STOP。STOP-BSP。STOP-PCF（当前不放行）。
+- P80 · [依据](../slices-inverse-generation/archive/project/experiments/P80_lora_k2_low_resource_replication/reports/P80_final_decision.md) · STOP · STOP 。LoRA25−Full25 的严格库外合理唯一率为 +4.27 pp，训练组 95% CI [-7.66, +16.19]，正向组数 2/3。同数据 ALIGNN 联合产出差 -4.13 pp，训练组 95% CI [-11.20, +2.93…
+- P95 · [依据](../slices-inverse-generation/archive/project/experiments/P95_reconstruction_property_bottleneck_attribution/reports/P95_final_decision.md) · INCONCLUSIVE · 16. 【当前无法识别】P76R 精确率与 P93 两代理差异说明不确定，不能转移误差率到新端点。
+- P97 · [依据](../slices-inverse-generation/archive/project/experiments/P97_multitarget_pra_k2_validation/reports/P97_final_decision.md) · STOP · STOP 。本轮缺乏足够的跨目标属性联合收益。结构产生能力按单独对照保留为消融证据。
+- P101 · [依据](../slices-inverse-generation/archive/project/experiments/P101_niam_free_generation_validation/reports/P101_final_decision.md) · STOP · STOP 。自由生成未显示同时超过 B0 与同参数对照的可重复收益，独立教师前缀中的裸指针收益不足以支持第二创新点。
+- P102 · [依据](../slices-inverse-generation/archive/project/experiments/P102_periodic_graph_identifiability_transformer/reports/P102_final_decision.md) · STOP · STOP。当前裸 SLICES 与冻结档案支持精确拓扑诊断，但不足以支持独立的几何可识别性 Transformer。P103 准入候选为 0。
+- P107 · [依据](../slices-inverse-generation/archive/project/experiments/P107_c2_aware_active_row_scheduling/reports/P107_final_decision.md) · STOP · STOP 新算法路线。工程 GO，保留 B2。静态基线工程门通过项为 B2, B3。 同一设备实际使用 0.166150 GPU·h 。P106 历史裁决保持。
+- P121 · [依据](../slices-inverse-generation/archive/project/experiments/P121_periodic_geometry_pilots/P121_GO_STOP_Decision.md) · STOP · STOP：十个方案均未获得第二创新点或 GPU 扩展的准入。 A1/C2 仍冻结，D4 仍按 P119 保存为选择算法的独立证据；本轮没有重判两者。P120 和 P121 合计 0 GPU·h，无新增正式模型训练、MLIP 弛豫或 DFT。
+- P125 · [依据](../slices-inverse-generation/archive/project/experiments/P125_i02_multiedge_neural_learning/P125_GO_STOP_Decision.md) · STOP · STOP。归档 I02-B。
+- P126 · [依据](../slices-inverse-generation/archive/project/experiments/P126_i03_cycle_space_token_transformer/GO_STOP_Decision.md) · STOP · 【已直接核查】B1 相对 B0 RMS 改善 +0.394%，配对 95% CI [+0.185%, +0.638%]，未达到 5% 的实际收益线。B1 的 RMS 相对 Stage 1 变化为 +10.648%，正号表示更差。两臂等初始权重等更新，每臂 …
+- P127 · [依据](../slices-inverse-generation/archive/project/experiments/P127_i04_topology_sparse_attention/GO_STOP_Decision.md) · STOP · 【已直接核查】117 个独立持出，比较全图与 2-hop Attention。CPU 拓扑、远距屏蔽、断连、批间隔离与梯度通过。固定 128 条候选中 117 条认证，11 条失败全部保留。独立新面板排除了 P125 及 I03 全部暴露组合。
+- P128-P133 · [依据](../slices-inverse-generation/archive/project/experiments/P128_P133_remaining_algorithm_discovery/P134_GO_STOP_Decision.md) · STOP · STOP。 双门成立的正式候选 0 个。完整 20 项裁决 {'STOP': 19, 'CONDITIONAL GO': 1}。Final Holdout 的 288 个候选身份仍封存。未启动正式三 Seed。
+- P146 · [依据](../slices-inverse-generation/archive/project/experiments/P146_mattergpt_learning_capacity_diagnosis/P146_GO_STOP_Decision.md) · INCONCLUSIVE · 【已直接核查】 MatterGPT 在 32/128 条可信数据上通过拟合，并在广池验证 NLL 从 1.0748 降至 0.8618。学习能力判定 LEARNING_CAPACITY_CONFIRMED。稳定双属性控制仍受数据与评价条件限制。T01 系统…
+- P159 · [依据](../slices-inverse-generation/archive/project/experiments/P159_periodic_event_transformer_confirmation/P159_GO_STOP_Decision.md) · INCONCLUSIVE · INCONCLUSIVE。P160 未放行。
+- P159 · [依据](../slices-inverse-generation/archive/project/experiments/P159_supplementary_validation/P159S_GO_STOP_Decision.md) · INCONCLUSIVE · INCONCLUSIVE。P160 未解锁。 A1/C2 作为第一创新保持冻结。
+- P200-P205 · [依据](../slices-inverse-generation/archive/project/experiments/P200_P205_downstream_aware_composition_generation/P205_final_decision/P205_GO_STOP_Decision.md) · INCONCLUSIVE · INCONCLUSIVE，本轮不放行第二创新点。 原生两流程的新目标差区间含 0，P202 未解锁。
+- P376-P380 · [依据](../slices-inverse-generation/archive/project/experiments/P376_P380_m01_two_step_marginal_supervision/P380_GO_STOP_Decision.md) · INCONCLUSIVE · INCONCLUSIVE。当前 M01 监督合同停止进入训练和生成。 冻结 P376 金标签或概率准入未通过。header -10.21 pp。 此结论限制在当前冻结 Teacher、温度、合法分布与训练前 Gold 保护门。未运行学生训练、C0/C2 自…
+- P381-P386 · [依据](../slices-inverse-generation/archive/project/experiments/P381_P386_workload_aware_heterogeneous_scheduling/P386_GO_STOP_Decision.md) · STOP · STOP。 固定 CPU 工作负载和当前策略下，未达到预设的 5% 端到端收益门。 共 75 批真实执行，其中暖态 40 批、冷态 8 批。资源消融/压力/工作负载 27 批。相对最强暖态基线 B5，完整批降时为 -2.15%（95% 区间 -7.03% …
+- Batch05 · [依据](../work/innovation-research/experiments/innovation2-batch05/Batch05_GO_STOP_Decision.md) · STOP · STOP。20 个原型全部完成 CPU 和 RTX 4090 筛查，2 个进入完整配对，0 个达到开发门槛。创新点二尚未确定。
+- Batch12 · [依据](../work/innovation-research/experiments/innovation2-batch12/Batch12_GO_STOP_Decision.md) · STOP · 对核心问题的回答 历史上改目标有时能超过某个均值基线，但未稳定超过强基线。此次禁止重复训练的约束下，不能宣称同数据同计算预算的实际生成能力提升，也不能给出可节约训练样本的数字。保持此前各阶段原裁决。停止本条有限求和路线，不再追加近似正则或启动 Batch1…
+- Batch13 · [依据](../work/innovation-research/experiments/innovation2-batch13/Batch13_GO_STOP_Decision.md) · STOP · 2026-12-14 STOP，关闭周期图语义验证作为独立创新点二的路线
+- Batch14 · [依据](../work/innovation-research/experiments/innovation2-batch14/Batch14_GO_STOP_Decision.md) · STOP · 2026-12-14 · STOP，PM-DFM 暂不能确定为创新点二。 结束本轮联合生成路线，保留代码、权重和负结果。不追加训练、校准、采样步数筛选或第二轮持出，不启动 Batch15。R3 暂缓，原系统六组各自吞吐提升严格超过 10% 的要求不变。本轮…
+- Batch15 · [依据](../work/innovation-research/experiments/innovation2-batch15/Batch15_GO_STOP_Decision.md) · STOP · 2026-12-14 · STOP。关闭当前 PM-DFM 路线，不列为第二创新点正式验收候选。
+- Batch16 · [依据](../work/innovation-research/experiments/innovation2-batch16/Batch16_GO_STOP_Decision.md) · STOP · STOP。保留冻结 D4 及其已有应用贡献，停止以当前固定池集合优化作为独立原创算法的正式开发。创新点二未确认。 2026 年 12 月 14 日完成。只重放历史 CPU 数据。
+- W01 · [依据](../work/innovation-research/experiments/innovation2-cross-wave1/reports/Formal_Decision.md) · STOP · STOP，3/6 组达到主基线吞吐线，不能作为已验收的创新点 2。 这是以通过开发门槛的等价预筛版本，在 RTX 4090 上对预先封存的 48 个新组成和六种 Seed 的实测。每组八组成，模型轮换使用 9301、9302、9303。固定共享快版保持真实…
+- W08 · [依据](../work/innovation-research/experiments/innovation2-cross-wave8/reports/Decision.md) · STOP · STOP。 两个开发门槛均未通过，正式六组未启动。下一轮实测把判定提前到第一个自由词元之前，检验能否免去试探生成。 50 项前缀筛查 · 逐组原始审计
+- W09 · [依据](../work/innovation-research/experiments/innovation2-cross-wave9/reports/Decision.md) · STOP · 合并 24 个新组成，原六候选和门控均交付 59 份，冷启动至末次 D4 合计由 34.693 秒增至 36.534 秒，吞吐 −5.04% 。合理总数均为 70，两项属性同时命中的唯一交付均为 30。三个组成触发，共置换九槽，九条均未进入 B3。没有废弃…
+- W10 · [依据](../work/innovation-research/experiments/innovation2-cross-wave10/reports/Decision.md) · STOP · STOP。 正式六组未启动。后续受保护的置换入槽实验直接检验合格生成候选能否带来新的有效交付。 50项筛查 · 逐组审计 · 跨轮候选入槽损失
+- W11 · [依据](../work/innovation-research/experiments/innovation2-cross-wave11/reports/Decision.md) · STOP · STOP。 保护 B 组的机制已复现。开发组的数量、吞吐与合理性护栏未同时通过，正式六组未启用。下一轮转向相同物理起点下的声明重排，减少改序时对首条出边源原子的同时干预。 50项筛查 · 4090审计
+- W12 · [依据](../work/innovation-research/experiments/innovation2-cross-wave12/reports/Decision.md) · STOP · STOP。 数量通过，吞吐和质量护栏未通过，正式六组仍封存。 50项CPU筛查 · RTX 4090逐组原始审计 · 逐组成收益与耗时归因
+- W13 · [依据](../work/innovation-research/experiments/innovation2-cross-wave13/reports/Decision.md) · STOP · STOP。 历史回放的数量幅度未能得到独立验证，吞吐也未过门。正式六组保持封存。下一轮检查冻结权重对同一原子多重集不同声明顺序的逐位置似然，检验能否提前识别会损害结构质量的置换。 50项筛查与完整端点 · RTX 4090 逐组审计
+- W14 · [依据](../work/innovation-research/experiments/innovation2-cross-wave14/reports/Decision.md) · STOP · STOP，保留候选算法。 正式六组未启用。第十五轮只变更曾独立验证过的等价启动，使用真正四臂在新组成隔离耗时成本。 50项似然筛选 · 4090完整结果 · 下一轮延迟敏感性
+- W15 · [依据](../work/innovation-research/experiments/innovation2-cross-wave15/reports/Decision.md) · STOP · STOP。 复验的合格提议完全等价，未能获得稳定的数量增量和开发吞吐。正式六组未启用。 50项时钟敏感性 · 完整逐组结果 · 相同请求阶段归因
+- W16 · [依据](../work/innovation-research/experiments/innovation2-cross-wave16/reports/Decision.md) · STOP · STOP。 最优边权／次序把累计 L1 电压减少 581，改写 266 个图。在 96 对代表记录中，环路周期表示 96 对精确相等。95 对成功得到的晶格度量和初始边坐标也精确相等。剩余一对无法恢复上述两个量，仍为 UNKNOWN。现有证据已说明边电压减…
+- W18 · [依据](../work/innovation-research/experiments/innovation2-cross-wave18/reports/Decision.md) · STOP · STOP。 在历史开发的 24 个组成上，最强配置的平均首边类期望增量为 0.01163。按与冻结采样器一致的词表顺序和共享随机带，先算出至少一条候选改变首边平移 Token 的概率。即使此类组成随后都满额，50 项里最宽的条件期望也只增加 0.172 份…
+- W19 · [依据](../work/innovation-research/experiments/innovation2-cross-wave19/reports/Decision.md) · STOP · STOP。 真实算法节省了 Transformer 生成调用耗时，但该系统的正式开发双门槛未通过，正式六组不启动。 50项CPU数值对照 · 4090完整对照 · 实际阶段时间差
+- W20 · [依据](../work/innovation-research/experiments/innovation2-cross-wave20/reports/Decision.md) · STOP · STOP。 对 24 个开发组成重算真实的端点与平移 Token 联合概率。首边期望覆盖增量最大为每组成约 0.065 类。50 种规则中，在任何首边被改动的组成随后都满额的假设下，相对现有置换的 61 份实际交付，最大的条件期望增量是 1.425 份 。…
+- W21 · [依据](../work/innovation-research/experiments/innovation2-cross-wave21/reports/Decision.md) · STOP · STOP 。开发双门未通过，正式组封存。 CPU 50 项 · RTX 4090 审计
+- W22 · [依据](../work/innovation-research/experiments/innovation2-cross-wave22/reports/Decision.md) · STOP · STOP。 保留定义、脚本和原始激活记录。无新 B3 或 RTX 4090 计时。GPU 预算交给中段相似触发的短时采样窗口。 50 项历史试验 · 逐规则数量上界
+- W23 · [依据](../work/innovation-research/experiments/innovation2-cross-wave23/reports/Decision.md) · STOP · 共激活 20 个分支，实际改变 1 条且进入 B3。其余分支与原六候选逐条匹配。交付保持 58 ，完整吞吐 93.88 → 86.10 份/min（−8.29%） 。一次启动因推理张量作用域报错，修复后重启，失败先导没有完成提议。守护的 EOS 相位和所有…
+- W24 · [依据](../work/innovation-research/experiments/innovation2-cross-wave24/reports/Decision.md) · STOP · 完成 50 项 CPU 筛查。只在生成中段考虑未结束的六个活分支，供体须已有更成熟的周期绕行，并且下一端点有真实支持的不同延续。775 次真实下一词元与 CPU 回放完全匹配。50 项中最大旧面板交付空间仅 1 份 ，最多覆盖一个旧 Oracle 不足三个…
+- W25 · [依据](../work/innovation-research/experiments/innovation2-cross-wave25/reports/Decision.md) · STOP · 1144 个中段第二端点与真实 GPU 原轨迹全部匹配。50 项按照已发生的前缀结构重合，对原随机带即将产生的同一端点对保留一个锚点，再寻找冻结 C2 支持的不同、候选本身尚未使用的商图边。最大旧面板数量空间 5 份 ，只覆盖 3 个旧 Oracle 未满…
+- W26 · [依据](../work/innovation-research/experiments/innovation2-cross-wave26/reports/Decision.md) · STOP · STOP 。 50项CPU记录 · 4090独立配置与审计
+- W27 · [依据](../work/innovation-research/experiments/innovation2-cross-wave27/reports/Decision.md) · STOP · 57 个候选被激活，27 条完整轨迹发生变化，其中 10 条新轨迹被选进 B3。合计合理唯一交付 58 → 60（+3.45%） ，联合属性命中 39 → 42 。合理总数保持 69。完整时钟 36.076 → 38.754 秒 ，吞吐 96.46 → 9…
+- W28 · [依据](../work/innovation-research/experiments/innovation2-cross-wave28/reports/Decision.md) · STOP · STOP 。数量、吞吐、质量护栏均未同时通过开发关口。没有启用正式六个组。 50项真实数值预筛 · 4090冷启动审计
+- W29 · [依据](../work/innovation-research/experiments/innovation2-cross-wave29/reports/Decision.md) · STOP · 使用旧开发 64 个组成完成 50 项。 1144/1144 个真实中段端点复现。最多触发 4 个组成 ，这些组原六方案已经全部交付三个合理唯一结构。此面板上的条件数量空间为零，不能推出跨组成严格理论上限。
+- W30 · [依据](../work/innovation-research/experiments/innovation2-cross-wave30/reports/Decision.md) · STOP · STOP 。没有开启 GPU 或 B3 重放，也没有把一次下游三维未知的改动记成合理唯一 CIF。 50 项概率对照
+- W40 · [依据](../work/innovation-research/experiments/innovation2-cross-wave40/reports/W40D_GO_STOP_Decision.md) · STOP · STOP。 A3 相对等预算 A0，合理唯一 CIF 334→363（+8.68%） ，全链路合理唯一 CIF/min 95.38→98.67（+3.45%） 。最低交付数为 351 ，以 A3 本次交付量换算允许的总时钟为 217.474 秒。真实 A3…
+- W41 · [依据](../work/innovation-research/experiments/innovation2-graph-edit-wave41/reports/W41_GO_STOP_Decision.md) · STOP · STOP。 A3 合理唯一交付 122，相对 A0 119 为 +2.52%，相对同预算人工编辑 A2 117 为 +4.27%。A3 冷启动到最后 D4 为 95.39 CIF/min，相对 A0 +3.18%，相对固定共享快版 +14.64%。
+- W42 · [依据](../work/innovation-research/experiments/innovation2-pretrained-edit-wave42/reports/W42_GO_STOP_Decision.md) · STOP · STOP。 A3 交付 117 份合理唯一 CIF，相对 A0 113 为 +3.54%，相对 W40 A1 -7.87%，相对 W41 A2 +0.00%。A4 交付 119 份，相对 A3 +1.71%，吞吐从 98.96 到 100.07 CIF/m…
+- Q01 · [依据](../work/innovation-research/experiments/innovation2-q01-oracle/reports/Q01_Oracle.md) · STOP · RTX 4090 用八组封存种子生成 384 条候选，全部自然终止并通过冻结 C2 的 36,750 个自由生成词元检查。384 条都提交至冻结 B3 入口，375 条通过原生检查并进入求解，9 条由冻结入口判退。冻结 B3 返回 340 份具体 CIF、…
+- Q07 · [依据](../work/innovation-research/experiments/innovation2-q07/reports/Q07_GO_STOP_Decision.md) · STOP · Q07 STOP。 在 64 组成的归因中，池内重复造成 23 个 Oracle 缺额，合理候选不足造成 4 个。受限候选池的主要问题是生成了相同或等效的周期图。
+- Q08 · [依据](../work/innovation-research/experiments/innovation2-q08/reports/Q08_GO_STOP_Decision.md) · STOP · Q08 CPU 审计完成。决定 STOP，RTX 4090 训练未放行。 冻结模型在部分目标上的生成集中已有直接证据。最后一轮训练集的图频次尚无法认证，当前可部署的模式表示也没有证明能在低产出组成上引导多个可交付结构。
+- Q09 · [依据](../work/innovation-research/experiments/innovation2-q09/reports/Q09_Final_GO_STOP_Decision.md) · STOP · STOP。关闭当前周期图条件化 Transformer 与周期图等价类生成分布优化路线。 Q09 完成 A、B、C 三项 CPU 审计。证据支持保留之前的算法、配对结果和概率集中分析，未支持以这条路线继续推进创新点 2 的正式验收。
+- Q10 · [依据](../work/innovation-research/experiments/innovation2-q10/reports/Q10_GO_STOP_Decision.md) · STOP · STOP。现有证据给出了属性条件控制的明确缺陷，尚未定位到有充分依据、可以通过训练改善的 Transformer 机制。 属性条件方向未被确定为第二创新点。本轮停在 CPU 审计和算法设计阶段。
+- Q02 · [依据](../work/innovation-research/experiments/innovation2-q01-oracle/reports/Q01_Oracle.md) · NOT_RUN · Q01 原池上界 161→165，2.48% 低于 5%
+- Q03 · [依据](../work/innovation-research/experiments/innovation2-q01-oracle/reports/Q01_Oracle.md) · NOT_RUN · Q01 原池上界 161→165，2.48% 低于 5%
+- Q04 · [依据](../work/innovation-research/experiments/innovation2-q01-oracle/reports/Q01_Oracle.md) · NOT_RUN · Q01 原池上界 161→165，2.48% 低于 5%
+- Q05 · [依据](../work/innovation-research/experiments/innovation2-q01-oracle/reports/Q01_Oracle.md) · NOT_RUN · Q01 原池上界 161→165，2.48% 低于 5%
+- Q06 · [依据](../work/innovation-research/experiments/innovation2-q01-oracle/reports/Q01_Oracle.md) · NOT_RUN · Q01 原池上界 161→165，2.48% 低于 5%
+- Batch01-I01 · [依据](../work/innovation-research/experiments/innovation2-batch01/I01/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I02 · [依据](../work/innovation-research/experiments/innovation2-batch01/I02/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I03 · [依据](../work/innovation-research/experiments/innovation2-batch01/I03/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I04 · [依据](../work/innovation-research/experiments/innovation2-batch01/I04/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I05 · [依据](../work/innovation-research/experiments/innovation2-batch01/I05/README.md) · STOP / 开发停止 · quantity、quality 未通过
+- Batch01-I06 · [依据](../work/innovation-research/experiments/innovation2-batch01/I06/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I07 · [依据](../work/innovation-research/experiments/innovation2-batch01/I07/README.md) · STOP / 提前停止 · dev-b seed[0] 18 21 (paired no-decline)
+- Batch01-I08 · [依据](../work/innovation-research/experiments/innovation2-batch01/I08/README.md) · STOP / 提前停止 · dev-b seed[0] 18 21 (paired no-decline)
+- Batch01-I09 · [依据](../work/innovation-research/experiments/innovation2-batch01/I09/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I10 · [依据](../work/innovation-research/experiments/innovation2-batch01/I10/README.md) · STOP / 提前停止 · dev-b seed[0] 18 21 (paired no-decline)
+- Batch01-I11 · [依据](../work/innovation-research/experiments/innovation2-batch01/I11/README.md) · STOP / 开发停止 · rate 未通过
+- Batch01-I12 · [依据](../work/innovation-research/experiments/innovation2-batch01/I12/README.md) · STOP / 开发停止 · rate 未通过
+- Batch01-I13 · [依据](../work/innovation-research/experiments/innovation2-batch01/I13/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I14 · [依据](../work/innovation-research/experiments/innovation2-batch01/I14/README.md) · STOP / 提前停止 · dev-b seed[0] 20 21 (paired no-decline)
+- Batch01-I15 · [依据](../work/innovation-research/experiments/innovation2-batch01/I15/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch01-I16 · [依据](../work/innovation-research/experiments/innovation2-batch01/I16/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch01-I17 · [依据](../work/innovation-research/experiments/innovation2-batch01/I17/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch01-I18 · [依据](../work/innovation-research/experiments/innovation2-batch01/I18/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I19 · [依据](../work/innovation-research/experiments/innovation2-batch01/I19/README.md) · STOP / 提前停止 · dev-b seed[0] 19 21 (paired no-decline)
+- Batch01-I20 · [依据](../work/innovation-research/experiments/innovation2-batch01/I20/README.md) · STOP / 提前停止 · dev-a seed[0] 18 19 (paired no-decline)
+- Batch02-I01 · [依据](../work/innovation-research/experiments/innovation2-batch02/I01/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I02 · [依据](../work/innovation-research/experiments/innovation2-batch02/I02/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I03 · [依据](../work/innovation-research/experiments/innovation2-batch02/I03/README.md) · STOP / 开发停止 · quantity、quality 未通过
+- Batch02-I04 · [依据](../work/innovation-research/experiments/innovation2-batch02/I04/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I05 · [依据](../work/innovation-research/experiments/innovation2-batch02/I05/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I06 · [依据](../work/innovation-research/experiments/innovation2-batch02/I06/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I07 · [依据](../work/innovation-research/experiments/innovation2-batch02/I07/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I08 · [依据](../work/innovation-research/experiments/innovation2-batch02/I08/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I09 · [依据](../work/innovation-research/experiments/innovation2-batch02/I09/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I10 · [依据](../work/innovation-research/experiments/innovation2-batch02/I10/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I11 · [依据](../work/innovation-research/experiments/innovation2-batch02/I11/README.md) · STOP / 开发停止 · rate 未通过
+- Batch02-I12 · [依据](../work/innovation-research/experiments/innovation2-batch02/I12/README.md) · STOP / 开发停止 · rate 未通过
+- Batch02-I13 · [依据](../work/innovation-research/experiments/innovation2-batch02/I13/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I14 · [依据](../work/innovation-research/experiments/innovation2-batch02/I14/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I15 · [依据](../work/innovation-research/experiments/innovation2-batch02/I15/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch02-I16 · [依据](../work/innovation-research/experiments/innovation2-batch02/I16/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch02-I17 · [依据](../work/innovation-research/experiments/innovation2-batch02/I17/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch02-I18 · [依据](../work/innovation-research/experiments/innovation2-batch02/I18/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I19 · [依据](../work/innovation-research/experiments/innovation2-batch02/I19/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch02-I20 · [依据](../work/innovation-research/experiments/innovation2-batch02/I20/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I01 · [依据](../work/innovation-research/experiments/innovation2-batch03/I01/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I02 · [依据](../work/innovation-research/experiments/innovation2-batch03/I02/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I03 · [依据](../work/innovation-research/experiments/innovation2-batch03/I03/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I04 · [依据](../work/innovation-research/experiments/innovation2-batch03/I04/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I05 · [依据](../work/innovation-research/experiments/innovation2-batch03/I05/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I06 · [依据](../work/innovation-research/experiments/innovation2-batch03/I06/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I07 · [依据](../work/innovation-research/experiments/innovation2-batch03/I07/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I08 · [依据](../work/innovation-research/experiments/innovation2-batch03/I08/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I09 · [依据](../work/innovation-research/experiments/innovation2-batch03/I09/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I10 · [依据](../work/innovation-research/experiments/innovation2-batch03/I10/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I11 · [依据](../work/innovation-research/experiments/innovation2-batch03/I11/README.md) · STOP / 正式 4/6 · 开发和独立确认通过，正式 D、E 分别 +6.09%、+8.67%，未逐组过线。
+- Batch03-I12 · [依据](../work/innovation-research/experiments/innovation2-batch03/I12/README.md) · STOP / 开发停止 · rate 未通过
+- Batch03-I13 · [依据](../work/innovation-research/experiments/innovation2-batch03/I13/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I14 · [依据](../work/innovation-research/experiments/innovation2-batch03/I14/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I15 · [依据](../work/innovation-research/experiments/innovation2-batch03/I15/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch03-I16 · [依据](../work/innovation-research/experiments/innovation2-batch03/I16/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch03-I17 · [依据](../work/innovation-research/experiments/innovation2-batch03/I17/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch03-I18 · [依据](../work/innovation-research/experiments/innovation2-batch03/I18/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I19 · [依据](../work/innovation-research/experiments/innovation2-batch03/I19/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch03-I20 · [依据](../work/innovation-research/experiments/innovation2-batch03/I20/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I01 · [依据](../work/innovation-research/experiments/innovation2-batch04/I01/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I02 · [依据](../work/innovation-research/experiments/innovation2-batch04/I02/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I03 · [依据](../work/innovation-research/experiments/innovation2-batch04/I03/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I04 · [依据](../work/innovation-research/experiments/innovation2-batch04/I04/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I05 · [依据](../work/innovation-research/experiments/innovation2-batch04/I05/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I06 · [依据](../work/innovation-research/experiments/innovation2-batch04/I06/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I07 · [依据](../work/innovation-research/experiments/innovation2-batch04/I07/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I08 · [依据](../work/innovation-research/experiments/innovation2-batch04/I08/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I09 · [依据](../work/innovation-research/experiments/innovation2-batch04/I09/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I10 · [依据](../work/innovation-research/experiments/innovation2-batch04/I10/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I11 · [依据](../work/innovation-research/experiments/innovation2-batch04/I11/README.md) · BLOCKED / 系统优化 · 原六候选对照 A 组超时。后续另行修复并完成两轮六组达标，强对照下增量有限。
+- Batch04-I12 · [依据](../work/innovation-research/experiments/innovation2-batch04/I12/README.md) · STOP / 开发停止 · rate 未通过
+- Batch04-I13 · [依据](../work/innovation-research/experiments/innovation2-batch04/I13/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I14 · [依据](../work/innovation-research/experiments/innovation2-batch04/I14/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I15 · [依据](../work/innovation-research/experiments/innovation2-batch04/I15/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch04-I16 · [依据](../work/innovation-research/experiments/innovation2-batch04/I16/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch04-I17 · [依据](../work/innovation-research/experiments/innovation2-batch04/I17/README.md) · STOP / 初筛停止 · 校准门未过
+- Batch04-I18 · [依据](../work/innovation-research/experiments/innovation2-batch04/I18/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I19 · [依据](../work/innovation-research/experiments/innovation2-batch04/I19/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch04-I20 · [依据](../work/innovation-research/experiments/innovation2-batch04/I20/README.md) · STOP / 初筛停止 · 生成筛查未过，见筛查原始分项
+- Batch05-I01 · [依据](../work/innovation-research/experiments/innovation2-batch05/I01/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42673 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I02 · [依据](../work/innovation-research/experiments/innovation2-batch05/I02/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42667 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I03 · [依据](../work/innovation-research/experiments/innovation2-batch05/I03/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42675 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I04 · [依据](../work/innovation-research/experiments/innovation2-batch05/I04/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42710 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I05 · [依据](../work/innovation-research/experiments/innovation2-batch05/I05/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42683 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I06 · [依据](../work/innovation-research/experiments/innovation2-batch05/I06/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42656 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I07 · [依据](../work/innovation-research/experiments/innovation2-batch05/I07/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42646 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I08 · [依据](../work/innovation-research/experiments/innovation2-batch05/I08/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.43425 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I09 · [依据](../work/innovation-research/experiments/innovation2-batch05/I09/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42682 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I10 · [依据](../work/innovation-research/experiments/innovation2-batch05/I10/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42676 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I11 · [依据](../work/innovation-research/experiments/innovation2-batch05/I11/README.md) · 开发 STOP / 开发停止 · 完整吞吐相对同底座 -0.61%，低于 5%。
+- Batch05-I12 · [依据](../work/innovation-research/experiments/innovation2-batch05/I12/README.md) · 开发 STOP / 开发停止 · 完整吞吐相对同底座 +0.38%，低于 5%。
+- Batch05-I13 · [依据](../work/innovation-research/experiments/innovation2-batch05/I13/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42749 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I14 · [依据](../work/innovation-research/experiments/innovation2-batch05/I14/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42683 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I15 · [依据](../work/innovation-research/experiments/innovation2-batch05/I15/README.md) · 预测初筛 STOP / 初筛停止 · 校准 Brier 高于常数。盲集结果仅展示。
+- Batch05-I16 · [依据](../work/innovation-research/experiments/innovation2-batch05/I16/README.md) · 预测初筛 STOP / 初筛停止 · 校准 Brier 高于常数。盲集结果仅展示。
+- Batch05-I17 · [依据](../work/innovation-research/experiments/innovation2-batch05/I17/README.md) · 预测初筛 STOP / 初筛停止 · 校准 Brier 高于常数。盲集结果仅展示。
+- Batch05-I18 · [依据](../work/innovation-research/experiments/innovation2-batch05/I18/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42670 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I19 · [依据](../work/innovation-research/experiments/innovation2-batch05/I19/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42681 高于冻结 0.42278，未测 B3 产出。
+- Batch05-I20 · [依据](../work/innovation-research/experiments/innovation2-batch05/I20/README.md) · 生成初筛 STOP / 初筛停止 · 验证 NLL 0.42701 高于冻结 0.42278，未测 B3 产出。
+- Batch06-I01 · [依据](../work/innovation-research/experiments/innovation2-batch06/I01/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I02 · [依据](../work/innovation-research/experiments/innovation2-batch06/I02/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I03 · [依据](../work/innovation-research/experiments/innovation2-batch06/I03/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I04 · [依据](../work/innovation-research/experiments/innovation2-batch06/I04/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I05 · [依据](../work/innovation-research/experiments/innovation2-batch06/I05/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate
+- Batch06-I06 · [依据](../work/innovation-research/experiments/innovation2-batch06/I06/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I07 · [依据](../work/innovation-research/experiments/innovation2-batch06/I07/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I08 · [依据](../work/innovation-research/experiments/innovation2-batch06/I08/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I10 · [依据](../work/innovation-research/experiments/innovation2-batch06/I10/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I12 · [依据](../work/innovation-research/experiments/innovation2-batch06/I12/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I13 · [依据](../work/innovation-research/experiments/innovation2-batch06/I13/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I14 · [依据](../work/innovation-research/experiments/innovation2-batch06/I14/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I15 · [依据](../work/innovation-research/experiments/innovation2-batch06/I15/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I16 · [依据](../work/innovation-research/experiments/innovation2-batch06/I16/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I17 · [依据](../work/innovation-research/experiments/innovation2-batch06/I17/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I18 · [依据](../work/innovation-research/experiments/innovation2-batch06/I18/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch06-I19 · [依据](../work/innovation-research/experiments/innovation2-batch06/I19/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I03 · [依据](../work/innovation-research/experiments/innovation2-batch07/I03/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I04 · [依据](../work/innovation-research/experiments/innovation2-batch07/I04/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate
+- Batch07-I05 · [依据](../work/innovation-research/experiments/innovation2-batch07/I05/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I07 · [依据](../work/innovation-research/experiments/innovation2-batch07/I07/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I09 · [依据](../work/innovation-research/experiments/innovation2-batch07/I09/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,rate
+- Batch07-I11 · [依据](../work/innovation-research/experiments/innovation2-batch07/I11/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I12 · [依据](../work/innovation-research/experiments/innovation2-batch07/I12/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate,paired
+- Batch07-I13 · [依据](../work/innovation-research/experiments/innovation2-batch07/I13/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I16 · [依据](../work/innovation-research/experiments/innovation2-batch07/I16/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I17 · [依据](../work/innovation-research/experiments/innovation2-batch07/I17/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I18 · [依据](../work/innovation-research/experiments/innovation2-batch07/I18/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch07-I20 · [依据](../work/innovation-research/experiments/innovation2-batch07/I20/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I01 · [依据](../work/innovation-research/experiments/innovation2-batch08/I01/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I02 · [依据](../work/innovation-research/experiments/innovation2-batch08/I02/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I03 · [依据](../work/innovation-research/experiments/innovation2-batch08/I03/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I04 · [依据](../work/innovation-research/experiments/innovation2-batch08/I04/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I05 · [依据](../work/innovation-research/experiments/innovation2-batch08/I05/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I07 · [依据](../work/innovation-research/experiments/innovation2-batch08/I07/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I08 · [依据](../work/innovation-research/experiments/innovation2-batch08/I08/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I10 · [依据](../work/innovation-research/experiments/innovation2-batch08/I10/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I11 · [依据](../work/innovation-research/experiments/innovation2-batch08/I11/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate,paired
+- Batch08-I12 · [依据](../work/innovation-research/experiments/innovation2-batch08/I12/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I13 · [依据](../work/innovation-research/experiments/innovation2-batch08/I13/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I14 · [依据](../work/innovation-research/experiments/innovation2-batch08/I14/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I15 · [依据](../work/innovation-research/experiments/innovation2-batch08/I15/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I16 · [依据](../work/innovation-research/experiments/innovation2-batch08/I16/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I17 · [依据](../work/innovation-research/experiments/innovation2-batch08/I17/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I18 · [依据](../work/innovation-research/experiments/innovation2-batch08/I18/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I19 · [依据](../work/innovation-research/experiments/innovation2-batch08/I19/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch08-I20 · [依据](../work/innovation-research/experiments/innovation2-batch08/I20/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,retention,rate,paired
+- Batch09-I01 · [依据](../work/innovation-research/experiments/innovation2-batch09/I01/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I02 · [依据](../work/innovation-research/experiments/innovation2-batch09/I02/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I03 · [依据](../work/innovation-research/experiments/innovation2-batch09/I03/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate
+- Batch09-I04 · [依据](../work/innovation-research/experiments/innovation2-batch09/I04/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I05 · [依据](../work/innovation-research/experiments/innovation2-batch09/I05/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I06 · [依据](../work/innovation-research/experiments/innovation2-batch09/I06/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I07 · [依据](../work/innovation-research/experiments/innovation2-batch09/I07/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I08 · [依据](../work/innovation-research/experiments/innovation2-batch09/I08/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I10 · [依据](../work/innovation-research/experiments/innovation2-batch09/I10/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate
+- Batch09-I11 · [依据](../work/innovation-research/experiments/innovation2-batch09/I11/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate,paired
+- Batch09-I12 · [依据](../work/innovation-research/experiments/innovation2-batch09/I12/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I13 · [依据](../work/innovation-research/experiments/innovation2-batch09/I13/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I14 · [依据](../work/innovation-research/experiments/innovation2-batch09/I14/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I15 · [依据](../work/innovation-research/experiments/innovation2-batch09/I15/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I16 · [依据](../work/innovation-research/experiments/innovation2-batch09/I16/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I17 · [依据](../work/innovation-research/experiments/innovation2-batch09/Correction.md) · SCREEN_STOP / 初筛停止 · 修正原子声明解析后重新筛查，未通过。
+- Batch09-I18 · [依据](../work/innovation-research/experiments/innovation2-batch09/Correction.md) · SCREEN_STOP / 诊断作废 · 修正原子声明解析后重新筛查，未通过。原诊断仅计资源消耗。
+- Batch09-I19 · [依据](../work/innovation-research/experiments/innovation2-batch09/I19/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch09-I20 · [依据](../work/innovation-research/experiments/innovation2-batch09/I20/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I01 · [依据](../work/innovation-research/experiments/innovation2-batch10/I01/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I02 · [依据](../work/innovation-research/experiments/innovation2-batch10/I02/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I04 · [依据](../work/innovation-research/experiments/innovation2-batch10/I04/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I05 · [依据](../work/innovation-research/experiments/innovation2-batch10/I05/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I06 · [依据](../work/innovation-research/experiments/innovation2-batch10/I06/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate,paired
+- Batch10-I07 · [依据](../work/innovation-research/experiments/innovation2-batch10/I07/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate,paired
+- Batch10-I08 · [依据](../work/innovation-research/experiments/innovation2-batch10/I08/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I09 · [依据](../work/innovation-research/experiments/innovation2-batch10/I09/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I10 · [依据](../work/innovation-research/experiments/innovation2-batch10/I10/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I12 · [依据](../work/innovation-research/experiments/innovation2-batch10/I12/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I13 · [依据](../work/innovation-research/experiments/innovation2-batch10/I13/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I14 · [依据](../work/innovation-research/experiments/innovation2-batch10/I14/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I15 · [依据](../work/innovation-research/experiments/innovation2-batch10/I15/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I16 · [依据](../work/innovation-research/experiments/innovation2-batch10/I16/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I17 · [依据](../work/innovation-research/experiments/innovation2-batch10/I17/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I18 · [依据](../work/innovation-research/experiments/innovation2-batch10/I18/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch10-I20 · [依据](../work/innovation-research/experiments/innovation2-batch10/I20/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I01 · [依据](../work/innovation-research/experiments/innovation2-batch11/I01/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I02 · [依据](../work/innovation-research/experiments/innovation2-batch11/I02/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I03 · [依据](../work/innovation-research/experiments/innovation2-batch11/I03/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I04 · [依据](../work/innovation-research/experiments/innovation2-batch11/I04/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,rate,paired
+- Batch11-I05 · [依据](../work/innovation-research/experiments/innovation2-batch11/I05/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I06 · [依据](../work/innovation-research/experiments/innovation2-batch11/I06/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I07 · [依据](../work/innovation-research/experiments/innovation2-batch11/I07/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I09 · [依据](../work/innovation-research/experiments/innovation2-batch11/I09/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I10 · [依据](../work/innovation-research/experiments/innovation2-batch11/I10/README.md) · DEV_STOP / 开发停止 · 未通过 quantity,quality,rate,paired
+- Batch11-I11 · [依据](../work/innovation-research/experiments/innovation2-batch11/I11/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I12 · [依据](../work/innovation-research/experiments/innovation2-batch11/I12/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I14 · [依据](../work/innovation-research/experiments/innovation2-batch11/I14/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I15 · [依据](../work/innovation-research/experiments/innovation2-batch11/I15/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I16 · [依据](../work/innovation-research/experiments/innovation2-batch11/I16/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I17 · [依据](../work/innovation-research/experiments/innovation2-batch11/I17/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I19 · [依据](../work/innovation-research/experiments/innovation2-batch11/I19/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
+- Batch11-I20 · [依据](../work/innovation-research/experiments/innovation2-batch11/I20/README.md) · SCREEN_STOP / 初筛停止 · 初筛未通过，详见双带记录
