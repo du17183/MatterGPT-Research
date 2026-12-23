@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{共同字段文法下的端点与覆盖消融，每格 288 条}{Endpoint and coverage ablations with a shared field grammar}\label{tab:ab}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}ccrrrrrr@{}}\toprule
+$I$ & $C$ & 越界 & 提前结束 & 耗尽 & 原生有效 & 合理 & 合理唯一 \\\midrule
+0 & 0 & 21 & 117 & 0 & 150 & 146 & 141 \\
+1 & 0 & 0 & 115 & 0 & 169 & 164 & 158 \\
+0 & 1 & 39 & 0 & 6 & 242 & 215 & 209 \\
+1 & 1 & 0 & 0 & 8 & 276 & 244 & 236 \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：$I$ 为端点编号限制，$C$ 为节点覆盖约束。1 表示开启，0 表示关闭。各组均保留字段文法。越界与提前结束按请求分别计数，可同时发生。\end{minipage}
+\end{table}

@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{不同任务的候选数与重构边界}{Proposal counts and reconstruction boundaries by task}\label{tab:units}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}lrrX@{}}\toprule
+实验 & 每池提议 & 输出槽 & 重构与评价范围 \\\midrule
+外部生成评价 & 8 & 3 & 原始八条均计入，另报选择后指标 \\
+固定资源重放 & 8 & 3 & 按全池服务时间重放，按三槽计唯一数 \\
+固定共享服务 & 3 & 3 & 按原配置运行，三个重构槽 \\
+六候选服务 & 6 & 3 & 先路由，再用三个重构槽 \\
+集成优化服务 & 6 & 3 & 沿用六候选预算和三槽配置 \\\bottomrule
+\end{tabularx}
+\end{table}

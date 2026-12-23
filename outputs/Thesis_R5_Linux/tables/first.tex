@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{按原始序列首次违规位置分组的合理结构数}{Reasonable outputs grouped by the first violation in the original sequence}\label{tab:first}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrr@{}}\toprule
+首个问题 & 请求数 & 原始合理数 & 约束后合理数 \\\midrule
+提前结束 & 744 & 0 & 481 \\
+端点编号越界 & 150 & 0 & 145 \\
+字段类型不符 & 14 & 0 & 13 \\
+未触及上述限制 & 2\,164 & 2\,130 & 2\,126 \\
+总计 & 3\,072 & 2\,130 & 2\,765 \\\bottomrule
+\end{tabular}
+\end{table}

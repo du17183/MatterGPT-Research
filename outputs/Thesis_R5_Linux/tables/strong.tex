@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{保真相同时保序核相对强化数组的求解时间降幅}{Local reductions against strengthened NumPy at matching solver outcomes}\label{tab:strong}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lcrrrr@{}}\toprule
+组成数 & 协议 & Q/s & K/s & 降幅/\% & 95\% 区间/\% \\\midrule
+84 & 原生 & 3.1907 & 3.0928 & 3.07 & [2.79, 3.32] \\
+84 & 严格 & 3.2100 & 3.1143 & 2.98 & [2.62, 3.29] \\
+12 & 原生 & 0.4725 & 0.4571 & 3.25 & [2.65, 3.47] \\
+12 & 严格 & 0.4739 & 0.4583 & 3.29 & [2.91, 3.43] \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：在相同的单核映射和停止协议下比较强化数组 Q 和保序核 K。时间为各组成三轮求解中位数之和，正值表示 K 的求解用时较短，未计入后续松弛与文件输出。\end{minipage}
+\end{table}

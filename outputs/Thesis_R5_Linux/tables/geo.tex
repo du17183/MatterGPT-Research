@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{几何批量和外层驱动的完整重构消融}{Full reconstruction ablations of batching and solver interface}\label{tab:geo}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}llrrrl@{}}\toprule
+对照 & 协议 & 参照/s & 本文/s & 降幅/\% & 95\% 区间/\% \\\midrule
+逐行几何 & 原生 & 43.181 & 42.502 & 1.57 & [$-1.08$, 4.09] \\
+逐行几何 & 严格 & 43.090 & 42.317 & 1.79 & [$-0.55$, 4.03] \\
+同核回调 & 原生 & 6.833 & 6.846 & $-0.19$ & [$-2.29$, 1.88] \\
+同核回调 & 严格 & 6.953 & 6.875 & 1.12 & [$-2.46$, 3.30] \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：前两行在 84 个组成上比较逐行几何与批量几何，各运行一轮。后两行在 12 个组成上比较同核回调与专用驱动，按组成合计三轮中位数。正值表示后者的完整重构用时减少。\end{minipage}
+\end{table}

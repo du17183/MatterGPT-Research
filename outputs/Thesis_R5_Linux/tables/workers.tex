@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{每组成三轮中位数合计及相对常驻进程的降幅}{Totals of per-composition medians and reductions against persistent workers}\label{tab:workers}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}llrrrr@{}}\toprule
+协议 & 量纲 & 标量进程 & 复用保序 & 降幅/\% & 95\% 区间/\% \\\midrule
+原生 & 墙钟/s & 44.345 & 41.615 & 6.16 & [4.74, 7.60] \\
+严格 & 墙钟/s & 43.789 & 41.844 & 4.44 & [2.59, 6.29] \\
+原生 & 核秒 & 51.579 & 41.558 & 19.43 & [16.42, 22.81] \\
+严格 & 核秒 & 50.991 & 41.790 & 18.04 & [14.30, 22.17] \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：84 个组成，每种配置每个协议运行三轮。以常驻 SciPy 标量工作进程为参照，正值表示复用对象的保序批量方法节约完整重构资源。\end{minipage}
+\end{table}

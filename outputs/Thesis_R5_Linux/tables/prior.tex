@@ -1,0 +1,13 @@
+\begin{table}[htbp]
+\centering\bicaption{相关方法的可复用部分与任务限制}{Reusable methods and task-specific limitations}\label{tab:prior}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+方法 & 可利用的能力 & 本任务仍需处理的条件 \\\midrule
+字段文法 & 区分编号词、平移词与结束位置 & 声明内编号、覆盖与剩余容量 \\
+增量约束解码 & 前缀解析和词表掩码 & 平移词提交时机及部分边下界 \\
+有序并行差分 & 独立分发各扰动点 & 对象开销、目标内部计算组织 \\
+批量映射 & 成组输入并按序返回 & 周期弧、内积及标量运算顺序 \\
+强化数组实现 & 按序累积并指定幂运算 & 求解轨迹与完整成本须分别验证 \\
+信赖域反射法 & 使用显式导数改变求解过程 & 更换目标接口后的结构差异 \\\bottomrule
+\end{tabularx}
+\end{table}

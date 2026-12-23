@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{固定资源下的生成与重构组合}{Generation and reconstruction combinations in service replay}\label{tab:replay}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}llrrrr@{}}\toprule
+生成 & 重构 & 合理/768 & 唯一/288 & 重放/s & 唯一数/分 \\\midrule
+原始 & 串行 & 496 & 226 & 192.34 & 70.50 \\
+约束 & 串行 & 684 & 263 & 336.18 & 46.94 \\
+原始 & 保序批量 & 496 & 226 & 179.19 & 75.68 \\
+约束 & 保序批量 & 684 & 263 & 298.18 & 52.92 \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：每种配置处理 32 个目标，按全部 768 次请求计时。每组从 8 个候选中选 3 个，同一目标跨三份权重合并去重。吞吐为合理唯一数除以重放分钟数。\end{minipage}
+\end{table}

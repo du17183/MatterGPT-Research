@@ -1,0 +1,23 @@
+﻿编号,中文图题,可编辑图,绘图脚本,依据或图表数据
+图1-1,材料逆向生成的研究内容与技术路线,figures/route.svg,figure_sources/methods.py,第1、3、4、5章流程
+图2-1,双分支条件生成模型及特征融合,figures/01.svg,figure_sources/methods.py,模型实现与配置
+图2-2,标量差分与跨扰动求值的数据依赖,figures/10_11.svg,figure_sources/methods.py,差分求值依赖
+图3-1,ScGePt 的条件提示、节点覆盖与配对生成路径,figures/tokens.svg,figure_sources/methods.py,ScGePt.csv / paired_trace.json
+图3-2,四节点算例中剩余词元数对覆盖和自然结束的影响,figures/03_04.svg,figure_sources/methods.py,端点域与覆盖下界
+图3-3,约束解码中的状态更新与异常处理,figures/05.svg,figure_sources/methods.py,algorithms/decode.tex
+图3-4,两种解码策略未产生合理结构的原因,figures/06.svg,figure_sources/phase1.py,failures.csv
+图3-5,组件消融中的配对效应,figures/factor.svg,figure_sources/additions.py,factorial.csv
+图3-6,按模型权重及组成分层的合理结构生成率,figures/07_09.svg,figure_sources/phase1.py,summary.csv
+图4-1,目标求值中的共享数据、跨行运算和行内归约,figures/12_13.svg,figure_sources/methods.py,几何求值和回填伪代码
+图4-2,四维差分组的扰动坐标及梯度回填,figures/matrix.svg,figure_sources/methods.py,四维差分的代数例子
+图4-3,参照点上反序累加产生的目标与梯度差,figures/14.svg,figure_sources/phase1.py,fixed_trace.csv
+图4-4,每组 37 行时的两种停止协议,figures/15.svg,figure_sources/methods.py,37 行一组，预算 15000 的算例
+图4-5,84 个组成在原生协议下的分层一致性,figures/18.svg,figure_sources/phase1.py,consistency.csv
+图4-6,不同参照下的完整重构核秒降幅及配对区间,figures/17.svg,figure_sources/phase1.py,contrasts.csv
+图4-7,固定点求值、迭代求解与完整重构的用时降幅,figures/19.svg,figure_sources/phase1.py,contrasts.csv
+图5-1,候选池评价与在线服务中的重构预算分配,figures/02.svg,figure_sources/methods.py,第五章系统流程
+图5-2,三维代表标签和质量优先的集合选择,figures/20_21_22.svg,figure_sources/methods.py,同池选择规则
+图5-3,跨进程共享与目标专用计算,figures/23.svg,figure_sources/methods.py,执行策略对照
+图5-4,两轮各组六候选系统与固定共享服务的实际吞吐,figures/24.svg,figure_sources/phase1.py,system.csv
+图5-5,生成的 ScGePt 晶体在两个笛卡尔平面的投影,figures/25.svg,figure_sources/phase1.py,example.json / example.cif / checked.json
+图5-6,跨设备体积差异和匹配失败阶段,figures/cross.svg,figure_sources/additions.py,cross.csv

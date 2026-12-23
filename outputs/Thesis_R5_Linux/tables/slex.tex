@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{周期图的局部序列及语义}{Local sequences and their periodic graph semantics}\label{tab:slex}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}llX@{}}\toprule
+字段 & 示例 & 解释 \\\midrule
+节点声明 & \texttt{Si O O} & 三个节点，氧原子分别持有编号 1 与 2 \\
+胞内边 & \texttt{0 1 ooo} & 硅与代表胞内第一个氧原子相连 \\
+跨胞边 & \texttt{0 1 o+o} & 端点相同，氧原子沿第二基向量平移一个周期 \\
+反向边 & \texttt{1 0 o-o} & 上一条跨胞边反向书写时的等价形式 \\
+自镜像 & \texttt{2 2 +oo} & 另一个氧节点连到自己的相邻镜像 \\\bottomrule
+\end{tabularx}
+\end{table}

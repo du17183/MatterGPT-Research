@@ -1,0 +1,23 @@
+\begin{algorithm}[htbp]
+\caption{带有端点引用、覆盖和余量检查的自回归解码}\label{alg:decode}
+\small
+\begin{algorithmic}[1]
+\REQUIRE 条件 $c$，已校验提示 $P$，位置随机带 $\xi$，窗口 $L_s$，参数 $\theta$
+\ENSURE 自然结束的序列，或带状态码的失败记录
+\STATE 重放 $P$，确定编号域，暂存首端点 0，置 $C=\varnothing$ 并预填键值缓存
+\FOR{$j=|P|,\ldots,L_s-1$}
+\STATE 令 $r\gets L_s-j$，从相位和已声明节点得到字段候选
+\STATE 按式\eqref{eq:threshold}和式\eqref{eq:end}计算许可集合 $\mathcal V$
+\IF{$\mathcal V=\varnothing$}
+\STATE 记录许可集合为空的状态并返回失败
+\ENDIF
+\STATE 计算冻结模型分数，屏蔽集合外词元，执行温度及两次截断
+\STATE 用 $\xi_j$ 在归一化分布上抽样 $w$
+\IF{$w=\mathrm{EOS}$}
+\STATE 返回当前候选及自然结束标记
+\ENDIF
+\STATE 追加 $w$，根据相位登记端点或提交整条边，同时推进缓存位置
+\ENDFOR
+\STATE 返回达到窗口上限的失败记录
+\end{algorithmic}
+\end{algorithm}

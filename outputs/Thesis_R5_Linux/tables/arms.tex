@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering\bicaption{参照与对照方法的实现差异}{Implementation differences among numerical controls}\label{tab:arms}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+路径 & 几何组织和算术 & 用于回答的问题 \\\midrule
+串行参照 & 标量目标与原单边差分 & 给定参照程序下的执行成本 \\
+标量进程 & 有序返回标量求值 & 通用进程并行能否保持轨迹 \\
+逐行几何 & 逐点几何，同一正序归约 & 批量几何求值的作用 \\
+普通数组 N & 批几何、数组平方、正序累积 & 保留顺序是否已经充分 \\
+反序 R & 相同项值，反向累加 & 仅交换求和方向的影响 \\
+保序核 K & 批几何、参考幂及逐项归约 & 共同接口下比较算术实现 \\
+强化数组 Q & 保留 N，仅换残差平方 & 通用数组能否替代专用归约 \\
+同核回调 & SciPy 映射调用同一保序核 & 专用驱动的独立增量 \\\bottomrule
+\end{tabularx}
+\end{table}

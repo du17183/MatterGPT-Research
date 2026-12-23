@@ -1,0 +1,11 @@
+\begin{table}[htbp]
+\centering\bicaption{每种方法 288 条请求在两台机器上的结果}{Results for 288 requests per arm across two machines}\label{tab:device}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}llrrrrr@{}}\toprule
+环境 & 生成 & 合理 & 合理唯一 & 形成能 & 带隙 & 联合 \\\midrule
+原环境 & 原始 & 147 & 141 & 143 & 144 & 140 \\
+原环境 & 约束 & 246 & 231 & 241 & 241 & 236 \\
+复现环境 & 原始 & 147 & 142 & 143 & 143 & 139 \\
+复现环境 & 约束 & 244 & 236 & 239 & 239 & 234 \\\bottomrule
+\end{tabular}
+\end{table}

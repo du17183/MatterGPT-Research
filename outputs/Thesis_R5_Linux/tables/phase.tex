@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{周期边序列的相位与状态转移}{Phases and state transitions of periodic edge sequences}\label{tab:phase}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}lXX@{}}\toprule
+相位 & 字段候选 & 成功后的状态 \\\midrule
+头部 & 可延长头部的词或首个元素 & 推进前缀树或开始声明 \\
+原子声明 & 新元素或首端点 & 追加节点或固定声明表 \\
+完整边边界 & 首端点或合格的结束词 & 暂存首端点或自然结束 \\
+第二端点 & 编号词 & 暂存次端点，转入平移阶段 \\
+平移 & 三轴平移词 & 提交边和覆盖，回到完整边边界 \\\bottomrule
+\end{tabularx}
+\end{table}

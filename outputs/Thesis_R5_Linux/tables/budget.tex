@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{不同计量策略在 420 个边界场景中的结果}{Budget policies over 420 boundary cases}\label{tab:budget}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrr@{}}\toprule
+预算策略 & 超支场景 & 不完整组 & 累计求值行 \\\midrule
+原生软限制 & 392 & 0 & 93\,550 \\
+逐行硬截断重放 & 0 & 238 & 74\,399 \\
+通用预约与进程映射 & 0 & 0 & 68\,881 \\
+通用预约与批映射 & 0 & 0 & 68\,881 \\
+保序批量与整组预约 & 0 & 0 & 68\,881 \\\bottomrule
+\end{tabular}
+\end{table}

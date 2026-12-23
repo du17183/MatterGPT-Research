@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering\bicaption{跨扰动几何缓冲区及依赖关系}{Buffers and dependencies for a batch of perturbations}\label{tab:layout}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabularx}{\linewidth}{@{}llX@{}}\toprule
+缓冲 & 形状 & 计算约束 \\\midrule
+扰动矩阵 & $b\times d$ & 每行仅写入一个修正后的坐标 \\
+度量 & $b\times3\times3$ & 逐行按相同轴组和初始度量恢复 \\
+周期坐标和弧 & 各 $b\times e\times3$ & 固定环行，沿原矩阵顺序左乘 \\
+完整弧内积矩阵 & $b\times e\times e$ & 每个扰动点按 $(AG)A^{\mathsf T}$ 顺序求值 \\
+抽取的内积项 & $b\times m$ & 在完整矩阵上按固定索引读取 \\
+提升坐标 & $b\times n\times3$ & 按树上父子次序，行间独立 \\
+原子对距离 & $b\times p$ & 先作晶格变换再按对取差 \\\bottomrule
+\end{tabularx}
+\end{table}

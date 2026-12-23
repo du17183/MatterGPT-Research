@@ -1,0 +1,23 @@
+\begin{algorithm}[htbp]
+\caption{保序批量几何求值与按坐标提交的差分梯度}\label{alg:batch}
+\small
+\begin{algorithmic}[1]
+\REQUIRE 基点 $x$，盒边界，固定几何数据 $\mathcal D$，批宽 $b$，求值额度 $B$
+\ENSURE 完整的 $(F(x),g)$ 或明确的失败状态
+\STATE 对已完成的同点请求检查缓存，命中则返回缓存的完整结果
+\STATE 修正方向和边界，计算各 $s_i,\delta_i$，检查所有分母
+\IF{严格协议且 $N+R+d+1>B$}
+\STATE 拒绝整组，按停止协议退出
+\ENDIF
+\STATE 若采用严格协议，预约 $d+1$ 行。计算并登记标量基点值 $f_0=F(x)$
+\FOR{按坐标顺序遍历大小不超过 $b$ 的区块 $J$}
+\STATE 按式\eqref{eq:matrix}构造扰动矩阵，派发 $|J|$ 行并计数
+\STATE 按行恢复度量、弧、内积槽与树上坐标，生成未覆盖对距离
+\FOR{区块中各行 $a$}
+\STATE 保留单点内的算术次序，写入 $f^+_{J_a}=F_a$
+\ENDFOR
+\ENDFOR
+\STATE 全部块完成后，按坐标计算 $g_i=(f_i^+-f_0)/\delta_i$
+\STATE 检查目标与梯度的有限性，通过后提交并更新缓存
+\end{algorithmic}
+\end{algorithm}

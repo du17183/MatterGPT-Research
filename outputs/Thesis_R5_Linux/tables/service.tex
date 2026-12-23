@@ -1,0 +1,11 @@
+\begin{table}[htbp]
+\centering\bicaption{两轮冷启动实验的合并结果}{Pooled results of two cold-start rounds}\label{tab:service}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+配置 & 提议 & 合理 & 合理唯一 & 联合命中 & 总秒数 & 唯一数/分 \\\midrule
+固定共享 & 288 & 247 & 195 & 125 & 130.14 & 89.90 \\
+原六候选 & 576 & 272 & 217 & 138 & 133.63 & 97.43 \\
+集成优化 & 576 & 272 & 217 & 138 & 114.44 & 113.77 \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：每种配置各有两轮，每轮包含 6 组任务，每组 8 个组成。耗时从冷启动计至最后一次集合选择完成，速率按两个轮次的总数量与总时间计算。\end{minipage}
+\end{table}

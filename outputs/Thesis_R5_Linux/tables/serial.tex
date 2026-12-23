@@ -1,0 +1,11 @@
+\begin{table}[htbp]
+\centering\bicaption{相对串行参照的完整重构时间降幅及区间，单位为百分比}{Full reconstruction time reductions relative to the serial reference, in percent}\label{tab:serial}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+路径 & 原生 & 95\% 区间 & 严格 & 95\% 区间 \\\midrule
+普通数组 & 8.48 & [4.20, 12.55] & 6.82 & [2.42, 10.88] \\
+反序归约 & 8.80 & [4.96, 12.34] & 5.81 & [1.82, 9.22] \\
+保序批量 & 7.05 & [3.30, 10.33] & 5.14 & [0.58, 9.67] \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：对 58 个输入累计完整重构时间，含 7 个参数化结构族。降幅为各实现相对逐点串行参考程序的时间减少比例，区间为按组成配对的 95\% 置信区间。\end{minipage}
+\end{table}

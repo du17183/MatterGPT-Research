@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering\bicaption{相同候选池的质量排序与多样化选择}{Quality ranking and diversity selection on the same pools}\label{tab:select}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrr@{}}\toprule
+指标 & 质量排序 & 多样化选择 & 差值 \\\midrule
+合理结构 & 1\,142 & 1\,142 & 0 \\
+合理唯一 & 1\,072 & 1\,129 & 57 \\
+形成能命中 & 1\,095 & 1\,095 & 0 \\
+带隙命中 & 1\,105 & 1\,105 & 0 \\
+联合命中 & 1\,065 & 1\,063 & $-2$ \\
+指纹均距 & 0.09677 & 0.14767 & 0.05090 \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：384 个候选池，每池输出 3 个，共 1,152 个位置。前五行给出结构数，末行为无量纲的池内平均指纹距离。差值为多样化选择减去质量排序。\end{minipage}
+\end{table}

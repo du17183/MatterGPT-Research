@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering\bicaption{外部目标的条件来源、模型可见性与评价用途}{Sources, visibility and evaluation roles of the external target fields}\label{tab:inputs}
+\small\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.13}
+\begin{tabularx}{\linewidth}{@{}lXXX@{}}\toprule
+信息 & 来源与表示 & 生成时的作用 & 评价用途 \\\midrule
+空间群 & 参考原胞识别的群号，转为编码词 & 提示的第一段 & 另核对称性 \\
+原子声明 & 原胞中逐位置的元素词 & 给出节点数、种类与编号 & 检查组成 \\
+首端点 & 统一写入整数词 0 & 固定第一条边的起点 & 检查引用范围 \\
+晶系 & 参考原胞分类，七维独热向量 & 晶系分支输入 & 另核晶系 \\
+形成能 & 数据库每原子形成能 & 性质分支输入 & 代理误差参照 \\
+带隙 & 数据库带隙，随请求登记 & 模型不可见 & 代理误差参照 \\
+边与平移 & 从首边次端点起逐词采样 & 只见已生成部分 & 图检查与重构 \\
+晶格与坐标 & 参考结构用于制备提示 & 数值不输入模型 & 对生成结构检查几何 \\\bottomrule
+\end{tabularx}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：模型可见性指进入神经网络或采样规则的字段。带隙参与数据集筛选。参考边表、晶格矩阵和坐标均不作为生成答案提供给解码器。\end{minipage}
+\end{table}

@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{固定共享准备后的执行策略比较}{Execution policies with shared preparation fixed}\label{tab:jit}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrr@{}}\toprule
+执行策略 & 合计/s & 唯一数/分 & 相对首行/\% \\\midrule
+常规推理优化与延迟加载 & 261.60 & 154.59 & 0 \\
+仅切换模型冻结路径 & 261.29 & 154.77 & 0.12 \\
+仅切换自动导入策略 & 254.39 & 158.97 & 2.83 \\
+两项同时切换 & 254.96 & 158.61 & 2.60 \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：12 组任务按正反顺序各运行一次，每种配置共得到 674 个合理唯一结构。末列为相对首行的吞吐增幅。\end{minipage}
+\end{table}

@@ -1,0 +1,12 @@
+\begin{table}[htbp]
+\centering\bicaption{按训练种子与历史组成重叠情况分层的合理数}{Reasonable outputs by training seed and composition overlap}\label{tab:general}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+分层 & 各组请求数 & 原始 & 约束 & 差值/百分点 \\\midrule
+权重 9301 & 1\,024 & 654 & 896 & 23.63 \\
+权重 9302 & 1\,024 & 763 & 929 & 16.21 \\
+权重 9303 & 1\,024 & 713 & 940 & 22.17 \\
+已有组成新条件 & 1\,536 & 1\,013 & 1\,389 & 24.48 \\
+未见组成 & 1\,536 & 1\,117 & 1\,376 & 16.86 \\\bottomrule
+\end{tabular}
+\end{table}

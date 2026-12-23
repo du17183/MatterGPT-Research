@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering\bicaption{相同扰动向量上目标及梯度的差异计数}{Mismatch counts for identical perturbation vectors}\label{tab:square}
+\small\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.16}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+算术路径 & 84 组目标差 & 84 组梯度差 & 12 组目标差 & 12 组梯度差 \\\midrule
+普通数组 N & 70 & 60 & 14 & 14 \\
+仅换十二次幂 & 70 & 60 & 14 & 14 \\
+仅换平方 Q & 0 & 0 & 0 & 0 \\
+两处均换 F & 0 & 0 & 0 & 0 \\
+保序核 K & 0 & 0 & 0 & 0 \\
+更换幂后改通用求和 & 786 & 151 & 205 & 50 \\\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{.97\linewidth}\footnotesize 注：相对标量参考值逐位比较。目标按扰动点计数，梯度按整组计数。两批输入分别为 84 和 12 个组成。\end{minipage}
+\end{table}
