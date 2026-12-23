@@ -1,0 +1,107 @@
+--- archive/project/experiments/P443_P445_final_repository_audit/scripts/frozen_generation.py
++++ frozen_cpu_requests.py
+@@ -11,6 +11,7 @@
+ import os
+ from pathlib import Path
+ import sys
++import time
+ 
+ UPSTREAM='94ef8e079b69c37138159805e3c701b8df87a5d7'
+ VOCAB_SHA='55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001'
+@@ -77,6 +78,8 @@
+     requests=json.loads(next(e.glob('P116_*/manifests/pilot_requests.json')).read_bytes())
+     out=[]
+     for spec in info['models']:
++        if spec['training_seed'] != 9301:
++            continue
+         seed=spec['training_seed']; file=weights/f'mattergpt-p115-mle-seed{seed}-step2000.pt'
+         assert sha(file)==spec['sha256']
+         checkpoint=torch.load(file,map_location='cpu',weights_only=True)
+@@ -87,45 +90,49 @@
+         assert all(k.startswith('base.') for k in state)
+         model.load_state_dict({k.removeprefix('base.'):v for k,v in state.items()},strict=True)
+         model.eval()
+-        spec=next(r for r in requests if r['training_seed']==seed)
+-        s=Prefix(g); masks=Masks(g)
+-        seq=[vocab['>']]
+-        for token in spec['prompt']:
+-            assert token in masks.allowed_ids(s,415-len(seq)+1)
+-            s.append(g.itos[token]);seq.append(token)
+-        assert s.phase=='second'
+-        p=torch.tensor([[spec['condition']['formation_energy_per_atom']]],dtype=torch.float32)
+-        sym=torch.eye(len(systems))[[systems.index(spec['target_system'])]]
+-        uniforms=scope['stream'](spec)
+-        assert hashlib.sha256(uniforms.astype('<f8').tobytes()).hexdigest()==spec['tape_sha256']
+-        eos=vocab['<']; forward=0; status='LENGTH_LIMIT'; first_digest=None
+-        with torch.inference_mode():
+-            while len(seq)<=415:
+-                logits=model(torch.tensor([seq],dtype=torch.long),prop=p,sym=sym)[0][:,-1,:]
+-                forward+=1
+-                assert logits.shape==(1,183) and torch.isfinite(logits).all()
+-                if first_digest is None:
+-                    first_digest=hashlib.sha256(logits.numpy().tobytes()).hexdigest()
+-                legal=masks.allowed_ids(s,415-len(seq)+1)
+-                if not legal:
+-                    status='DEAD_END';break
+-                z=torch.full_like(logits,-torch.inf)
+-                z[:,list(legal)]=logits[:,list(legal)]
+-                z=scope['filtered'](z/.9,50,.9)
+-                prob=torch.softmax(z,dim=-1)
+-                nxt=scope['draw'](prob,torch.as_tensor([uniforms[len(seq)-1]],dtype=torch.float64))[0].item()
+-                assert nxt in legal
+-                if nxt==eos:
+-                    status='EOS';break
+-                s.append(g.itos[nxt]);seq.append(nxt)
+-        raw=' '.join(g.itos[i] for i in seq[1:])
+-        out.append(dict(seed=seed,strict_checkpoint_load=True,checkpoint_sha=sha(file),tape_sha=spec['tape_sha256'],
+-             status=status,slices=raw,token_ids=seq[1:],forward=forward,native_parse=g.native(raw),
+-             reconstruction_seed=spec['reconstruction_seed'],first_logits_sha=first_digest))
+-        print(seed,status,forward,out[-1]['native_parse'],flush=True)
++        first = next(r for r in requests if r['training_seed'] == seed)
++        jobs = [r for r in requests if r['training_seed'] == seed and r['target_id'] == first['target_id'] and r['sampling_seed'] == first['sampling_seed']]
++        assert len(jobs) == 8
++        for spec in jobs[:8]:
++            started = time.perf_counter()
++            s=Prefix(g); masks=Masks(g)
++            seq=[vocab['>']]
++            for token in spec['prompt']:
++                assert token in masks.allowed_ids(s,415-len(seq)+1)
++                s.append(g.itos[token]);seq.append(token)
++            assert s.phase=='second'
++            p=torch.tensor([[spec['condition']['formation_energy_per_atom']]],dtype=torch.float32)
++            sym=torch.eye(len(systems))[[systems.index(spec['target_system'])]]
++            uniforms=scope['stream'](spec)
++            assert hashlib.sha256(uniforms.astype('<f8').tobytes()).hexdigest()==spec['tape_sha256']
++            eos=vocab['<']; forward=0; status='LENGTH_LIMIT'; first_digest=None
++            with torch.inference_mode():
++                while len(seq)<=415:
++                    logits=model(torch.tensor([seq],dtype=torch.long),prop=p,sym=sym)[0][:,-1,:]
++                    forward+=1
++                    assert logits.shape==(1,183) and torch.isfinite(logits).all()
++                    if first_digest is None:
++                        first_digest=hashlib.sha256(logits.numpy().tobytes()).hexdigest()
++                    legal=masks.allowed_ids(s,415-len(seq)+1)
++                    if not legal:
++                        status='DEAD_END';break
++                    z=torch.full_like(logits,-torch.inf)
++                    z[:,list(legal)]=logits[:,list(legal)]
++                    z=scope['filtered'](z/.9,50,.9)
++                    prob=torch.softmax(z,dim=-1)
++                    nxt=scope['draw'](prob,torch.as_tensor([uniforms[len(seq)-1]],dtype=torch.float64))[0].item()
++                    assert nxt in legal
++                    if nxt==eos:
++                        status='EOS';break
++                    s.append(g.itos[nxt]);seq.append(nxt)
++            raw=' '.join(g.itos[i] for i in seq[1:])
++            out.append(dict(device='cpu',request_id=spec['request_id'],sampling_seed=spec['sampling_seed'],draw=spec['draw_index'],target_id=spec['target_id'],condition=spec['condition'],wall_s=time.perf_counter()-started,seed=seed,strict_checkpoint_load=True,checkpoint_sha=sha(file),tape_sha=spec['tape_sha256'],
++                 status=status,slices=raw,token_ids=seq[1:],forward=forward,native_parse=g.native(raw),
++                 reconstruction_seed=spec['reconstruction_seed'],first_logits_sha=first_digest))
++            print(seed,status,forward,out[-1]['native_parse'],flush=True)
++            # CPU staging evidence remains readable if a later arm stops.
++            output.write_text(json.dumps(out,indent=2)+'\n')
+         del model, checkpoint, state
+-        # CPU staging evidence remains readable if a later arm stops.
+-        output.write_text(json.dumps(out,indent=2)+'\n')
+     assert not torch.cuda.is_initialized()
+ 
+ if __name__=='__main__':

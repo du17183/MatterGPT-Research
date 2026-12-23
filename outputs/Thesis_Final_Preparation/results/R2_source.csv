@@ -1,0 +1,44 @@
+file,bytes,sha256,sections,equations,labels,figures,tables,provisional,title
+appendices/extra_results.tex,2015,97220204f2082de5fa560f4750d96311036ec20f265f3ba4ce85d5192e80672d,3,0,1,0,0,0,分析口径补充 / 区组 Bootstrap 与报告单位 / 观测一致性的层次 / 由回放结果解释资源消耗
+appendices/reproducibility.tex,3365,744dfd987908456d9d0d00a64ee1fd0015b5ba2e1951e21b854fa8ba66f39bec,4,0,1,0,0,0,实验身份、数据来源与复现合同 / 从公开代码到技术验证 / 重建级别与环境边界 / 请求配对与失效记录 / 证据阅读索引
+chapters/chapter1_introduction.tex,12886,bba7214d99715fa37691804d12df859336a30e37e59ee9a1ae50820d4dadcc21,6,0,3,0,2,0,绪论 / 研究背景与意义 / 国内外研究现状 / 研究问题与挑战 / 主要研究内容 / 本文创新点 / 论文组织结构
+chapters/chapter2_background.tex,9193,2c1bd62d9454e6ffb72dd2a6a3f4baa1d28698d8a55539e9b7ae170a8f5e5286,9,3,3,0,0,0,相关理论与关键技术 / 晶体结构与周期图 / SLICES 表示与 CIF 接口 / Transformer 自回归建模 / 增量约束与动态 Token 掩码 / 晶体三维重建 / 有限差分数值求导 / 有界 L-BFGS-B 求解 / FP64、归约与可复现性 / 本章小结
+chapters/chapter3_c2.tex,17397,298b0ca76d577785529409559097b3dab010082724700cc15d7d7011a97c6d7b,12,3,10,2,3,0,基于动态周期拓扑状态的自回归约束解码算法 / 问题定义 / 原始采样与失败证据 / C2 总体设计 / 动态周期拓扑状态 / 合法词集与覆盖预算 / 状态转移与正确性条件 / 约束概率与采样流程 / 伪代码与复杂度 / 实验设计与统计口径 / 组件消融 / 外部目标泛化与有效输出 / 本章小结
+chapters/chapter4_b3.tex,25773,71f98a3571597facdbb194a370b1fbfe5570504cf83fe3697703b3ad2aa9fc4d,13,5,15,2,6,0,求解语义保持的保序 FP64 批量有限差分与物理评价预算控制方法 / 几何优化问题与冻结目标 / 冻结有界两点差分 / 普通向量化的数值问题 / B3 总体设计 / 保序逐行目标与跨行批组织 / 确定性梯度重构 / 物理评价预算与两种停止协议 / 算法伪代码 / 正确性与可复现性范围 / 复杂度与性能指标 / 强基线、消融与独立验证 / 扩展研究与失效分析 / 本章小结
+chapters/chapter5_system_experiments.tex,16377,3020fbbe87e5eb4d9f6d855e37d261c45b135b3203628f5a6ada0ed6571f23f2,10,1,9,2,5,0,晶体逆向设计系统实现与综合实验 / 系统架构 / 模块设计 / 数据流、分母与证据合同 / 固定实验环境 / 四臂系统实验 / 固定资源下的产出权衡 / D4、质量与多样性 / 执行效率优化与历史证据 / 负结果、适用边界与复现 / 本章小结
+chapters/chapter6_conclusion.tex,3479,291a421570f6a902ed24ba8f1972467baf1118f427040dbbfcc61bdf5aba8561,6,0,1,0,0,0,总结与展望 / 研究工作总结 / 动态周期拓扑状态约束解码 / 保序批量有限差分与严格计数 / 系统成果 / 研究局限性 / 未来研究方向
+figures/b3_effect.pdf,12332,f9de39b6e2b5119733c5dec9c431dc9554130104d570f625a167fa9bc318f1ae,0,0,0,0,0,0,
+figures/b3_effect.png,53396,ca1d2fea425d8355fa68406911b58f82416f53d0852c82a8675c611cf2866c23,0,0,0,0,0,0,
+figures/b3_effect.svg,7321,acd38310630f1593fd1f71041e5d16163dfc3244b64ec17bdc375f3c38159481,0,0,0,0,0,0,
+figures/b3_flow.pdf,17135,49b57a447c95b7e7b687fea29558d7106130cfe337813671ab5c3fb8e21126e8,0,0,0,0,0,0,
+figures/b3_flow.png,91875,a7cb633be1def78a93f15d2be86072ea1e34ca87553f1acb74d9fd068834e57a,0,0,0,0,0,0,
+figures/b3_flow.svg,57277,9e1ba9840d33a906f438036142b024b71f363c97766a5b5c9126e8e6ff176e40,0,0,0,0,0,0,
+figures/c2_effect.pdf,11681,b2ab1cef5781e2a22eb06eb14c49d126686a5ff2f9a63d5e282a8d9ef130fae1,0,0,0,0,0,0,
+figures/c2_effect.png,67225,1cfa9da12a9c406c01f0a3d51affe620cde0b433adf3a390004d23a48c628eaf,0,0,0,0,0,0,
+figures/c2_effect.svg,8114,295728876e399ba73818c0d5b7750577ac7df2a2d0215304ce3b35ca8166e664,0,0,0,0,0,0,
+figures/c2_flow.pdf,16760,6772a72010804bbd3c3eda89d891a201c3a82aac082821d7f6eae41b62efe121,0,0,0,0,0,0,
+figures/c2_flow.png,86798,23f201db89e8c6c4df97c10e64d0322bb7252dfcd6e7fcbbd72c846b33143c67,0,0,0,0,0,0,
+figures/c2_flow.svg,54353,82fd11fbc318ff4265bf45e30df13aba16f68fdb89ce673bd4c5681e19736996,0,0,0,0,0,0,
+figures/system_flow.pdf,26861,31920a05f1610738e38ec6d0b7d37a714b8f0b99e9106329a89e149a34899439,0,0,0,0,0,0,
+figures/system_flow.png,173939,4d084f153d3ab283580c491735e70316680bb1b51c10cb9978e178c4aa41fcf2,0,0,0,0,0,0,
+figures/system_flow.svg,107805,e33c97fcf357908e5d630e610cbde9ed8b11e7d0943f61ce07eb0b7ed651a20f,0,0,0,0,0,0,
+figures/system_replay.pdf,12810,3b9da011cddec028739e7799dfef00dd7dc20682cd2634e14df9bee11e9395d4,0,0,0,0,0,0,
+figures/system_replay.png,108458,7dc00bba8e500eb88f5cd4c583d3df8566bb71e306985fe770d99ccf62ca29bc,0,0,0,0,0,0,
+figures/system_replay.svg,13521,3f3c8f5732585a3e133324aa7534fd99297f9da917e3a77adc1b5160422aaa8c,0,0,0,0,0,0,
+frontmatter/abstracts.tex,3866,d7870b7592b9433986522c123267af65884a4114a7da3ed7fbb03f3af8357813,0,0,0,0,0,0,
+frontmatter/symbols.tex,2988,e56b6711c88b188fec7bac4def41e0c42f2297d1b5ebdb0514fa7583e15d70c7,0,0,0,0,0,0,缩略语表 / 符号说明
+images/ustb.png,78693,a4b68f9b2d55a7f618283f459fa5b814f06b0751d9168fe548e36f1fcb39cfb4,0,0,0,0,0,0,
+main.tex,2921,21c0fc8abcd89a27df3ffea27b166f819c05fef64776271a69c3e1deed5a8030,0,0,0,0,0,12,致谢 / 作者简历及在学研究成果
+references.bib,15999,b1a6037770748f6ba5a09dc2a20797d5fd039f99843f3f1a9a29eb8497d5b55c,0,0,0,0,0,0,
+references.tex,9292,6e7350e1e014ea39a7d6e558732d1f67277f57a824f917156cdeaaf4b42b82af,0,0,0,0,0,0,
+tables/b3_budget.tex,508,89fd7a0f3b2b764f49b8524cbe049717ca9b0428e550138279b0c78df3c5aac4,0,0,0,0,0,0,
+tables/b3_comparison.tex,650,162bfdfff2353f079ef2f3c9e26e849bcd4a36d982a1cab10143177932190313,0,0,0,0,0,0,
+tables/b3_timing.tex,560,3f0a6b2cdda8872aa8de0aba5ce12aeffce70cbbe0b4f887bc042f507e734ac9,0,0,0,0,0,0,
+tables/c2_ablation.tex,561,24171ab77007e68566bed684184eeddf71cfc7baa00086fc79d5ea1f0306086f,0,0,0,0,0,0,
+tables/c2_external.tex,466,33754c9662955b10dd7773251e3d0c432d98cc007430caea77a5acb967f445c6,0,0,0,0,0,0,
+tables/explorations.tex,716,d679b5dcf8d8ed93169cff4c3ce9dc74ad0481fec112897f06da408c020aa7fd,0,0,0,0,0,0,
+tables/system_budget.tex,590,20ee376cf2559bb2490a709b222568030f92910471c1e40525d2b430a05e4aec,0,0,0,0,0,0,
+tables/system_efficiency.tex,447,331ac4f887099d12a497aa72571343908e2f8ace129728543c99192b4dec8323,0,0,0,0,0,0,
+tables/system_environment.tex,749,4cf7b446604fc2c1cf6b3f023d90439e6203e79269af1ca939bed2a4e828af8d,0,0,0,0,0,0,
+tables/system_four.tex,476,5cbb568d854e34565695fa94609e8b821cc9816a3468cc7e257c6a73f2fa3c9f,0,0,0,0,0,0,
+ustbthesis.cls,24577,9c5ecdc3f9df093108e4fbd845ddd8309584838cc0ef65e8897fcc025eb97bf3,0,0,0,1,0,0,目\quad 录 / 参考文献 / \bfseries 摘\quad 要 / \bfseries ABSTRACT / \heiti\bfseries 序(可选) / 目录 / 独创性声明 / 关于论文使用授权的说明 / 学位论文数据集

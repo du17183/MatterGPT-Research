@@ -1,0 +1,126 @@
+--- archive/project/experiments/P443_P445_final_repository_audit/scripts/frozen_generation.py
++++ frozen_generation_cuda.py
+@@ -11,6 +11,7 @@
+ import os
+ from pathlib import Path
+ import sys
++import time
+ 
+ UPSTREAM='94ef8e079b69c37138159805e3c701b8df87a5d7'
+ VOCAB_SHA='55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001'
+@@ -42,7 +43,6 @@
+ 
+ def main(repo,upstream,weights,output):
+     import subprocess
+-    assert os.environ.get('CUDA_VISIBLE_DEVICES')==''
+     assert subprocess.check_output(['git','-C',upstream,'rev-parse','HEAD'],text=True).strip()==UPSTREAM
+     project,e=stage_dirs(repo,upstream)
+     import numpy as np
+@@ -51,7 +51,11 @@
+     from mask30 import Masks, Prefix
+     torch.set_num_threads(1)
+     torch.set_num_interop_threads(1)
+-    assert not torch.cuda.is_initialized()
++    assert torch.__version__ == '2.9.0+cu128' and torch.cuda.is_available()
++    device = torch.device('cuda:0')
++    torch.set_float32_matmul_precision('highest')
++    assert torch.equal((torch.ones(4, device=device) + 1).cpu(), torch.full((4,), 2.0))
++    print(torch.__version__, torch.version.cuda, torch.cuda.get_device_name(device), torch.cuda.is_bf16_supported(), flush=True)
+     tokenizer=next(e.glob('P100_*/manifests/vocabulary.json'))
+     model_path=upstream/'MatterGPT/1_train_generate/model.py'
+     assert sha(tokenizer)==VOCAB_SHA and sha(model_path)==MODEL_SHA
+@@ -86,47 +90,54 @@
+         state=checkpoint['model']
+         assert all(k.startswith('base.') for k in state)
+         model.load_state_dict({k.removeprefix('base.'):v for k,v in state.items()},strict=True)
+-        model.eval()
+-        spec=next(r for r in requests if r['training_seed']==seed)
+-        s=Prefix(g); masks=Masks(g)
+-        seq=[vocab['>']]
+-        for token in spec['prompt']:
+-            assert token in masks.allowed_ids(s,415-len(seq)+1)
+-            s.append(g.itos[token]);seq.append(token)
+-        assert s.phase=='second'
+-        p=torch.tensor([[spec['condition']['formation_energy_per_atom']]],dtype=torch.float32)
+-        sym=torch.eye(len(systems))[[systems.index(spec['target_system'])]]
+-        uniforms=scope['stream'](spec)
+-        assert hashlib.sha256(uniforms.astype('<f8').tobytes()).hexdigest()==spec['tape_sha256']
+-        eos=vocab['<']; forward=0; status='LENGTH_LIMIT'; first_digest=None
+-        with torch.inference_mode():
+-            while len(seq)<=415:
+-                logits=model(torch.tensor([seq],dtype=torch.long),prop=p,sym=sym)[0][:,-1,:]
+-                forward+=1
+-                assert logits.shape==(1,183) and torch.isfinite(logits).all()
+-                if first_digest is None:
+-                    first_digest=hashlib.sha256(logits.numpy().tobytes()).hexdigest()
+-                legal=masks.allowed_ids(s,415-len(seq)+1)
+-                if not legal:
+-                    status='DEAD_END';break
+-                z=torch.full_like(logits,-torch.inf)
+-                z[:,list(legal)]=logits[:,list(legal)]
+-                z=scope['filtered'](z/.9,50,.9)
+-                prob=torch.softmax(z,dim=-1)
+-                nxt=scope['draw'](prob,torch.as_tensor([uniforms[len(seq)-1]],dtype=torch.float64))[0].item()
+-                assert nxt in legal
+-                if nxt==eos:
+-                    status='EOS';break
+-                s.append(g.itos[nxt]);seq.append(nxt)
+-        raw=' '.join(g.itos[i] for i in seq[1:])
+-        out.append(dict(seed=seed,strict_checkpoint_load=True,checkpoint_sha=sha(file),tape_sha=spec['tape_sha256'],
+-             status=status,slices=raw,token_ids=seq[1:],forward=forward,native_parse=g.native(raw),
+-             reconstruction_seed=spec['reconstruction_seed'],first_logits_sha=first_digest))
+-        print(seed,status,forward,out[-1]['native_parse'],flush=True)
++        model.eval().to(device)
++        first = next(r for r in requests if r['training_seed'] == seed)
++        jobs = [r for r in requests if r['training_seed'] == seed and r['target_id'] == first['target_id'] and r['sampling_seed'] == first['sampling_seed']]
++        assert len(jobs) == 8
++        for spec in jobs if seed == 9301 else [first]:
++            torch.cuda.reset_peak_memory_stats(device)
++            torch.cuda.synchronize(device)
++            started = time.perf_counter()
++            s=Prefix(g); masks=Masks(g)
++            seq=[vocab['>']]
++            for token in spec['prompt']:
++                assert token in masks.allowed_ids(s,415-len(seq)+1)
++                s.append(g.itos[token]);seq.append(token)
++            assert s.phase=='second'
++            p=torch.tensor([[spec['condition']['formation_energy_per_atom']]],dtype=torch.float32,device=device)
++            sym=torch.eye(len(systems),device=device)[[systems.index(spec['target_system'])]]
++            uniforms=scope['stream'](spec)
++            assert hashlib.sha256(uniforms.astype('<f8').tobytes()).hexdigest()==spec['tape_sha256']
++            eos=vocab['<']; forward=0; status='LENGTH_LIMIT'; first_digest=None
++            with torch.inference_mode():
++                while len(seq)<=415:
++                    logits=model(torch.tensor([seq],dtype=torch.long,device=device),prop=p,sym=sym)[0][:,-1,:]
++                    forward+=1
++                    assert logits.shape==(1,183) and torch.isfinite(logits).all()
++                    if first_digest is None:
++                        first_digest=hashlib.sha256(logits.cpu().numpy().tobytes()).hexdigest()
++                    legal=masks.allowed_ids(s,415-len(seq)+1)
++                    if not legal:
++                        status='DEAD_END';break
++                    z=torch.full_like(logits,-torch.inf)
++                    z[:,list(legal)]=logits[:,list(legal)]
++                    z=scope['filtered'](z/.9,50,.9)
++                    prob=torch.softmax(z,dim=-1)
++                    nxt=scope['draw'](prob,torch.as_tensor([uniforms[len(seq)-1]],dtype=torch.float64,device=device))[0].item()
++                    assert nxt in legal
++                    if nxt==eos:
++                        status='EOS';break
++                    s.append(g.itos[nxt]);seq.append(nxt)
++            raw=' '.join(g.itos[i] for i in seq[1:])
++            torch.cuda.synchronize(device)
++            out.append(dict(device=str(device),request_id=spec['request_id'],sampling_seed=spec['sampling_seed'],draw=spec['draw_index'],target_id=spec['target_id'],condition=spec['condition'],wall_s=time.perf_counter()-started,peak_gpu_bytes=torch.cuda.max_memory_allocated(device),seed=seed,strict_checkpoint_load=True,checkpoint_sha=sha(file),tape_sha=spec['tape_sha256'],
++                 status=status,slices=raw,token_ids=seq[1:],forward=forward,native_parse=g.native(raw),
++                 reconstruction_seed=spec['reconstruction_seed'],first_logits_sha=first_digest))
++            print(seed,status,forward,out[-1]['native_parse'],flush=True)
++            # CPU staging evidence remains readable if a later arm stops.
++            output.write_text(json.dumps(out,indent=2)+'\n')
+         del model, checkpoint, state
+-        # CPU staging evidence remains readable if a later arm stops.
+-        output.write_text(json.dumps(out,indent=2)+'\n')
+-    assert not torch.cuda.is_initialized()
++    assert torch.cuda.is_initialized()
+ 
+ if __name__=='__main__':
+     a=argparse.ArgumentParser()

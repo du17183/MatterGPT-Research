@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "requests": 576,
+  "paired_tapes": true,
+  "timings": [
+    {
+      "seed": 9301,
+      "arm": "C0",
+      "elapsed": 5.950800384016475,
+      "fixed": 20,
+      "checks": {
+        "points": 35,
+        "max_abs": 3.814697265625e-06
+      },
+      "iterations": 921,
+      "terminal": {
+        "EOS_FINISHED": 96
+      }
+    },
+    {
+      "seed": 9301,
+      "arm": "C2",
+      "elapsed": 7.092390317993704,
+      "fixed": 20,
+      "checks": {
+        "points": 35,
+        "max_abs": 5.245208740234375e-06,
+        "first": 96,
+        "same": 11919,
+        "bitwise": 5465,
+        "first_top1_equal": true,
+        "common_legal_top1_equal": true
+      },
+      "iterations": 1160,
+      "terminal": {
+        "EOS_FINISHED": 91,
+        "TOKEN_LIMIT": 5
+      }
+    },
+    {
+      "seed": 9302,
+      "arm": "C0",
+      "elapsed": 5.661672678019386,
+      "fixed": 20,
+      "checks": {
+        "points": 35,
+        "max_abs": 2.86102294921875e-06
+      },
+      "iterations": 942,
+      "terminal": {
+        "EOS_FINISHED": 96
+      }
+    },
+    {
+      "seed": 9302,
+      "arm": "C2",
+      "elapsed": 6.253729443997145,
+      "fixed": 20,
+      "checks": {
+        "points": 35,
+        "max_abs": 4.76837158203125e-06,
+        "first": 96,
+        "same": 10688,
+        "bitwise": 7466,
+        "first_top1_equal": true,
+        "common_legal_top1_equal": true
+      },
+      "iterations": 1071,
+      "terminal": {
+        "EOS_FINISHED": 95,
+        "TOKEN_LIMIT": 1
+      }
+    },
+    {
+      "seed": 9303,
+      "arm": "C0",
+      "elapsed": 6.287956355983624,
+      "fixed": 20,
+      "checks": {
+        "points": 35,
+        "max_abs": 3.814697265625e-06
+      },
+      "iterations": 993,
+      "terminal": {
+        "EOS_FINISHED": 96
+      }
+    },
+    {
+      "seed": 9303,
+      "arm": "C2",
+      "elapsed": 7.046981289982796,
+      "fixed": 20,
+      "checks": {
+        "points": 35,
+        "max_abs": 6.198883056640625e-06,
+        "first": 96,
+        "same": 11250,
+        "bitwise": 5565,
+        "first_top1_equal": true,
+        "common_legal_top1_equal": true
+      },
+      "iterations": 1173,
+      "terminal": {
+        "EOS_FINISHED": 94,
+        "TOKEN_LIMIT": 2
+      }
+    }
+  ],
+  "generated_sha256": "219db050242cadb5910d2ce7fd4414204ad5366f55b5b7dfc8f62870170d961c"
+}

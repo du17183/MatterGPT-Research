@@ -1,0 +1,995 @@
+file,line,text
+appendices/extra_results.tex,1,\chapter{分析口径补充}
+appendices/extra_results.tex,2,\label{app:statistics}
+appendices/extra_results.tex,4,\section{区组 Bootstrap 与报告单位}
+appendices/extra_results.tex,6,"外部目标实验的主分析在 128 个目标区组上重抽，两个层内分别另算。系统四臂实验在 A/B 两层内等量重抽后合并。对每个重抽的目标，保留同一组中全部重复权重及请求。对于 \(y_{t,a}\) 表示目标 \(t\) 在臂 \(a\) 的归一化产出，配对差估计为 \(\Delta=\frac{1}{T}\sum_t(y_{t,1}-y_{t,0})\)。对完整 P96 时长，统计量改取 \(\rho=1-\sum_j t_{j,\mathrm{B3}}/\sum_j t_{j,\mathrm{ref}}\)，使慢任务的费用以实际时长进入比值。同一组成的请求两边始终一起重抽。各表置信区间基于冻结统计程序，不对多个不同测试面板作合并检验。"
+appendices/extra_results.tex,8,组成层及目标层的独立性与网络训练独立性不同。本文对三个冻结权重分开记录，并将它们保留在固定目标区组内。阈值和质量护栏属于原实验合同。新增的文字、图表和汇总不改变任何放行门、原始判定或数据身份。
+appendices/extra_results.tex,10,\section{观测一致性的层次}
+appendices/extra_results.tex,12,原生状态可分别检查 \(f\)、\(g\)、求解事件及物理点计数。位级比较从原始浮点向量及事件的字节摘要得到。CIF SHA 比较输出文件身份。容差下的几何等价可用双向结构匹配描述，且与数值位级证据独立保存。对全系统的合理唯一率，应以具有合理三维结果的等价类计数，不能用序列、结构簇或字节哈希数量替代。不同研究队列的报告以各自冻结的 E3 合同为准。
+appendices/extra_results.tex,14,\section{由回放结果解释资源消耗}
+appendices/extra_results.tex,16,固定资源重放保留生成、重建、代理计算与候选选择的服务依赖，将实测 CPU 重建与历史前后端摊销合成同一配置下的离散任务完成时间。其作用是检验在锁定调度下候选成功率与任务体积如何共同影响可交付产出。重放中的模拟 GPU Lane、已完成池的服务成本以及实际线上持卡与 CPU 利用率，应分开报告。
+appendices/reproducibility.tex,1,\chapter{实验身份、数据来源与复现合同}
+appendices/reproducibility.tex,2,\label{app:reproduce}
+appendices/reproducibility.tex,4,\section{从公开代码到技术验证}
+appendices/reproducibility.tex,6,公开研究归档与 SLICES v4.0.2 源码固定提交分别如下。
+appendices/reproducibility.tex,8,\noindent\texttt{9ed397c84c013f927f8cd143ee5c80b298b495f8}\\
+appendices/reproducibility.tex,9,\texttt{94ef8e079b69c37138159805e3c701b8df87a5d7}
+appendices/reproducibility.tex,11,新机恢复入口见 \href{https://github.com/du17183/slices-inverse-generation/blob/new-server-rebuild-20261210-v2/docs/new_server_rebuild.md}{固定版本指南}，以该页面的标签为准。三份 MLE 权重依训练种子 9301、9302、9303 区分，权重 Release、体积、SHA256、词表摘要见仓库重建报告。本地证据矩阵逐条给出相对路径、分析入口和对应哈希。公开统计重算、技术样例与全量原始实验恢复由不同的先决条件决定。
+appendices/reproducibility.tex,13,\begin{enumerate}
+appendices/reproducibility.tex,14,\item 克隆固定版本，在隔离 CPU 环境恢复 Python、SciPy、NumPy 与结构处理库。用发布检查脚本检查冻结核心方法和数据摘要。
+appendices/reproducibility.tex,15,\item 检查 SLICES 和 GFN-FF 原生资产身份，下载并核对三份公开权重。用原配置从冻结输入进行逐词生成技术试跑。
+appendices/reproducibility.tex,16,\item 如要重建 CIF，另需能通过哈希认证的冻结 NequIP S/L CPU 工件。小规模 P96 独立复查使用 SHA 匹配的冻结 S/L 势。恢复入口还检查上游 SLICES 提交与元素参考能文件。
+appendices/reproducibility.tex,17,\item 代理评价需恢复同一 ALIGNN 导出版本和参考能合同。统计复算可先使用已归档的候选预测、指纹和明确状态的 CSV。
+appendices/reproducibility.tex,18,\item 完整论文重跑需要对应的外部目标输入、原始请求及端点、独立队列和设备数值合同。获准访问的主要原始队列与力势另有私有迁移包。第三方原始训练与参考数据仍需从各自来源恢复。
+appendices/reproducibility.tex,19,\end{enumerate}
+appendices/reproducibility.tex,21,\section{重建级别与环境边界}
+appendices/reproducibility.tex,23,核心代码恢复为 READY。冻结环境及端到端项目运行均为 PARTIAL。全量论文重跑为 BLOCKED。区分旧 CUDA/主机时序、隔离 CPU 运行以及模板编译环境。清洁 CPU 复查使用与冻结环境明确区分的 PyTorch 2.9.0 CPU 构建。公开样例只支持可运行性，无法替代论文原队列。P146 Final 未解封。
+appendices/reproducibility.tex,25,\section{请求配对与失效记录}
+appendices/reproducibility.tex,27,对 C2 按目标、训练权重和抽样位置生成请求标识，读取相同随机流。每个解码臂的候选继续使用独立生成的序列状态。对 B3 则要求输入 SLICES 序列、重建种子、候选索引与优化设置完全相同。仅在端点 SHA 一致时复用冻结属性数据。所有缺失、超时、参数族和不可评价结构保留原始请求分母。固定资源重放中只给预算截止前完成三槽交付的候选池计产出，阶段耗时分别保存。
+appendices/reproducibility.tex,29,\section{证据阅读索引}
+appendices/reproducibility.tex,31,\noindent\begin{tabularx}{\linewidth}{@{}lX@{}}
+appendices/reproducibility.tex,32,\toprule
+appendices/reproducibility.tex,33,主张 & 对应证据 \\
+appendices/reproducibility.tex,34,\midrule
+appendices/reproducibility.tex,35,C2 状态合同 & 冻结有限状态实现、词表、Mask 区间与正式对齐采样入口 \\
+appendices/reproducibility.tex,36,生成合理率 & 外部目标池表与分层配对效果表、错误日志及接纳清单 \\
+appendices/reproducibility.tex,37,B3 正确性 & 冻结 C 归约、带边界取点、Stage~2 标量几何目标函数的评价事务和逐同输入轨迹摘要 \\
+appendices/reproducibility.tex,38,B3 降时 & 带状态的同组成持出配对与组成 bootstrap 汇总 \\
+appendices/reproducibility.tex,39,系统的产出权衡 & 四臂原始分母、P96 服务时间、固定预算重放时间及合格结构数 \\
+appendices/reproducibility.tex,40,\bottomrule
+appendices/reproducibility.tex,41,\end{tabularx}
+chapters/chapter1_introduction.tex,1,\chapter{绪论}
+chapters/chapter1_introduction.tex,2,\label{ch:introduction}
+chapters/chapter1_introduction.tex,4,\section{研究背景与意义}
+chapters/chapter1_introduction.tex,6,"晶体材料逆向设计以预期的组成、性质或结构条件为输入，寻找可能满足要求的晶体结构。传统计算筛选通常从已知结构、元素替换或规则枚举出发，再用电子结构计算验证。随着元素种类、原子数和可能成键方式增加，候选组合迅速增长。计算流程必须在给定资源内优先分配高成本验证，同时保留足够不同的结构候选。Materials Project 等开放数据库使结构与性质能够以统一对象进入数据处理流程，大规模学习引导的搜索也说明了数据驱动方法在候选发现中的价值\cite{mp,gnome}。数据库覆盖、计算设置与验证层次仍会限制候选的物理解释。"
+chapters/chapter1_introduction.tex,8,从计算机角度看，三个相互关联的问题是离散结构的自回归表示、随前缀变化的周期拓扑合法性，以及离散拓扑到连续几何的数值优化效率。结构评价和候选筛选再把生成及求解结果转换为可交付的候选集合。结构化生成需要表示离散原子标签、节点引用和周期拓扑。几何求解需要在既定拓扑及边界条件下计算晶胞和连续坐标。验证阶段要保留失败账目、在不同模型输出间识别等价结构，并区分近似性质预测与更高保真的验证。三个阶段的评价单位不同。生成模型可按请求测量输出成功率，重建可用同一输入测量求解结果与服务时长，组合系统则需要在固定资源下测量可交付产出。
+chapters/chapter1_introduction.tex,10,"SLICES 将晶体编码为携带周期成键信息的字符串，MatterGPT 用 Transformer 对该字符串进行条件自回归建模\cite{slices,mattergpt}。这一路径让生成网络与连续几何后端拥有清晰接口，也暴露了两个瓶颈。一是局部 Token 概率较高的候选可能非法引用晶胞中的节点，或者在图尚未覆盖所有声明节点时结束。二是重建后端为连续优化计算有限差分梯度时，需要大量重复调用目标函数。对这些调用进行数组化会改变部分浮点执行路径。微小的目标值差异可以经差分放大并传递到线搜索。本文在这两个接口分别设计改进方法，并在系统实验中检验两类收益如何受到资源约束。"
+chapters/chapter1_introduction.tex,12,\section{国内外研究现状}
+chapters/chapter1_introduction.tex,14,\subsection{晶体材料生成与结构表示}
+chapters/chapter1_introduction.tex,16,生成式晶体设计可在连续几何空间直接求解，也可先生成离散结构表示，再执行几何恢复。CDVAE 将周期晶体映射至潜空间并采用扩散式解码，其建模目标包括结构重构与有效候选生成\cite{cdvae}。DiffCSP 以分数坐标和晶格为变量进行等变联合扩散，其主要任务为条件晶体结构预测\cite{diffcsp}。MatterGen 联合处理原子类型、坐标和晶格，并支持向目标材料性质微调\cite{mattergen}。这些模型把几何处理放在连续生成中，适于研究对称性、周期性和联合分布；其表示和采样接口与本文的离散周期图流水线有实质差异。本文采用冻结的 MatterGPT 检验解码与重建机制，连续扩散论文在此作为技术背景。
+chapters/chapter1_introduction.tex,18,"自回归路线可以直接对 CIF 等文本建立概率模型。CrystaLLM 将材料数据转为可由语言模型处理的序列，并检验无条件生成和给定组成的结构预测\cite{crystallm,cif}。生成 CIF 会显式处理晶胞与坐标字段。SLICES 则使用带标签的商图表达周期成键；元素编号和边平移先由序列给出，连续几何随后由 SLI2Cry 恢复\cite{eon,slices}。这种拓扑与几何分离提供了可检查的中间状态，也造成输出成功的阶段性：能够解析一条字符串、存在满足拓扑的几何和得到唯一合理 CIF 是三个层次。本文以这种分离为基础定义两项算法的作用范围。"
+chapters/chapter1_introduction.tex,20,MatterGPT 的预印本给出了以形成能和带隙为例的性质条件生成\cite{mattergpt}。自然语言式的下一个 Token 监督为网络提供了统计规律。词表允许的端点编号、当前位置的语法角色和后续覆盖所需的序列长度，需要在输出接口进一步核查。本文比较相同权重和条件下的解码策略，因此其性能差异可归因于所比较的输出策略合同，而训练阶段的改动另立对照。
+chapters/chapter1_introduction.tex,22,\subsection{结构约束解码与 Transformer 推理}
+chapters/chapter1_introduction.tex,24,Transformer 使用注意力组织长程上下文，其生成分布由因果遮罩限制为历史可见\cite{transformer}。模型的因果遮罩限定可见历史。动态 Token 掩码则由增量验证器随前缀重算可选输出，两者作用于不同接口。在结构化生成中，PICARD 利用增量解析拒绝与数据库查询语言约束冲突的延续\cite{picard}。Geng 等以语法约束统一多个结构化 NLP 任务，并研究随输入变化的语法\cite{gcd}。XGrammar 对结构化输出的语法匹配与掩码构造进行运行时优化\cite{xgrammar}。这些研究已建立推理期约束和增量状态的通用做法。本文在此基础上处理晶体序列的内容依赖约束：同一编号词的可用性取决于先前声明的节点数，两个已选端点的集合改变覆盖预算，结束符的许可同时依赖三元组边界和覆盖状态。技术差异体现在约束状态、边预算的计算及与连续重建的实证关联。
+chapters/chapter1_introduction.tex,26,\begin{table}[htbp]
+chapters/chapter1_introduction.tex,27,\centering
+chapters/chapter1_introduction.tex,28,\bicaption{结构化生成的推理期约束方法}{Inference-time constraints for structured generation}
+chapters/chapter1_introduction.tex,29,\label{tab:related-decoding}
+chapters/chapter1_introduction.tex,30,\renewcommand{\arraystretch}{1.2}
+chapters/chapter1_introduction.tex,31,\begin{tabularx}{\linewidth}{@{}lXXXc@{}}
+chapters/chapter1_introduction.tex,32,\toprule
+chapters/chapter1_introduction.tex,33,方法 & 约束对象 & 增量状态 & 内容依赖的来源 & 生成时 \\
+chapters/chapter1_introduction.tex,34,\midrule
+chapters/chapter1_introduction.tex,35,PICARD & SQL 延续 & 增量解析及可选守卫 & 语法与数据库模式 & 是 \\
+chapters/chapter1_introduction.tex,36,GCD & 任务规定的输出 & 语法匹配状态 & 可由输入构造语法 & 是 \\
+chapters/chapter1_introduction.tex,37,XGrammar & 结构化输出 & 语法栈与掩码缓存 & 由配置语法及运行时约定决定 & 是 \\
+chapters/chapter1_introduction.tex,38,C2 & SLICES 周期商图 & 声明、端点、边阶段和覆盖 & 已声明节点、完整边、剩余窗口与自然 EOS & 是 \\
+chapters/chapter1_introduction.tex,39,\bottomrule
+chapters/chapter1_introduction.tex,40,\end{tabularx}
+chapters/chapter1_introduction.tex,41,\end{table}
+chapters/chapter1_introduction.tex,43,表\ref{tab:related-decoding}比较论文所述的实现与实验合同。通用引擎可通过扩展状态或定制语法表达内容依赖；本文贡献是给出可检验的周期图状态、覆盖下界及几何产出对照。
+chapters/chapter1_introduction.tex,45,多 Token 预测从同一上下文增加对未来多个位置的训练监督，对长程关联和训练效率具有研究价值\cite{mtp}。精确投机解码利用提案和校正步骤，旨在提高服务效率并保持目标采样分布\cite{specdec}。在周期图生成任务中，一个端点选择可能即时改变后续端点、平移或 EOS 的合法集合，故一次接受多步输出还需要逐位置更新状态。本文正式方案采用逐 Token 解码，避免将历史多步预测试验的训练差异混入 C2 效应。第五章报告该技术路线在本项目中的证据边界。
+chapters/chapter1_introduction.tex,47,\subsection{几何重建、有限差分与浮点可复现性}
+chapters/chapter1_introduction.tex,49,"SLICES 的几何恢复结合拓扑嵌入和几何细化。GFN-FF 提供快速的原子级参考，NequIP 是利用等变相互作用计算能量和力的模型体系\cite{slices,gfnff,nequip}。P96 将图准入、参数族分流和连通路径重建显式划分。本文关注其中固定目标下的有界连续优化。L-BFGS-B 通过有限内存近似和投影处理盒约束，在只有目标计算、缺少适用梯度接口时可采用数值导数\cite{lbfgsb,algorithm778}。有限差分公式随取点和光滑性改变，近边界还需要选择方向和步长\cite{fornberg}。对整批扰动共享输入、几何工作和调度开销具备工程可行性\cite{numpy,scipy}，但单个扰动实际仍需要对应的目标点计算。"
+chapters/chapter1_introduction.tex,51,IEEE 754 给出了基本浮点格式和运算规则\cite{ieee754}。在浮点环境中，数组内核选择、表达式重排及归约树变化会改变舍入路径\cite{goldberg}。ReproBLAS 的分箱累加器以可复现求和为目标，所定义的舍入结果允许不同于指定串行左折叠\cite{reprosum}。本文需求是复用已验证的标量目标和求解器轨迹，因此要保留原标量结果，包括既有左折叠的舍入行为。两者的正确性要求不同：前者定义一种可复现的聚合，后者追踪指定实现的位级语义。第四章检验浮点原语与归约的作用，并以严格物理点预算区分批调用和真实目标工作。
+chapters/chapter1_introduction.tex,53,\begin{table}[htbp]
+chapters/chapter1_introduction.tex,54,\centering
+chapters/chapter1_introduction.tex,55,\bicaption{有限差分组织与浮点归约方法}{Finite-difference organization and floating-point reductions}
+chapters/chapter1_introduction.tex,56,\label{tab:related-numeric}
+chapters/chapter1_introduction.tex,57,\renewcommand{\arraystretch}{1.2}
+chapters/chapter1_introduction.tex,58,\begin{tabularx}{\linewidth}{@{}lXXX@{}}
+chapters/chapter1_introduction.tex,59,\toprule
+chapters/chapter1_introduction.tex,60,方法 & 计算组织 & 数值合同 & 主要关注 \\
+chapters/chapter1_introduction.tex,61,\midrule
+chapters/chapter1_introduction.tex,62,原始串行有限差分 & 逐扰动点评价 & 执行原有标量项与累加顺序 & 提供基准轨迹 \\
+chapters/chapter1_introduction.tex,63,普通 NumPy 向量化 & 多扰动点数组化 & 数组原语可能采用不同舍入路径 & 提升计算效率 \\
+chapters/chapter1_introduction.tex,64,ReproBLAS 类累加器 & 用分箱等规则归约 & 按新的数值合同实现可复现求和 & 降低对输入顺序的依赖 \\
+chapters/chapter1_introduction.tex,65,B3 & 跨扰动行分批、按索引回填 & 对照冻结目标的逐项 FP64 语义及左折叠 & 保持求解轨迹并控制物理评价预算 \\
+chapters/chapter1_introduction.tex,66,\bottomrule
+chapters/chapter1_introduction.tex,67,\end{tabularx}
+chapters/chapter1_introduction.tex,68,\end{table}
+chapters/chapter1_introduction.tex,70,\subsection{现有工作与本文切入点}
+chapters/chapter1_introduction.tex,72,直接比较不同模型报告的有效率会受到数据切分、条件类型、原生解析规则、重建后端及样本分母的影响。方法设计需要同时满足机制对照和统计可追溯性。C2 在增量解析的通用思路上增加端点引用、边覆盖及剩余长度的联合判定。B3 在有限差分批量化的基础上保留冻结晶体几何重建流水线 P96 的计算语义，并对每一次标量目标评价实施统一的预算记账。约束解码的价值应体现在同权重、同目标和相同请求预算下取得的合理三维候选。重建性能的价值应在相同候选、相同原始求解语义及 Stage~2 标量几何目标函数评价数下评估。两种改动在系统中会改变送入重建的任务数量与结构构成，因此还需要报告同请求预算与同资源预算两套结果。
+chapters/chapter1_introduction.tex,74,\section{研究问题与挑战}
+chapters/chapter1_introduction.tex,76,第一项研究问题是在 Transformer 自回归生成过程中，如何用简单、可增量维护的周期拓扑状态限制非法延续，并使更多请求走到合理 CIF 输出。端点是对先前元素声明的引用，其合法集合随节点数变化。周期边由多个 Token 共同表达，覆盖只有在边完整后才生效。还需要区分覆盖充分的文本边界、原生周期图检查和三维几何可重建性。
+chapters/chapter1_introduction.tex,78,第二项研究问题是在同一 P96 几何问题上，如何批量组织有限差分，同时保留原始目标计算、梯度对应关系、停止合同与 Stage~2 几何目标评价数。局部目标的差异可以通过反馈迭代积累，同一几何结果也可能耗用不同数量的标量评价。只有按序列、终点和预算分别检查，才可判定加速是否来自相同计算任务。
+chapters/chapter1_introduction.tex,80,\section{主要研究内容}
+chapters/chapter1_introduction.tex,82,本文首先核查 MatterGPT/SLICES 的真实词法、状态和采样器，在固定权重下评估结构合法性约束及组件增量。随后从 P96 Stage~2 原始源码恢复有界差分、目标项和归约，用普通数组向量化、反序归约与原始串行作对照。最后将两个方法接入共用评价流水线，按候选固定和资源固定两种方式报告结果，并保留对不可重建样本、代理缺失和预算未完成候选的记录。
+chapters/chapter1_introduction.tex,84,\section{本文创新点}
+chapters/chapter1_introduction.tex,86,第一项为基于动态周期拓扑状态的自回归约束解码算法 C2。该算法将声明段、端点域、完整边覆盖、剩余窗口与 EOS 判据接入同一次采样决策。其贡献体现在周期拓扑状态及长度必要条件的具体定义，以及不改变模型权重时对实际合理三维输出的检验。
+chapters/chapter1_introduction.tex,88,第二项为求解语义保持的保序 FP64 批量有限差分与物理评价预算控制方法 B3。该方法组织同一差分组中的独立计算，使用冻结目标的逐项运算和归约合同，按索引重构完整梯度，并为真实标量评价计数。原生停止和严格预算分别提供明确语义。两项改进作用于独立接口，D4 候选选择及 D01 根路径共享分别承担系统选择和已有工程基线角色。
+chapters/chapter1_introduction.tex,90,\section{论文组织结构}
+chapters/chapter1_introduction.tex,92,第二章介绍周期图、序列模型、几何重建与浮点计算。第三章定义 C2 并报告组件实验及外部目标结果。第四章定义 B3 的数值与预算合同，报告强基线、算术见证和独立持出。第五章构建四臂系统实验并分析质量、效率与固定资源权衡。第六章给出结论、适用范围和后续研究方向。附录列出符号扩展、实验口径与复现资产。
+chapters/chapter2_background.tex,1,\chapter{相关理论与关键技术}
+chapters/chapter2_background.tex,2,\label{ch:background}
+chapters/chapter2_background.tex,4,\section{晶体结构与周期图}
+chapters/chapter2_background.tex,6,"把晶胞基向量按列构成矩阵 \(\mathbf L\in\mathbb R^{3\times3}\)，要求 \(\mathbf L\) 可逆。晶胞中 \(n\) 个原子由元素 \(Z_i\) 和分数坐标 \(r_i\) 给出。周期复制的第 \((i,a)\) 个节点的笛卡尔位置为 \(\mathbf L(r_i+a)\)，其中 \(a\in\mathbb Z^3\)。针对有向周期边 \((i,j,\boldsymbol{\tau}_e)\)，在这一列向量约定下，边向量为"
+chapters/chapter2_background.tex,7,\begin{equation}
+chapters/chapter2_background.tex,8,"\mathbf d_e=\mathbf L(r_j+\boldsymbol{\tau}_e-r_i),\qquad"
+chapters/chapter2_background.tex,9,"\|\mathbf d_e\|_2^2=(r_j+\boldsymbol{\tau}_e-r_i)^{\mathsf T}G(r_j+\boldsymbol{\tau}_e-r_i),"
+chapters/chapter2_background.tex,10,\quad G=\mathbf L^{\mathsf T}\mathbf L .
+chapters/chapter2_background.tex,11,\label{eq:lattice-distance}
+chapters/chapter2_background.tex,12,\end{equation}
+chapters/chapter2_background.tex,13,"程序的行向量约定可由转置转换。反向表示为 \((j,i,-\boldsymbol{\tau}_e)\)。同一端点对可连接不同周期镜像，因此原边列表应保留周期标签。自镜像边允许 \(i=j,\boldsymbol{\tau}_e\ne 0\)。"
+chapters/chapter2_background.tex,15,"将无限周期网络按晶格平移划分，可得到有限带标签商图 \(\mathcal G=(V,E,Z,\{\boldsymbol{\tau}_e\}_{e\in E})\)\cite{eon}。商图的节点表示晶胞中原子的平移轨道，边由端点和整数位移标注。改变原子编号会对端点索引应用同一置换。若将节点代表在分数坐标中平移整数向量 \(a_i\)，保持边向量需要相应改变 \(\boldsymbol{\tau}_e\)，由式\eqref{eq:lattice-distance}得到 \(\boldsymbol{\tau}^\prime_e=\boldsymbol{\tau}_e+a_i-a_j\)。这说明序列和坐标表示可发生变化，而被表示的周期连接仍相同。对商图连通分量、周期闭环和几何度量的检查回答不同问题。"
+chapters/chapter2_background.tex,17,\section{SLICES 表示与 CIF 接口}
+chapters/chapter2_background.tex,19,"SLICES 将元素标签和成键商图序列化，借助 SLI2Cry 从离散表示构造三维候选\cite{slices}。本文所用 v4.0.2 策略 4 在冻结解析器中支持可选空间群编码头，随后按顺序声明元素，再写成若干周期边三元组。节点编号从 0 开始，一个平移词用三个字符表示三轴图像；源码使用 \texttt{-}、\texttt{o}、\texttt{+} 分别编码 \(-1,0,+1\)。例如，边字段 \texttt{0 1 o+o} 指示从节点 0 到节点 1 在第二轴正方向的镜像。这是边字段示例，其余节点和边仍须接受完整结构检验。"
+chapters/chapter2_background.tex,21,CIF 约定包含晶胞、原子位置和其他结构信息\cite{cif}。同一周期拓扑可能对应多个连续结构。顺序不同的 SLICES 也可能恢复成同一晶体。本文以固定原生后端产生可解析的 CIF 检查候选，以双向结构匹配作进一步去重\cite{pymatgen}。字符串等同、商图同构、容差内三维晶体匹配和 CIF 字节相等是不同关系。第三章的合法性合同约束生成前缀，第五章的合理唯一率以三维结果为单位。
+chapters/chapter2_background.tex,23,\section{Transformer 自回归建模}
+chapters/chapter2_background.tex,25,令 \(c\) 为输入条件，\(x_{1:T}\) 为 Token 序列。条件自回归模型对序列概率作如下分解：
+chapters/chapter2_background.tex,26,\begin{equation}
+chapters/chapter2_background.tex,27,p_\theta(x_{1:T}\mid c)
+chapters/chapter2_background.tex,28,"=\prod_{t=1}^{T}p_\theta(x_t\mid x_{<t},c),\qquad"
+chapters/chapter2_background.tex,29,"p_\theta(\cdot\mid x_{<t},c)=\operatorname{softmax}(z_t)."
+chapters/chapter2_background.tex,30,\label{eq:ar}
+chapters/chapter2_background.tex,31,\end{equation}
+chapters/chapter2_background.tex,32,每个 Token 的嵌入和位置表示进入层叠的因果 Transformer。缩放点积注意力可表示为
+chapters/chapter2_background.tex,33,\begin{equation}
+chapters/chapter2_background.tex,34,"\operatorname{Attn}(Q_{\mathrm{att}},K_{\mathrm{att}},V_{\mathrm{att}})=\operatorname{softmax}"
+chapters/chapter2_background.tex,35,\bigl(Q_{\mathrm{att}}K_{\mathrm{att}}^{\mathsf T}/\sqrt{d_k}+M_{\mathrm{causal}}\bigr)V_{\mathrm{att}} .
+chapters/chapter2_background.tex,36,\end{equation}
+chapters/chapter2_background.tex,37,未来位置在 \(M_{\mathrm{causal}}\) 中置为负无穷。训练时各位置的下一个 Token 监督可并行计算，采样时历史状态因新 Token 更新，因而必须按时间展开\cite{transformer}。本文使用 MatterGPT 条件解码器及三份冻结 MLE 权重\cite{mattergpt}。条件接口包括冻结的数值性质及晶体结构提示；外部目标队列还采用统一组成前缀。目标表中的参考带隙同时用于代理评价，正式输入的字段见第三章。C2 只在输出层与采样之间接入约束。
+chapters/chapter2_background.tex,39,温度 \(\tau_{\mathrm{temp}}>0\) 先将 logits 按 \(1/\tau_{\mathrm{temp}}\) 缩放。Top-\(k\) 通过第 \(k\) 大分数确定阈值，top-\(p\) 在降序概率上保留包含首次达到质量阈值的前缀\cite{nucleus}。在存在同分时以代码的比较和排序为准。最终对保留集合重新归一化。改变过滤顺序会改变 CDF 及同一随机数对应的采样结果。正式比较对同一请求使用配对均匀随机流，与训练权重种子分别记录。
+chapters/chapter2_background.tex,41,\section{增量约束与动态 Token 掩码}
+chapters/chapter2_background.tex,43,"可以将解码约束表示成状态空间 \(\mathcal S\)、更新函数 \(T\) 和当前合法集合 \(\mathcal V(s)\)。通用增量解析可依靠前缀语法位置减少无效后继\cite{picard,gcd,xgrammar}。周期结构还需要保存相依于内容的语义信息。以端点为例，整数词 \texttt{7} 在已声明 8 个节点时满足引用范围，在只声明 4 个节点时不可用。跨多个 Token 的三元组还需要在接收平移词后才完成边更新。"
+chapters/chapter2_background.tex,45,掩码将当前非法 Token 的 logits 置为 \(-\infty\)，合法集合为空时由入口作带状态的显式失败处理。约束的性质取决于所维护的不变量。该机制可以保证被接受的常规路径满足声明、引用与终止规则，但只检查必要条件时，合法前缀可能仍无法达到自然 EOS 或三维晶体。定义约束目标时应区分前缀合法、安全拒绝、完成性以及最终重建。第三章给出本文所用的预算下界及其边界条件。
+chapters/chapter2_background.tex,47,\section{晶体三维重建}
+chapters/chapter2_background.tex,49,本文将从 SLICES 到 CIF 的处理划分为图准入、拓扑嵌入、几何细化与模型势精修。P96 先验证边和连通分量的矩阵表达。遇到缺少分量间观测的断连图时，多个分量可共享晶胞，但它们的相对位置可能没有唯一解。后端以参数化结构族返回这一状态，将其与唯一 CIF 成功分开。历史 199 个专项断连图均返回参数族，这个结论适用于给定观测，更多几何条件可能使其中部分案例可识别。
+chapters/chapter2_background.tex,51,"对于走连通几何路径的输入，Stage~1 按周期网嵌入提供初始晶胞和分数坐标。Stage~2 构造 GFN-FF 参考的几何目标并调用有界优化，拟合冻结的边长、内积和排斥项。后续 NequIP OAM 系列小模型（OAM-S）在固定 CPU 接口执行精修，合格结果用 CIF 写出\cite{gfnff,nequip,slices}。已有重建基线 D01 复用根路径计算的共享前缀，并保持指定传播顺序。B3 保留这个共同基座，作用于 Stage~2 数值梯度。系统中的 P0（基于 NequIP OAM-L 的冻结形成能代理版本）和 ALIGNN（原子线图神经网络性质代理）承担不同的评价角色，具体见第五章。"
+chapters/chapter2_background.tex,53,\section{有限差分数值求导}
+chapters/chapter2_background.tex,55,对目标 \(f\) 的第 \(i\) 个方向，常见近似包含前向、后向及中心差分：
+chapters/chapter2_background.tex,56,\begin{align}
+chapters/chapter2_background.tex,57,"D_i^+f(x;h)&=\frac{f(x+h e_i)-f(x)}{h},&"
+chapters/chapter2_background.tex,58,"D_i^-f(x;h)&=\frac{f(x)-f(x-h e_i)}{h},\\"
+chapters/chapter2_background.tex,59,D_i^{\mathrm c}f(x;h)&=\frac{f(x+h e_i)-f(x-h e_i)}{2h}.
+chapters/chapter2_background.tex,60,\end{align}
+chapters/chapter2_background.tex,61,在光滑且未越界的区域，单边与中心差分的主要截断项分别为 \(O(h)\) 与 \(O(h^2)\)，跨越分支时需重新检验\cite{fornberg}。若差分分子的浮点误差为 \(O(u|f(x)|)\)，梯度误差项为 \(O(u|f(x)|/|h|)\)，其中 \(u\) 为舍入单位。
+chapters/chapter2_background.tex,63,\(d\) 维单边差分可以复用一个 \(f(x)\)，仍需要求 \(d\) 个扰动点的目标。所谓批量有限差分，是用较低的调度开销组织这些点，而每点的物理目标仍应独立计次。P96 在冻结 SciPy 路径采用双点、单边差分，以浮点运算后真实的坐标改变量作为分母，并针对盒约束调整方向和幅度。中心差分只用于本章说明和历史对照，不作为 B3 的生产公式。
+chapters/chapter2_background.tex,65,\section{有界 L-BFGS-B 求解}
+chapters/chapter2_background.tex,67,"L-BFGS-B 求解带盒约束的连续优化，利用近期变量差 \(s_k=x_{k+1}-x_k\) 和梯度差 \(y_k=g_{k+1}-g_k\) 建立有限内存拟牛顿近似，结合投影活跃约束、子空间迭代和线搜索产生新步\cite{lbfgsb,algorithm778}。投影梯度以及目标相对下降可触发收敛。SciPy 的包装器另外维护最大迭代数和函数评价限制。限额检查可能发生在接受迭代边界，函数评价限制的具体语义不能仅从参数名推断\cite{scipy}。"
+chapters/chapter2_background.tex,69,同一初点收到不同的目标值或梯度时，线搜索、收敛判断和曲率对都可能改变。因而应保存目标、梯度、试探点、停止原因和结果，并区分原生与严格预算。
+chapters/chapter2_background.tex,71,\section{FP64、归约与可复现性}
+chapters/chapter2_background.tex,73,"IEEE binary64 有 53 位有效精度，舍入到最近的常用误差单位为 \(2^{-53}\)\cite{ieee754,goldberg}。例如 \((2^{53}+1)-2^{53}\) 可舍入为 0，而 \((2^{53}-2^{53})+1=1\)。"
+chapters/chapter2_background.tex,75,扰动行可独立组织，每行的 Gram 槽和未覆盖对仍按冻结算术与次序处理。可复现累加器定义另一种跨顺序的求和合同\cite{reprosum}。本文分别检查目标、梯度、轨迹、结构容差和文件身份。
+chapters/chapter2_background.tex,77,\section{本章小结}
+chapters/chapter2_background.tex,79,周期拓扑提供增量合法性检查依据，连续重建引入有界求解和 Stage~2 标量几何目标函数账本。第三、四章分别讨论这两个接口。
+chapters/chapter3_c2.tex,1,\chapter{基于动态周期拓扑状态的自回归约束解码算法}
+chapters/chapter3_c2.tex,2,\label{ch:c2}
+chapters/chapter3_c2.tex,4,\section{问题定义}
+chapters/chapter3_c2.tex,6,"输入包括目标条件 \(c\)、所用词表与冻结 MatterGPT 权重 \(\theta\)，最大生成窗口 \(W\)，以及可选的已知组成与结构前缀 \(\pi\)。模型生成 \(x_{1:T}\)，前缀 \(\pi\) 保持外部给定身份。为每个生成位置维护状态 \(s_t\)，并依据 \(\mathcal V(s_t,r_t)\) 约束下一词，其中 \(r_t\) 是当前剩余正文 Token 配额。输出包括自然 EOS 结束的 SLICES 正文，或者带明确失败状态的请求记录。后续使用统一解析、原生图检查和 P96，得到与目标约分组成一致的合理 CIF。实验主目标为提高每请求的合理 CIF 产出。"
+chapters/chapter3_c2.tex,8,\section{原始采样与失败证据}
+chapters/chapter3_c2.tex,10,C0 使用原条件 logits、温度、top-\(k\) 与 top-\(p\) 采样。其 Token 词表同时含元素、端点序号、平移词和控制符。模型从数据学习这些词在上下文中的概率，词表自身不能表明某条序列已宣告多少节点或覆盖了哪些节点。声明段继续生成元素会扩大端点域，也提高后续覆盖工作量。原始 EOS 决策主要受模型学习到的条件概率影响。后验过滤能够识别部分无效结构，失败仍消耗对应请求和后端准入成本。
+chapters/chapter3_c2.tex,12,开发审计在既有的 900 个请求中识别出 396 个未覆盖节点失败。127 个样本声明超过词表能引用的 20 个节点，269 个样本的节点数可寻址却仍缺引用。一个带隙任务样本声明 20 个节点并生成 76 条边，在第 255 个零基位置产生 EOS，最后声明的编号 19 始终未被引用。这一案例说明即使序列和边数量较长，仍需追踪集合意义的覆盖。沿实际出错前缀重算发现，396 个失败中的 275 个在终止位置以 EOS 为原 logits 的最高概率词。这个事后数值提示低概率偶然采样不足以解释全部失败。它不能用于推断在线改变单个 Token 后的最终收益分布。
+chapters/chapter3_c2.tex,14,\section{C2 总体设计}
+chapters/chapter3_c2.tex,16,图\ref{fig:c2-flow}给出 C2 的增量接口。首先由模型计算下一词 logits，再把有限状态和剩余配额送入合法集合函数。采样选择反过来驱动状态更新。覆盖的计算与解码共享前缀，不需要额外模型前向、不调用性质预测器，且不更换已经完成的候选。冻结实现有可直接核查的集合版本及缓存加速版本。后者把 Token 身份和可接受的最小剩余长度存为阈值列表，保留同一合法集合语义。
+chapters/chapter3_c2.tex,18,\begin{figure}[htbp]
+chapters/chapter3_c2.tex,19,\centering
+chapters/chapter3_c2.tex,20,\includegraphics[width=\linewidth]{figures/c2_flow.pdf}
+chapters/chapter3_c2.tex,21,\bicaption{C2 增量约束解码与状态反馈}{Incremental C2 decoding and structural state feedback}
+chapters/chapter3_c2.tex,22,\label{fig:c2-flow}
+chapters/chapter3_c2.tex,23,\end{figure}
+chapters/chapter3_c2.tex,25,\section{动态周期拓扑状态}
+chapters/chapter3_c2.tex,27,"设冻结词表的元素子集为 \(\mathcal A\)，合法周期平移词集合为 \(\mathcal I\subseteq\{\texttt{-},\texttt{o},\texttt{+}\}^3\)。冻结编号严格连续，令 \(I_n=\{0,\ldots,n-1\}\) 且 \(n\le m=20\)。在可达状态下，用下列投影描述代码："
+chapters/chapter3_c2.tex,28,\begin{equation}
+chapters/chapter3_c2.tex,29,\begin{aligned}
+chapters/chapter3_c2.tex,30,"s&=(q_s,h,n,C,u,v),\\"
+chapters/chapter3_c2.tex,31,"q_s&\in\{\texttt{header},\texttt{atoms},\texttt{second},\texttt{image},"
+chapters/chapter3_c2.tex,32,"        \texttt{edge},\texttt{ended},\texttt{unknown}\}."
+chapters/chapter3_c2.tex,33,\end{aligned}
+chapters/chapter3_c2.tex,34,\label{eq:c2-state}
+chapters/chapter3_c2.tex,35,\end{equation}
+chapters/chapter3_c2.tex,36,"其中 \(h\) 是已读编码头前缀，\(n\) 是已声明的元素数，\(C\subseteq I_n\) 是被完整周期边覆盖的编号集合。当前边只部分读入时，\(u,v\) 保存已选端点。代码的 \texttt{Prefix} 用 \texttt{coverage\_bits} 保存 \(C\)，对 \texttt{image} 成功转到 \texttt{edge} 的位置设置两个端点位。继承的 \texttt{State} 还保存正文 \texttt{words}、规范边键 \texttt{keys} 和重复计数。检查当前 Token 时实际只需使用状态投影及其所属阶段的有效字段。重复边计数用于诊断，C2 的掩码允许重复边和自边。"
+chapters/chapter3_c2.tex,38,\noindent\textbf{状态变量与代码字段}\par\nopagebreak[4]\noindent
+chapters/chapter3_c2.tex,39,\begin{tabularx}{\linewidth}{@{}lXX@{}}
+chapters/chapter3_c2.tex,40,\toprule
+chapters/chapter3_c2.tex,41,符号 & 含义 & 冻结代码字段 \\
+chapters/chapter3_c2.tex,42,\midrule
+chapters/chapter3_c2.tex,43,\(q_s\) & 当前生成阶段 & \texttt{State.phase} \\
+chapters/chapter3_c2.tex,44,\(h\) & 已完成的编码头前缀 & \texttt{State.header} \\
+chapters/chapter3_c2.tex,45,\(n\) & 已声明节点数 & \texttt{State.n} \\
+chapters/chapter3_c2.tex,46,\(C\) & 完整周期边已经覆盖的节点 & \texttt{State.covered}，优化掩码读取 \texttt{Prefix.coverage\_bits} \\
+chapters/chapter3_c2.tex,47,"\(u,v\) & 当前边的首、次端点 & \texttt{State.u}、\texttt{State.v}，按阶段取用 \\"
+chapters/chapter3_c2.tex,48,\(r\) & 当前配额，含待取样正文位 & 掩码函数的 \texttt{remaining}，独立于状态 \(s\) \\
+chapters/chapter3_c2.tex,49,\bottomrule
+chapters/chapter3_c2.tex,50,\end{tabularx}
+chapters/chapter3_c2.tex,52,\texttt{header} 阶段使用合法空间群编码及兼容拼法建立前缀树，并允许空头。设 \(\mathcal H\) 为合法完整头集合，\(J(h)\) 为合法后继词集合，\(d_H(h)\) 为从该前缀到一个完整头所需最少词数。程序向后计算可达头前缀和最短路径，不检查输出 CIF 的实际空间群一定符合该文字提示。
+chapters/chapter3_c2.tex,54,\section{合法词集与覆盖预算}
+chapters/chapter3_c2.tex,56,对任意 \(s\)，记 \(M=n-|C|\)，记
+chapters/chapter3_c2.tex,57,\begin{equation}
+chapters/chapter3_c2.tex,58,"b(M)=3\left\lceil\frac{\max(0,M)}{2}\right\rceil."
+chapters/chapter3_c2.tex,59,\label{eq:c2-lower}
+chapters/chapter3_c2.tex,60,\end{equation}
+chapters/chapter3_c2.tex,61,"一条完整边消耗两个编号词和一个平移词，至多增加两个未覆盖节点的覆盖。因此至少需要 \(\lceil\max(0,M)/2\rceil\) 条边。乘以每条边的三个词即得式\eqref{eq:c2-lower}，量纲为正文 Token 数。该下界只检验覆盖容量。若当前正在读入一条边，则先扣除已知能贡献的新覆盖，并为未定端点使用至多增加一个节点的乐观假设。表\ref{tab:c2-legal}给出与 \texttt{State.allowed} 及优化阈值实现对应的规则。其中 \(\epsilon_i=\mathbf 1_{i\notin C}\)，\(U(u,v)=|\{u,v\}\setminus C|\)。\(\max(0,\cdot)\) 使所有覆盖余量保持非负。"
+chapters/chapter3_c2.tex,63,\begin{table}[htbp]
+chapters/chapter3_c2.tex,64,\centering
+chapters/chapter3_c2.tex,65,\bicaption{C2 合法候选的最小剩余正文阈值}{Minimum remaining body budget for legal C2 tokens}
+chapters/chapter3_c2.tex,66,\label{tab:c2-legal}
+chapters/chapter3_c2.tex,67,\small
+chapters/chapter3_c2.tex,68,\begin{tabularx}{\linewidth}{@{}l l X@{}}
+chapters/chapter3_c2.tex,69,\toprule
+chapters/chapter3_c2.tex,70,状态 & 候选 & 接收所需条件 \\
+chapters/chapter3_c2.tex,71,\midrule
+chapters/chapter3_c2.tex,72,\texttt{header} & 元素 \(a\in\mathcal A\) & \(h\in\mathcal H\) 且 \(r\ge4\) \\
+chapters/chapter3_c2.tex,73,\texttt{header} & 头词 \(w\in J(h)\) & \(r\ge 5+d_H(hw)\) \\
+chapters/chapter3_c2.tex,74,\texttt{atoms} & 元素 \(a\in\mathcal A\) & \(n<m\) 且 \(r\ge1+b(M+1)\) \\
+chapters/chapter3_c2.tex,75,\texttt{atoms}/\texttt{edge} & 首端点 \(i\in I_n\) & \(r\ge3+b(M-\epsilon_i-1)\) \\
+chapters/chapter3_c2.tex,76,"\texttt{second} & 次端点 \(i\in I_n\) & \(r\ge2+b(M-U(u,i))\) \\"
+chapters/chapter3_c2.tex,77,"\texttt{image} & 周期平移词 & \(r\ge1+b(M-U(u,v))\) \\"
+chapters/chapter3_c2.tex,78,\texttt{edge} & EOS & \(M=0\)，此项的缓存阈值为 0 \\
+chapters/chapter3_c2.tex,79,\bottomrule
+chapters/chapter3_c2.tex,80,\end{tabularx}
+chapters/chapter3_c2.tex,81,\end{table}
+chapters/chapter3_c2.tex,83,阈值 0 是词集合同记录的边界许可，覆盖函数没有为 EOS 额外预留位置。调度器仍需有下一词采样机会才能产生自然 EOS；到达上限的请求可能缺 EOS。比如已有 \(M=3\) 个未覆盖节点时，\(b(M)=6\)。若只剩 5 个正文位，则在无未完成边的阶段无法仅用完整边覆盖所有节点。如果首端点刚选择一个未覆盖节点，当前还有两个词即可完成一条边，另一个未定端点最多再覆盖一个节点，仍须为剩余至少一个节点保留一条完整边。这类计算依赖当前内容，可提前拒绝必然无法在给定窗口中完成覆盖的动作。
+chapters/chapter3_c2.tex,85,"优化实现将 \((q_s,h)\) 或 \((q_s,n,\operatorname{bits}(C),u,v)\) 作为缓存键，忽略对应阶段不再有效的端点字段。对同一键的阈值排序把剩余配额切成区间，同一区间复用合法 Token 元组。全局最近使用缓存容量为 8\,192，状态本地还记录上一次有效区间。阈值表不读取下游重建记录。"
+chapters/chapter3_c2.tex,87,\section{状态转移与正确性条件}
+chapters/chapter3_c2.tex,89,"词 \(x\) 被选中后，正常转移记为 \(s'=T(s,x)\)。从 \texttt{header} 进入 \texttt{atoms} 时声明首节点；继续接受元素时增加 \(n\)。首端点写入 \(u\) 并进入 \texttt{second}；次端点写入 \(v\) 并进入 \texttt{image}；合法平移词完成当前三元组，写诊断边键并更新 \(C\leftarrow C\cup\{u,v\}\)，再回到 \texttt{edge}。收到符合该阶段许可的 EOS 则进入 \texttt{ended}。未能解释的历史前缀进入 \texttt{unknown}，严格 C2 不从该状态放出普通词。在用于批量回放的实现中，已失败或已结束的槽可用停止符占位，状态账本仍将失败和自然 EOS 分开。事件发生时的结构内容不会被后续占位符替换。"
+chapters/chapter3_c2.tex,91,证明可沿前缀长度作归纳。声明阶段受 \(n\le m\) 约束，并且端点仅出现在合法的两个端点阶段。故每条完成的边均引用先前声明的节点。覆盖集合只在允许的第三词更新，恰是所有完整边端点集合的并。自然 EOS 仅可从 \texttt{edge} 和 \(M=0\) 转移，因而被接受的终止满足三元组完整与全节点覆盖。对任何满足这些条件的剩余文本，边容量至少为尚未覆盖节点数。由此，预算检验在此状态合同内具有必要性。它不依赖下游模型对新边的概率，也不检验所有几何闭合约束，故无法证明有非零概率的可重建终止总能到达。C2 掩码的保证范围限于上述四项不变量。图连通性、周期秩、真实空间群对称性、三维几何可重建性与热力学稳定性分别需要相应的图、几何或物理证据。C3 在候选 EOS 边界额外调用冻结的原生图检查。
+chapters/chapter3_c2.tex,93,\section{约束概率与采样流程}
+chapters/chapter3_c2.tex,95,"设模型在完成了合法前缀 \(x_{<t}\) 后输出 \(z_t\)。令 \(F_{k,p}\) 为冻结的先 top-\(k\) 后 top-\(p\) 过滤，其中 top-\(p\) 计算截断后前缀概率，并保留跨越阈值的首个词。实现先按温度缩放，再掩码。于是"
+chapters/chapter3_c2.tex,96,\begin{equation}
+chapters/chapter3_c2.tex,97,\begin{split}
+chapters/chapter3_c2.tex,98,"w_t(j)&=\begin{cases}z_t(j)/\tau_{\mathrm{temp}},& j\in\mathcal V(s_t,r_t),\\"
+chapters/chapter3_c2.tex,99,"-\infty,& \text{其他},"
+chapters/chapter3_c2.tex,100,\end{cases}\\
+chapters/chapter3_c2.tex,101,"\ell_t&=F_{k,p}(w_t),\qquad"
+chapters/chapter3_c2.tex,102,"p_{\mathrm{C2}}(j\mid x_{<t},s_t,c)="
+chapters/chapter3_c2.tex,103,\frac{\exp\ell_t(j)}{\sum_{i\in\mathcal W}\exp\ell_t(i)} .
+chapters/chapter3_c2.tex,104,\end{split}
+chapters/chapter3_c2.tex,105,\label{eq:c2-prob}
+chapters/chapter3_c2.tex,106,\end{equation}
+chapters/chapter3_c2.tex,107,这里 \(\mathcal W\) 为完整词表。该式要求至少一个有效有限分数。后续过滤在掩码后的分布上重算，因而与先按完整词表抽样再剔除非法词的计算不同。同一请求在正式对照中共享按请求身份生成的均匀数序列，使用各自截断概率的 CDF 取样。一旦选中的 Token 不同，两臂有意进入不同前缀，后续比较仍保持请求配对。网络的因果遮罩与 C2 的输出词集是两个层次。形式上的操作次序为温度、合法掩码、top-\(k\)、top-\(p\)、最终 softmax、CDF 采样。冻结运行入口使用这一顺序，最后在 FP64 累积分布的实际总质量内定位该请求的随机数。
+chapters/chapter3_c2.tex,109,\section{伪代码与复杂度}
+chapters/chapter3_c2.tex,111,\begin{algorithm}[htbp]
+chapters/chapter3_c2.tex,112,\caption{C2 单请求约束解码}
+chapters/chapter3_c2.tex,113,\label{alg:c2}
+chapters/chapter3_c2.tex,114,\begin{algorithmic}[1]
+chapters/chapter3_c2.tex,115,\REQUIRE 冻结模型、条件 \(c\)、词表、统一前缀 \(\pi\)、配额 \(W\)、配对随机流 \(\xi\)
+chapters/chapter3_c2.tex,116,\STATE 初始化 \(s\)，逐词验证并读取 \(\pi\)
+chapters/chapter3_c2.tex,117,\WHILE{请求有剩余采样位置且未结束}
+chapters/chapter3_c2.tex,118,"\STATE 读出下一词 logits \(z\)，从状态取得 \(\mathcal V(s,r)\)"
+chapters/chapter3_c2.tex,119,"\IF{\(\mathcal V(s,r)\) 为空或没有有效分布}"
+chapters/chapter3_c2.tex,120,\STATE 记录死前缀或数值失败并终止此请求
+chapters/chapter3_c2.tex,121,\ENDIF
+chapters/chapter3_c2.tex,122,\STATE 执行式\eqref{eq:c2-prob}的缩温、掩码与过滤，用该请求的 \(\xi\) 取样 \(x\)
+chapters/chapter3_c2.tex,123,\IF{\(x\) 为 EOS}
+chapters/chapter3_c2.tex,124,\STATE 记录自然结束及正文，交统一图解析与重建
+chapters/chapter3_c2.tex,125,\ELSE
+chapters/chapter3_c2.tex,126,"\STATE 将 \(x\) 加入前缀，令 \(s\gets T(s,x)\)，更新余量"
+chapters/chapter3_c2.tex,127,\ENDIF
+chapters/chapter3_c2.tex,128,\ENDWHILE
+chapters/chapter3_c2.tex,129,\STATE 如达到上限且无自然 EOS，记录缺 EOS
+chapters/chapter3_c2.tex,130,\end{algorithmic}
+chapters/chapter3_c2.tex,131,\end{algorithm}
+chapters/chapter3_c2.tex,133,设已声明节点数为 \(n\)，词表规模为 \(V\)，完整边数为 \(e\)。首端点及次端点阶段逐项检查不超过 \(n\) 个编号，覆盖通过位掩码处理；固定 20 个编号时相关位运算可视为常数。词集未命中缓存时的枚举上界为 \(O(n+|\mathcal A|+|\mathcal I|+|J(h)|)\)，具体每步只进入对应阶段。缓存命中后，提取合法 ID 需要查看所跨阈值与输出的可选词数，区间命中可原样复用元组。密集掩码填充至少需要 \(O(V)\) 的上界工作量，top-\(p\) 的排序开销由原采样器承担。状态投影空间为 \(O(n+|h|)\) 位或字，另有完整前缀 \(O(T)\)、原边诊断 \(O(e)\)、冻结模型及其缓存。若全局缓存上限为 \(L_c\)，缓存占用至多 \(O(L_cV)\)。固定权重下每个活跃位置仍只需一次 logits 计算，C2 可能改变序列长度和合格输入数量，因而实际 GPU 前向量和 CPU 服务规模应另行测量。
+chapters/chapter3_c2.tex,135,\section{实验设计与统计口径}
+chapters/chapter3_c2.tex,137,开发消融以历史训练权重 42、43、44 检验 6 个策略，每臂 300 个请求。任务含形成能、带隙与联合条件，按任务、权重及采样批配对。正式外部目标实验使用训练种子标记 9301、9302、9303 的冻结 step~2000 MLE 权重。Alexandria 3D PBE API 冻结响应提供二元至四元的参考结构与目标标签\cite{alexandria}。正式前锁定性质、词表覆盖、历史组成及结构重叠规则。每个不同约分组成只保留一个目标，A 层为审计内已见组成的新条件，B 层为审计范围内没有历史匹配的组成。全体目标共享建模范围内的元素。先使用互斥的 32 目标工程 Pilot，正式集 128 目标为 A/B 各 64；Pilot 不以收益方向决定放行。
+chapters/chapter3_c2.tex,139,"C0 与 C2 都读取相同组成及结构前缀、形成能条件、精度与请求 RNG。目标的参考带隙用于后端评价，正式生成没有以它作为第二个属性输入。三份权重使用相同 183 词表和 415 上下文窗口。温度 0.9、top-\(k=50\)、top-\(p=0.9\)。每目标每权重生成 \(K_p=8\) 条，每解码器有 \(128\times3\times8=3\,072\) 条。每笔请求按以下流程验收。自然 EOS 表示采样器实际抽到终止符。随后依次记录 SLICES 解析、原生周期图检查和 P96 重建结果。合理 CIF 还要求确有可读 CIF、约分组成与目标一致并通过冻结的几何验收。参数化结构族、超时、无终止符、图或几何失败各有独立记录，都留在合理 CIF 率的全部请求分母内。可读 CIF 和合理 CIF 是不同事件。合理唯一 CIF 进一步按实验规定的同目标结构匹配去重，指纹距离则在具有可用指纹的候选集合中度量几何差异。代理属性条件误差单列，其分母只含对应条件下可评价的合理端点。全体目标按 128 个目标区组重抽 20\,000 次，A/B 分层结果各自对 64 个目标重抽。每次保留三个权重在同一块，报告配对百分位区间\cite{bootstrap}。区间描述该条件面板的变化，不将 3\,072 个请求解释为同数独立训练重复。"
+chapters/chapter3_c2.tex,141,\section{组件消融}
+chapters/chapter3_c2.tex,143,\begin{table}[htbp]
+chapters/chapter3_c2.tex,144,\centering
+chapters/chapter3_c2.tex,145,\bicaption{六臂消融中的预设配对差}{Prespecified paired contrasts in the six-arm ablation}
+chapters/chapter3_c2.tex,146,\label{tab:c2-ablation}
+chapters/chapter3_c2.tex,147,\input{tables/c2_ablation}
+chapters/chapter3_c2.tex,148,\end{table}
+chapters/chapter3_c2.tex,150,C1 仅对可跟踪且尚未全覆盖的前缀屏蔽 EOS。N1 仅限制继续声明第 21 个节点。N2 在 N1 上加入覆盖余量、完整边终止与结束后的占位处理，仍允许一些当前语法无法识别的后继。C2 施加完整词法与持续状态跟踪，C3 在许可 EOS 时再调用原生图检查。表\ref{tab:c2-ablation}的比较衡量整个策略增量。N2−N1 包含终止、预算和占位，C2−N2 还含严格词法使状态保持可跟踪的交互，不能将五个差值解释为完全独立且可加的部件效应。
+chapters/chapter3_c2.tex,152,"C2 的合理数为 244/300，C0 为 101/300。在当前试验中 C3 合理数增加 9 个，记录 GPU 推理用时从 173.29\,s 增至 230.39\,s，约增加 33\%。原生检查可以对合法边界提供更严格的准入，但更严格终止涉及成本。后续正式采用 C2。单独声明上限的改善为 3.0 个百分点，主要证据支持组合策略；编号域限制同时缩小了可生成的结构范围。"
+chapters/chapter3_c2.tex,154,\section{外部目标泛化与有效输出}
+chapters/chapter3_c2.tex,156,\begin{table}[!htb]
+chapters/chapter3_c2.tex,157,\centering
+chapters/chapter3_c2.tex,158,\bicaption{外部目标测试的合理 CIF 率}{Reasonable CIF yield on the external-target panel}
+chapters/chapter3_c2.tex,159,\label{tab:c2-external}
+chapters/chapter3_c2.tex,160,\input{tables/c2_external}
+chapters/chapter3_c2.tex,161,\end{table}
+chapters/chapter3_c2.tex,163,\begin{figure}[!htb]
+chapters/chapter3_c2.tex,164,\centering
+chapters/chapter3_c2.tex,165,\includegraphics[width=.89\linewidth]{figures/c2_effect.pdf}
+chapters/chapter3_c2.tex,166,\bicaption{C2 在外部目标上的配对合理 CIF 率差}{Paired change in reasonable CIF yield on external targets}
+chapters/chapter3_c2.tex,167,\label{fig:c2-effect}
+chapters/chapter3_c2.tex,168,\end{figure}
+chapters/chapter3_c2.tex,170,"正式生成输入为形成能，参考带隙只用于评价。总体合理率由 2\,130/3\,072（69.34\%）升至 2\,765/3\,072（90.01\%），差 +20.67 个百分点，95\% CI [16.93, 24.61]。三份权重的差为 +23.63、+16.21、+22.17 个百分点；A/B 方向同为正（表\ref{tab:c2-external}、图\ref{fig:c2-effect}）。A/B 异质性检验未预注册。"
+chapters/chapter3_c2.tex,172,"原生图通过率由 69.95\% 升至 97.79\%，未筛池每请求合理唯一率由 64.29\% 升至 83.66\%。仅看有效唯一结构时，平均指纹距离为 0.12135 对 0.12093；合理端点的形成能代理 MAE 为 0.13076 对 0.13156\,eV/atom。两项配对区间均跨零。全请求联合代理命中由 63.61\% 升至 83.11\%，其中包含合理端点覆盖的增益。"
+chapters/chapter3_c2.tex,174,\section{本章小结}
+chapters/chapter3_c2.tex,176,C2 将动态引用及覆盖下界接入冻结解码器，提高了外部目标的每请求合理 CIF 产出。词表上限、自然 EOS 和几何可辨识性限定其适用范围。下一章固定候选，检验重建方法。
+chapters/chapter4_b3.tex,1,\chapter{求解语义保持的保序 FP64 批量有限差分与物理评价预算控制方法}
+chapters/chapter4_b3.tex,2,\label{ch:b3}
+chapters/chapter4_b3.tex,4,\section{几何优化问题与冻结目标}
+chapters/chapter4_b3.tex,6,P96 对走连通几何路径的结构，在 Stage~1 初值基础上用 L-BFGS-B 拟合连续度量与嵌入。记晶胞内商图节点数为 \(q_v\)，晶格参数化的自由对角项数为 \(k\)。冻结向量 \(x\in\mathbb R^d\) 的前 \(k\) 项是格度量独立对角项，后 \(3(q_v-1)\) 项为 cocycle 坐标的行优先展开，即 \(d=k+3(q_v-1)\)。原代码按格型共用一个、两个或三个独立对角项，格角由初始度量给出的相关系数恢复，恢复中保留两次除法和两次乘法的次序。对角项的上下界从选定的初始长度平方按冻结缩放计算，cocycle 使用盒界。原生无 cocycle 分支保留初始嵌入而跳过该优化。
+chapters/chapter4_b3.tex,8,记 \(G(x)\) 为度量，\(T(x)\) 为固定周期行与自由 cocycle 拼接，\(U\) 为固定 cycle--cocycle 变换。弧坐标为 \(\mathbf A(x)=UT(x)\)，内积阵为
+chapters/chapter4_b3.tex,9,\begin{equation}
+chapters/chapter4_b3.tex,10,Q(x)=(\mathbf A(x)G(x))\mathbf A(x)^{\mathsf T}.\label{eq:b3-gram-matrix}
+chapters/chapter4_b3.tex,11,\end{equation}
+chapters/chapter4_b3.tex,12,"令 \(\mathcal L\) 为按冻结顺序枚举的内积槽，\(M_{ij}\) 是 GFN-FF 参考几何确定的内积，\(w_{ij}\) 包含角度权重，\(\sigma_i,k_b\) 为成键排斥参数。槽损失定义为"
+chapters/chapter4_b3.tex,13,\begin{equation}
+chapters/chapter4_b3.tex,14,\phi_{ij}(Q)=
+chapters/chapter4_b3.tex,15,\begin{cases}
+chapters/chapter4_b3.tex,16,(Q_{ii}-M_{ii})^2+
+chapters/chapter4_b3.tex,17,"4k_b\left(\dfrac{\sigma_i}{\sqrt{\max(Q_{ii},10^{-10})}}\right)^{12},&i=j,\\[3pt]"
+chapters/chapter4_b3.tex,18,"w_{ij}(Q_{ij}-M_{ij})^2,&i\ne j ."
+chapters/chapter4_b3.tex,19,\end{cases}
+chapters/chapter4_b3.tex,20,\label{eq:b3-gram}
+chapters/chapter4_b3.tex,21,\end{equation}
+chapters/chapter4_b3.tex,22,"若启用未覆盖对排斥，相关原子对由冻结根路径取得相对位置。按原代码用固定缩放后的晶格转换笛卡尔坐标，求距离 \(r_a\)，夹紧得到 \(\bar r_a=\max(r_a,10^{-8})\)。选择在截止半径 \(c_a\) 内的活跃对。冻结公式为每个活跃对加入 \(4k_u(\sigma_a/\bar r_a)^{12}\)。Stage~2 优化问题可写为"
+chapters/chapter4_b3.tex,23,\begin{equation}
+chapters/chapter4_b3.tex,24,"\min_{\ell\le x\le u} f(x),\qquad"
+chapters/chapter4_b3.tex,25,"f(x)=\sum_{(i,j)\in\mathcal L}\phi_{ij}\!\left(Q(x)\right)"
+chapters/chapter4_b3.tex,26,"+\sum_{a\in\mathcal P}\mathbf 1_{\bar r_a<c_a}\,"
+chapters/chapter4_b3.tex,27,4k_u\left(\frac{\sigma_a}{\bar r_a}\right)^{12}.
+chapters/chapter4_b3.tex,28,\label{eq:b3-objective}
+chapters/chapter4_b3.tex,29,\end{equation}
+chapters/chapter4_b3.tex,30,式\eqref{eq:b3-objective}是数学表达。程序语义要求先按原列表累计所有内积槽，再按原对顺序累计活跃未覆盖对。排斥开关关闭时，式\eqref{eq:b3-objective}的未覆盖对求和视为空。括号内的表达和逐项加法均以 FP64 执行。该目标与后续神经势精修分属不同计算阶段；本章保留原目标组成及系数。
+chapters/chapter4_b3.tex,32,\begin{table}[!htbp]
+chapters/chapter4_b3.tex,33,\centering
+chapters/chapter4_b3.tex,34,\tablepartsuffix{a}
+chapters/chapter4_b3.tex,35,\bicaption{几何优化变量与坐标参数}{Geometric optimization variables and coordinate parameters}
+chapters/chapter4_b3.tex,36,\label{tab:b3-parameters}
+chapters/chapter4_b3.tex,37,\begin{tabularx}{\linewidth}{@{}l@{\hspace{0.70em}}>{\raggedright\arraybackslash}X@{\hspace{0.75em}}l@{\hspace{0.78em}}>{\raggedright\arraybackslash}X@{}}
+chapters/chapter4_b3.tex,38,\toprule
+chapters/chapter4_b3.tex,39,符号 & 数学与几何含义 & 单位 & 冻结来源 \\
+chapters/chapter4_b3.tex,40,\midrule
+chapters/chapter4_b3.tex,41,\(x\) & 格度量对角项与自由余循环分量 & 混合 & \texttt{initialize\_x\_bounds} \\
+chapters/chapter4_b3.tex,42,\(d\) & 变量维数 \(k+3(q_v-1)\) & 计数 & 向量实际长度 \\
+chapters/chapter4_b3.tex,43,\(k\) & 独立度量对角项数 & 计数 & 冻结晶格类型 \\
+chapters/chapter4_b3.tex,44,\(q_v\) & 周期商图节点数 & 计数 & 商图的 \texttt{order} \\
+chapters/chapter4_b3.tex,45,\(G\) & 三维格度量 & \(\mathring{\mathrm A}^2\) & \texttt{convert\_params} \\
+chapters/chapter4_b3.tex,46,\(T\) & 固定周期行与自由余循环坐标 & 无量纲 & \texttt{periodic\_rep} \\
+chapters/chapter4_b3.tex,47,\(U\) & 循环--余循环的固定逆变换 & 无量纲 & \texttt{cycle\_cocycle\_I} \\
+chapters/chapter4_b3.tex,48,\(\mathbf A\) & 弧分数坐标矩阵 \(UT\) & 无量纲 & \texttt{lattice\_arcs} \\
+chapters/chapter4_b3.tex,49,\(Q\) & 弧的格度量内积矩阵 & \(\mathring{\mathrm A}^2\) & \texttt{inner\_p} \\
+chapters/chapter4_b3.tex,50,\(\mathcal L\) & 冻结顺序的选定内积槽 & 索引 & \texttt{colattice\_inds} \\
+chapters/chapter4_b3.tex,51,\bottomrule
+chapters/chapter4_b3.tex,52,\end{tabularx}
+chapters/chapter4_b3.tex,53,\end{table}
+chapters/chapter4_b3.tex,55,\begin{table}[!htbp]
+chapters/chapter4_b3.tex,56,\centering
+chapters/chapter4_b3.tex,57,\addtocounter{table}{-1}
+chapters/chapter4_b3.tex,58,\tablepartsuffix{b}
+chapters/chapter4_b3.tex,59,\bicaption{目标函数及排斥参数}{Objective and repulsion parameters}
+chapters/chapter4_b3.tex,60,\label{tab:b3-objective-parameters}
+chapters/chapter4_b3.tex,61,\begin{tabularx}{\linewidth}{@{}l@{\hspace{0.70em}}>{\raggedright\arraybackslash}X@{\hspace{0.75em}}l@{\hspace{0.78em}}>{\raggedright\arraybackslash}X@{}}
+chapters/chapter4_b3.tex,62,\toprule
+chapters/chapter4_b3.tex,63,符号 & 数学与几何含义 & 单位 & 冻结来源 \\
+chapters/chapter4_b3.tex,64,\midrule
+chapters/chapter4_b3.tex,65,\(M_{ij}\) & GFN-FF 参考几何内积 & \(\mathring{\mathrm A}^2\) & \texttt{mat\_target} \\
+chapters/chapter4_b3.tex,66,\(w_{ij}\) & 归一化非对角槽权重乘角度系数 & 无量纲 & \texttt{colattice\_weights} 与 \texttt{angle\_weight} \\
+chapters/chapter4_b3.tex,67,\(k_b\) & 成键项排斥系数 & 经验数值 & \texttt{vbond\_param\_ave\_covered} \\
+chapters/chapter4_b3.tex,68,\(k_u\) & 未覆盖对排斥系数 & 经验数值 & \texttt{vbond\_param\_ave} \\
+chapters/chapter4_b3.tex,69,\(\sigma_i\) & 成键排斥项的长度尺度 & \(\mathring{\mathrm A}\) & \texttt{covered\_pair\_lj} 第二项 \\
+chapters/chapter4_b3.tex,70,\(\sigma_a\) & 未覆盖对排斥项的长度尺度 & \(\mathring{\mathrm A}\) & \texttt{uncovered\_pair\_lj} 第二项 \\
+chapters/chapter4_b3.tex,71,\(c_a\) & 未覆盖对活跃截止距离 & \(\mathring{\mathrm A}\) & \texttt{uncovered\_pair\_lj} 第一项 \\
+chapters/chapter4_b3.tex,72,\(\mathcal P\) & 冻结枚举的未覆盖原子对 & 索引 & \texttt{uncovered\_pair} 和 \texttt{repul} \\
+chapters/chapter4_b3.tex,73,\bottomrule
+chapters/chapter4_b3.tex,74,\end{tabularx}
+chapters/chapter4_b3.tex,75,\end{table}
+chapters/chapter4_b3.tex,77,表\ref{tab:b3-parameters}列出坐标和度量，表\ref{tab:b3-objective-parameters}列出目标参数。优化向量的度量分量以 \(\mathring{\mathrm A}^2\) 计，余循环分量为无量纲分数坐标。式\eqref{eq:b3-gram}中内积差的平方具有 \(\mathring{\mathrm A}^4\) 尺度，非对角权重通过参考权重归一化并乘以角度系数。式\eqref{eq:b3-gram}、式\eqref{eq:b3-objective}的排斥长度比均无量纲。冻结入口给出 \(k_b=0.00\)、\(k_u=0.01\)，二者均为冻结目标函数中的经验数值系数，其独立物理单位未在原实现中定义。若两个长度比为 1，相应排斥数值项为 0 和 0.04。程序将内积残差平方与排斥项直接累加，没有对所有目标项作统一归一化。两式用于定义几何拟合的数值目标，不为整个目标赋予能量单位。
+chapters/chapter4_b3.tex,79,\section{冻结有界两点差分}
+chapters/chapter4_b3.tex,81,"对 \(x_i\) 初始尝试正向绝对步长 \(10^{-8}\)。当 FP64 加法满足 \(\operatorname{fl}(x_i+h)=x_i\) 时，使用 \(\sqrt{\epsilon_{64}}\operatorname{sgn}_{+}(x_i)\max(1,|x_i|)\) 作为候选步长，\(\operatorname{sgn}_{+}(0)=1\)，\(\epsilon_{64}\) 为双精度机器间距。随后调用冻结 SciPy 1.15.3 的单边边界调整：优先保留合规步长，必要时反向或缩至有更大可用距离的一侧。令 \(\operatorname{fl}(x_i+h_i)=x_i'\)，令 \(x^{(i)}\) 仅用 \(x_i'\) 替换原向量第 \(i\) 项，差分分量为"
+chapters/chapter4_b3.tex,82,\begin{equation}
+chapters/chapter4_b3.tex,83,"\widetilde h_i=\operatorname{fl}(x_i'-x_i),\qquad"
+chapters/chapter4_b3.tex,84,g_i=\operatorname{fl}\!\left(
+chapters/chapter4_b3.tex,85,\frac{\operatorname{fl}(f(x^{(i)})-f(x))}{\widetilde h_i}\right).
+chapters/chapter4_b3.tex,86,\label{eq:b3-two-point}
+chapters/chapter4_b3.tex,87,\end{equation}
+chapters/chapter4_b3.tex,88,"这是单边两点差分，方向由冻结边界规则选择。分母必须取实际浮点偏移 \(\widetilde h_i\)，名义步长仅用于构造扰动。零步长与非有限结果显式失败。一次新的完整 \(f,g\) 需要 \(d+1\) 个物理目标点。起始点和线搜索试探点可能触发多组此类评价。求解器重访已持有的完全相同点并使用缓存时，逻辑请求继续计数，物理目标评价不增加。"
+chapters/chapter4_b3.tex,90,\section{普通向量化的数值问题}
+chapters/chapter4_b3.tex,92,"用同一实数公式组织 NumPy 批计算，可能得到新的数学内核和不同的浮点舍入路径\cite{numpy,goldberg}。第一类差异来自逐项目标。已有算术见证中，度量、周期表示、弧、Gram 与未覆盖距离可逐位相等，随后原标量幂与数组幂在相同底数上仍产生微小差异。在已冻结的同底数对照中，3\,627 个 Gram 残差平方有 5 个比特不同；1\,209 个成键比值的十二次幂有 64 个不同；1\,833 个活跃非成键比值的十二次幂有 102 个不同。具体 SIMD 指令级来源未核查，论文只归因到已重现的算术路径差异。"
+chapters/chapter4_b3.tex,94,第二类差异来自归约。例如将各项按 pairwise sum 或从后向前合并，与原左折叠使用不同的 FP64 中间状态。保留原累加次序仍不足以修复第一类差异。一个封存见证保留左折叠后仍有一个扰动点的目标差约 \(1.4552\times10^{-11}\)，以 \(10^{-8}\) 实际步长计算时对应梯度差约 \(1.455\times10^{-3}\)。另一个见证的中间项有差异但折叠结果相同。两者说明数值差异既可能被抵消，也可能通过差分放大。
+chapters/chapter4_b3.tex,96,"在同一个 \(x\) 上比较两实现时，若基点和扰动点的目标误差分别为 \(e_0,e_i\)，忽略末次减除舍入的主误差项为 \((e_i-e_0)/\widetilde h_i\)。L-BFGS-B 再把梯度送入投影梯度停止、方向计算及试探步判定。只要其中一个比较跨过阈值，后续试探点与曲率对就可能改变。强对照中普通 NumPy 的完整 P96 降时点估计高于 B3，两种停止协议下均只有 23/51 条完整轨迹与基线逐位一致。这个结果刻画冻结物理目标与数值环境中的比较，其他以近似几何为目标的应用可采用不同的接受标准。"
+chapters/chapter4_b3.tex,98,\section{B3 总体设计}
+chapters/chapter4_b3.tex,100,"B3 将一次新的 \(f,g\) 请求划分为三步。第一步按冻结边界规则生成只改一个坐标的扰动行，并保留原坐标索引。第二步批量构造多个扰动的几何中间量，每行以原标量表达式与左折叠顺序累计目标。第三步按索引恢复所有分量，检查有限性及完整性后才交给原优化器。图\ref{fig:b3-flow}说明这个边界。默认实现采用冻结 \texttt{original} 保序内核及全批模式 \(K_b=d\)，分块或自适应工作区为实验选项。"
+chapters/chapter4_b3.tex,102,\begin{figure}[htbp]
+chapters/chapter4_b3.tex,103,\centering
+chapters/chapter4_b3.tex,104,\includegraphics[width=\linewidth]{figures/b3_flow.pdf}
+chapters/chapter4_b3.tex,105,"\bicaption{B3 的保序目标评价、梯度回填与预算提交}{Ordered objective evaluation, gradient scatter, and budget accounting in B3}"
+chapters/chapter4_b3.tex,106,\label{fig:b3-flow}
+chapters/chapter4_b3.tex,107,\end{figure}
+chapters/chapter4_b3.tex,109,\section{保序逐行目标与跨行批组织}
+chapters/chapter4_b3.tex,111,首先构造长度 \(d\) 的扰动向量副本，每行对应单个原变量。度量、周期表示和 Gram 可以在带显式行索引的数组上构造。对同一物理点，要求与原 D01 路径使用相同边界、度量还原、固定变换、原内积槽和活跃对。目标归约内核逐行运行：先在冻结槽顺序中按原幂与夹紧规则计算项，再按原对顺序补上排斥项。成键对角槽按残差平方与排斥项相加再累加，非对角槽先乘参考权重。未覆盖对的截止判定发生在距离夹紧之后。C 内核使用 double 与标量 \texttt{pow}。冻结构建使用 \texttt{-fno-fast-math}、\texttt{-fno-builtin-pow} 和 \texttt{-ffp-contract=off}，限制编译重结合、内建幂替换和融合乘加（FMA）收缩。在冻结测试环境中批生成上游的 Gram 等量已通过逐位对照；若 BLAS 换用不同的内积规则，相关条件需重验。
+chapters/chapter4_b3.tex,113,"设一个工作批以坐标索引列表 \(I=(i_1,\ldots,i_{K_b})\) 定义。跨批仅改变相互独立的物理行如何派发。只要每个坐标恰好包含一次，并按原索引收集，扰动身份不随队列次序改变。该设计把可变的行调度从固定的行内 FP64 语义中分离。多样本并行、编译融合与工作区重用若修改上游输入的舍入路径，不能沿用这份验证结论。"
+chapters/chapter4_b3.tex,115,\section{确定性梯度重构}
+chapters/chapter4_b3.tex,117,"计算一次基点 \(f_0=f(x)\)，为各变量准备目标槽 \(y_i\)。记 \(\pi:\{1,\ldots,d\}\to\{1,\ldots,d\}\) 为任务执行位置到原变量索引的双射。第 \(j\) 个结果依下式回填。"
+chapters/chapter4_b3.tex,118,\begin{equation}
+chapters/chapter4_b3.tex,119,"y_{\pi(j)}\leftarrow f\bigl(x^{(\pi(j))}\bigr),\qquad j=1,\ldots,d."
+chapters/chapter4_b3.tex,120,\label{eq:b3-scatter}
+chapters/chapter4_b3.tex,121,\end{equation}
+chapters/chapter4_b3.tex,122,"公式采用一基索引。Python 的 \texttt{order}、\texttt{ids} 与 \texttt{result[ids]} 采用零基索引，公式索引减 1 后对应代码中的同一坐标。在任何梯度交给优化器之前确保索引集合是 \(\{1,\ldots,d\}\) 且无重复、所有结果有限。然后按式\eqref{eq:b3-two-point}从 \(y_i\) 和同一 \(f_0\) 重构原顺序梯度。单组内某个扰动失败时本组无法提供可解释的完整梯度，已执行工作仍记在物理账中。这样可避免把顺序混乱、缺失响应或部分梯度误作求解器的一次合格请求。"
+chapters/chapter4_b3.tex,124,\section{物理评价预算与两种停止协议}
+chapters/chapter4_b3.tex,126,本文所称物理评价次数，是指 P96 Stage~2 中真实执行一次标量几何目标函数 \(f(x)\) 的次数。该计数反映冻结数值目标的实际调用成本，不等同于一次密度泛函理论计算，也不等同于一次独立材料物理模拟。计数覆盖进入该求解路径的初始基点、差分扰动点和线搜索试探点引出的标量评价。Stage~1、GFN-FF 参考目标构建、后续 NequIP 精修、CIF 写出和属性代理推理分别计时或另记，均不进入此账。表\ref{tab:b3-account}列出从请求到派发和失败结算的计数约定。
+chapters/chapter4_b3.tex,128,\begin{table}[htbp]
+chapters/chapter4_b3.tex,129,\centering
+chapters/chapter4_b3.tex,130,\addtocounter{table}{-1}
+chapters/chapter4_b3.tex,131,\tablepartsuffix{c}
+chapters/chapter4_b3.tex,132,"\bicaption{外层请求、物理评价与预算的记账单位}{Counting logical requests, physical evaluations and budgets}"
+chapters/chapter4_b3.tex,133,\label{tab:b3-account}
+chapters/chapter4_b3.tex,134,\small
+chapters/chapter4_b3.tex,135,\begin{tabularx}{\linewidth}{@{}lX@{}}
+chapters/chapter4_b3.tex,136,\toprule
+chapters/chapter4_b3.tex,137,账项 & 含义 \\
+chapters/chapter4_b3.tex,138,\midrule
+chapters/chapter4_b3.tex,139,逻辑函数请求 & 包装器接收求解器请求的次数，包括同点缓存命中 \\
+chapters/chapter4_b3.tex,140,批量派发 & 实际启动的扰动分块次数，一个块允许携带多个物理目标点 \\
+chapters/chapter4_b3.tex,141,物理标量评价 & 已派发基点及扰动点的计数，批 \(K_b\) 行记 \(K_b\) 次 \\
+chapters/chapter4_b3.tex,142,完整 FG 请求 & 新点需要一个基点和 \(d\) 个扰动点，有限且完整时才提交 \\
+chapters/chapter4_b3.tex,143,线搜索目标评价 & 按求解器事件标记相关评价，属于标量总数的子集 \\
+chapters/chapter4_b3.tex,144,"缓存命中 & 复用相同点的 \(f,g\)，记录一个逻辑请求与零新增物理评价 \\"
+chapters/chapter4_b3.tex,145,已派发点 & 账本 \(N\)，在物理调用开始前登记，即使调用失败也收费 \\
+chapters/chapter4_b3.tex,146,预留点 & 账本 \(R_{\mathrm{res}}\)，属于已准入但尚未派发的完整新 FG \\
+chapters/chapter4_b3.tex,147,未派发点 & 终止组内尚未调用的点，释放预留；未获准的组无费用 \\
+chapters/chapter4_b3.tex,148,失败、重试 & 已派发点保留费用，若实际重做则另计物理点；基线求解器没有新增自动重试 \\
+chapters/chapter4_b3.tex,149,\bottomrule
+chapters/chapter4_b3.tex,150,\end{tabularx}
+chapters/chapter4_b3.tex,151,\end{table}
+chapters/chapter4_b3.tex,153,\paragraph{协议 A：原生停止语义。}
+chapters/chapter4_b3.tex,154,逐点基线记录 SciPy \texttt{nfev}。保序批版本在原生合同下给停止检查提供已收费的标量点数，保持原 L-BFGS-B 包装器的比较符号和触发位置。它在 \texttt{NEW\_X}（接受一个新迭代点）分支使用计数条件。原生 \texttt{maxfun} 可允许组级、迭代级的延迟超额。批量和串行对照使用相同 \texttt{maxiter}、边界和原生停止语义。
+chapters/chapter4_b3.tex,156,\paragraph{协议 B：严格物理预算。}
+chapters/chapter4_b3.tex,157,设总预算为 \(B_{\mathrm{physical}}\)，已发生及收费行数为 \(N\)，本组预留尚未派发的行数为 \(R_{\mathrm{res}}\)。每笔事务满足
+chapters/chapter4_b3.tex,158,\[
+chapters/chapter4_b3.tex,159,N+R_{\mathrm{res}}\le B_{\mathrm{physical}}.
+chapters/chapter4_b3.tex,160,\]
+chapters/chapter4_b3.tex,161,当前组结算后有 \(R_{\mathrm{res}}=0\)。只有此时新完整组满足 \(N+d+1\le B_{\mathrm{physical}}\)，才预留 \(d+1\) 点。预留全组后每派发 \(b\) 行，就使 \(R_{\mathrm{res}}\leftarrow R_{\mathrm{res}}-b\)、\(N\leftarrow N+b\)。计算失败则释放未派发的预留，保留已派发或失败的账。被拒绝的完整组没有可供提交的梯度。L-BFGS-B 的投影梯度、线搜索与曲率更新以整向量为输入；用部分分量继续会改变优化问题的执行语义。返回最近已接受的 \texttt{NEW\_X}，若尚无接受点，则用已经完整评估的初始点；若连首组未能完成，返回明确失败。可选持久日志恢复只保守核算成本：若进程中止而无法确定在途块内部进度，则按已派发块的上界收费，不能据此恢复全部 L-BFGS-B 工作区。
+chapters/chapter4_b3.tex,163,"表\ref{tab:b3-budget}的固定输入预算见证使用串行/保序实现对比。该例每个新组含 37 个物理点。协议 A 的两臂均执行 15\,022 点并在同协议的相同终态停止。协议 B 的两臂以 15\,000 为硬上限，在 14\,985 点后拒绝下一完整组。两种协议的终态不要求相同。批量见证的调用数记录的是分组派发，实际工作仍由物理行数刻画。"
+chapters/chapter4_b3.tex,165,\begin{table}[htbp]
+chapters/chapter4_b3.tex,166,\centering
+chapters/chapter4_b3.tex,167,\bicaption{同一预算见证中的物理点计数}{Physical point counts on the budget witness}
+chapters/chapter4_b3.tex,168,\label{tab:b3-budget}
+chapters/chapter4_b3.tex,169,\input{tables/b3_budget}
+chapters/chapter4_b3.tex,170,\end{table}
+chapters/chapter4_b3.tex,172,\section{算法伪代码}
+chapters/chapter4_b3.tex,174,\begin{algorithm}[htbp]
+chapters/chapter4_b3.tex,175,\caption{保序批差分及完整 FG 事务}
+chapters/chapter4_b3.tex,176,\label{alg:b3}
+chapters/chapter4_b3.tex,177,\begin{algorithmic}[1]
+chapters/chapter4_b3.tex,178,"\REQUIRE \(x,\ell,u\)，原有界差分步长规则，原目标 \(f\)，批宽 \(K_b\)，账本 \(N\)，预算模式"
+chapters/chapter4_b3.tex,179,\STATE 缓存命中时由求解器包装层返回同点完整 FG，只计逻辑请求
+chapters/chapter4_b3.tex,180,\STATE 计算所有 \(x_i'\) 与 \(\widetilde h_i\)，检查非零、有限、未越界
+chapters/chapter4_b3.tex,181,\IF{严格模式且不允许预留 \(d+1\) 点}
+chapters/chapter4_b3.tex,182,\STATE 记一次下一完整组拒绝；返回本协议定义的最近完整状态
+chapters/chapter4_b3.tex,183,\ENDIF
+chapters/chapter4_b3.tex,184,\STATE 预留本组，收费一物理点，执行原基点目标得 \(f_0\)
+chapters/chapter4_b3.tex,185,\FOR{依冻结行调度遍历所有坐标索引块 \(I\)}
+chapters/chapter4_b3.tex,186,\STATE 物化各 \(x^{(i)}\)，将 \(|I|\) 个物理点记入账本
+chapters/chapter4_b3.tex,187,\STATE 分批构造几何，逐行以原 FP64 表达式和原顺序左折叠
+chapters/chapter4_b3.tex,188,\STATE 按式\eqref{eq:b3-scatter}写回批结果
+chapters/chapter4_b3.tex,189,\ENDFOR
+chapters/chapter4_b3.tex,190,"\STATE 按原索引从 \(f_0,y_i,\widetilde h_i\) 重构 \(g\)，检查 \(f_0,g\) 有限"
+chapters/chapter4_b3.tex,191,\STATE 结算本组。失败或不完整时保留已派发费用、释放余量并拒绝提交
+chapters/chapter4_b3.tex,192,"\STATE 提交 \((f_0,g)\) 以及物理评价数；按所选协议执行停止检查"
+chapters/chapter4_b3.tex,193,\end{algorithmic}
+chapters/chapter4_b3.tex,194,\end{algorithm}
+chapters/chapter4_b3.tex,196,\section{正确性与可复现性范围}
+chapters/chapter4_b3.tex,198,\paragraph{索引与梯度。} 设 \(\pi\) 为物理行执行顺序到变量索引的双射。为每行只置换一个分量，散射到 \(\pi\) 对应的槽并取该槽的 \(\widetilde h_i\)。因此批调度在精确算术下不影响计算的差分集合。若每个实际 \(x^{(i)}\)、\(f_0\)、\(y_i\) 的位模式及差分减除相同，重构结果逐分量同位。
+chapters/chapter4_b3.tex,200,\paragraph{目标与优化路径。} 若单点几何中间量、每一项的 FP64 算术和顺序相等，可沿左折叠归纳得到每个累积值相等。固定初值、边界、求解器版本与外部条件后，若历次提交给求解器的目标、梯度以及相关计数相同，求解器的试探点、接受及停止状态可按迭代归纳保持。这一条件说明应核对哪些量；实际证据来自冻结目标、轨迹摘要和重建后 CIF。最终晶体的容差等价还允许不同表示，CIF 字节相等比容差匹配更严格。单一几何终点相同也可能对应不同中间轨迹。
+chapters/chapter4_b3.tex,202,"\paragraph{预算。} 严格模式中预留只在满足 \(N+d+1\le B_{\mathrm{physical}}\) 时发生。派发在 \(N,R_{\mathrm{res}}\) 间转移计数，未派发工作释放只会减少 \(N+R_{\mathrm{res}}\)，完整提交不增加额外点。因此在单控制器账本约束下有 \(N\le N+R_{\mathrm{res}}\le B_{\mathrm{physical}}\)。实际进程故障时保守计算在途块上界。主路径位级结论限已锁定的 CPU、输入、单线程 BLAS、编译选项及固定优化器；模型势和后续写出仍有各自的版本合同。"
+chapters/chapter4_b3.tex,204,\noindent\textbf{正确性证据的观测层次}\par\nopagebreak[4]\noindent
+chapters/chapter4_b3.tex,205,\begin{tabularx}{\linewidth}{@{}lXX@{}}
+chapters/chapter4_b3.tex,206,\toprule
+chapters/chapter4_b3.tex,207,层次 & 核查内容 & 限定 \\
+chapters/chapter4_b3.tex,208,\midrule
+chapters/chapter4_b3.tex,209,目标值 & 相应基点与扰动点的 FP64 位模式 & 比较同一物理点 \\
+chapters/chapter4_b3.tex,210,梯度 & 原坐标顺序中逐分量的位模式 & 使用同一实际差分分母 \\
+chapters/chapter4_b3.tex,211,求解轨迹 & 求解器试探点、接受和终止事件的序列摘要 & 保留相同停止协议 \\
+chapters/chapter4_b3.tex,212,物理评价数 & 两臂实际收费的标量目标点数 & 分组派发次数另报 \\
+chapters/chapter4_b3.tex,213,最终几何 & 固定容差下的周期结构匹配 & 容许相同晶体的不同表示 \\
+chapters/chapter4_b3.tex,214,CIF 身份 & 写出文件的 SHA256 或直接字节比较 & 只在双方实际写出时可比较 \\
+chapters/chapter4_b3.tex,215,\bottomrule
+chapters/chapter4_b3.tex,216,\end{tabularx}
+chapters/chapter4_b3.tex,217,\nopagebreak[2]
+chapters/chapter4_b3.tex,219,各层使用不同证据。终点容差匹配、字节相同和相同求解轨迹分别检验几何、序列化及求解过程。上述位级结论适用于冻结 CPU、输入、数值库、编译选项和优化器配置。
+chapters/chapter4_b3.tex,221,\section{复杂度与性能指标}
+chapters/chapter4_b3.tex,223,"设一次目标的几何与归约成本为 \(m_f\)，固定弧数为 \(e\)，节点数 \(q_v\) 和未覆盖对数 \(p\)。原始串行和 B3 每个新差分组均需 \(d+1\) 个物理点，目标计算工作量为 \(\Theta(d\,m_f)\)。若向量按完整副本物化，整组向量复制需要 \(O(d^2)\)，最大批宽 \(K_b\) 对应 \(O(K_b d)\) 输入工作区。考虑 Gram 和距离中间量，冻结保序路径的命名工作数组可用 \(O(K_b(d+e^2+q_v+p))\) 表示，另需 \(O(d)\) 索引、结果和步长。外层扰动派发由至多 \(d\) 次组织为约 \(\lceil d/K_b\rceil\) 批，基点仍单独评价。严格预算的优化成本中，物理目标部分受 \(O(B_{\mathrm{physical}}m_f)\) 控制。真实墙钟受内存、矩阵计算、解释器调用、精修及外部进程影响，未改变物理点数时仍可降时。"
+chapters/chapter4_b3.tex,225,\section{强基线、消融与独立验证}
+chapters/chapter4_b3.tex,227,\begin{table}[!htb]
+chapters/chapter4_b3.tex,228,\centering
+chapters/chapter4_b3.tex,229,\tablepartsuffix{a}
+chapters/chapter4_b3.tex,230,\bicaption{强基线的数值与求解一致性}{Numerical and solver agreement against matched baselines}
+chapters/chapter4_b3.tex,231,\label{tab:b3-consistency}
+chapters/chapter4_b3.tex,232,\input{tables/b3_comparison}
+chapters/chapter4_b3.tex,233,\end{table}
+chapters/chapter4_b3.tex,235,\begin{table}[!htb]
+chapters/chapter4_b3.tex,236,\centering
+chapters/chapter4_b3.tex,237,\addtocounter{table}{-1}
+chapters/chapter4_b3.tex,238,\tablepartsuffix{b}
+chapters/chapter4_b3.tex,239,\bicaption{两种停止协议下的完整 P96 降时}{Complete P96 time reduction under both stopping protocols}
+chapters/chapter4_b3.tex,240,\label{tab:b3-results}
+chapters/chapter4_b3.tex,241,\input{tables/b3_timing}
+chapters/chapter4_b3.tex,242,\end{table}
+chapters/chapter4_b3.tex,244,\begin{figure}[!htb]
+chapters/chapter4_b3.tex,245,\centering
+chapters/chapter4_b3.tex,246,\includegraphics[width=\linewidth]{figures/b3_effect.pdf}
+chapters/chapter4_b3.tex,247,\bicaption{两种停止协议下的 B3 配对完整 P96 降时}{Paired reduction of complete P96 time under both stopping protocols}
+chapters/chapter4_b3.tex,248,\label{fig:b3-effect}
+chapters/chapter4_b3.tex,249,\end{figure}
+chapters/chapter4_b3.tex,251,独立持出清单由固定 C2 输出和约分组成构建，排除了预先列定的旧开发及重建队列，B3 的策略和判据在正式计算前冻结。独立性针对数值后端的开发集合；这些候选来源于历史 C2 生成数据。每协议每方法的 58 条请求含 51 条 Stage~2 路径及 7 条双臂参数族输出。后者留在完整请求的时长分母中。轨迹和 CIF 分别在能够执行和写出的端点比较。
+chapters/chapter4_b3.tex,253,"同一输入使用共同 D01 串行基线，普通 NumPy 向量化维持同方向两点差分，反序归约验证改变同一目标的项顺序带来的差异，B3 保留原目标与归约。表\ref{tab:b3-consistency}与表\ref{tab:b3-results}分别汇总一致性与降时。原生停止下 B3 完整 P96 降时 7.05\%，95\% CI [3.30\%,10.33\%]；严格物理预算下降时 5.14\%，[0.58\%,9.67\%]。降时按同组成配对的总时长比计算，以组成重抽 20\,000 次。两协议 B3 均有 51/51 条目标、梯度及轨迹一致，51/51 份 CIF 字节一致。普通 NumPy 两协议皆为 23/51 条轨迹和 24/51 份 CIF 一致，反序归约的两协议均为 0/51。普通 NumPy 的 Native/Hard 降时点估计为 8.48\% 和 6.82\%，反序归约为 8.80\% 和 5.81\%，各自均高于 B3 的对应点估计。这里没有做针对方法间降时差的显著性检验。B3 在满足冻结求解语义的同时取得完整 P96 降时，因此成为默认方案。"
+chapters/chapter4_b3.tex,255,"降时分布显示原生基线 P95 由 10.160\,s 降到 8.665\,s，P50 则由 2.042\,s 变为 2.096\,s。组总时长收益不能解释为每个短任务都加速。512\,KiB 自适应工作区在开发中通过一致性检查，独立比较相对原 B3 的降时区间跨零。默认仍采用原全批策略。实际求解轨迹相等和批工作区峰值属于不同指标。"
+chapters/chapter4_b3.tex,257,\section{扩展研究与失效分析}
+chapters/chapter4_b3.tex,259,"边界感知差分 B04 的局部梯度误差曾降低 99.66\%，但在固定物理预算下一个反例的终态 Stage~2 目标高 38.85\%。不同扰动模板的比较需要同时支付额外标量目标点并检查末端状态。保序度量复用 B16 将固定角度预计算移出扰动环，早期 \texttt{metric\_history} 的局部 Stage~2 降时为 50.14\%，95\% CI [44.24\%,56.48\%]，对应试验的完整 P96 Native 和 Hard 区间均跨零。"
+chapters/chapter4_b3.tex,261,\subsection{B3 的进一步执行优化及适用边界}
+chapters/chapter4_b3.tex,263,"P442 汇总了 P438--P441 的后续 CPU 开发结果。严格度量复用加工作区的 Native Stage~2 求解降时为 53.03\%（95\% CI [48.93\%,58.93\%]）；其 Native 完整 P96 降时为 6.23\%（[3.12\%,9.94\%]），Hard 完整 P96 降时为 3.59\%（[\(-7.95\%,9.74\%\)]）。Native 整程有正向估计，Hard 区间跨零。Native 的 8 个组成合计少用 2.166 秒，其中被计时的 Stage~2 减少 0.638 秒，其余时长差的来源未核实。240 次纳入统计的 P96 调用中，全部 174 个可比较配对满足求解与证据合同。没有配置同时通过 Native、Hard、核秒与一致性联合门，计划中的 20 对开发和 30 对独立确认均未启动。正式实现沿用 P406 的原始 B3。"
+chapters/chapter4_b3.tex,265,线程派发和复用缓冲区可降低初始化或数组分配开销，但短任务可能被同步和队列延迟抵消。多晶体并行直接增加在给定批次内处理的结构数，属于系统指标。它受核心数、并行调度、模型冷启动及结构规模影响，不能重复计入单晶体 B3 降时。历史反例驱动恢复与自适应 B3+D4 候选选择也须支付新增验证成本，完整质量门和线上资源合同仍有缺口。这些结果界定了当前冻结 B3 的证据范围。
+chapters/chapter4_b3.tex,267,\section{本章小结}
+chapters/chapter4_b3.tex,269,B3 在保持同一标量几何目标与双点差分的条件下，通过保序批处理和索引回填减少实际服务时长，并显式规定原生和严格预算的停止语义。独立持出同时给出墙钟收益和位级一致性证据。下一章测量 C2 改变候选分布后，B3 的局部收益能否抵消系统新增重建工作量。
+chapters/chapter5_system_experiments.tex,1,\chapter{晶体逆向设计系统实现与综合实验}
+chapters/chapter5_system_experiments.tex,2,\label{ch:system}
+chapters/chapter5_system_experiments.tex,4,\section{系统架构}
+chapters/chapter5_system_experiments.tex,6,系统将数值目标与结构提示传给 MatterGPT，控制解码器生成 SLICES，之后根据原生图验收将候选送入 P96。重建阶段以 D01 的保序根路径复用作为共同工程基线，Stage~2 使用原始串行差分或 B3。合理 CIF 交给性质代理（包括原子线图神经网络 ALIGNN）和结构指纹模块，最终由 D4 产生质量受控的多样集合。图\ref{fig:system-flow}标出 C2 在 SLICES 输出前的掩码位置、B3 在 P96 内的替换位置以及后端评价与选择。每笔请求身份贯穿整条管线。固定权重、词表、条件、图后端和选择规则便于隔离各阶段机制。
+chapters/chapter5_system_experiments.tex,8,\begin{figure}[htbp]
+chapters/chapter5_system_experiments.tex,9,\centering
+chapters/chapter5_system_experiments.tex,10,\includegraphics[width=\linewidth]{figures/system_flow.pdf}
+chapters/chapter5_system_experiments.tex,11,\bicaption{晶体逆向设计系统及两个核心算法的接入位置}{Crystal inverse design pipeline and integration points of the two core algorithms}
+chapters/chapter5_system_experiments.tex,12,\label{fig:system-flow}
+chapters/chapter5_system_experiments.tex,13,\end{figure}
+chapters/chapter5_system_experiments.tex,15,\section{模块设计}
+chapters/chapter5_system_experiments.tex,17,\paragraph{生成与状态管理。}
+chapters/chapter5_system_experiments.tex,18,"模型入口按目标、训练权重与抽样位置标定请求，保存权重 SHA、配置、前缀、随机流身份及终止事件。C0 与 C2 共用调度与冻结权重，C0 在条件前缀之后使用全词表。C2 在 \(\mathcal V(s,r)\) 上取样。活跃行调度管理每个请求独立的缓存和可重复的随机流。成功或失败均保留原始请求身份，避免不同解码器的自然 EOS 数量改变分母。"
+chapters/chapter5_system_experiments.tex,20,\paragraph{几何重建。}
+chapters/chapter5_system_experiments.tex,21,"P96 在解析后保留原图端点和周期标签，先处理矩阵构造与断连参数族，连通输入进入 SLI2Cry 几何管线。几何接受检查含有限分数坐标、每原子体积、晶胞条件数、短程碰撞及组成匹配。碰撞阈值为相应原子对共价半径之和的 0.52 倍。冻结几何检查中的每原子体积区间为 \(2\)--\(150\,\mathring{\mathrm{A}}^3\)，条件数上限为 30。完整系统将 \texttt{UNIQUE\_CIF}、文件可读并匹配目标约分组成的输出计为合理。D01 在两类数值后端中共享根路径优化，B3 只替换固定 Stage~2 的差分组织和预算接口。参数族、几何不合格、超时等保留为各自状态，供固定请求实验重算。"
+chapters/chapter5_system_experiments.tex,23,\paragraph{性质与结构指纹。}
+chapters/chapter5_system_experiments.tex,24,"P0 是历史定义的快形成能代理，用冻结 NequIP-OAM-L 能量和对应元素参考能计算。P0 用于排序和质量门。评价采用冻结 ALIGNN 形成能与带隙预测\cite{alignn}。属性条件与评价以同一端点身份关联。形成能绝对误差在 \(0.35\,\mathrm{eV/atom}\) 以内计作形成能代理命中，带隙误差在 \(0.50\,\mathrm{eV}\) 以内计作带隙代理命中，两者均满足计联合代理命中。参考带隙是评价标签。生成候选的误差是按模型预测量测得，不能据此建立 DFT 稳定性、可合成性或实测属性结论。"
+chapters/chapter5_system_experiments.tex,26,\paragraph{质量约束的 D4 选择。}
+chapters/chapter5_system_experiments.tex,27,"每个目标与权重的候选池含 \(K_p=8\) 个固定请求，选择 \(R=3\) 个输出槽。设形成能目标为 \(a^\star\)，候选 \(j\) 的 P0 值为 \(a_j\)，则 \(e_j=|a_j-a^\star|\)。对代理可用的合理候选，质量分数 \(w_j=\exp(-e_j/\gamma)\)，其中 \(\gamma=0.35\,\mathrm{eV/atom}\)。资格集合 \(\mathcal Q\) 要求候选合理、分数和指纹均存在且 \(e_j\le\gamma\)。排序逐次比较合理状态、分数可用性、\(w_j\) 降序及候选编号 \(j\) 升序，质量优先排序基线 D2 直接取此序的前 \(R\) 项。D4 执行同一排序，并在 \(\mathcal Q\) 非空时先取合格集的首项。再按"
+chapters/chapter5_system_experiments.tex,28,\begin{equation}
+chapters/chapter5_system_experiments.tex,29,"j^\star=\arg\max_{j\in\mathcal Q\setminus S}\min_{i\in S}D(i,j)"
+chapters/chapter5_system_experiments.tex,30,\label{eq:d4-maxmin}
+chapters/chapter5_system_experiments.tex,31,\end{equation}
+chapters/chapter5_system_experiments.tex,32,"选取与已有集合 \(S\) 最远的候选。等距时优先较高的 \(w_j\)，再取较小的零基候选编号，等价于按 \((\min_{i\in S}D(i,j),w_j,-j)\) 作字典序最大化。合格集合不足时按冻结质量排序补齐槽，记录回退。D4 在相同池上选择时复用已计算的指纹及性质代理。它固定用于四臂系统实验，在论文中作为系统模块。"
+chapters/chapter5_system_experiments.tex,34,\section{数据流、分母与证据合同}
+chapters/chapter5_system_experiments.tex,36,"请求表记录 \((\text{目标},\text{权重},\text{抽样位置})\)。首次自然 EOS 与非空读出决定常规重建准入，后端输出记录既有原生图状态和实际求解状态。比较 B3 时，对同一有序 SLICES、重建随机种及索引进行配对，核对 P96 Stage~2 标量几何目标函数评价数、目标与梯度事件、求解轨迹、终态和 CIF SHA。兼容验收完成后才从历史证据回接同一 CIF 的性质与指纹，当前 D4 选择按冻结代码重算。若 CIF 身份不同，性质或选择账不能从旧输出直接复用。"
+chapters/chapter5_system_experiments.tex,38,可读 CIF 指存在且能被解析的晶体结构文件。合理 CIF 还需满足 P96 几何验收和目标约分组成匹配。后端历史状态 \texttt{UNIQUE\_CIF} 表示单请求重建返回一份通过几何验收的确定结构。跨请求唯一性在同一目标内定义，须将合理 CIF 作结构匹配并按等价类计一个代表。CIF 字节一致只检查同一输入两臂的文件身份，可直接比较字节或核对 SHA256。
+chapters/chapter5_system_experiments.tex,40,主要分母包括三个层次。未筛选合理率用全部请求；候选池的未筛唯一率按池内结构类计数后除以全部请求。D4 合理率和代理命中按全部选槽计，D4 合理唯一率在同目标下跨三份权重以双向 \texttt{StructureMatcher} 去重，再除以该目标的 9 个槽\cite{pymatgen}。槽缺失、失败或重复均留在固定分母。条件 MAE 仅对有限且合理的端点有定义，同时报告适用分母。结构指纹距离与基于匹配的唯一结构数来自不同表示，故分别报告。
+chapters/chapter5_system_experiments.tex,42,\noindent\textbf{流水线计数口径}\par\nopagebreak[4]\noindent
+chapters/chapter5_system_experiments.tex,43,\begin{tabularx}{\linewidth}{@{}lX@{}}
+chapters/chapter5_system_experiments.tex,44,\toprule
+chapters/chapter5_system_experiments.tex,45,术语 & 计数单位和条件 \\
+chapters/chapter5_system_experiments.tex,46,\midrule
+chapters/chapter5_system_experiments.tex,47,请求数 & 目标、冻结权重与抽样位置的完整记录，包括失败 \\
+chapters/chapter5_system_experiments.tex,48,自然 EOS 数 & 解码器真正抽到 EOS 的请求数，排除占位和超长截断 \\
+chapters/chapter5_system_experiments.tex,49,解析成功数 & SLICES 正文能转成结构化周期图的请求数 \\
+chapters/chapter5_system_experiments.tex,50,原生图通过数 & 通过冻结 SLICES 原生图验证的请求数 \\
+chapters/chapter5_system_experiments.tex,51,合理 CIF 数 & 可读、目标组成匹配并通过 P96 几何验收的请求或槽数 \\
+chapters/chapter5_system_experiments.tex,52,合理唯一 CIF 数 & 按同目标结构匹配合并等价类后所存的合理代表数 \\
+chapters/chapter5_system_experiments.tex,53,代理命中数 & 可评价的合理 CIF 中满足相应代理容差的请求或槽数 \\
+chapters/chapter5_system_experiments.tex,54,D4 输出槽数 & 每池三槽，失败和重复仍计在预设槽分母 \\
+chapters/chapter5_system_experiments.tex,55,结构匹配数 & 通过固定容差的配对结构数；E3 是该级结构等价检查的历史名称 \\
+chapters/chapter5_system_experiments.tex,56,CIF 字节一致数 & 双方均写 CIF 且文件字节完全一致的配对数 \\
+chapters/chapter5_system_experiments.tex,57,\bottomrule
+chapters/chapter5_system_experiments.tex,58,\end{tabularx}
+chapters/chapter5_system_experiments.tex,60,\section{固定实验环境}
+chapters/chapter5_system_experiments.tex,62,\begin{table}[htbp]
+chapters/chapter5_system_experiments.tex,63,\centering
+chapters/chapter5_system_experiments.tex,64,\bicaption{冻结实验的软硬件环境}{Hardware and software for the frozen experiments}
+chapters/chapter5_system_experiments.tex,65,\label{tab:environment}
+chapters/chapter5_system_experiments.tex,66,\input{tables/system_environment}
+chapters/chapter5_system_experiments.tex,67,\end{table}
+chapters/chapter5_system_experiments.tex,69,如表\ref{tab:environment}所示，冻结的生成服务记录使用 NVIDIA H20，综合实验物理重建运行在 Intel Xeon Platinum 8457C 环境。正式重建每个 worker 绑定一个选定物理核心并使用单线程数值库，相同候选两臂交错执行。Python、PyTorch、NumPy、SciPy、pymatgen、ASE、NequIP 版本由冻结清单核对。SLICES v4.0.2 用提交标定，三模型使用冻结权重及词表摘要。原环境系统内存容量和 ALIGNN Python 包版本未从对应正式回执核实。GFN-FF 原生资产以文件哈希标定，独立语义版本号待核实。P406 清单记录 GCC 11.4.0、NumPy/SciPy 对应 OpenBLAS 0.3.29/0.3.28（均单线程），保序内核的编译标志见第四章。公开 CPU 恢复用 PyTorch 2.9.0 CPU 构建，该环境和原实验的 cu128 构建在附录分开列明。
+chapters/chapter5_system_experiments.tex,71,\section{四臂系统实验}
+chapters/chapter5_system_experiments.tex,73,"正式面板从外部 128 目标按层和预先约定的哈希顺序选取 32 个目标，另有 12 个互斥 Pilot。各目标配三份权重，单臂共有 \(32\times3\times8=768\) 请求、96 池和 288 槽。该面板是外部目标实验的子集，且与 B3 的历史重建输入存在交叠。本文将各实验分开报告。四臂为 A0（C0+D01+D4）、A1（C2+D01+D4）、A2（C0+B3+D4）及 A3（C2+B3+D4）。四臂采用原生停止语义。比较 A1−A0 识别 D01 路径上 C2 的效应，比较 A2−A0 和 A3−A1 估计 B3 对各候选分布的重建收益。使用目标分层配对 bootstrap 20\,000 次，权重与候选保持在目标块内。"
+chapters/chapter5_system_experiments.tex,75,\begin{table}[htbp]
+chapters/chapter5_system_experiments.tex,76,\centering
+chapters/chapter5_system_experiments.tex,77,\tablepartsuffix{a}
+chapters/chapter5_system_experiments.tex,78,\bicaption{四臂生成与结构质量结果}{Generation and structural quality across four arms}
+chapters/chapter5_system_experiments.tex,79,\label{tab:system-result}
+chapters/chapter5_system_experiments.tex,80,\input{tables/system_four}
+chapters/chapter5_system_experiments.tex,81,\end{table}
+chapters/chapter5_system_experiments.tex,83,\begin{table}[htbp]
+chapters/chapter5_system_experiments.tex,84,\centering
+chapters/chapter5_system_experiments.tex,85,\addtocounter{table}{-1}
+chapters/chapter5_system_experiments.tex,86,\tablepartsuffix{b}
+chapters/chapter5_system_experiments.tex,87,\bicaption{四臂计算效率与配对的 P96 时长变化}{Computational efficiency and paired P96 timing changes}
+chapters/chapter5_system_experiments.tex,88,\label{tab:system-efficiency}
+chapters/chapter5_system_experiments.tex,89,\input{tables/system_efficiency}
+chapters/chapter5_system_experiments.tex,90,\end{table}
+chapters/chapter5_system_experiments.tex,92,"A0 与 A2 的未筛合理 CIF 均为 496/768，即 64.58\%；A1 与 A3 均为 684/768，即 89.06\%。C2 增加 24.48 个百分点，配对 95\% CI 为 [17.97, 31.51]。B3 对固定输入的合格状态保持一致。正式比较有 1\,525/1\,525 个候选对满足检查合同，其中 Stage~2 轨迹 1\,180/1\,180 相等，写出 CIF 1\,180/1\,180 字节一致。分母 1\,525 为两类解码器的重建准入候选合计；其余 11 个 C2 请求缺少自然 EOS。A3 中 60 个参数族也保留为失败分母的一部分。"
+chapters/chapter5_system_experiments.tex,94,"在 C0 候选上，B3 的完整 P96 总服务时间下降 7.04\%，95\% CI [4.53\%,9.44\%]；在 C2 候选上下降 10.93\%，[7.67\%,13.71\%]。这两项是同一候选的后端比较，表\ref{tab:system-efficiency}将 A2 配对 A0、A3 配对 A1。A3 相对 A0 的 D4 合理唯一/槽为 91.32\% 对 78.47\%，差 +12.85 个百分点，95\% CI [4.86,21.53]。该变化来自相同 D4 模块送入不同生成候选后得到的不同集合。B3 在同一候选上的位级合同使其不改变这组 D4 输出。由此可把演化到合理结构的概率与完成同一结构的所需时间分别解释。"
+chapters/chapter5_system_experiments.tex,96,\section{固定资源下的产出权衡}
+chapters/chapter5_system_experiments.tex,98,\begin{figure}[htbp]
+chapters/chapter5_system_experiments.tex,99,\centering
+chapters/chapter5_system_experiments.tex,100,\includegraphics[width=\linewidth]{figures/system_replay.pdf}
+chapters/chapter5_system_experiments.tex,101,\bicaption{固定资源重放中的合理唯一 CIF 产出}{Reasonable unique CIFs in fixed-resource replay}
+chapters/chapter5_system_experiments.tex,102,\label{fig:system-replay}
+chapters/chapter5_system_experiments.tex,103,\end{figure}
+chapters/chapter5_system_experiments.tex,105,\begin{table}[htbp]
+chapters/chapter5_system_experiments.tex,106,\centering
+chapters/chapter5_system_experiments.tex,107,\bicaption{固定资源重放的预算与合理唯一结构数}{Reasonable unique structures under fixed replay budgets}
+chapters/chapter5_system_experiments.tex,108,\label{tab:system-budget}
+chapters/chapter5_system_experiments.tex,109,\input{tables/system_budget}
+chapters/chapter5_system_experiments.tex,110,\end{table}
+chapters/chapter5_system_experiments.tex,112,完整在线流水线在所有阶段的联合墙钟仍待测量。冻结计时由同候选的真实 P96 CPU 服务时长、历史生成和代理计算摊销、D4 服务成本组成。将服务记录按同一目标及抽样顺序进入固定资源重放，设一个模拟生成 GPU 通道、十个 CPU worker 和相同代理/选择规则。只有完整交付三个槽的池计产出。先用 Pilot 冻结 76、114、152 秒三档预算，再分析正式试验。由此得到条件于该调度和服务数据的合格结构数及吞吐。
+chapters/chapter5_system_experiments.tex,114,"固定资源重放中 A0 为 70.50 个合理唯一 CIF/min，A3 为 52.92 个合理唯一 CIF/min，差为 \(-17.58\) 个合理唯一 CIF/min，95\% CI [\(-24.50,-10.02\)]。在 152 秒预算中，基线产出 176 个，组合产出 138 个，差 \(-38\)，95\% CI [\(-70,-5\)]。其他档位见表\ref{tab:system-budget}。A2 相对 A0 与 A3 相对 A1 均提高该设置中的重放吞吐，C2 增加的重建工作量超过了 B3 针对相同候选节省的服务时间。组合完整面板的 P96 服务秒总和约从 1\,903.0 增至 2\,954.7；组合每单位交付合理唯一产出花费的服务秒从 8.42 增到 11.23。单位服务数与真实在线吞吐受执行资源影响，不能直接互换。"
+chapters/chapter5_system_experiments.tex,116,一个请求即使很快结束，也可能不进入或者很快退出连续求解。C2 将更多请求送入有效的重建路径，候选的类型和任务时长随之变化。图\ref{fig:system-replay}和表\ref{tab:system-result}因此回答不同的决策问题。若任务给定尝试预算，组合可以交付更多合理唯一结构。当前固定资源和时间约束下，记录未证明组合的总吞吐优势。完成池规则、固定排队及共享设备波动都可能影响真实服务中的该权衡。
+chapters/chapter5_system_experiments.tex,118,\section{D4、质量与多样性}
+chapters/chapter5_system_experiments.tex,120,四臂实验在各自的候选池上运行同一 D4 算法。跨解码器的 78.47\% 到 91.32\% 是同选择器下的合理唯一结构/槽变化。联合代理命中按输出槽计从 235/288（81.60\%）变为 272/288（94.44\%）。把分母换为合理 CIF，得到 235/245（95.92\%）和 272/284（95.77\%）。这说明全槽命中增加主要来自合理端点覆盖提升，不能直接推出在合理结构中性质预测精度改善。对应的平均指纹距离从 0.12050 到 0.13930，涉及不同的有效池构成。
+chapters/chapter5_system_experiments.tex,122,"D4 的独立作用应考察同一个池。在外部目标的 C2 池上，冻结 D2 质量排序与 D4 的平均几何指纹距离由 0.09677 增至 0.14767，差值区间 [0.04230,0.06000]。同池唯一有效结构率由 93.06\% 增至 98.00\%。联合代理护栏的同时下界约为 \(-0.955\) 个百分点，高于拟定的 \(-2\) 个百分点界线。这里的同池三槽唯一率与跨三个权重九槽去重的四臂主表口径不同。固定结构描述和测试组成之外的外推仍有限。"
+chapters/chapter5_system_experiments.tex,124,\section{执行效率优化与历史证据}
+chapters/chapter5_system_experiments.tex,126,D01 保序根路径复用在各重建比较臂作为工程基座。单晶体 B3 的证据由同候选、同算术与同停止协议提供。P440 的四核完整 P96 对照在每个方案下重复两次，每次执行 8 个请求并写出 8 份 CIF。冻结 B3 跨晶体并行得到 33.8--35.9 CIF/min，晶体内部扰动并行得到 9.8--12.5 CIF/min。这里的分子是成功写出的 CIF，衡量开发批次的并发吞吐。BLAS4 全流程尝试因段错误停止，失败证据单独保留，以上比较基于 BLAS1。
+chapters/chapter5_system_experiments.tex,128,P442 的严格度量复用加工作区结果见第四章。该设置在 8 组成的 Native 完整 P96 有正向估计，Hard 区间跨零。整程、核秒及一致性的联合门判为未通过。四臂系统实验继续使用冻结 B3，固定资源重放使用独立统计面板。
+chapters/chapter5_system_experiments.tex,130,\section{负结果、适用边界与复现}
+chapters/chapter5_system_experiments.tex,132,\begin{table}[htbp]
+chapters/chapter5_system_experiments.tex,133,\centering
+chapters/chapter5_system_experiments.tex,134,\bicaption{与正式结论相关的代表性历史方向}{Representative exploratory directions and their outcomes}
+chapters/chapter5_system_experiments.tex,135,\label{tab:limitations}
+chapters/chapter5_system_experiments.tex,136,\input{tables/explorations}
+chapters/chapter5_system_experiments.tex,137,\end{table}
+chapters/chapter5_system_experiments.tex,139,多 Token 训练、工作量预测调度，以及根据候选质量和成本进行提前停止，都有各自的强对照。把这些机制叠加时，新增训练或选择过程会改变候选分布、费用和质量护栏，不能复用单机制的效果作为组合证据。M01 的两步边际监督在训练前金标签保护门未通过，后续学生训练、自由生成及 CIF 对照没有运行。S01 在既定开发队列中未比最强朴素调度达到预设收益，独立验证没有放行。自适应 B3+D4 有理论可省工作量的离线见证，但实际层次筛选在等预算时与强基线比较未通过质量门。这些裁决帮助限定当前系统的可证据范围。
+chapters/chapter5_system_experiments.tex,141,公开 GitHub 已归档核心实现、汇总、三份冻结权重 Release 入口及可重建说明\cite{archive}。独立 CPU 克隆已重建部分统计、图表，并完成真实 C2 输出的技术证明，P96 样例使用经 SHA 校验的本地冻结势。公开仓库提供新机恢复标签。主要原始结果和已认证的部分势及代理工件另有受控迁移包，完整冻结环境、全部代理资产和物理证据仍须逐项核对。图表与证据矩阵提供按章节、数据分母、文件身份和统计脚本的追溯。完整在线运行、多环境逐位合同与生成端点 DFT 验收保留为未闭合事项。
+chapters/chapter5_system_experiments.tex,143,\section{本章小结}
+chapters/chapter5_system_experiments.tex,145,同请求预算的完整组合提高了合理和合理唯一结构产出，B3 在同一候选下保持轨迹及 CIF 并减少 P96 时间。固定资源重放的结果表明，两项阶段收益不会自动转化为更高的端到端吞吐。结合代理与分母核查，可为不同实验目的选择相应的评价口径。
+chapters/chapter6_conclusion.tex,1,\chapter{总结与展望}
+chapters/chapter6_conclusion.tex,2,\label{ch:conclusion}
+chapters/chapter6_conclusion.tex,4,\section{研究工作总结}
+chapters/chapter6_conclusion.tex,6,本文以 MatterGPT/SLICES 晶体逆向设计流程为对象，分别研究离散自回归生成的结构约束和连续求解的浮点执行合同。共同评价流水线保留每请求身份、状态、代理和成本，能够区分候选构成改变与同一候选计算变化。外部目标、几何持出和系统子集的证据按其各自分母与统计单位报告。
+chapters/chapter6_conclusion.tex,8,\section{动态周期拓扑状态约束解码}
+chapters/chapter6_conclusion.tex,10,"C2 在冻结模型的推理端增量维护已声明节点、合法端点、完整边覆盖及剩余长度，用状态决定当前词集并控制自然结束。其覆盖预算源于每条三元组至多覆盖两个新节点的必要条件。在 128 个外部组成目标及三份冻结权重上，合理 CIF 率由 69.34\% 升至 90.01\%，增量 20.67 个百分点，95\% CI 为 [16.93,24.61]。独立的六策略消融显示，节点数上限只能解释部分改善，持续可追踪的词法、闭合预算和终止条件共同影响结果。条件性质 MAE 的对照仍不明确。C2 的实验支持范围是冻结词表与条件下的实际结构产出。"
+chapters/chapter6_conclusion.tex,12,\section{保序批量有限差分与严格计数}
+chapters/chapter6_conclusion.tex,14,B3 复用 P96 Stage~2 标量几何目标函数、差分模板及求解器，将多扰动行的批组织和目标内部表达式与归约分离，按原索引形成完整梯度。严格预算模式在派发前为全梯度保留点数，原生模式保持冻结停止检查。58 个持出组成的完整 P96 降时分别为原生 7.05\% 和严格 5.14\%，两协议内由相同候选生成的 51 条实际路径和 51 份 CIF 分别保持位级和字节一致。普通数组化只在部分样本保留轨迹。实验使科学计算的正确性检验从最终几何扩展到了浮点算术、求解和资源记账。
+chapters/chapter6_conclusion.tex,16,\section{系统成果}
+chapters/chapter6_conclusion.tex,18,在 32 个外部目标子集的四臂实验中，C2 提高每请求合理 CIF 率 24.48 个百分点。B3 在 C0 和 C2 各自的同候选比较中分别使完整 P96 降时 7.04\% 和 10.93\%，所有正式验收的结构输出均保持一致。组合系统的 D4 合理唯一/槽从 78.47\% 提高到 91.32\%。D4 和 D01 分别承担集合选择与已有工程优化。固定资源重放显示组合每分钟的合理唯一产出下降，说明每候选变快与每请求进入昂贵求解的比例提高之间存在实际资源权衡。不同预算需要使用相应指标决策。
+chapters/chapter6_conclusion.tex,20,\section{研究局限性}
+chapters/chapter6_conclusion.tex,22,C2 的证据限于冻结词表和目标，未覆盖更大晶胞、未见元素或其他模型。覆盖、原生图准入及几何验收的保证层次不同。生成候选的性质依赖代理及参考能合同，代理偏差和高保真物理验证仍待研究。
+chapters/chapter6_conclusion.tex,24,B3 位级结论限于指定 CPU、库、目标和优化器。全程降时依赖 Stage~2 的工作占比。参数化结构族还需额外观测方能恢复唯一端点。公开证据与私有迁移包已可用，正式全量复跑仍需原环境及完整评价资产。
+chapters/chapter6_conclusion.tex,26,系统吞吐来自重放。实际并发、缓存和任务排队仍需在线测量。系统的 32 目标来自外部确认集，只用于集成验证。
+chapters/chapter6_conclusion.tex,28,\section{未来研究方向}
+chapters/chapter6_conclusion.tex,30,后续可检验约束感知多步预测的接纳分布，使用轨迹和计数见证核查跨平台数值一致性，并比较差分步长、分支裕度与终点误差。系统层面可在固定资源下比较调度与提前选择，配合独立性质代理和小规模高保真验证。
+frontmatter/abstracts.tex,1,\begin{ChineseAbstract}
+frontmatter/abstracts.tex,2,晶体逆向设计需要从目标性质与结构条件出发生成候选晶体。将周期拓扑序列化后，自回归模型可以处理离散生成问题，但模型输出可能出现端点编号超界、节点漏覆盖和提前终止。对合法候选进行三维几何重建时，有界优化还需反复计算有限差分。普通批量化可能改变原始浮点路径，造成梯度和求解轨迹偏移。本文基于 MatterGPT 与 SLICES，分别研究生成阶段的动态约束和重建阶段的保序数值计算。
+frontmatter/abstracts.tex,4,"针对结构生成，本文提出基于动态周期拓扑状态的自回归约束解码算法 C2。该方法在推理时增量维护节点声明、待完成边、覆盖集合与剩余长度，利用三元组的最大覆盖能力计算必要预算，并只在完整边边界且全节点覆盖时许可自然终止。在 128 个外部组成目标、三个冻结权重的配对实验中，合理 CIF 率由 69.34\% 升至 90.01\%，提高 20.67 个百分点，95\% 置信区间为 [16.93,24.61] 个百分点。"
+frontmatter/abstracts.tex,6,针对几何重建，本文提出求解语义保持的保序 FP64 批量有限差分与物理评价预算控制方法 B3。该方法批量组织独立扰动行，在每行内沿用原目标的浮点表达式及归约次序，按变量索引回填，并仅提交完整梯度。以 P96 Stage~2 标量几何目标函数的每次评价计费，支持原生停止与严格预算。在 58 个持出组成上，完整重建时长分别下降 7.05\% 和 5.14\%；两种协议各有 51/51 条求解轨迹逐位一致、51/51 份 CIF 字节一致。
+frontmatter/abstracts.tex,8,在 32 个目标的四臂集成实验中，采用 C2 后合理 CIF 率由 64.58\% 升至 89.06\%，B3 缩短同一候选的重建服务时间。组合系统在固定请求量下产出更多合理唯一 CIF。固定资源重放吞吐由 70.50 降至 52.92 个合理唯一 CIF/min。属性结果为代理估计。
+frontmatter/abstracts.tex,9,\ChineseKeywords{晶体材料逆向设计；MatterGPT；约束解码；周期拓扑；有限差分；数值优化}
+frontmatter/abstracts.tex,10,\end{ChineseAbstract}
+frontmatter/abstracts.tex,12,\begin{EnglishAbstract}
+frontmatter/abstracts.tex,13,"Crystal inverse design requires valid discrete generation and efficient continuous reconstruction. In MatterGPT/SLICES, unaddressable endpoints and premature termination can leave nodes uncovered. During reconstruction, finite differences require repeated evaluations. Ordinary batching can change floating-point execution and alter the solver trajectory."
+frontmatter/abstracts.tex,15,"C2, Dynamic Periodic-Topology-State-Aware Autoregressive Constrained Decoding, tracks node declarations, pending edges, and coverage. It applies a necessary token budget and permits EOS only at a complete-edge boundary with full coverage. Across 128 external composition targets and three frozen checkpoints, the reasonable-CIF rate rose from 69.34\% to 90.01\%, a gain of 20.67 percentage points (95\% CI [16.93, 24.61])."
+frontmatter/abstracts.tex,17,"B3, Solver-Semantics-Preserving Ordered Batched FP64 Finite Differences with Physical Evaluation Budget Control, preserves within-row arithmetic, restores indices, and submits full gradients with each P96 Stage~2 scalar geometric objective evaluation charged. On 58 held-out compositions, total reconstruction time fell by 7.05\% with native stopping and 5.14\% under a strict budget. Both protocols had 51/51 bitwise-identical solver trajectories and 51/51 byte-identical CIFs."
+frontmatter/abstracts.tex,19,"In a four-arm experiment on 32 targets, C2 raised reasonable-CIF yield from 64.58\% to 89.06\%, and B3 reduced reconstruction time for matched candidates. The combined system delivered more reasonable unique CIFs per request. Fixed-resource replay throughput fell from 70.50 to 52.92 reasonable unique CIFs/min. Property outcomes are proxy estimates."
+frontmatter/abstracts.tex,20,\EnglishKeywords{inverse design of crystalline materials; MatterGPT; constrained decoding; periodic topology; finite differences; numerical optimization}
+frontmatter/abstracts.tex,21,\end{EnglishAbstract}
+frontmatter/symbols.tex,1,\cleardoublepage
+frontmatter/symbols.tex,2,\chapter*{缩略语表}
+frontmatter/symbols.tex,3,\addcontentsline{toc}{chapter}{缩略语表}
+frontmatter/symbols.tex,4,\begingroup\renewcommand{\arraystretch}{0.89}
+frontmatter/symbols.tex,5,\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{1.05em}}X@{}}
+frontmatter/symbols.tex,6,\toprule
+frontmatter/symbols.tex,7,缩略语 & 英文全称或中文含义 \\
+frontmatter/symbols.tex,8,\midrule
+frontmatter/symbols.tex,9,CIF & Crystallographic Information File，晶体学信息文件 \\
+frontmatter/symbols.tex,10,SLICES & Simplified Line-Input Crystal-Encoding System，简化线性输入晶体编码系统 \\
+frontmatter/symbols.tex,11,GCD & Grammar-Constrained Decoding，语法约束解码 \\
+frontmatter/symbols.tex,12,CDVAE & Crystal Diffusion Variational Autoencoder，晶体扩散变分自编码器 \\
+frontmatter/symbols.tex,13,DiffCSP & Crystal Structure Prediction by Joint Equivariant Diffusion，联合等变扩散晶体结构预测 \\
+frontmatter/symbols.tex,14,C0 / C2 & 原始自回归采样／动态周期拓扑约束解码 \\
+frontmatter/symbols.tex,15,P96 & 多分量感知的晶体几何重建流水线标识 \\
+frontmatter/symbols.tex,16,D01 & 采用保序根路径复用的串行重建工程基线 \\
+frontmatter/symbols.tex,17,B3 & 保序 FP64 批量有限差分与标量几何目标评价预算控制 \\
+frontmatter/symbols.tex,18,P0 & 基于冻结 NequIP-OAM-L 的形成能代理版本 \\
+frontmatter/symbols.tex,19,D2 & 质量优先的候选排序基线 \\
+frontmatter/symbols.tex,20,D4 & 质量约束的 MaxMin 候选选择模块 \\
+frontmatter/symbols.tex,21,E3 & 同目标结构等价检查的历史名称 \\
+frontmatter/symbols.tex,22,OAM-S & NequIP 小型结构精修势 \\
+frontmatter/symbols.tex,23,OAM-L & NequIP 大型形成能代理势 \\
+frontmatter/symbols.tex,24,\texttt{NEW\_X} & L-BFGS-B 接受一个新迭代点时的状态 \\
+frontmatter/symbols.tex,25,EOS / BOS & End of Sequence / Beginning of Sequence，序列终止符／起始符 \\
+frontmatter/symbols.tex,26,MLE & Maximum Likelihood Estimation，极大似然估计 \\
+frontmatter/symbols.tex,27,MTP & Multi-Token Prediction，多 Token 预测 \\
+frontmatter/symbols.tex,28,FP64 & IEEE 754 双精度浮点格式 \\
+frontmatter/symbols.tex,29,ULP & Unit in the Last Place，末位单位间隔 \\
+frontmatter/symbols.tex,30,FG & 一套完整目标值与梯度评价 \\
+frontmatter/symbols.tex,31,DFT & Density Functional Theory，密度泛函理论 \\
+frontmatter/symbols.tex,32,ALIGNN & Atomistic Line Graph Neural Network，原子线图神经网络 \\
+frontmatter/symbols.tex,33,L-BFGS-B & 受盒约束的有限内存 BFGS 迭代 \\
+frontmatter/symbols.tex,34,\bottomrule
+frontmatter/symbols.tex,35,\end{tabularx}\endgroup
+frontmatter/symbols.tex,37,\cleardoublepage
+frontmatter/symbols.tex,38,\chapter*{符号说明}
+frontmatter/symbols.tex,39,\addcontentsline{toc}{chapter}{符号说明}
+frontmatter/symbols.tex,40,\noindent\begin{tabularx}{\linewidth}{@{}l@{\hspace{1.05em}}X@{}}
+frontmatter/symbols.tex,41,\toprule
+frontmatter/symbols.tex,42,符号 & 含义 \\
+frontmatter/symbols.tex,43,\midrule
+frontmatter/symbols.tex,44,"\(\mathbf L,G,r_i,\boldsymbol{\tau}_e\) & 晶胞矩阵、格度量、分数坐标、边 \(e\) 的周期平移 \\"
+frontmatter/symbols.tex,45,\(\tau_{\mathrm{temp}}\) & 自回归采样温度 \\
+frontmatter/symbols.tex,46,"\(\mathcal W,\mathcal A\) & 总词表与元素 Token 集合 \\"
+frontmatter/symbols.tex,47,"\(q_s,h,n,C\) & C2 解码阶段、头前缀、声明节点数与已覆盖节点集合 \\"
+frontmatter/symbols.tex,48,"\(\mathcal V(s,r),b(M)\) & 当前状态与剩余配额下的合法词集、覆盖所需正文 Token 下界 \\"
+frontmatter/symbols.tex,49,"\(q_v,\mathbf A,\mathcal L\) & B3 商图节点数、弧坐标矩阵与冻结顺序的内积槽集合 \\"
+frontmatter/symbols.tex,50,"\(x^{(i)},\widetilde h_i,g_i\) & 第 \(i\) 个扰动点、实际步长、原索引梯度分量 \\"
+frontmatter/symbols.tex,51,"\(K_b,N,R_{\mathrm{res}},B_{\mathrm{physical}}\) & B3 批宽、已收费点、预留未派发点和标量几何目标评价预算 \\"
+frontmatter/symbols.tex,52,"\(K_p,R,D(i,j)\) & 候选池大小、D4 输出槽数与指纹距离 \\"
+frontmatter/symbols.tex,53,CI / pp & Confidence Interval，置信区间／percentage point，百分点 \\
+frontmatter/symbols.tex,54,\bottomrule
+frontmatter/symbols.tex,55,\end{tabularx}
+main.tex,1,% !TEX program = xelatex
+main.tex,2,\documentclass{ustbthesis}
+main.tex,3,"\usepackage[numbers,sort&compress]{natbib}"
+main.tex,4,\usepackage{amssymb}
+main.tex,5,"\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black,pdftitle={面向晶体材料逆向设计的结构约束生成与高效几何重建方法研究}}"
+main.tex,6,\renewcommand{\bibname}{参考文献}
+main.tex,7,\raggedbottom
+main.tex,8,\newcommand{\tablepartsuffix}[1]{%
+main.tex,9,  \renewcommand{\thetable}{\thechapter-\arabic{table}#1}%
+main.tex,10,  \renewcommand{\theHtable}{\theHchapter.\arabic{table}.#1}}
+main.tex,12,\Author{[待填]}
+main.tex,13,\EnglishAuthor{[To be completed]}
+main.tex,14,\Title{面向晶体材料逆向设计的结构约束生成与高效几何重建方法研究}
+main.tex,15,\EnglishTitle{Research on Structure-Constrained Generation and Efficient Geometric Reconstruction for Inverse Design of Crystalline Materials}
+main.tex,16,\Subtitle{}
+main.tex,17,\EnglishSubtitle{}
+main.tex,18,\Date{[待填]}
+main.tex,19,\EnglishDate{[To be completed]}
+main.tex,20,\College{[待填]}
+main.tex,21,\EnglishCollege{[To be completed]}
+main.tex,22,\Address{海淀区学院路30号}
+main.tex,23,"\EnglishAddress{30 Xueyuan Road, Haidian District}"
+main.tex,24,\Affiliation{北京科技大学}
+main.tex,25,\EnglishAffiliation{University of Science and Technology Beijing}
+main.tex,26,\Postcode{100083}
+main.tex,27,\City{北京}
+main.tex,28,\EnglishCity{Beijing}
+main.tex,29,\Country{中国}
+main.tex,30,\EnglishCountry{P.R. China}
+main.tex,31,\StudentCode{[待填]}
+main.tex,32,\Major{[待填]}
+main.tex,33,\EnglishMajor{[To be completed]}
+main.tex,34,\Direction{[待填]}
+main.tex,35,\EnglishDirection{[To be completed]}
+main.tex,36,\Supervisor{[待填]}
+main.tex,37,\EnglishSupervisor{[To be completed]}
+main.tex,38,\DegreeType{[待填]}
+main.tex,39,\EnglishDegreeType{[To be completed]}
+main.tex,40,\CLCNumber{[待填]}
+main.tex,41,\UDCNumber{[待填]}
+main.tex,42,\UniversityCode{10008}
+main.tex,43,\UniversityLogoFile{images/ustb.png}
+main.tex,44,\SecurityLevel{[待填]}
+main.tex,45,\SubmissionDate{[待填]}
+main.tex,46,\EnglishSubmissionDate{[To be completed]}
+main.tex,47,\begin{document}
+main.tex,48,\TitlePage
+main.tex,49,\SecondPage
+main.tex,50,\ThirdPage
+main.tex,51,\pagestyle{fancy}
+main.tex,52,\input{frontmatter/abstracts}
+main.tex,53,\tableofcontents
+main.tex,54,\cleardoublepage
+main.tex,55,\phantomsection\addcontentsline{toc}{chapter}{图目录}\listoffigures
+main.tex,56,\cleardoublepage
+main.tex,57,\phantomsection\addcontentsline{toc}{chapter}{表目录}\listoftables
+main.tex,58,\input{frontmatter/symbols}
+main.tex,59,\mainmatter
+main.tex,60,\pagestyle{fancy}
+main.tex,61,\input{chapters/chapter1_introduction}
+main.tex,62,\input{chapters/chapter2_background}
+main.tex,63,\input{chapters/chapter3_c2}
+main.tex,64,\input{chapters/chapter4_b3}
+main.tex,65,\input{chapters/chapter5_system_experiments}
+main.tex,66,\input{chapters/chapter6_conclusion}
+main.tex,67,\input{references}
+main.tex,68,\appendix
+main.tex,69,\input{appendices/reproducibility}
+main.tex,70,\input{appendices/extra_results}
+main.tex,71,\cleardoublepage
+main.tex,72,\chapter*{致谢}
+main.tex,73,\addcontentsline{toc}{chapter}{致谢}
+main.tex,74,[待作者填写具体人名、支持与贡献。]
+main.tex,75,\cleardoublepage
+main.tex,76,\chapter*{作者简历及在学研究成果}
+main.tex,77,\addcontentsline{toc}{chapter}{作者简历及在学研究成果}
+main.tex,78,[待作者填写实际履历和成果。]
+main.tex,79,\postDeclarations
+main.tex,80,\DatasetInfo
+main.tex,81,\par\medskip
+main.tex,82,论文题目与文种见封面。主题词与英文关键词见摘要。作者、导师、学号、培养单位细项、学位类别、提交日期及密级由作者依校方要求填写。公开研究代码和冻结证据入口见附录\ref{app:reproduce}。
+main.tex,83,\end{document}
+references.tex,1,\cleardoublepage
+references.tex,2,\phantomsection
+references.tex,3,\addcontentsline{toc}{chapter}{参考文献}
+references.tex,4,\begingroup
+references.tex,5,\raggedright
+references.tex,6,\setlength{\bibsep}{2pt}
+references.tex,7,\begin{thebibliography}{99}
+references.tex,8,\bibitem{mp}
+references.tex,9,"JAIN A, ONG SP, HAUTIER G, et al. Commentary: The Materials Project: A materials genome approach to accelerating materials innovation[J]. APL Materials, 2013, 1(1): 011002. \mbox{\href{https://doi.org/10.1063/1.4812323}{DOI: \nolinkurl{10.1063/1.4812323}}}."
+references.tex,10,\bibitem{gnome}
+references.tex,11,"MERCHANT A, BATZNER S, SCHOENHOLZ SS, et al. Scaling deep learning for materials discovery[J]. Nature, 2023, 624: 80--85. \mbox{\href{https://www.nature.com/articles/s41586-023-06735-9}{DOI: \nolinkurl{10.1038/s41586-023-06735-9}}}."
+references.tex,12,\bibitem{slices}
+references.tex,13,"XIAO H, LI R, SHI X, et al. An invertible, invariant crystal representation for inverse design of solid-state materials using generative deep learning[J]. Nature Communications, 2023, 14(1): 7027. \mbox{\href{https://www.nature.com/articles/s41467-023-42870-7}{DOI: \nolinkurl{10.1038/s41467-023-42870-7}}}."
+references.tex,14,\bibitem{mattergpt}
+references.tex,15,"CHEN Y, WANG X, DENG X, et al. MatterGPT: A Generative Transformer for Multi-Property Inverse Design of Solid-State Materials[EB/OL]. arXiv 预印本, 2024, arXiv:2408.07608v1 [2026-12-10]. \mbox{\href{https://arxiv.org/abs/2408.07608v1}{DOI: \nolinkurl{10.48550/arXiv.2408.07608}}}."
+references.tex,16,\bibitem{cdvae}
+references.tex,17,"XIE T, FU X, GANEA OE, et al. Crystal Diffusion Variational Autoencoder for Periodic Material Generation[C]//International Conference on Learning Representations, 2022, arXiv:2110.06197. \url{https://arxiv.org/abs/2110.06197}."
+references.tex,18,\bibitem{diffcsp}
+references.tex,19,"JIAO R, HUANG W, LIN P, et al. Crystal Structure Prediction by Joint Equivariant Diffusion[C]//Advances in Neural Information Processing Systems, 2023, 36: 17464--17497, arXiv:2309.04475. \mbox{\href{https://proceedings.neurips.cc/paper_files/paper/2023/hash/38b787fc530d0b31825827e2cc306656-Abstract-Conference.html}{DOI: \nolinkurl{10.52202/075280-0767}}}."
+references.tex,20,\bibitem{mattergen}
+references.tex,21,"ZENI C, PINSLER R, ZÜGNER D, et al. A generative model for inorganic materials design[J]. Nature, 2025, 639: 624--632. \mbox{\href{https://www.nature.com/articles/s41586-025-08628-5}{DOI: \nolinkurl{10.1038/s41586-025-08628-5}}}."
+references.tex,22,\bibitem{crystallm}
+references.tex,23,"ANTUNES LM, BUTLER KT, GRAU-CRESPO R. Crystal structure generation with autoregressive large language modeling[J]. Nature Communications, 2024, 15: 10570. \mbox{\href{https://www.nature.com/articles/s41467-024-54639-7}{DOI: \nolinkurl{10.1038/s41467-024-54639-7}}}."
+references.tex,24,\bibitem{cif}
+references.tex,25,"HALL SR, ALLEN FH, BROWN ID. The crystallographic information file (CIF): a new standard archive file for crystallography[J]. Acta Crystallographica Section A Foundations of Crystallography, 1991, 47(6): 655-685. \mbox{\href{https://doi.org/10.1107/s010876739101067x}{DOI: \nolinkurl{10.1107/s010876739101067x}}}."
+references.tex,26,\bibitem{eon}
+references.tex,27,"EON JG. Topological features in crystal structures: a quotient graph assisted analysis of underlying nets and their embeddings[J]. Acta Crystallographica Section A: Foundations and Advances, 2016, 72(3): 268--293. \mbox{\href{https://pubmed.ncbi.nlm.nih.gov/27126104/}{DOI: \nolinkurl{10.1107/S2053273315022950}}}."
+references.tex,28,\bibitem{transformer}
+references.tex,29,"VASWANI A, SHAZEER N, PARMAR N, et al. Attention Is All You Need[C]//Advances in Neural Information Processing Systems, 2017, 30: 5998--6008, arXiv:1706.03762. \href{https://proceedings.neurips.cc/paper_files/paper/2017/hash/3f5ee243547dee91fbd053c1c4a845aa-Abstract.html}{NeurIPS 2017}."
+references.tex,30,\bibitem{picard}
+references.tex,31,"SCHOLAK T, SCHUCHER N, BAHDANAU D. PICARD: Parsing Incrementally for Constrained Auto-Regressive Decoding from Language Models[C]//Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing, 2021: 9895-9901. \mbox{\href{https://doi.org/10.18653/v1/2021.emnlp-main.779}{DOI: \nolinkurl{10.18653/v1/2021.emnlp-main.779}}}."
+references.tex,32,\bibitem{gcd}
+references.tex,33,"GENG S, JOSIFOSKI M, PEYRARD M, et al. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning[C]//Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing, 2023: 10932-10952. \mbox{\href{https://doi.org/10.18653/v1/2023.emnlp-main.674}{DOI: \nolinkurl{10.18653/v1/2023.emnlp-main.674}}}."
+references.tex,34,\bibitem{xgrammar}
+references.tex,35,"DONG Y, RUAN CF, CAI Y, et al. XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models[C]//Proceedings of Machine Learning and Systems, 2025, 7, arXiv:2411.15100. \href{https://proceedings.mlsys.org/paper_files/paper/2025/hash/5c20ca4b0b20b0bd2f1d839dc605e70f-Abstract-Conference.html}{MLSys 2025}."
+references.tex,36,\bibitem{mtp}
+references.tex,37,"GLOECKLE F, YOUBI IDRISSI B, ROZIÈRE B, et al. Better \& Faster Large Language Models via Multi-token Prediction[C]//Proceedings of the 41st International Conference on Machine Learning, 2024, 235: 15706--15734. \url{https://proceedings.mlr.press/v235/gloeckle24a.html}."
+references.tex,38,\bibitem{specdec}
+references.tex,39,"LEVIATHAN Y, KALMAN M, MATIAS Y. Fast Inference from Transformers via Speculative Decoding[C]//Proceedings of the 40th International Conference on Machine Learning, 2023, 202: 19274--19286, arXiv:2211.17192. \url{https://proceedings.mlr.press/v202/leviathan23a.html}."
+references.tex,40,\bibitem{gfnff}
+references.tex,41,"SPICHER S, GRIMME S. Robust atomistic modeling of materials, organometallic, and biochemical systems[J]. Angewandte Chemie International Edition, 2020, 59(36): 15665-15673. \mbox{\href{https://doi.org/10.1002/anie.202004239}{DOI: \nolinkurl{10.1002/anie.202004239}}}."
+references.tex,42,\bibitem{nequip}
+references.tex,43,"BATZNER S, MUSAELIAN A, SUN L, et al. E(3)-equivariant graph neural networks for data-efficient and accurate interatomic potentials[J]. Nature Communications, 2022, 13(1): 2453. \mbox{\href{https://doi.org/10.1038/s41467-022-29939-5}{DOI: \nolinkurl{10.1038/s41467-022-29939-5}}}."
+references.tex,44,\bibitem{lbfgsb}
+references.tex,45,"BYRD RH, LU P, NOCEDAL J, et al. A Limited Memory Algorithm for Bound Constrained Optimization[J]. SIAM Journal on Scientific Computing, 1995, 16(5): 1190--1208. \mbox{\href{https://epubs.siam.org/doi/10.1137/0916069}{DOI: \nolinkurl{10.1137/0916069}}}."
+references.tex,46,\bibitem{algorithm778}
+references.tex,47,"ZHU C, BYRD RH, LU P, et al. Algorithm 778: L-BFGS-B: Fortran subroutines for large-scale bound-constrained optimization[J]. ACM Transactions on Mathematical Software, 1997, 23(4): 550-560. \mbox{\href{https://doi.org/10.1145/279232.279236}{DOI: \nolinkurl{10.1145/279232.279236}}}."
+references.tex,48,\bibitem{fornberg}
+references.tex,49,"FORNBERG B. Generation of finite difference formulas on arbitrarily spaced grids[J]. Mathematics of Computation, 1988, 51(184): 699-706. \mbox{\href{https://doi.org/10.1090/s0025-5718-1988-0935077-0}{DOI: \nolinkurl{10.1090/s0025-5718-1988-0935077-0}}}."
+references.tex,50,\bibitem{numpy}
+references.tex,51,"HARRIS CR, MILLMAN KJ, VAN DER WALT SJ, et al. Array programming with NumPy[J]. Nature, 2020, 585(7825): 357-362. \mbox{\href{https://doi.org/10.1038/s41586-020-2649-2}{DOI: \nolinkurl{10.1038/s41586-020-2649-2}}}."
+references.tex,52,\bibitem{scipy}
+references.tex,53,"VIRTANEN P, GOMMERS R, OLIPHANT TE, et al. SciPy 1.0: fundamental algorithms for scientific computing in Python[J]. Nature Methods, 2020, 17(3): 261-272. \mbox{\href{https://doi.org/10.1038/s41592-019-0686-2}{DOI: \nolinkurl{10.1038/s41592-019-0686-2}}}."
+references.tex,54,\bibitem{ieee754}
+references.tex,55,"IEEE. IEEE Standard for Floating-Point Arithmetic[S]. IEEE Std 754-2019, 2019. \mbox{\href{https://standards.ieee.org/ieee/754/6210/}{DOI: \nolinkurl{10.1109/IEEESTD.2019.8766229}}}."
+references.tex,56,\bibitem{goldberg}
+references.tex,57,"GOLDBERG D. What every computer scientist should know about floating-point arithmetic[J]. ACM Computing Surveys, 1991, 23(1): 5-48. \mbox{\href{https://doi.org/10.1145/103162.103163}{DOI: \nolinkurl{10.1145/103162.103163}}}."
+references.tex,58,\bibitem{reprosum}
+references.tex,59,"AHRENS W, DEMMEL J, NGUYEN HD. Algorithms for Efficient Reproducible Floating Point Summation[J]. ACM Transactions on Mathematical Software, 2020, 46(3): 22. \mbox{\href{https://doi.org/10.1145/3389360}{DOI: \nolinkurl{10.1145/3389360}}}."
+references.tex,60,\bibitem{pymatgen}
+references.tex,61,"ONG SP, RICHARDS WD, JAIN A, et al. Python Materials Genomics (pymatgen): A robust, open-source python library for materials analysis[J]. Computational Materials Science, 2013, 68: 314--319. \mbox{\href{https://www.sciencedirect.com/science/article/pii/S0927025612006295}{DOI: \nolinkurl{10.1016/j.commatsci.2012.10.028}}}."
+references.tex,62,\bibitem{nucleus}
+references.tex,63,"HOLTZMAN A, BUYS J, DU L, et al. The Curious Case of Neural Text Degeneration[C]//International Conference on Learning Representations, 2020, arXiv:1904.09751. \url{https://arxiv.org/abs/1904.09751}."
+references.tex,64,\bibitem{alexandria}
+references.tex,65,Alexandria Materials Database. Geometries optimized with PBE: datasets and OPTIMADE interface[EB/OL]. Alexandria [2026-12-10]. \url{https://alexandria.icams.rub.de/datasets.html}.
+references.tex,66,\bibitem{bootstrap}
+references.tex,67,"EFRON B, TIBSHIRANI RJ. An Introduction to the Bootstrap[M]. New York: Chapman \& Hall, 1993. \mbox{\href{https://doi.org/10.1201/9780429246593}{DOI: \nolinkurl{10.1201/9780429246593}}}."
+references.tex,68,\bibitem{alignn}
+references.tex,69,"CHOUDHARY K, DECOST B. Atomistic Line Graph Neural Network for improved materials property predictions[J]. npj Computational Materials, 2021, 7(1): 185. \mbox{\href{https://doi.org/10.1038/s41524-021-00650-1}{DOI: \nolinkurl{10.1038/s41524-021-00650-1}}}."
+references.tex,70,\bibitem{archive}
+references.tex,71,"du17183. SLICES / MatterGPT Inverse Generation: Research Archive[EB/OL]. GitHub, 2026 [2026-12-10], 固定标签 new-server-rebuild-20261210-v2. \href{https://github.com/du17183/slices-inverse-generation/tree/new-server-rebuild-20261210-v2}{https://github.com/du17183/slices-inverse-generation}."
+references.tex,72,\end{thebibliography}
+references.tex,73,\endgroup
+tables/b3_budget.tex,1,\small
+tables/b3_budget.tex,2,\setlength{\tabcolsep}{5pt}
+tables/b3_budget.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/b3_budget.tex,4,\begin{tabularx}{\linewidth}{@{}llXrrrr@{}}
+tables/b3_budget.tex,5,\toprule
+tables/b3_budget.tex,6,协议 & 实现 & 限制值 & 逻辑请求 & 物理点 & 批 & 拒绝 FG \\
+tables/b3_budget.tex,7,\midrule
+tables/b3_budget.tex,8,"原生 & 保序 & 15\,000（延后检查） & 406 & 15022 & 406 & 0 \\"
+tables/b3_budget.tex,9,"原生 & 串行 & 15\,000（延后检查） & 406 & 15022 & 0 & 0 \\"
+tables/b3_budget.tex,10,"严格 & 保序 & 15\,000（硬上限） & 406 & 14985 & 405 & 1 \\"
+tables/b3_budget.tex,11,"严格 & 串行 & 15\,000（硬上限） & 406 & 14985 & 0 & 1 \\"
+tables/b3_budget.tex,12,\bottomrule
+tables/b3_budget.tex,13,\end{tabularx}
+tables/b3_comparison.tex,1,\small
+tables/b3_comparison.tex,2,\setlength{\tabcolsep}{5pt}
+tables/b3_comparison.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/b3_comparison.tex,4,\begin{tabularx}{\linewidth}{@{}lXrrrr@{}}
+tables/b3_comparison.tex,5,\toprule
+tables/b3_comparison.tex,6,协议 & 方法 & 目标逐位 & 梯度逐位 & 轨迹逐位 & CIF 字节 \\
+tables/b3_comparison.tex,7,\midrule
+tables/b3_comparison.tex,8,Native & D01 串行 & 51/51 & 51/51 & 51/51 & 51/51 \\
+tables/b3_comparison.tex,9,Native & 普通 NumPy & 23/51 & 23/51 & 23/51 & 24/51 \\
+tables/b3_comparison.tex,10,Native & 反序归约 & 0/51 & 0/51 & 0/51 & 0/51 \\
+tables/b3_comparison.tex,11,Native & B3 & 51/51 & 51/51 & 51/51 & 51/51 \\
+tables/b3_comparison.tex,12,Hard & D01 串行 & 51/51 & 51/51 & 51/51 & 51/51 \\
+tables/b3_comparison.tex,13,Hard & 普通 NumPy & 23/51 & 23/51 & 23/51 & 24/51 \\
+tables/b3_comparison.tex,14,Hard & 反序归约 & 0/51 & 0/51 & 0/51 & 0/51 \\
+tables/b3_comparison.tex,15,Hard & B3 & 51/51 & 51/51 & 51/51 & 51/51 \\
+tables/b3_comparison.tex,16,\bottomrule
+tables/b3_comparison.tex,17,\end{tabularx}
+tables/b3_timing.tex,1,\small
+tables/b3_timing.tex,2,\setlength{\tabcolsep}{5pt}
+tables/b3_timing.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/b3_timing.tex,4,\begin{tabularx}{\linewidth}{@{}lXrr@{}}
+tables/b3_timing.tex,5,\toprule
+tables/b3_timing.tex,6,协议 & 方法 & 完整 P96 降时 & 配对 95\% CI/\% \\
+tables/b3_timing.tex,7,\midrule
+tables/b3_timing.tex,8,Native & D01 串行 & 基准 & — \\
+tables/b3_timing.tex,9,"Native & 普通 NumPy & 8.48\% & [4.20, 12.55] \\"
+tables/b3_timing.tex,10,"Native & 反序归约 & 8.80\% & [4.96, 12.34] \\"
+tables/b3_timing.tex,11,"Native & B3 & 7.05\% & [3.30, 10.33] \\"
+tables/b3_timing.tex,12,Hard & D01 串行 & 基准 & — \\
+tables/b3_timing.tex,13,"Hard & 普通 NumPy & 6.82\% & [2.42, 10.88] \\"
+tables/b3_timing.tex,14,"Hard & 反序归约 & 5.81\% & [1.82, 9.22] \\"
+tables/b3_timing.tex,15,"Hard & B3 & 5.14\% & [0.58, 9.67] \\"
+tables/b3_timing.tex,16,\bottomrule
+tables/b3_timing.tex,17,\end{tabularx}
+tables/c2_ablation.tex,1,\small
+tables/c2_ablation.tex,2,\setlength{\tabcolsep}{5pt}
+tables/c2_ablation.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/c2_ablation.tex,4,\begin{tabularx}{\linewidth}{@{}lXrr>{\raggedleft\arraybackslash}p{7.5em}@{}}
+tables/c2_ablation.tex,5,\toprule
+tables/c2_ablation.tex,6,策略对照 & 合理 CIF 数 & 差值/百分点 & 配对 95\% CI & 目标臂 GPU 推理耗时/s \\
+tables/c2_ablation.tex,7,\midrule
+tables/c2_ablation.tex,8,"C1−C0 & 101→144 & +14.3 & [10.4, 18.4] & 173.76 \\"
+tables/c2_ablation.tex,9,"N1−C0 & 101→110 & +3.0 & [1.7, 4.3] & 172.69 \\"
+tables/c2_ablation.tex,10,"N2−N1 & 110→156 & +15.3 & [11.0, 19.9] & 173.51 \\"
+tables/c2_ablation.tex,11,"C2−N2 & 156→244 & +29.3 & [23.8, 35.0] & 173.29 \\"
+tables/c2_ablation.tex,12,"C3−C2 & 244→253 & +3.0 & [1.3, 4.7] & 230.39 \\"
+tables/c2_ablation.tex,13,\bottomrule
+tables/c2_ablation.tex,14,\end{tabularx}
+tables/c2_external.tex,1,\small
+tables/c2_external.tex,2,\setlength{\tabcolsep}{5pt}
+tables/c2_external.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/c2_external.tex,4,\begin{tabularx}{\linewidth}{@{}Xrrrrr@{}}
+tables/c2_external.tex,5,\toprule
+tables/c2_external.tex,6,目标层 & 目标数 & C0 & C2 & 差值/百分点 & 配对 95\% CI/百分点 \\
+tables/c2_external.tex,7,\midrule
+tables/c2_external.tex,8,"全部目标 & 128 & 69.34\% & 90.01\% & +20.67 & [16.93, 24.61] \\"
+tables/c2_external.tex,9,"A：已见组成新条件 & 64 & 65.95\% & 90.43\% & +24.48 & [18.55, 30.79] \\"
+tables/c2_external.tex,10,"B：审计内未见组成 & 64 & 72.72\% & 89.58\% & +16.86 & [12.50, 21.61] \\"
+tables/c2_external.tex,11,\bottomrule
+tables/c2_external.tex,12,\end{tabularx}
+tables/explorations.tex,1,\small
+tables/explorations.tex,2,\setlength{\tabcolsep}{5pt}
+tables/explorations.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/explorations.tex,4,\begin{tabularx}{\linewidth}{@{}lXX@{}}
+tables/explorations.tex,5,\toprule
+tables/explorations.tex,6,方向 & 观察与阶段 & 最终定位 \\
+tables/explorations.tex,7,\midrule
+tables/explorations.tex,8,MTP/K2 & 训练期多步监督探索，另列等预算基线 & 历史对照。C2 使用冻结主预测头 \\
+tables/explorations.tex,9,M01 & 金标签保护未通过，后续训练未执行 & 未确认实际生成效应 \\
+tables/explorations.tex,10,S01 & 最强暖态基线上的主要效果区间跨零 & 没有开启独立负载验证 \\
+tables/explorations.tex,11,B04、B16 & 分别有局部精度和速度证据，全链判据未满足 & 保留算术见证与工程结果 \\
+tables/explorations.tex,12,候选恢复/早停 & 较高离线节省上界，真实可执行策略未达质量门 & 正式组合实验未开启 \\
+tables/explorations.tex,13,\bottomrule
+tables/explorations.tex,14,\end{tabularx}
+tables/system_budget.tex,1,\small
+tables/system_budget.tex,2,\setlength{\tabcolsep}{5pt}
+tables/system_budget.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/system_budget.tex,4,\begin{tabularx}{\linewidth}{@{}l>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}X>{\centering\arraybackslash}Xr@{}}
+tables/system_budget.tex,5,\toprule
+tables/system_budget.tex,6, & \multicolumn{4}{c}{合理唯一 CIF 数} & \multicolumn{2}{c}{目标配对差} \\
+tables/system_budget.tex,7,预算/s & A0 & A1 & A2 & A3 & A3−A0 & 95\% CI \\
+tables/system_budget.tex,8,\midrule
+tables/system_budget.tex,9,"76 & 77 & 60 & 86 & 65 & −12 & [−30, 5] \\"
+tables/system_budget.tex,10,"114 & 126 & 90 & 137 & 99 & −27 & [−53, −3] \\"
+tables/system_budget.tex,11,"152 & 176 & 119 & 188 & 138 & −38 & [−70, −5] \\"
+tables/system_budget.tex,12,\bottomrule
+tables/system_budget.tex,13,\end{tabularx}
+tables/system_efficiency.tex,1,\small
+tables/system_efficiency.tex,2,\setlength{\tabcolsep}{5pt}
+tables/system_efficiency.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/system_efficiency.tex,4,\begin{tabularx}{\linewidth}{@{}lrrX@{}}
+tables/system_efficiency.tex,5,\toprule
+tables/system_efficiency.tex,6,臂 & P96 累计服务时间/s & \makecell{重放吞吐/\\合理唯一 CIF/min} & 相对同解码基线的 P96 变化 \\
+tables/system_efficiency.tex,7,\midrule
+tables/system_efficiency.tex,8,A0 & 1903.0 & 70.50 & 配对基线 \\
+tables/system_efficiency.tex,9,A1 & 3317.1 & 46.94 & 配对基线 \\
+tables/system_efficiency.tex,10,A2 & 1769.0 & 75.68 & −7.04\%（对 A0） \\
+tables/system_efficiency.tex,11,A3 & 2954.7 & 52.92 & −10.93\%（对 A1） \\
+tables/system_efficiency.tex,12,\bottomrule
+tables/system_efficiency.tex,13,\end{tabularx}
+tables/system_environment.tex,1,\small
+tables/system_environment.tex,2,\setlength{\tabcolsep}{5pt}
+tables/system_environment.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/system_environment.tex,4,\begin{tabularx}{\linewidth}{@{}lX@{}}
+tables/system_environment.tex,5,\toprule
+tables/system_environment.tex,6,项目 & 冻结配置与证据范围 \\
+tables/system_environment.tex,7,\midrule
+tables/system_environment.tex,8,生成 & NVIDIA H20，历史生成记录；3 份 MLE 权重，FP32 \\
+tables/system_environment.tex,9,重建 & Intel Xeon Platinum 8457C，x86-64；单任务单线程，综合实验 10 个重建 worker \\
+tables/system_environment.tex,10,内存 & 正式主机总容量未核实；有分阶段服务与进程计量 \\
+tables/system_environment.tex,11,软件 & Python 3.10.12，PyTorch 2.9.0+cu128，NumPy 2.2.6，SciPy 1.15.3 \\
+tables/system_environment.tex,12,结构工具 & pymatgen 2025.6.14、ASE 3.29.0、SLICES v4.0.2，P96 按源码 SHA \\
+tables/system_environment.tex,13,原生与模型 & GFN-FF 原生资产按哈希；NequIP 0.17.1 和 OAM 0.1 编译资产；ALIGNN 权重按身份锁，包版本待核实 \\
+tables/system_environment.tex,14,\bottomrule
+tables/system_environment.tex,15,\end{tabularx}
+tables/system_four.tex,1,\small
+tables/system_four.tex,2,\setlength{\tabcolsep}{5pt}
+tables/system_four.tex,3,\renewcommand{\arraystretch}{1.2}
+tables/system_four.tex,4,\begin{tabularx}{\linewidth}{@{}llll>{\centering\arraybackslash}X>{\centering\arraybackslash}Xr@{}}
+tables/system_four.tex,5,\toprule
+tables/system_four.tex,6,臂 & 解码 & 重建 & 请求数 & 合理 CIF & 合理唯一结构/288 & 联合代理命中/288 \\
+tables/system_four.tex,7,\midrule
+tables/system_four.tex,8,A0 & C0 & D01 & 768 & 496 & 226 & 235 \\
+tables/system_four.tex,9,A1 & C2 & D01 & 768 & 684 & 263 & 272 \\
+tables/system_four.tex,10,A2 & C0 & B3 & 768 & 496 & 226 & 235 \\
+tables/system_four.tex,11,A3 & C2 & B3 & 768 & 684 & 263 & 272 \\
+tables/system_four.tex,12,\bottomrule
+tables/system_four.tex,13,\end{tabularx}

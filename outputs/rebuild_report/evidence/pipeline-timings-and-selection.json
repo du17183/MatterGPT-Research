@@ -1,0 +1,86 @@
+{
+  "single": {
+    "target": "agm001000855",
+    "training_seed": 9301,
+    "sampling_seed": 894175761923456237,
+    "condition": {
+      "formation_energy_per_atom": -0.73881686
+    },
+    "reference_gap_for_evaluation": 0.0,
+    "composition": "Ge:1 Ho:1 Ir:1",
+    "count": 1,
+    "reasonable": 1,
+    "unique": 1,
+    "selected_draws": [
+      0
+    ],
+    "selected_unique": 1,
+    "d4_reasons": [
+      "quality-start"
+    ],
+    "selected_properties": [
+      {
+        "P0": -0.44690270612777994,
+        "eform": -0.8307649493217468,
+        "gap": 0.003254622220993042
+      }
+    ],
+    "wall_s": {
+      "generation": 4.5220005009905435,
+      "P96": 0.7094069260056131,
+      "p0": 0.2304924199997913,
+      "alignn": 0.03268507798202336,
+      "fingerprint_and_structure": 0.003993040998466313,
+      "D4_on_repeat": 6.377988029271364e-06
+    }
+  },
+  "pool": {
+    "target": "agm001000855",
+    "training_seed": 9301,
+    "sampling_seed": 894175761923456237,
+    "condition": {
+      "formation_energy_per_atom": -0.73881686
+    },
+    "reference_gap_for_evaluation": 0.0,
+    "composition": "Ge:1 Ho:1 Ir:1",
+    "count": 8,
+    "reasonable": 8,
+    "unique": 6,
+    "selected_draws": [
+      3,
+      2,
+      0
+    ],
+    "selected_unique": 3,
+    "d4_reasons": [
+      "quality-start",
+      "MaxMin",
+      "MaxMin"
+    ],
+    "selected_properties": [
+      {
+        "P0": -0.7083886485895299,
+        "eform": -0.8376259803771973,
+        "gap": 0.003610745072364807
+      },
+      {
+        "P0": -0.7020892937058063,
+        "eform": -0.8827965259552002,
+        "gap": -0.0012374557554721832
+      },
+      {
+        "P0": -0.44690270612777994,
+        "eform": -0.8307649493217468,
+        "gap": 0.003254622220993042
+      }
+    ],
+    "wall_s": {
+      "generation": 36.130129848985234,
+      "P96": 5.802673843951197,
+      "p0": 1.1232663549599238,
+      "alignn": 0.22764240007381886,
+      "fingerprint_and_structure": 0.06063786699087359,
+      "D4_on_repeat": 1.581400283612311e-05
+    }
+  }
+}

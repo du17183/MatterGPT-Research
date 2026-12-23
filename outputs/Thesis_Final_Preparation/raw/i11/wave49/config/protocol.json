@@ -1,0 +1,296 @@
+{
+ "arms": [
+  "S0",
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "factors": {
+  "S0": [
+   0,
+   0
+  ],
+  "S1": [
+   1,
+   0
+  ],
+  "S2": [
+   0,
+   1
+  ],
+  "S3": [
+   1,
+   1
+  ]
+ },
+ "order": [
+  {
+   "block": "n16-e",
+   "k": 0,
+   "order": [
+    "S3",
+    "S1",
+    "S2",
+    "S0"
+   ]
+  },
+  {
+   "block": "n16-c",
+   "k": 0,
+   "order": [
+    "S0",
+    "S3",
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "block": "n08-b",
+   "k": 0,
+   "order": [
+    "S2",
+    "S0",
+    "S3",
+    "S1"
+   ]
+  },
+  {
+   "block": "n16-a",
+   "k": 0,
+   "order": [
+    "S1",
+    "S0",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "block": "n16-f",
+   "k": 0,
+   "order": [
+    "S1",
+    "S2",
+    "S3",
+    "S0"
+   ]
+  },
+  {
+   "block": "n16-b",
+   "k": 0,
+   "order": [
+    "S2",
+    "S0",
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "block": "n08-f",
+   "k": 0,
+   "order": [
+    "S3",
+    "S2",
+    "S1",
+    "S0"
+   ]
+  },
+  {
+   "block": "n08-c",
+   "k": 0,
+   "order": [
+    "S0",
+    "S1",
+    "S3",
+    "S2"
+   ]
+  },
+  {
+   "block": "n08-a",
+   "k": 0,
+   "order": [
+    "S3",
+    "S0",
+    "S1",
+    "S2"
+   ]
+  },
+  {
+   "block": "n08-d",
+   "k": 0,
+   "order": [
+    "S1",
+    "S3",
+    "S2",
+    "S0"
+   ]
+  },
+  {
+   "block": "n16-d",
+   "k": 0,
+   "order": [
+    "S2",
+    "S3",
+    "S0",
+    "S1"
+   ]
+  },
+  {
+   "block": "n08-e",
+   "k": 0,
+   "order": [
+    "S1",
+    "S2",
+    "S0",
+    "S3"
+   ]
+  },
+  {
+   "block": "n16-e",
+   "k": 1,
+   "order": [
+    "S0",
+    "S2",
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "block": "n16-c",
+   "k": 1,
+   "order": [
+    "S2",
+    "S1",
+    "S3",
+    "S0"
+   ]
+  },
+  {
+   "block": "n08-b",
+   "k": 1,
+   "order": [
+    "S1",
+    "S3",
+    "S0",
+    "S2"
+   ]
+  },
+  {
+   "block": "n16-a",
+   "k": 1,
+   "order": [
+    "S3",
+    "S2",
+    "S0",
+    "S1"
+   ]
+  },
+  {
+   "block": "n16-f",
+   "k": 1,
+   "order": [
+    "S0",
+    "S3",
+    "S2",
+    "S1"
+   ]
+  },
+  {
+   "block": "n16-b",
+   "k": 1,
+   "order": [
+    "S3",
+    "S1",
+    "S0",
+    "S2"
+   ]
+  },
+  {
+   "block": "n08-f",
+   "k": 1,
+   "order": [
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+   ]
+  },
+  {
+   "block": "n08-c",
+   "k": 1,
+   "order": [
+    "S2",
+    "S3",
+    "S1",
+    "S0"
+   ]
+  },
+  {
+   "block": "n08-a",
+   "k": 1,
+   "order": [
+    "S2",
+    "S1",
+    "S0",
+    "S3"
+   ]
+  },
+  {
+   "block": "n08-d",
+   "k": 1,
+   "order": [
+    "S0",
+    "S2",
+    "S3",
+    "S1"
+   ]
+  },
+  {
+   "block": "n16-d",
+   "k": 1,
+   "order": [
+    "S1",
+    "S0",
+    "S3",
+    "S2"
+   ]
+  },
+  {
+   "block": "n08-e",
+   "k": 1,
+   "order": [
+    "S3",
+    "S0",
+    "S2",
+    "S1"
+   ]
+  }
+ ],
+ "cores": {
+  "6": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16
+  ]
+ },
+ "deadline_seconds": 180,
+ "seed": 4917730,
+ "sampling": "12 disjoint panels of 8 or 16. Each has its own sampling tape. Same tape in reversed pass. Same weights 9301.",
+ "slots": 3,
+ "candidates": 6,
+ "totals": {
+  "panels": 12,
+  "distinct": 144,
+  "trials": 96,
+  "proposals": 6912,
+  "slots": 3456
+ },
+ "scope": "W49-A component attribution only. No optimizer, training, new acceptance standard, or selected repeats.",
+ "timing": "runtime.start through max valid D4 pool.delivered, including loading. Unflushed OS caches. No post hoc timing exclusions.",
+ "specification": "src/preregister.md"
+}
