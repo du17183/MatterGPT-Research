@@ -1,0 +1,6 @@
+# Exact historic bytes, including any CRLF and BOM, must round trip.
+* -text
+*.gz binary
+*.svg -text diff
+*.csv -text diff
+*.sh -text diff
