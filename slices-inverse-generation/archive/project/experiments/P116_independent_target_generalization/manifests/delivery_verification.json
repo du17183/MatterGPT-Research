@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "unique_per_arm": {
+    "A": 882,
+    "B": 933,
+    "C": 991,
+    "D": 1053
+  },
+  "structure_match_warnings": 8,
+  "source_assets_verified": 6198,
+  "GPU_h_including_failed_pilot": 0.2456063743048192,
+  "stages": {
+    "pilot": {
+      "host": "compute-1",
+      "card": {
+        "index": 1,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 4,
+        "free_mib": 97619,
+        "utilization": 0
+      },
+      "elapsed": 160.88877576822415,
+      "gpu_h": 0.04469132660228448,
+      "requests": 1536,
+      "released": true
+    },
+    "test": {
+      "host": "compute-1",
+      "card": {
+        "index": 1,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 4,
+        "free_mib": 97619,
+        "utilization": 0
+      },
+      "elapsed": 670.6732907090336,
+      "gpu_h": 0.18629813630806488,
+      "requests": 6144,
+      "released": true
+    },
+    "failed_pilot": {
+      "host": "compute-1",
+      "card": {
+        "index": 1,
+        "uuid": "GPU-REDACTED",
+        "name": "NVIDIA H20",
+        "used_mib": 4,
+        "free_mib": 97619,
+        "utilization": 0
+      },
+      "elapsed": 52.620881020091474,
+      "gpu_h": 0.014616911394469854,
+      "released": true
+    }
+  }
+}
