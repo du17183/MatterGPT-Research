@@ -1,0 +1,15 @@
+{
+ "study":"Batch14", "purpose":"development_quality", "seeds":[14031,14047],
+ "arms":["A1","A2","A3","A1g"],"live":["A0","A1","A1g","A2","A3","A3m"],
+ "frozen_training_seed":9301,"samples":4000,"validation":256,
+ "width":128,"heads":4,"depth":4,"ff_mult":3,"batch":32,"updates":4800,
+ "lr":0.00055,"warmup":200,"min_lr_fraction":0.10,"weight_decay":0.01,
+ "clip":1.0,"train_ceiling_s":43200,"t_denoising":"uniform","source_p":0.022,
+ "main_steps":32,"steps_diagnostic":[8,16,32],"pilot_panel":"first 24 validation rows in training manifest order; six each, no B3",
+ "external":24,"proposals":6,"slots":3,"routing":"s0n6g1","I11":"wave48 auto",
+ "checkpoint_selection":"last only","energy":true,"gap_input":false,"actual_phase_input":false,
+ "control":"max total reasonable unique of A1 A1g A2, then rate, then arm name",
+ "candidate":"A3","ablation":"A3m same posterior, clocks and marginal probabilities, product draws",
+ "go":{"gain_unique":0.05,"rate_ratio":0.95,"positive_vs_A2_each_seed":true,"positive_vs_strong_each_seed":true,"ablation_positive_total":true,"guardrails":"reasonable, energy, gap, joint hits per 144 charged slots and mean finite within-pool distance >= control. unavailable fails. reported separately vs A0","zero_denominator":"no GO","formal":"unchanged six separate >10% tests not authorized here"},
+ "no_retry":true,"new_budget_if_stop":false
+}

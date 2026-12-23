@@ -1,0 +1,17 @@
+{
+ "date":"2026-12-14","stage":"dev","goal":"actual reasonable unique deliveries over all 48 compositions with 2 seeds",
+ "seeds":[14031,14047],"arms":["A0","A1g","A2","A3","A3m"],"control":["A1g","A2"],
+ "strong":"highest total unique, then rate, then arm name","reference_only":"A0",
+ "per_pool":[6,3],"steps":32,"max_slots":1440,"max_proposals":2880,"new_training":false,
+ "strata":{"representative":24,"binary_repeat":4,"complex_multi":4,"large":16},
+ "representative":"three random 2 binary + 4 ternary + 2 quaternary blocks without replacement, Batch14 eligibility, stratified reference",
+ "hard":"separate 24, sampled after representative: n>=16 and train mean edges for n >=60; binary n<=9; ternary or quaternary n<16 and mean multi-pairs for n>=12. No actual target graph input",
+ "ease":"representative n<=10 simple, n>10 medium; also report crosscutting proxy tags on full panel",
+ "calibration":"Batch14 A1g,A2 only; standardize historical unique counts (two seeds per composition) to 24/4/4/16; historical reference all 24. Stop if either projected count rounded up exceeds 274 or a stratum is absent. Estimand is the combined task, not reference alone.",
+ "shuffle":15877643,"rng_bootstrap":15777,"resamples":20000,
+ "gate":"A3 >= 1.05 * strong unique; A3 > each of strong,A2,A3m on each seed; rate >= 95% of strong; reasonable, unique, energy, gap, joint per charged slot and mean valid pair distance >= strong; missing fails. No GO by subgroup.",
+ "raw_noninferiority":"zero pp margin vs strong on raw_valid AND native_parse over all 576 proposals; no post-hoc margin",
+ "timing":"6 blocks * 2 seeds, W48 auto, run.start to last D4. failed pools charged. Summed clocks, no per-composition clock fabrication",
+ "cluster":"stratified paired composition bootstrap with seeds tied, also each separately. Throughput uses whole 8-composition blocks with seeds tied.",
+ "after_stop":"no Batch16, training, repairs or extensions; formal six separate >10% rules unchanged"
+}

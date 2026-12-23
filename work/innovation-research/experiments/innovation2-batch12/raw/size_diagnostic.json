@@ -1,0 +1,88 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "elapsed": 9.684569445002126,
+  "optimizer_steps": 0,
+  "run": {
+    "data": {
+      "train1k": {
+        "n": 1000,
+        "ESS": 2.0956080629781337,
+        "secondary_gt_001": 996,
+        "maximum": 0.6247466183329362,
+        "original_wins": 284,
+        "max_prompt_weight_delta": 0.0,
+        "mean_logZ": -777.1301661658374,
+        "mean_nll": 778.7176768622398,
+        "tokens": 439197
+      },
+      "train4k": {
+        "n": 4000,
+        "ESS": 2.1126775351030993,
+        "secondary_gt_001": 3982,
+        "maximum": 0.6207298771415797,
+        "original_wins": 1091,
+        "max_prompt_weight_delta": 0.0,
+        "mean_logZ": -778.4708574569204,
+        "mean_nll": 780.0364326403737,
+        "tokens": 1759389
+      },
+      "validation": {
+        "n": 256,
+        "ESS": 2.1529109319013404,
+        "secondary_gt_001": 256,
+        "maximum": 0.6086579571783198,
+        "original_wins": 80,
+        "max_prompt_weight_delta": 0.0,
+        "mean_logZ": -743.9242348982688,
+        "mean_nll": 745.4388270831356,
+        "tokens": 107709
+      }
+    },
+    "parameters": 51370496,
+    "weight_sha_pre_post": "49a9690c5f7b9a4fe915eef21381d615acd136ad53be9fb9e5c1e6a90932c632",
+    "wall_seconds": 9.160846382001182,
+    "peak_MB": 12237.13024,
+    "probe": {
+      "norm": 1867.0233154296875,
+      "max_grad_diff_E3": 0.0,
+      "M2": {
+        "cos": 0.9990338087081909,
+        "relative_l2": 0.04407956451177597
+      },
+      "hard": {
+        "cos": 0.9997108578681946,
+        "relative_l2": 0.024057332426309586
+      }
+    },
+    "parity": {
+      "E2": {
+        "value_error": 0.0,
+        "grad_error": 0.0
+      },
+      "E3": {
+        "value_error": 0.0,
+        "grad_error": 0.0
+      },
+      "E7": {
+        "value_error": 0.0,
+        "grad_error": 0.0
+      },
+      "E6": {
+        "value_error": 0.0,
+        "grad_error": 0.0
+      },
+      "E1": {
+        "value_error": 0.0,
+        "grad_error": 0.0
+      },
+      "A2": {
+        "value_error": 0.0,
+        "grad_error": 0.0
+      },
+      "A5": {
+        "value_error": 1.1368683772161603e-13,
+        "grad_error": 4.461708780212348e-15
+      }
+    }
+  }
+}

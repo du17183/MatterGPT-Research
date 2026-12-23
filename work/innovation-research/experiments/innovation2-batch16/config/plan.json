@@ -1,0 +1,14 @@
+{
+  "scope":"retrospective diagnosis only, P115 reference, P116 historical external check, C2 primary, C0 sensitivity, P111 historical D1-D4 verification",
+  "K":8,"R":3,"MMR_lambda_P111":0.5,"seeds":[9301,9302,9303],
+  "primary":"mean all-slot pair fingerprint distance per pool, equal-weight target then training seed",
+  "quality":"P0 absolute error <=0.35, valid and fingerprint. Preserve eligible priority and exact D4 fillers if insufficient. No proxy evaluation labels during selection.",
+  "controls":["A0 D1 fixed random","A1 D2","A2 D4","A3 D3","A4 MaxSum","A4E MaxSum + E3 count floor D4","A4C MaxCoverage + E3 floor then MaxSum","A5 prefix quality and E3 count dominance over D4 at each score cutoff then MaxSum","A6 hindsight only A4E feasible plus all four reference quality counts at least D4, maximize distance"],
+  "A5_status":"hypothesis for falsification, no presumption of algorithm novelty",
+  "oracles":"all, no loss of valid/unique (N), N plus P0 priority with same fallback (F), F plus fixed slot hit counts (A6), N plus fixed slot hit counts, F plus mean score and hit counts. Optimize distances, min distance and cluster coverage separately. Frontier mean P0 score vs mean distance and joint hits vs mean distance.",
+  "coverage":"frozen complete-link .20 cluster coverage, omit undefined denominator and report number. Also E3 coverage.",
+  "secondary":["mean per pool minimum pair distance","angle excluding absent pairs (diagnostic only)","valid","unique_ratio","eform_hit","gap_hit","joint","worst target joint across 9 slots","selection latency median of 7 runs per pool"],
+  "guards":"replicate historical 4 quality simultaneous lower bounds alpha=.05/8 >= -.02 vs D2, show same vs D4. E3 total must not decline. No formal test of new mechanisms.",
+  "stats":"20000 target block bootstrap all seeds together, rng 1152026. All new intervals descriptive.",
+  "decision":"STOP if standard enumeration spans primary objective or no independent useful mechanism. No change to existing formal requirements."
+}

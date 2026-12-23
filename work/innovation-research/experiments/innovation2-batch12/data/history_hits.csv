@@ -1,0 +1,995 @@
+path,line,topic,context
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,379,marginal,2. 全词表 LogSumExp。
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,380,marginal,3. 合法端点 LogSumExp。
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,400,marginal,- 不得近似计算全词表 LogSumExp。
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,407,marginal,- 全词表 LogSumExp。
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,408,marginal,- 合法端点 LogSumExp。
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,812,consistency,如果新增身份一致性损失：
+archive/project/experiments/P100_node_identity_reference_query/manifests/user_protocol.md,1352,marginal,5. 精确计算全词表LogSumExp。
+archive/project/experiments/P100_node_identity_reference_query/src/capture100.py,147,marginal,full_lse=vb.logsumexp(1)
+archive/project/experiments/P100_node_identity_reference_query/src/capture100.py,148,marginal,"A_lse=vleg.masked_fill(~dslot,-torch.inf).logsumexp(1)"
+archive/project/experiments/P100_node_identity_reference_query/src/capture100.py,156,marginal,"lm=direct.index_select(1,idd).masked_fill(~dslot[sample],-torch.inf).logsumexp(1)"
+archive/project/experiments/P100_node_identity_reference_query/src/capture100.py,158,marginal,"full_lse=(full_lse[sample],direct.logsumexp(1)),end_lse=(A_lse[sample],lm),"
+archive/project/experiments/P100_node_identity_reference_query/src/capture100.py,159,marginal,"mass=((A_lse-full_lse).exp()[sample],(lm-direct.logsumexp(1)).exp()),"
+archive/project/experiments/P100_node_identity_reference_query/src/capture100.py,205,marginal,"fused_full_lse=fu.logsumexp(1), legal=dslot,group_index=ix+i).items():"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,23,marginal,"return v-np.logaddexp.reduce(v,axis=1,keepdims=True)"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,60,marginal,"return q-np.logaddexp.reduce(q,axis=1,keepdims=True)"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,64,marginal,"return np.logaddexp(a_logits+np.log1p(-alpha),p_logits+np.log(alpha))"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,72,marginal,"log_keep=-np.logaddexp(0,signal)"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,73,marginal,"log_ptr=-np.logaddexp(0,-signal)"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,75,marginal,"mix=np.logaddexp(log_keep+p,log_ptr+ptr_log)"
+archive/project/experiments/P100_node_identity_reference_query/src/metrics100.py,76,marginal,"return mix-np.logaddexp.reduce(mix,axis=1,keepdims=True)"
+archive/project/experiments/P101_niam_free_generation_validation/src/generate101.py,115,marginal,"nodes = torch.logaddexp(keep.index_select(-1,model.node_ids),v.logsumexp(-1,keepdim=True)+F.logsigmoid(gate)+lp)"
+archive/project/experiments/P102_periodic_graph_identifiability_transformer/reports/P102_supervision_validity.md,14,augment,等价表示的拓扑秩与整数指数一致。原坐标基下轴支持可能变化。固定单位和图表的奇异谱是数值诊断。几何观测同时做协变变换后才可比较同一标签。最简元素组使严格元素一致的等价视图共用一个划分。不同多晶型仍可以是不同结构
+archive/project/experiments/P103_equivalence_rollout_transformer/README.md,1,augment,# P103 · SLICES 等价表示与自回归一致性
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1,augment,# P103：SLICES 等价表示感知与自回归生成一致性研究
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,77,augment,首先恢复 P14—P102 中与等价表示、数据增强、自回归生成相关的实验。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,380,augment,分析不同结构是否具有不同数量的等价表示。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,404,augment,# 五、P103-C：等价表示敏感性诊断
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,418,augment,对同一结构的多个等价序列：
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,444,consistency,## C2. 表示一致性
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,468,augment,对两个等价序列：
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,481,augment,如果两个等价序列在语义上处于不同生成阶段：
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,504,consistency,- 节点身份表示一致性。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,505,consistency,- 图表示一致性。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,576,marginal,## D2. Equivalence-Class Marginal Likelihood
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,580,marginal,**ECML：Equivalence-Class Marginal Likelihood**
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,609,marginal,- LogSumExp 数值稳定性。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,824,augment,# 八、P103-F：等价表示与 Rollout 的组合可能性
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,830,augment,| 方法 | 等价表示建模 | Rollout 建模 |
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,917,augment,结构等价表示和自回归稳定性。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1079,augment,5. 原始模型确实表现出等价表示敏感性。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1135,augment,## 表二：等价表示敏感性
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1137,consistency,| 模型 | 结构数 | 每结构视图数 | NLL均值 | 每结构NLL方差 | 表示一致性 |
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1180,augment,1. SLICES 中有哪些真正有效的等价序列变换？
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1184,augment,5. 原始 MatterGPT 对等价序列化顺序是否敏感？
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1191,augment,12. 等价表示建模是否独立于 C2？
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1196,augment,17. 等价表示和 Rollout-Aware 是否具有互补性？
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1301,augment,### 第二阶段：等价表示敏感性
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1307,consistency,5. 分析表示一致性。
+archive/project/experiments/P103_equivalence_rollout_transformer/manifests/user_protocol.md,1330,augment,1. 判断等价表示敏感性是否真实存在。
+archive/project/experiments/P103_equivalence_rollout_transformer/reports/P103_combination_feasibility.md,1,augment,# 等价表示 × Rollout 的组合可行性
+archive/project/experiments/P103_equivalence_rollout_transformer/reports/P103_equivalence_aware_algorithm_design.md,11,marginal,"有限观测轨道的目标是 −log∑ₛ∈V(G)exp Sθ(s,c)，用 logsumexp 防下溢。若 V 是完整目标轨道的子集，有限和是轨道概率下界，负对数给损失上界。各项权重 wₛ=softmax(Sθ)；有效视图数为 1/∑wₛ²。去重与相同 EOS 合同避免重复计概率；Token"
+archive/project/experiments/P103_equivalence_rollout_transformer/reports/P103_equivalence_sensitivity.md,17,consistency,| P93 模型 | 可绑同身份的多视图结构 | 可用面板 | 原序 NLL，跨三个训练 Seed 均值 | 组内方差 / 局部表示一致性 |
+archive/project/experiments/P103_equivalence_rollout_transformer/reports/P103_final_decision.md,19,consistency,| 模型 | 基础面板 | 原序 NLL / Token | 等价视图 NLL、方差或表示一致性 |
+archive/project/experiments/P103_equivalence_rollout_transformer/reports/P103_literature_review.md,40,balance,103 可用于与 P28 已有 FUDGE 对照。边界是推理期重权且依赖外部判别器，不自动产生正确续写标签。 [原文方法 §2 Bayes reweighting of prefixes](https://arxiv.org/html/2104.05218)
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/README.md,1,augment,# P104 · SLICES 等价表示感知训练
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/manifests/user_protocol.md,1,augment,# P104：等价表示感知 Transformer 小规模训练验证
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/manifests/user_protocol.md,22,augment,| REVA | 第二创新点候选：等价表示增强 |
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/manifests/user_protocol.md,536,consistency,不对未对齐的 Token 位置直接施加 KL 一致性损失。
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/manifests/user_protocol.md,662,marginal,6. LogSumExp 数值稳定性。
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/manifests/user_protocol.md,824,augment,# 十、P104-H：等价表示能力评价
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/reports/P104_ecml_feasibility.md,3,marginal,"取有证书、去重且含 EOS 的有限集合 V。令 a(s)=log pθ(s∣c)，对应有限集合质量 M=Σₛ∈V exp a(s)。用 logsumexp 求 log M，并用 wₛ=exp(a(s)−log M) 加权各序列梯度。记录有效视图数 1/Σw²，避免把“有限和”误当作多路线共同学习。固定 2, 3 个视图可计算，训练 Token 和需存放"
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/reports/P104_equivalence_invariance_results.md,1,augment,# P104-H · 固定测试折的等价表示
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/reports/P104_equivalence_invariance_results.md,14,marginal,"%。测试重排 NLL 差 -1.38488 nats/token，Seed 95% CI [-1.43335, -1.33641]。两视图 logsumexp 平均差 -0.9476 nats，区间 [-1.3654, -0.5299]。REVA 在两视图上重新分配概率。重排分数提高，原序分数下降，有限两视图质量也下降；这组实证无法确立整个结构等价类质量的"
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/reports/P104_final_decision.md,89,marginal,16. 有限已知集合的 logsumexp 可计算。以已知 q 作重要性估计可对质量无偏，负 log 后有偏，全轨道仍未知。
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/src/summarize104.py,38,marginal,"finite_log_mass=np.logaddexp(-x,-y),original_log_mass=-x,alt_log_mass=-y,tokens=n))"
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/src/write_results104.py,59,augment,"put(""equivalence_invariance_results"",f""""""# P104-H · 固定测试折的等价表示"
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/src/write_results104.py,65,marginal,"差 {d(a['mean'],5)} nats/token，Seed 95% CI {interval(a['ci95'],5)}。两视图 logsumexp 平均差 {d(pu['mean'],4)} nats，区间 {interval(pu['ci95'],4)}。REVA 在两视图上重新分配概率。重排分数提高，原序分数下降，有限两视图质量也下降；这组"
+archive/project/experiments/P104_equivalence_aware_transformer_pilot/src/write_results104.py,166,marginal,"""有限已知集合的 logsumexp 可计算。以已知 q 作重要性估计可对质量无偏，负 log 后有偏，全轨道仍未知。"","
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,3,marginal,# Equivalence-Class Marginal Likelihood: Mathematical Formulation and Estimation Feasibility
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,109,augment,2. 是否能够枚举足够多的合法等价序列？
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,321,augment,不同长度的等价序列必须保留各自真实长度。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,416,marginal,应称为 Finite-View Marginal Likelihood。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,494,marginal,\operatorname{LogSumExp}
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,944,marginal,3. Finite-View Marginal Likelihood。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1032,marginal,### G1. Marginal Likelihood Generative Models
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1035,marginal,- Marginalized Sequence Models。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1046,marginal,- Orbit Marginalization。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1071,marginal,- Molecular Graph Likelihood。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1072,marginal,- Molecular String Marginalization。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1102,marginal,- Monte Carlo Marginal Likelihood。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1204,marginal,- 是否可以使用小批量 LogSumExp。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1253,marginal,### 候选一：Finite-View Marginal Likelihood
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1354,marginal,8. 与已有 Marginal Likelihood 方法存在明确的任务机制差异。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1414,marginal,- CPU LogSumExp。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/manifests/user_protocol.md,1707,marginal,允许保留 Finite-View Marginal Likelihood 作为候选，但必须明确范围。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_algorithmic_novelty_assessment.md,14,marginal,"源码核对补充。P63 A5 调用 P62 两视图损失，τ=1 时每组返回 −logsumexp(−NLL₁,−NLL₂)+log 2。随后以批内有效 Token 总量作固定归一化。对两个不同合法且等长的视图，log 2 为参数无关常数，批归一化只加共同尺度，因而与 P105 的两视图有限求和具"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_ecml_optimization_analysis.md,5,marginal,略。它们的实际参数梯度还取决于各自的 ∇aᵢ，P105 旧档没有梯度，因此只测权重而不测真实训练梯度。CPU 解析梯度与有限差分一致，分块 logsumexp 与直接式稳定同值。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_ecml_optimization_analysis.md,9,marginal,直接把有限视图求和放进一个批次时，K 条真实序列都要经过模型。可用在线 logsumexp 聚合打分；若显存不足，用两遍法先稳定地算完整权重，再按冻结权重反传分块。第一遍、第二遍必须在同一参数、前缀、位置、条件、dropout/RNG 和模型状态下打分，期间不得更新。这样精确实现参数链式梯
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_ecml_related_work.md,35,marginal,**查重结论** 普通图的顺序边际化和自动同构修正、分子的有限 SMILES 概率求和、变分和重要性边际各有直接先例。当前以已知排列集合做 logsumexp 的实现还与 P63 完全对应。潜在独立贡献需要可审计的周期电压等价域完整性证明和高效估计器，并给出超出已有方法的产出证据。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_equivalence_class_definition.md,15,marginal,程序分别以 `logsumexp≤0` 验证历史有限质量；小型诊断的合成 p 与剩余背景质量组成 1，并用精确枚举证书给已知目标。两者都不提供 P104 真实模型的完整 E2 概率。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_finite_view_probability_mass.md,5,marginal,均来自完整 log p=−NLL(s)。对相同视图求 logsumexp；Z / K 是不同的量。每组独立配对，再在固定结构下对三训练 Seed 等权。与 P104 已报告的平均 log mass 差一致。
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/reports/P105_reva_vs_ecml_mathematics.md,12,augment,对只看见的 A，最小化 L_F 等于提高 Z_A。对于完整 E₂ 目标，在所有等价序列可枚举时才有 L_F=L_ECML。给定同样已观测 pᵢ，可将未观察的其余概率在类内外重新分配，得到不同甚至反向的完整 Z 变化。没有 q 或遗漏质量上界不能辨别。自由解码还取决于逐步 C2 掩码、温
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,6,marginal,from scipy.special import logsumexp
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,27,marginal,lnorm=ll-logsumexp(ll)
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,34,marginal,"lsum=logsumexp(c+lw[:,None],axis=0)"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,35,marginal,"lvar=logsumexp(c+2*lw[:,None],axis=0)"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,52,marginal,q[g]=.15+.70*np.exp(logits-logsumexp(logits))
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,86,marginal,"logs=logsumexp(weights,axis=1)-math.log(k)"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,87,marginal,"ess=np.exp(2*logsumexp(weights,axis=1)-logsumexp(2*weights,axis=1))"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,155,marginal,priority=np.exp(struct_logits-logsumexp(struct_logits))
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,181,marginal,# Verify plain and chunked logsumexp and eight-dimensional analytic gradients.
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,183,marginal,w=np.exp(l-logsumexp(l))
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,184,marginal,"assert abs(float(np.logaddexp(logsumexp(l[:4]),logsumexp(l[4:])))-float(logsumexp(l)))<1e-12"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/is105.py,187,marginal,num=-(logsumexp(l+eps*e)-logsumexp(l-eps*e))/(2*eps)
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/literature105.py,33,marginal,"**查重结论** 普通图的顺序边际化和自动同构修正、分子的有限 SMILES 概率求和、变分和重要性边际各有直接先例。当前以已知排列集合做 logsumexp 的实现还与 P63 完全对应。潜在独立贡献需要可审计的周期电压等价域完整性证明和高效估计器，并给出超出已有方法的产出证据。"","
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/mass105.py,8,marginal,"from scipy.special import logsumexp, xlogy"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/mass105.py,32,marginal,z=float(logsumexp(ll))
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/mass105.py,56,marginal,"z=[float(logsumexp([float(r[""log_probability""]) for r in x[:k]])) for x in pool]"
+archive/project/experiments/P105_equivalence_class_marginal_likelihood/src/mass105.py,93,marginal,"log_arithmetic_mean_Z=float(logsumexp([v[""log_Z""] for v in vals])-math.log(n)),"
+archive/project/experiments/P106_second_innovation_large_scale_search/manifests/user_protocol.md,159,augment,- P103 等价表示与 Rollout。
+archive/project/experiments/P106_second_innovation_large_scale_search/manifests/user_protocol.md,621,balance,- Data Reweighting。
+archive/project/experiments/P106_second_innovation_large_scale_search/manifests/user_protocol.md,1326,augment,| 等价表示 | | | | |
+archive/project/experiments/P106_second_innovation_large_scale_search/reports/P106_algorithm_candidate_catalog.md,25,balance,iv.org/abs/2305.13971 | P73 仍有窗口不可达，P104 C2 后剩余主要 P96/属性 | C2可作共同支持，完整概率重权影响采样分布 | 理论避免偏向低完成概率的分支；暂无证据会改善可用唯一或属性 |
+archive/project/experiments/P106_second_innovation_large_scale_search/reports/P106_algorithm_candidate_catalog.md,78,balance,- **planning_cost** ~3e6 Token/臂；需样本重加权
+archive/project/experiments/P106_second_innovation_large_scale_search/reports/P106_algorithm_candidate_catalog.md,145,balance,- **implementation** 小幅训练倾斜分数或附加重加权
+archive/project/experiments/P106_second_innovation_large_scale_search/reports/P106_historical_experiment_matrix.md,12,augment,"| 等价表示 | P20/P29/P62–67/P103–105 | P104 REVA 重排 NLL 3.22262→1.83774 nats/token，等价视图方差 −81.02%；P105 2,856 已"
+archive/project/experiments/P106_second_innovation_large_scale_search/reports/P106_literature_review.md,111,balance,Grammar-Aligned Decoding](https://arxiv.org/abs/2405.21047v4) | 以未来可完成概率重权、借先前样本逐步估计；ASAp | 代码生成和结构 NLP 的条件概率语义与样本似然比较 | 整体条件分布与 C2 逐步 mask 不同；无可验证几何质量收益 |
+archive/project/experiments/P106_second_innovation_large_scale_search/reports/P106_stopped_research_registry.md,10,marginal,目标重叠。真实全 E2 提议覆盖未认证 | 支持证明、可承担方差、中间几何身份和端点增量要同时出现 | 增视图、换一致性权重、重复同一有限 logsumexp |
+archive/project/experiments/P108_b2_grouped_prefix_drift/manifests/user_protocol.md,25,augment,| REVA | 等价序列增强 | STOP |
+archive/project/experiments/P108_b2_grouped_prefix_drift/manifests/user_protocol.md,591,augment,如果发现最合理的 Group 已经可以通过普通的等价序列增强解决：
+archive/project/experiments/P108_b2_grouped_prefix_drift/manifests/user_protocol.md,1213,consistency,15. Grouped Prefix Drift 是否有独立于普通一致性正则的数学机制？
+archive/project/experiments/P108_b2_grouped_prefix_drift/reports/P108_final_decision.md,3,consistency,S，真实 GPU 上线验收待授权。Grouped Prefix Drift 的 P109 训练准入 BLOCKED。** SSDC 作为独立一致性损失停止申报。CGDR 缺可靠的条件后继分布。PDTR 延续 P106 C11，现有证据不足以证明比分组之外的普通 KL 或早停更好。compute-2 实际 **0 GPU·h**。
+archive/project/experiments/P108_b2_grouped_prefix_drift/reports/P108_grouped_prefix_drift_formulation.md,25,consistency,。** $\sum_g w_g J_g$，在结构状态、属性与角色认证后分层。权重例如结构均匀再组均匀；若实际全组同样权重，这是普通支持对齐的一致性正则。跨组护栏须对同作用域内已认证不同条件/结构的预测变化分别比较。
+archive/project/experiments/P108_b2_grouped_prefix_drift/reports/P108_novelty_audit.md,7,consistency,| 普通增强一致性、R-Drop / UDA | 同组同支持时 SSDC 是用认证边序样本选择的标准一致性。两视图就是 JS，和不同常见 KL 权重可有数值差，不构成机制独立 | SSDC 只保留为数据与诊断协议 |
+archive/project/experiments/P108_b2_grouped_prefix_drift/reports/P108_related_work.md,5,consistency,1. **配对一致性。** R-Drop 对同例双 dropout 输出做对称 KL，UDA 对原样本与有标签保持假设的增广样本做预测一致性。SSDC 换为等价边序前缀与合法事件传输，其广义 JS 仍是既有一致性泛函。Mean Teache
+archive/project/experiments/P109_frozen_same_state_prediction/reports/P109_Drift_Analysis.md,34,augment,**A–A/A–B/N 的自由完成终点未核查。** 本轮结构样本来自已经存在的合法等价表示，教师强制只读取下一词预测。作为背景，同 checkpoint 的 P104 历史 C2 自由生成有 255/300 合理 CIF，ALIGNN 代理联合产出 121/300，P0 代理联合产出 49
+archive/project/experiments/P109_frozen_same_state_prediction/reports/P109_GO_STOP_Decision.md,13,augment,较大的预干预 JS 是否预测更差而不是同样有效的另一表示。只有出现可信端点关系，才讨论可对照的训练目标。即使那时也需对照普通 JS/KL 和边序增强。B2 是独立工程验收。
+archive/project/experiments/P109_frozen_same_state_prediction/src/analyze_pairs.py,5,marginal,from scipy.special import logsumexp
+archive/project/experiments/P109_frozen_same_state_prediction/src/analyze_pairs.py,14,marginal,"logp,logq=z-logsumexp(z),w-logsumexp(w)"
+archive/project/experiments/P109_frozen_same_state_prediction/src/analyze_pairs.py,16,marginal,"m=np.logaddexp(logp,logq)-np.log(2)"
+archive/project/experiments/P109_frozen_same_state_prediction/src/analyze_pairs.py,67,marginal,"result[f""{arm}_legal_mass""]=float(np.exp(logsumexp(x[j,support])-logsumexp(x[j])))"
+archive/project/experiments/P109_frozen_same_state_prediction/src/context_readout.py,5,marginal,from scipy.special import logsumexp
+archive/project/experiments/P109_frozen_same_state_prediction/src/context_readout.py,28,marginal,"prob=np.exp(scores-logsumexp(scores,axis=1)[:,None])"
+archive/project/experiments/P109_frozen_same_state_prediction/src/science_report.py,93,augment,**A–A/A–B/N 的自由完成终点未核查。** 本轮结构样本来自已经存在的合法等价表示，教师强制只读取下一词预测。作为背景，同 checkpoint 的 P104 历史 C2 自由生成有 {context['reasonable_cif']}/{context['requests']}
+archive/project/experiments/P109_frozen_same_state_prediction/src/science_report.py,120,augment,较大的预干预 JS 是否预测更差而不是同样有效的另一表示。只有出现可信端点关系，才讨论可对照的训练目标。即使那时也需对照普通 JS/KL 和边序增强。B2 是独立工程验收。
+archive/project/experiments/P110_paired_free_completion/src/non_eos.py,1,augment,"""""""Non-EOS history audit and fresh exact edge permutations, excluding each future from model input."""""""
+archive/project/experiments/P110_paired_free_completion/src/non_eos.py,108,augment,"source=""new P110 exact prefix-only complete-edge permutation""))"
+archive/project/experiments/P112_algorithm_combination_reva_audit/manifests/user_protocol.md,22,augment,- 验证 REVA 是否能够改善模型的等价序列鲁棒性和最终生成质量。
+archive/project/experiments/P112_algorithm_combination_reva_audit/manifests/user_protocol.md,127,augment,寻找全部 REVA、随机等价视图增强、等价序列扩增相关实验。
+archive/project/experiments/P112_algorithm_combination_reva_audit/manifests/user_protocol.md,275,augment,**随机等价视图增强是否能够让自回归材料生成模型更好地学习结构等价序列，并最终改善自由生成质量？**
+archive/project/experiments/P112_algorithm_combination_reva_audit/manifests/user_protocol.md,751,augment,4. REVA 是否真正改善了等价序列的泛化，而不只是降低 Teacher Forcing NLL？
+archive/project/experiments/P112_algorithm_combination_reva_audit/reports/P112_Literature_Novelty_Audit.md,3,marginal,mar-constrained decoding、random permutation/equivalent view、invariant graph likelihood、quality/fairness max-min diversification。没有在这一有限检索中找到独立的 SLICES 条件覆盖预算算法对照；这一检索结果不能支持首创声明。
+archive/project/experiments/P119_thesis_evidence_consolidation/P119_Novelty_Boundary.md,3,balance,缀，用已完成边覆盖控制结束时机。可复核价值来自不改权重的配对收益、可实现状态公式、历史组件对照和跨条件验证。通用约束解码、可学习指针、合法词重加权属已有机制。早期 PGCD/M1 的覆盖下界是本项目内先例，论文需交代继承与增补（P15 Source Audit）。C2 是约束解码而非训练出更准的无约束模型。
+archive/project/experiments/P119_thesis_evidence_consolidation/src/consolidate119.py,191,balance,缀，用已完成边覆盖控制结束时机。可复核价值来自不改权重的配对收益、可实现状态公式、历史组件对照和跨条件验证。通用约束解码、可学习指针、合法词重加权属已有机制。早期 PGCD/M1 的覆盖下界是本项目内先例，论文需交代继承与增补（P15 Source Audit）。C2 是约束解码而非训练出更准的无约束模型。
+archive/project/experiments/P120_periodic_geometry_feasibility/manifests/user_protocol.md,617,consistency,不能让循环一致性损失成为模型唯一目标。
+archive/project/experiments/P120_periodic_geometry_feasibility/manifests/user_protocol.md,853,augment,- 不同晶胞等价表示。
+archive/project/experiments/P121_periodic_geometry_pilots/attempt_001/src/a121.py,72,marginal,"loss=-torch.logsumexp(lp+v[:,:2].log_softmax(-1),dim=1).mean()"
+archive/project/experiments/P121_periodic_geometry_pilots/attempt_001/src/structure121.py,135,marginal,"soft_loss=float(np.logaddexp(0,(distances*c-3.)/.25).mean())))"
+archive/project/experiments/P121_periodic_geometry_pilots/src/a121.py,72,marginal,"loss=-torch.logsumexp(lp+v[:,:2].log_softmax(-1),dim=1).mean()"
+archive/project/experiments/P121_periodic_geometry_pilots/src/structure121.py,135,marginal,"soft_loss=float(np.logaddexp(0,(distances*c-3.)/.25).mean())))"
+archive/project/experiments/P122_20_algorithm_discovery/I01_residual_geometry_transformer/Historical_Audit.md,12,consistency,P103_equivalence_rollout_transformer/reports/P103_final_decision.md) 的表示一致性证据不当成连续几何收益。
+archive/project/experiments/P122_20_algorithm_discovery/I01_residual_geometry_transformer/manifests/user_protocol.md,621,augment,- 同一周期商图的等价序列化形式泄漏。
+archive/project/experiments/P123_periodic_multi_edge_audit/P123_Optional_I02B_Protocol.md,7,augment,1. 保持 P10 完整整数标签。通过冻结的 P6 原生弧回执复现树电压 k。固定相同 F/H 后对原点、atom permutation、整数节点重包、非正交换基及反向验证物理向量。跨不稳定晶胞规约失败取安全回退。
+archive/project/experiments/P128_P133_remaining_algorithm_discovery/I14/Algorithm_Design.md,3,consistency,先核实同一 F/H 导出的 C[(DF+T)H]=(CT)H 恒等式。对独立反对称逐边头才加入最多四个固定基环的非恒等一致性损失，比较仅主目标、边头、边头加闭环。恢复原生镜像数量。
+archive/project/experiments/P128_P133_remaining_algorithm_discovery/src/cards.py,54,consistency,"""先核实同一 F/H 导出的 C[(DF+T)H]=(CT)H 恒等式。对独立反对称逐边头才加入最多四个固定基环的非恒等一致性损失，比较仅主目标、边头、边头加闭环。恢复原生镜像数量。"","
+archive/project/experiments/P135_P140_d4_algorithm_enhancement/P138_Event_Protocol.md,3,balance,2026-12-02。P69 已试部分图相似和条件周期标签重加权，只有 27 对、覆盖不够。本轮的新因子采用已提交周期 edge 的节点星、平行边闭环和三角环的整数绕行 gcd，周期规范、节点编号和边顺序不进入风险特征。共享基线为普通 token 多集复现，同一完
+archive/project/experiments/P135_P140_d4_algorithm_enhancement/D405_multiview_representation/Historical_Audit.md,3,augment,旧 E3、等价序列与几何观察提供标签。新方向用周期不变量构成多视图，按同一可行域验收。
+archive/project/experiments/P135_P140_d4_algorithm_enhancement/src/report_final.py,29,augment,"405:([71,104,111],""旧 E3、等价序列与几何观察提供标签。新方向用周期不变量构成多视图，按同一可行域验收""),"
+archive/project/experiments/P135_P140_d4_algorithm_enhancement/src/views.py,115,marginal,"v=w*(np.logaddexp(0,log)-y*log)"
+archive/project/experiments/P135_P140_d4_algorithm_enhancement/src/views.py,187,balance,"wall_s=perf_counter()-start,training=""CPU class-balanced ridge logistic""))"
+archive/project/experiments/P141_P145_transformer_property_learning/manifests/user_protocol.md,276,augment,不能将同一个候选或同一结构的等价序列重复当作独立训练样本。
+archive/project/experiments/P141_P145_transformer_property_learning/manifests/user_protocol.md,834,augment,如果部分标签存在多个等价表示，需要：
+archive/project/experiments/P146_mattergpt_learning_capacity_diagnosis/P146_Small_Sample_Learning_Report.md,38,augment,池独立于续训的验证 NLL 同时下降。将此判定限于序列建模。记忆实验先给组成与首边端点前缀，模型自由完成其余序列。整序列精确复现是严格判据，等价表示可能被计入差异。大量序列上的 token 准确率与完整自由完成分别报告。移除条件只归零 property projection，保留类型 token 与长度，单独报告任何输入偏移效应。小样本对照不用于
+archive/project/experiments/P146_mattergpt_learning_capacity_diagnosis/src/report146.py,126,augment,池独立于续训的验证 NLL 同时下降。将此判定限于序列建模。记忆实验先给组成与首边端点前缀，模型自由完成其余序列。整序列精确复现是严格判据，等价表示可能被计入差异。大量序列上的 token 准确率与完整自由完成分别报告。移除条件只归零 property projection，保留类型 token 与长度，单独报告任何输入偏移效应。小样本对照不用于
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/manifests/user_protocol.md,625,augment,允许恢复规范化等价序列，但必须证明周期图等价。
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/manifests/user_protocol.md,739,augment,如需比较生成似然，应使用相同结构或统一编码单位下的可比指标，并说明等价序列概率处理方式。
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/manifests/user_protocol.md,1779,augment,- 随机等价序列训练。
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/src/mathgates153.py,9,marginal,from scipy.special import logsumexp
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/src/mathgates153.py,114,marginal,"log=sum(float(params[j,seq[j]]-logsumexp(params[j,supports[j]])) for j in range(pidx,len(seq)))"
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/src/mathgates153.py,117,marginal,"part=np.array([float(logsumexp([r[""log_likelihood_conditioned_prefix""] for r in paths if r[""terminal""]==i])) for i in range(2)])"
+archive/project/experiments/P147_P153_next_generation_algorithm_discovery/src/mathgates153.py,118,marginal,probs=np.exp(part-logsumexp(part))
+archive/project/experiments/P159_periodic_event_transformer_confirmation/manifests/user_protocol.md,1268,augment,同一结构的等价序列。
+archive/project/experiments/P160_P166_graph_algorithm_discovery/manifests/user_protocol.md,88,augment,| P109–P110 | 边序敏感性、等价序列 | 普通边序扰动 |
+archive/project/experiments/P160_P166_graph_algorithm_discovery/manifests/user_protocol.md,639,augment,使用真实周期图构造多种合法等价序列。
+archive/project/experiments/P167_P173_computer_science_repositioning/P173_All_Research_Directions.md,12,marginal,| S01 | 周期图等价类边缘似然 | 有限精确例的局部 vs 全局条件化图质量 TV 平均 0.313。 | STOP |
+archive/project/experiments/P167_P173_computer_science_repositioning/P173_Candidate_Problem_Definitions.md,12,marginal,| S01 | 周期图等价类边缘似然 | 有限精确例的局部 vs 全局条件化图质量 TV 平均 0.313。 | STOP |
+archive/project/experiments/P167_P173_computer_science_repositioning/P173_Claim_Evidence_Matrix.md,7,marginal,| 图概率 | 有限图上局部约束和全局条件分布不同，真实全 E2 未获得 | [P170_Exact_Marginalization_Results.csv](@PROJECT_ROOT@/experiments/P167_P173_computer_science_repositioning/P170_structur
+archive/project/experiments/P167_P173_computer_science_repositioning/P173_GO_STOP_Decision.md,14,marginal,| S01 | 周期图等价类边缘似然 | 有限精确例的局部 vs 全局条件化图质量 TV 平均 0.313。 | STOP |
+archive/project/experiments/P167_P173_computer_science_repositioning/P167_historical_research_map/P167_Historical_Research_Map.md,7,augment,、P102–P105、P147–P159S | 图事件、局部序列化、REVA 与 PEAR 无损编码 | 周期事件换名，普通 BPE 或批量边序增强 | 同计算有效性以 P159-S 终章为准 |
+archive/project/experiments/P167_P173_computer_science_repositioning/P171_candidate_cpu_prototypes/P171_Theoretical_Upper_Bounds.md,12,marginal,| S01 | 完整结构边缘似然 | 未知 | 有限枚举可达，真实全支撑不可辨 |
+archive/project/experiments/P167_P173_computer_science_repositioning/P173_final_innovation_decision/P173_Research_Questions.md,12,marginal,| S01 | 周期图等价类边缘似然 | 有限精确例的局部 vs 全局条件化图质量 TV 平均 0.313。 | STOP |
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,287,augment,6. 周期图的等价表示是否导致可测量的结构级概率偏差？
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,859,augment,**如何在模型训练和推理时，正确处理周期图的多种等价序列化表示，以及它们对结构级概率分布的影响？**
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,873,augment,- 普通随机边序增强。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,881,marginal,## 方向 S01：周期图等价类边缘似然训练
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,885,marginal,Equivalence-Class Marginal Likelihood Training。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,905,augment,等价序列的数量可能很大。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,912,augment,- 有界等价序列采样。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,928,marginal,- 近似图级边缘似然。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,929,marginal,- 精确小图边缘似然 Oracle。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,944,augment,- 该偏差是否与等价序列数量相关。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,945,marginal,- 边缘似然是否能改善结构级分布。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,955,augment,- 等价序列重复率。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,1097,marginal,- S01 边缘似然模型。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,1145,marginal,- P170_Exact_Marginalization_Results.csv
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,1437,marginal,- Equivalence-class Marginalization。
+archive/project/experiments/P167_P173_computer_science_repositioning/manifests/user_protocol.md,1595,marginal,9. 图级边缘似然是否具有计算可行性？
+archive/project/experiments/P167_P173_computer_science_repositioning/src/probability173.py,92,marginal,"table(S/""P170_Exact_Marginalization_Results.csv"",rows)"
+archive/project/experiments/P167_P173_computer_science_repositioning/src/readout173.py,27,augment,"、P102–P105、P147–P159S"",""图事件、局部序列化、REVA 与 PEAR 无损编码"",""周期事件换名，普通 BPE 或批量边序增强"",""同计算有效性以 P159-S 终章为准""),"
+archive/project/experiments/P167_P173_computer_science_repositioning/src/readout173.py,133,marginal,"""S01"":(""周期图等价类边缘似然"",""STOP"",""有限精确例的局部 vs 全局条件化图质量 TV 平均 0.313。"","
+archive/project/experiments/P167_P173_computer_science_repositioning/src/readout173.py,292,marginal,"(""S01"",""完整结构边缘似然"",""未知"",""有限枚举可达，真实全支撑不可辨""),"
+archive/project/experiments/P167_P173_computer_science_repositioning/src/readout173.py,337,marginal,"(""图概率"",""有限图上局部约束和全局条件分布不同，真实全 E2 未获得"",link(S/""P170_Exact_Marginalization_Results.csv""),""不能从小图 TV 推断真实偏差大小""),"
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P179_Ablation_Results.md,20,balance,若条件终态概率是 h(z)，精确逐步条件化需按 h(x_(t−1))/h(x_t) 对基础反向重加权。有限真值下 h-transform 恢复到直接终端条件分布，最大 TV 6.31e-16。仅逐步删不可完成前驱再归一化产生 TV 0.064–0.137，取终端 MAP 的 TV 为 0.833–0
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P179_Discrete_Diffusion_Formulation.md,15,augment,同元素重新编号和全节点合法重编号在当前原型回读均验证。规范化、节点置换增强、集合网络、Graph Transformer 的训练对比均 NOT_RUN。固定标签嵌入是 D0/D1 强对照。任意整数嵌入避免 OOV 但不保证 equivariance；周期绕行在正确的可见森林
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P179_Discrete_Diffusion_Formulation.md,46,balance,若条件终态概率是 h(z)，精确逐步条件化需按 h(x_(t−1))/h(x_t) 对基础反向重加权。有限真值下 h-transform 恢复到直接终端条件分布，最大 TV 6.31e-16。仅逐步删不可完成前驱再归一化产生 TV 0.064–0.137，取终端 MAP 的 TV 为 0.833–0
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P179_Literature_Novelty_Audit.md,9,marginal,rbing and structured transition matrices | learn clean categories and marginalize the closed-form categorical posterior | no periodic graph constraints | CIFAR-10/text likelihood a
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P174_literature_and_research_gap/Literature_Review.md,9,marginal,rbing and structured transition matrices | learn clean categories and marginalize the closed-form categorical posterior | no periodic graph constraints | CIFAR-10/text likelihood a
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P174_literature_and_research_gap/P174_Literature_Review.md,9,marginal,rbing and structured transition matrices | learn clean categories and marginalize the closed-form categorical posterior | no periodic graph constraints | CIFAR-10/text likelihood a
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P176_discrete_diffusion_and_projection/P176_CPU_Pilot_Results.md,36,balance,若条件终态概率是 h(z)，精确逐步条件化需按 h(x_(t−1))/h(x_t) 对基础反向重加权。有限真值下 h-transform 恢复到直接终端条件分布，最大 TV 6.31e-16。仅逐步删不可完成前驱再归一化产生 TV 0.064–0.137，取终端 MAP 的 TV 为 0.833–0
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P176_discrete_diffusion_and_projection/P176_Gain_Graph_Representation.md,15,augment,同元素重新编号和全节点合法重编号在当前原型回读均验证。规范化、节点置换增强、集合网络、Graph Transformer 的训练对比均 NOT_RUN。固定标签嵌入是 D0/D1 强对照。任意整数嵌入避免 OOV 但不保证 equivariance；周期绕行在正确的可见森林
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P176_discrete_diffusion_and_projection/P176_Projection_Correctness.md,20,balance,若条件终态概率是 h(z)，精确逐步条件化需按 h(x_(t−1))/h(x_t) 对基础反向重加权。有限真值下 h-transform 恢复到直接终端条件分布，最大 TV 6.31e-16。仅逐步删不可完成前驱再归一化产生 TV 0.064–0.137，取终端 MAP 的 TV 为 0.833–0
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/P177_model_training/P177_Model_Architecture.md,15,augment,同元素重新编号和全节点合法重编号在当前原型回读均验证。规范化、节点置换增强、集合网络、Graph Transformer 的训练对比均 NOT_RUN。固定标签嵌入是 D0/D1 强对照。任意整数嵌入避免 OOV 但不保证 equivariance；周期绕行在正确的可见森林
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/manifests/user_protocol.md,97,marginal,| S01 | 周期图等价类边缘似然 |
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/manifests/user_protocol.md,459,augment,同一周期图的等价表示不能跨训练和测试集合。
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/manifests/user_protocol.md,617,augment,- 同元素节点置换增强。
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/manifests/user_protocol.md,1461,augment,4. 普通随机边序增强。
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/manifests/user_protocol.md,1462,augment,5. 普通节点置换增强。
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/src/lit179.py,4,marginal,"rbing and structured transition matrices"",""learn clean categories and marginalize the closed-form categorical posterior"","
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/src/narrative179.py,71,augment,同元素重新编号和全节点合法重编号在当前原型回读均验证。规范化、节点置换增强、集合网络、Graph Transformer 的训练对比均 NOT_RUN。固定标签嵌入是 D0/D1 强对照。任意整数嵌入避免 OOV 但不保证 equivariance；周期绕行在正确的可见森林
+archive/project/experiments/P174_P179_periodic_gain_graph_diffusion/src/narrative179.py,103,balance,若条件终态概率是 h(z)，精确逐步条件化需按 h(x_(t−1))/h(x_t) 对基础反向重加权。有限真值下 h-transform 恢复到直接终端条件分布，最大 TV {max(x['final_conditioned_TV'] for x in metrics):.2e}。仅逐步删不可完成前
+archive/project/experiments/P180_P184_gauge_feasible_discrete_diffusion/user_protocol.md,296,marginal,- 精确图级似然。
+archive/project/experiments/P185_P189_periodic_multiedge_diffusion/P189_Dynamic_Programming_Proof.md,3,marginal,"F(0,r>0)=0。按第 j 项是否出现，两个不交类给出 F(j,r)=F(j−1,r)+w_j F(j−1,r−1)。log 空间采用 logaddexp。固定 r 分区 O(Mr)，训练代码为统一计算所有数量分区的 O(M²) 实现，M=27。反向抽样给第 j 项的包含概率 w_j F(j−1,r−1)/F(j,r)。乘积 telescoping 到"
+archive/project/experiments/P185_P189_periodic_multiedge_diffusion/src/pmd189.py,55,marginal,"prev=torch.cat([prev[...,:1],torch.logaddexp(exclude,include)],dim=-1)"
+archive/project/experiments/P185_P189_periodic_multiedge_diffusion/src/sample189.py,39,marginal,# Disclosing a subset of the group means marginalizing full completion by sampling it first.
+archive/project/experiments/P185_P189_periodic_multiedge_diffusion/src/test189.py,63,marginal,ref=q.logsumexp(0)
+archive/project/experiments/P19_legal_endpoint_loss/reports/P19_loss_derivation.md,37,marginal,损失使用 logsumexp 等价的交叉熵实现，等权差分由独立测试验证。 [目标代码](../src/objectives.py) · [梯度与数值测试](../src/test_objectives.py) · [原生模型](
+archive/project/experiments/P19_legal_endpoint_loss/src/head_pilot.py,121,marginal,"p_legal=torch.logsumexp(lp.index_select(-1,IDS).masked_fill(~bounds[None],float(""-inf"")),dim=-1).exp()"
+archive/project/experiments/P19_legal_endpoint_loss/src/objectives.py,26,marginal,"return torch.logsumexp((logits-q).masked_fill(~allowed,float(""-inf"")),dim=-1)"
+archive/project/experiments/P19_legal_endpoint_loss/src/objectives.py,39,marginal,"return torch.logsumexp(masked,dim=-1)"
+archive/project/experiments/P19_legal_endpoint_loss/src/test_objectives.py,15,marginal,"logm=torch.logsumexp(z.masked_fill(~allowed,float(""-inf"")),dim=1)-torch.logsumexp(z,dim=1)"
+archive/project/experiments/P200_P205_downstream_aware_composition_generation/P205_final_decision/P205_GO_STOP_Decision.md,8,balance,- P202 数据扩张、P203 成功率预测/重加权/前缀引导、P204 新训练 Seed 验证的状态均为 **NOT_RUN**。没有 V 的 AUC 或同预算 DCSG 生成结果可供裁决。
+archive/project/experiments/P200_P205_downstream_aware_composition_generation/P205_final_decision/P205_Literature_Novelty_Audit.md,12,balance,性及价值 | FUDGE 从部分序列预测未来属性，通过  Bayes 修正基座采样。RAD 用可缓存的单向奖励模型对生成 Token 的概率重加权。NeuroLogic A*esque 使用前瞻启发式搜索 | 每个 Token 利用未来结果或将价值加到 logits 上已有直接先例。必须比较使用同监督的 FUDGE/RAD 型基准、完整组成后排
+archive/project/experiments/P200_P205_downstream_aware_composition_generation/P205_final_decision/P205_Optional_Formal_Confirmation_Protocol.md,20,balance,"4. 完整组成候选重加权与排序使用同一未筛选池。前缀监督只允许用基准后续采样产生多条合法完整组成，而且每条都对固定下游预算进行真实评估。如果目标为 `p(c|y) V(c,y)^β`，一个精确步进条件分解需要 `H(s,a)"
+archive/project/experiments/P200_P205_downstream_aware_composition_generation/src/deliver205.py,267,balance,"P203:(""P203_Success_Prediction_Results.csv"",""P203_Composition_Reweighting.csv"",""P203_Search_Baseline_Comparison.csv""),"
+archive/project/experiments/P200_P205_downstream_aware_composition_generation/src/deliver205.py,270,balance,"tor_Results.csv"",""P205_Probability_Calibration.csv"",""P205_Composition_Reweighting_Results.csv"","
+archive/project/experiments/P200_P205_downstream_aware_composition_generation/src/deliver205.py,317,balance,- P202 数据扩张、P203 成功率预测/重加权/前缀引导、P204 新训练 Seed 验证的状态均为 **NOT_RUN**。没有 V 的 AUC 或同预算 DCSG 生成结果可供裁决。
+archive/project/experiments/P206_P210_downstream_distribution_guidance/data/prereg.md,5,marginal,"le. Fit log magnitudes for signed continuous raw readout branches and marginalize into the raw legacy window, without changing legacy decisions. For V3 independent model constrain"
+archive/project/experiments/P206_P210_downstream_distribution_guidance/models/history/training_source.py,240,marginal,"avg[""nll""]=-np.logaddexp(-d0,-d1)+np.log(2)"
+archive/project/experiments/P206_P210_downstream_distribution_guidance/reports/P210_Claim_Evidence_Matrix.md,7,balance,| 联合分布重加权可以在同一冻结系统上真实比较 | 已直接核查 · [P208](P208_Independent_Mechanism_Analysis.md) | 16 目标和同提议，等时预算仅组件计费重放，非训练
+archive/project/experiments/P206_P210_downstream_distribution_guidance/reports/P210_Literature_Novelty_Audit.md,11,balance,| 价值与概率重加权 | FUDGE 的未来判别器用部分序列预测属性并修正下一个 Token 概率。RAD 按单向奖励模型调节解码。Reward-weighted Regression 用回报加权更新策略。分布强化学习建
+archive/project/experiments/P206_P210_downstream_distribution_guidance/src/report210.py,208,balance,| 联合分布重加权可以在同一冻结系统上真实比较 | 已直接核查 · [P208](P208_Independent_Mechanism_Analysis.md) | 16 目标和同提议，等时预算仅组件计费重放，非训练
+archive/project/experiments/P206_P210_downstream_distribution_guidance/src/train207.py,241,marginal,"avg[""nll""][good]=-np.logaddexp(-d0[good],-d1[good])+np.log(2)"
+archive/project/experiments/P21_condition_curriculum/src/inference.py,89,marginal,"mid=torch.logaddexp(logs,logs[0])-math.log(2)"
+archive/project/experiments/P21_condition_curriculum/src/verify.py,8,marginal,from scipy.special import logsumexp
+archive/project/experiments/P21_condition_curriculum/src/verify.py,47,marginal,"actual=(logsumexp(z,axis=-1)-z[np.arange(length),gold]).mean()"
+archive/project/experiments/P220_P224_thesis_convergence/P220_Build_Matrix.py,124,balance,"add(""X04"",""DCSG"",""组成重加权与前缀成功反馈未解锁"",p200/""P205_final_decision/P205_GO_STOP_Decision.md"","
+archive/project/experiments/P220_P224_thesis_convergence/P222_C2_Novelty_Audit.md,14,balance,滤非法 Token，Geng 等已有输入依赖文法。ASAp 的 Grammar-Aligned Decoding 按可接受完整续写的概率质量重加权，指出局部掩码一般不等于全序列条件分布。C2 是周期图词域和必要下界的具体设计，不具有 ASAp 的全序列条件分布性质。[PICARD §3](https://aclanthology.org/202
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/I09_equivalence_marginal/Research_Question.md,1,augment,# I09 等价表示边际似然
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/I10_multiview_consistency/Literature_Audit.md,5,consistency,- [BYOL](https://arxiv.org/abs/2006.07733)。用同源变换与目标分支学习表示一致性。 代码 未核实。 访问日期 2026-12-06。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/prereg.md,11,augment,开。I06 精确零初始化等价、条件梯度有限。I07 不重标注超出窗口的真实标签。I08 要求 Token 干预可赋予可识别的性质变化，扰动和等价序列不能混用。I09 在有限归一化轨道上检验精确似然与 Jensen 差，符合旧 P62/P63 时不重跑。I10 多视图必须是相同图状态，事件精确对齐。I11 数据分割和事件边界不能泄漏。I12 通过遮
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,115,balance,- DCSG 原始成功率预测和重加权。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,116,balance,- DDCG 联合概率重加权。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,502,consistency,- 反事实条件一致性损失。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,554,marginal,## I09：Equivalence-Marginalized Training 等价表示边缘似然
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,554,augment,## I09：Equivalence-Marginalized Training 等价表示边缘似然
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,560,augment,定义等价表示集合：
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,579,marginal,- 等价类边缘似然。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,580,marginal,- 重要性采样近似边缘似然。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,590,consistency,## I10：SLICES Multi-view Consistency 多视图一致性
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,599,consistency,- 语义事件表示一致性。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,609,marginal,I09 等价边缘似然。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,611,consistency,一致性损失。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,1060,marginal,- I09 Equivalence-Marginalized Training。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,1174,marginal,- Marginal Likelihood。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,1175,consistency,- Multi-view Consistency。
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P225_shared_audit/user_protocol.md,1244,consistency,I10_multiview_consistency/
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P246_final_decision/P246_20_Directions_Results.md,67,augment,## I09 等价表示边际似然 · STOP
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P246_final_decision/P246_20_Directions_Results.md,81,consistency,[逐项裁决](../I10_multiview_consistency/GO_STOP_Decision.md)
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/P246_final_decision/P246_Ranking_and_Recommendation.md,25,augment,| 19 | I09 | 等价表示边际似然 | 28.5 | STOP |
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/campaign.py,281,marginal,"legal=-valid[1]+torch.logsumexp(valid,0)"
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/campaign.py,282,marginal,"log_mass=torch.logsumexp(valid,0)-torch.logsumexp(oracle_z,0)"
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/campaign.py,283,marginal,"full=-oracle_z[1]+torch.logsumexp(oracle_z,0)"
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/campaign.py,330,marginal,logmass=zl.logsumexp(-1)-z.logsumexp(-1)
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/directions.tsv,10,augment,I09	I09_equivalence_marginal	等价表示边际似然	完整轨道概率能否使模型学习对等价字符串不敏感的结构似然？	LG=−logΣ_{s∈E(G)}pθ(s|y)。已知有限样本下以 π 的支持修正估计；均匀 K 视图的 logmeanexp 只是
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/directions.tsv,11,consistency,"I10	I10_multiview_consistency	严格前缀多视图一致性	同周期图前缀改边序导致的偏移是否值得训练期修正？	同节点、已完成边集合、当前事件、属性和冻结合法集下最小化 JS(pA^C,pB^C)。不按同位置强配不同语义状态。	同曝光等价"
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/literature.tsv,29,consistency,byol	BYOL	https://arxiv.org/abs/2006.07733	用同源变换与目标分支学习表示一致性。	未核实
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/screen.py,10,marginal,"from scipy.special import logsumexp, rel_entr"
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/screen.py,38,marginal,"return np.exp(z - logsumexp(z,axis=-1,keepdims=True))"
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/screen.py,206,marginal,probs=np.exp(np.array(ll)-logsumexp(ll))
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/screen.py,210,marginal,marginal_advantage_nats=float(logsumexp(ll)-math.log(2)-mean(ll))))
+archive/project/experiments/P225_P246_twenty_algorithm_discovery/src/screen.py,248,marginal,"j_full,j_valid=term.logsumexp(-1),term_valid.logsumexp(-1)"
+archive/project/experiments/P22_rbf_eos_curriculum/src/adapters.py,166,marginal,"midpoint=torch.logaddexp(local,local[0])-math.log(2)"
+archive/project/experiments/P22_rbf_eos_curriculum/src/eos_inference.py,72,marginal,"log_not=torch.logsumexp(torch.cat((z[...,:eos],z[...,eos+1:]),dim=-1),dim=-1)-torch.logsumexp(z,dim=-1)"
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,2,marginal,# EAML + GCO：等价表示边缘似然与双属性梯度冲突优化
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,2,augment,# EAML + GCO：等价表示边缘似然与双属性梯度冲突优化
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,28,marginal,Equivalence-Aware Marginal Likelihood。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,30,marginal,中文：基于等价表示边缘似然的晶体自回归生成算法。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,30,augment,中文：基于等价表示边缘似然的晶体自回归生成算法。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,105,marginal,必须证明新边缘似然目标相对随机增强存在独立增量。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,211,marginal,# 四、P251：EAML 等价表示边缘似然
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,211,augment,# 四、P251：EAML 等价表示边缘似然
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,256,augment,不能把相同组成的不同晶体当作等价表示。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,266,augment,- 每个结构的合法等价序列数。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,267,augment,- 可枚举等价序列数。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,342,marginal,## 4.6 EAML 精确边缘似然
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,344,augment,对于可完整枚举的有限等价表示集合：
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,381,augment,如果无法枚举全部等价表示，使用具有已知采样概率的 proposal：
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,440,augment,E6：相同结构重复曝光但不使用等价表示的控制。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,464,augment,- 不同等价表示之间的结构归并率。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,535,augment,等价序列不会跨越数据划分。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,874,marginal,- Marginal Likelihood。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,875,marginal,- Latent Structure Marginalization。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,896,marginal,普通边缘似然不是原创。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,1047,marginal,等价类边缘似然超过随机等价增强及普通 MLE，且真实结构级生成有正向收益。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,1059,augment,无法获得足够认证的等价表示。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,1095,augment,1. 启动 P251，读取历史 I09 等价表示数据和 I03 梯度实验。
+archive/project/experiments/P251_P255_eaml_gco_discovery/user_protocol.md,1097,marginal,3. 建立 EAML 精确边缘似然与采样估计实现。
+archive/project/experiments/P251_P255_eaml_gco_discovery/P251_equivalence_data_audit/P251_EAML_Mathematical_Definition.md,9,marginal,- 有限轨道精确 EAML 为 −logsumexp(ℓ)。与平均概率比较会差常数 log K。梯度权重为 softmax(ℓ)。经验关键是它是否超过最优单视图的硬选择。
+archive/project/experiments/P251_P255_eaml_gco_discovery/P255_final_decision/P255_20_Year_Research_Comparison.md,8,marginal,| 2013–2014 | VAE 以 variational 边缘似然下界训练，Seq2Seq 逐 token 分解完整条件序列概率 | 估计器下界、裸样本似然和每词平均应区分。[VAE](https://arxiv.org/abs/1312.6114) · [Seq2
+archive/project/experiments/P251_P255_eaml_gco_discovery/P255_final_decision/P255_EAML_Mathematical_Definition.md,9,marginal,- 有限轨道精确 EAML 为 −logsumexp(ℓ)。与平均概率比较会差常数 log K。梯度权重为 softmax(ℓ)。经验关键是它是否超过最优单视图的硬选择。
+archive/project/experiments/P251_P255_eaml_gco_discovery/P255_final_decision/P255_Literature_Novelty_Audit.md,11,marginal,I09 使用大幅边重排的 40 个严格对，也记录接近一的后验 ESS。此处改为三个早期事件的短循环轨道，动机是降低软选择退化，**没有发明边缘似然本身**。有限轨道提高生成帮助只能依赖 P252 实测强对照。
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_audit.py,7,marginal,from scipy.special import logsumexp
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_audit.py,87,marginal,"loss=-torch.logsumexp(z,0)"
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_audit.py,164,marginal,logmass=float(logsumexp(arr))
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_pilot.py,51,marginal,return -g.logsumexp(-1).mean()
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_pilot.py,81,marginal,"r=np.logaddexp.reduce(vv,axis=1)"
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_pilot_initial.py,51,marginal,return -g.logsumexp(-1).mean()
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_pilot_initial.py,81,marginal,"r=np.logaddexp.reduce(vv,axis=1)"
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_statistics.py,110,marginal,"logmass[arm]=np.logaddexp.reduce(m,axis=1)"
+archive/project/experiments/P251_P255_eaml_gco_discovery/src/eaml_statistics_first_attempt.py,110,marginal,"logmass[arm]=np.logaddexp.reduce(m,axis=1)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/user_protocol.md,588,marginal,- Logsumexp 计算。
+archive/project/experiments/P256_P260_apcl_teacher_distillation/P256_i13_failure_attribution/P256_GO_STOP_Decision.md,3,marginal,代理命中变化，但未定位直接原因。继续检验 APCL 是否能在固定生成功能中同时保持属性响应和结构收益。首轮概率分解和后续汇总失败留档。显式 logsumexp 版在原 1e-10 门下通过。
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/apcl.py,48,marginal,"mass=gf.masked_fill(~mask,-torch.inf).logsumexp(-1).exp()"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/apcl.py,52,marginal,"m=1.-fd.masked_fill(~mask,-torch.inf).logsumexp(-1).exp()"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution.py,64,marginal,"m=torch.logaddexp(left,right)-np.log(2.)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution.py,82,marginal,"ff={name:logit-logit.logsumexp(-1,keepdim=True) for name,logit in z.items()}"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution.py,85,marginal,"cc={name:(logit-logit.masked_fill(~weights,-torch.inf).logsumexp(-1,keepdim=True)).masked_fill(~weights,-1e8)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution.py,89,marginal,"mass=(z[""correct""].masked_fill(~weights,-torch.inf).logsumexp(-1)-z[""correct""].logsumexp(-1)).exp()"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_first_attempt.py,64,marginal,"m=torch.logaddexp(left,right)-np.log(2.)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_first_attempt.py,87,marginal,"mass=(z[""correct""].masked_fill(~weights,-torch.inf).logsumexp(-1)-z[""correct""].logsumexp(-1)).exp()"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_identity_diagnostic.py,64,marginal,"m=torch.logaddexp(left,right)-np.log(2.)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_identity_diagnostic.py,87,marginal,"mass=(z[""correct""].masked_fill(~weights,-torch.inf).logsumexp(-1)-z[""correct""].logsumexp(-1)).exp()"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_pre_summary_fix.py,64,marginal,"m=torch.logaddexp(left,right)-np.log(2.)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_pre_summary_fix.py,82,marginal,"ff={name:logit-logit.logsumexp(-1,keepdim=True) for name,logit in z.items()}"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_pre_summary_fix.py,85,marginal,"cc={name:(logit-logit.masked_fill(~weights,-torch.inf).logsumexp(-1,keepdim=True)).masked_fill(~weights,-1e8)"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/attribution_pre_summary_fix.py,89,marginal,"mass=(z[""correct""].masked_fill(~weights,-torch.inf).logsumexp(-1)-z[""correct""].logsumexp(-1)).exp()"
+archive/project/experiments/P256_P260_apcl_teacher_distillation/src/state_ablation.py,28,marginal,"invalid=-(log_ref.masked_fill(~allowed,-torch.inf).logsumexp(-1)).expm1()"
+archive/project/experiments/P268_P290_constrained_generation_second_contribution/manifests/user_protocol.md,111,balance,- 已失败的普通属性概率重加权。
+archive/project/experiments/P26_dataset_reconstruction/reports/P26_algorithm_recommendations.md,9,balance,| 数据重加权 | 低优先级 | 新来源闭合后再比较按组覆盖与长度分层对照。禁止用重复记录冒充新增标签和标签可信度提升。 |
+archive/project/experiments/P291_P313_new_twenty_directions/src/finalize.py,150,augment,"(""K09"",""高成本 MLIP 证人延用"",""仅对可认证的等价表示重用模型前向几何图，物理端点照旧计算"",""模型自己的 neighbor cache"",""带缓存建构成本仍过端到端门"",""不做代理筛选 J20""),"
+archive/project/experiments/P29_serialization_cfg/README.md,3,augment,**随机等价序列增强 CONDITIONAL GO，证据限于替代序列鲁棒性。形成能 CFG STOP。均未放行三训练种子或联合训练。**
+archive/project/experiments/P29_serialization_cfg/reports/P29_decision.md,3,augment,**随机等价序列增强 CONDITIONAL GO（限替代序列泛化证据）。形成能 CFG STOP。两项生成放行均失败。**
+archive/project/experiments/P29_serialization_cfg/reports/P29_serialization_implementation.md,1,augment,# P29 随机等价序列增强实现
+archive/project/experiments/P29_serialization_cfg/reports/P29_serialization_pilot.md,1,augment,# P29 等价序列 Pilot
+archive/project/experiments/P29_serialization_cfg/src/report29.py,168,augment,"save(""serialization_pilot"",f""""""# P29 等价序列 Pilot"
+archive/project/experiments/P31_dpp_dpo/src/select31.py,13,marginal,"from scipy.special import eval_legendre, logsumexp, softmax"
+archive/project/experiments/P31_dpp_dpo/src/select31.py,157,marginal,logprob=weight-logsumexp(weight)
+archive/project/experiments/P32_mrt_graph_dbs/reports/P32_mrt_source_audit.md,3,balance,数内合并重复字符串。有限候选集上，\(Q_i \propto P_\theta(y_i|x)^\alpha\)。\(\alpha\) 越小，重加权分布越平坦。论文用翻译评估量构造序列损失，训练时对模型概率求导。核查日期 2026-11-22。 [论文与 DOI](https://aclanthology.org/P16-1159/) · [归档
+archive/project/experiments/P32_mrt_graph_dbs/src/dbs32.py,52,marginal,model=logits-np.logaddexp.reduce(logits)
+archive/project/experiments/P32_mrt_graph_dbs/src/risk32.py,26,marginal,"q=(centered-torch.logsumexp(centered,dim=-1,keepdim=True)).exp()"
+archive/project/experiments/P35_factorized_structured_head/config/user_protocol.md,515,augment,如果原始 SLICES 允许多种等价序列化形式，应采用规范化比较，同时保留原始 Token 序列对照。
+archive/project/experiments/P35_factorized_structured_head/config/user_protocol.md,603,augment,同一晶体的不同 SLICES 等价表示必须属于同一个 Group。
+archive/project/experiments/P35_factorized_structured_head/reports/P35_structured_head_architecture.md,10,marginal,l_i = e_i + logsumexp(z[C_t]) − logsumexp(e[C_t])  for i in C_t
+archive/project/experiments/P35_factorized_structured_head/src/heads35.py,86,marginal,"old_mass = original.masked_fill(~support,-torch.inf).logsumexp(dim=1,keepdim=True)"
+archive/project/experiments/P35_factorized_structured_head/src/heads35.py,87,marginal,"new_norm = scores.masked_fill(~support,-torch.inf).logsumexp(dim=1,keepdim=True)"
+archive/project/experiments/P363_P370_historical_reassessment/manifests/reopened.tsv,10,augment,H09	P104; P109; P110	G(闭合主要终点)/C(非EOS端点)	边序漂移有最终结构后果	等价序列一致性；A-A配对	同状态闭合 JS 可复现	主要 C2 自由完成处 ±5pp 线内	只保留非EOS和弱约束作为不同科学问题	严格 A-A; 同状态 C2 completion	新问题有独立非EOS端
+archive/project/experiments/P363_P370_historical_reassessment/src/c2_pilot.py,84,augment,rng.shuffle(edges)
+archive/project/experiments/P36_constrained_decoding_distillation/config/user_protocol.md,462,marginal,必须使用稳定的 LogSumExp 和 FP32 概率计算。
+archive/project/experiments/P371_P375_historical_mtp_reassessment/manifests/lineage.tsv,17,marginal,EML	等价训练	P62	P63→P104→P105→P255	合法边排列边缘似然	P109严格同状态logits漂移稳定	P110的C2主要终点位于预置实用带	G	只可另问非EOS的端点，不开同损失	RETAIN_SCOPED_STOP
+archive/project/experiments/P371_P375_historical_mtp_reassessment/manifests/mtp_probe.md,1,marginal,48 evidence. One fixed site per 16 structures is used for two-step C2 marginalization. The site must have at least two legal continuations and exclude EOS. Preserve the exact froze
+archive/project/experiments/P376_P380_m01_two_step_marginal_supervision/manifests/user_protocol.md,1151,augment,同一个晶体的不同 SLICES 等价表示不能跨训练与测试集合。
+archive/project/experiments/P37_on_policy_distillation/src/common37.py,56,marginal,"mix=torch.logaddexp(lp + math.log1p(-beta),q + math.log(beta))"
+archive/project/experiments/P37_on_policy_distillation/src/test_gkd_source37.py,22,marginal,"m=torch.logsumexp(torch.stack((p+torch.log1p(-b),q+torch.log(b))),dim=0)"
+archive/project/experiments/P381_P386_workload_aware_heterogeneous_scheduling/manifests/user_protocol.md,799,augment,不得将同一个晶体的不同 SLICES 等价表示当作独立结构。
+archive/project/experiments/P387_P395_algorithm_combination_discovery/P395_Second_Contribution_Ranking.md,7,balance,5. **C2-State-Adaptive-K2/M01** · STOP_CURRENT。C2-state reweighted teacher target。3.9816822178551464e-05。
+archive/project/experiments/P387_P395_algorithm_combination_discovery/src/finalize.py,172,balance,"-State-Adaptive-K2/M01"",status=""STOP_CURRENT"",new_mechanism=""C2-state reweighted teacher target"","
+archive/project/experiments/P39_eos_boundary_branching/config/user_protocol.md,684,augment,同一晶体的不同 SLICES 等价表示被错误计为新颖结构。
+archive/project/experiments/P40_condition_hierarchical_generation/src/layers40.py,24,marginal,"middle=np.logaddexp(lx,ly)-np.log(2.)"
+archive/project/experiments/P411_P415_B3_adaptive_D4_joint_optimization/src/r4_audit.py,7,marginal,from scipy.special import logsumexp
+archive/project/experiments/P411_P415_B3_adaptive_D4_joint_optimization/src/r4_audit.py,30,marginal,"confidence=logits[np.arange(len(req)),pick]-logsumexp(logits,axis=1)"
+archive/project/experiments/P41_coarse_to_fine_generation/src/archived_logits41.py,5,marginal,from scipy.special import logsumexp
+archive/project/experiments/P41_coarse_to_fine_generation/src/archived_logits41.py,37,marginal,base=float(a[t]-logsumexp(a[c].astype(float)))
+archive/project/experiments/P41_coarse_to_fine_generation/src/archived_logits41.py,43,marginal,value=float(change[t]-logsumexp(change[c].astype(float))-base)
+archive/project/experiments/P41_coarse_to_fine_generation/src/test_plan_decode41.py,7,marginal,from scipy.special import logsumexp
+archive/project/experiments/P41_coarse_to_fine_generation/src/test_plan_decode41.py,89,marginal,"max_diff=max(max_diff,float(np.max(np.abs((ap-logsumexp(ap))-(ar-logsumexp(ar))))))"
+archive/project/experiments/P43_structured_sequence_research/config/prereg.md,5,balance,ain 8192，B val 1141 和 A val 238。固定上下文树由前缀统计分箱，直接平坦词元、多层事件边界及匹配平坦温度/事件型重加权控制。统一评价正文首词与真事件边界，报组配对 4000 重抽，seed 43017。事件类型 NLL 相对同信息平坦改善 ≥.02 nat 且区间上界<0，联合事件 exact 不下降超过 1 pp，
+archive/project/experiments/P43_structured_sequence_research/manifests/candidates.tsv,12,balance,旁路 Planner，与旧 Payload 共用	是，Planner 新增	0.10–0.35	平坦分组权重与相同 forward	A3 只重加权时等价，本轮不放行
+archive/project/experiments/P43_structured_sequence_research/manifests/candidates.tsv,16,balance,",4	L04,L02	类型分类和类型内 Token 头，保留原词位	保留 183 输出，类型投影新	0.15–0.45	P35/H4、A1 重加权对照	复现平坦表达或降端点精度"
+archive/project/experiments/P43_structured_sequence_research/reports/P43_candidate_ranking.md,17,balance,nner，与旧 Payload 共用；是，Planner 新增 | 0.10–0.35 | 平坦分组权重与相同 forward | A3 只重加权时等价，本轮不放行 |
+archive/project/experiments/P43_structured_sequence_research/reports/P43_candidate_ranking.md,21,balance,| 73 | 类型分类和类型内 Token 头，保留原词位；保留 183 输出，类型投影新 | 0.15–0.45 | P35/H4、A1 重加权对照 | 复现平坦表达或降端点精度 |
+archive/project/experiments/P43_structured_sequence_research/reports/P43_decision.md,20,balance,| 8 | Planner 有独立价值吗 | 【已直接核查】仅重加权类型与平坦 logit 等价。实际压缩全局记忆的 Planner 还无证据。 |
+archive/project/experiments/P43_structured_sequence_research/reports/P43_hierarchical_generation_design.md,22,balance,| A3 | 读取冻结 MatterGPT 可见边界的隐藏层，最多使用轻量因果 Planner | 相同原路由与概率重加权 |
+archive/project/experiments/P43_structured_sequence_research/scripts/predict43.py,6,marginal,from scipy.special import logsumexp
+archive/project/experiments/P43_structured_sequence_research/scripts/predict43.py,127,marginal,alt=np.exp(np.log(p)+ratio-logsumexp(np.log(p)+ratio))
+archive/project/experiments/P43_structured_sequence_research/scripts/predict43.py,157,balance,"kens=int(nt),type_counts=counts_type,type_errors=errors_type,max_flat_reweight_parity=max_equal,"
+archive/project/experiments/P43_structured_sequence_research/scripts/predict43.py,186,marginal,p1=np.exp(logits-logsumexp(logits))
+archive/project/experiments/P43_structured_sequence_research/scripts/predict43.py,216,balance,"t in {""group"",""type_counts"",""type_errors"",""tokens"",""events"",""max_flat_reweight_parity""}]"
+archive/project/experiments/P43_structured_sequence_research/scripts/predict43.py,222,balance,"factorization_flat_reweight_maxdiff=max(r[""max_flat_reweight_parity""] for r in results))"
+archive/project/experiments/P43_structured_sequence_research/scripts/reports43.py,104,balance,position_error']:.2e}，A1 类型倾斜在平坦 logit 中等价，最大差 {a['factorization_flat_reweight_maxdiff']:.2e}。因此 A1 或仅缩放类型的 A3 不足以证明层次增量。
+archive/project/experiments/P45_advanced_sequence_architecture/config/user_protocol.md,343,balance,必须设置相同权重分布的随机对照，排除普通重加权收益。
+archive/project/experiments/P45_advanced_sequence_architecture/config/user_protocol.md,381,balance,如果实际实现只是原始 MLE 的 Token 重加权，必须明确指出，不得称为新的多步预测架构。
+archive/project/experiments/P46_mtp_k2_replication/reports/P46_novelty_audit.md,18,balance,B 级至少需要关于节点引用或边闭合的可验证预测机制、冻结标签生成/推理证明、排除同标签数或重加权的对照及三个 Seed 独立结果。C 级还需要迁移到其它结构化领域和一般性推导。本轮只允许 K=2，未实现 B/C。适合论文的措辞为「面向 SLICES 自回归生成的多词元预测方法适配与实验研究」。
+archive/project/experiments/P47_constraint_aware_mtp/config/user_protocol.md,156,balance,4. 普通 Token Difficulty Reweighting。
+archive/project/experiments/P47_constraint_aware_mtp/reports/P47_literature_and_novelty_audit.md,12,balance,在训练中用合法 token mask 改变当前 CE 的分母。使用语法集合辅助训练已有先例。P47 保留 H1 CE、H2 全词表 CE，只重加权 H2。[论文](https://proceedings.mlr.press/v267/english25a.html) |
+archive/project/experiments/P47_constraint_aware_mtp/runtime/cpu_stage_review/config/user_protocol.md,156,balance,4. 普通 Token Difficulty Reweighting。
+archive/project/experiments/P47_constraint_aware_mtp/runtime/cpu_stage_review/reports/P47_literature_and_novelty_audit.md,12,balance,在训练中用合法 token mask 改变当前 CE 的分母。使用语法集合辅助训练已有先例。P47 保留 H1 CE、H2 全词表 CE，只重加权 H2。[论文](https://proceedings.mlr.press/v267/english25a.html) |
+archive/project/experiments/P48_mtp_auxiliary_task_optimization/reports/P48_historical_mechanism_audit.md,5,balance,P47 通过冻结参考模型的非法词元概率对 H2 逐位置重加权，并采用相同分布置换与语法阶段排除混杂。P48 的固定 λ、更新进度和共享梯度均无需计算该概率。与 P45 的 K=3 和事件对齐方案相比，P48 不改变预测范围、标签或头数量。 [P47 方法](.
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/Next-Token-Failures/data/graphs.py,50,augment,random.shuffle(edge_list)
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/Next-Token-Failures/data/graphs_optim.py,46,augment,random.shuffle(edge_list)
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_cross_entropy.py,204,marginal,"lse = torch.logsumexp(lse, dim=0)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_cross_entropy.py,212,marginal,"lse = torch.logsumexp(lse_allgather, dim=0)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_cross_entropy.py,18,marginal,from fla.ops.utils import logsumexp_fwd
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_cross_entropy.py,52,marginal,Pointer to logsumexp tensor.
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_cross_entropy.py,91,marginal,# 3. [Online softmax] first pass: compute logsumexp
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_cross_entropy.py,240,marginal,"c_lse = logsumexp_fwd(c_logits, scale=logit_scale, dtype=torch.float)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_listnet_loss.py,18,marginal,from fla.ops.utils import logsumexp_fwd
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_listnet_loss.py,142,marginal,"c_lse_logits = logsumexp_fwd(c_logits, scale=logit_scale, dtype=torch.float)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/modules/fused_linear_listnet_loss.py,143,marginal,"c_lse_targets = logsumexp_fwd(c_targets, dtype=torch.float).nan_to_num(nan=float(""inf""))"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/titans/log_impl.py,38,marginal,"log_f[..., t] = torch.logsumexp(a_i, dim=-1)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/titans/log_impl.py,51,marginal,"# log_f = torch.logsumexp(masked_a_i, dim=-1)  # [..., seq_len]"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/titans/log_impl.py,81,marginal,# use logsumexp to avoid overflow
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/titans/log_impl.py,82,marginal,"log_G[..., i, j] = torch.logsumexp(terms, dim=-1)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/__init__.py,17,marginal,"from .logsumexp import logsumexp_fwd, logsumexp_fwd_kernel"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/__init__.py,34,marginal,"'logsumexp_fwd',"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/__init__.py,35,marginal,"'logsumexp_fwd_kernel',"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/logsumexp.py,24,marginal,def logsumexp_fwd_kernel(
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/logsumexp.py,44,marginal,def logsumexp_fwd(
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/logsumexp.py,50,marginal,Compute the logsumexp of the input tensor over the last dimension.
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/logsumexp.py,60,marginal,Tensor: The logsumexp of the input tensor.
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/logsumexp.py,70,marginal,"logsumexp_fwd_kernel[(N, ND)]("
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/flash-linear-attention/fla/ops/utils/logsumexp.py,77,marginal,z = z.logsumexp(-1).view(*shape[:-1])
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/token-order-prediction/fused_linear_listnet_loss.py,18,marginal,from fla.ops.utils import logsumexp_fwd
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/token-order-prediction/fused_linear_listnet_loss.py,142,marginal,"c_lse_logits = logsumexp_fwd(c_logits, scale=logit_scale, dtype=torch.float)"
+archive/project/experiments/P50_mtp_future_supervision_research/TOP/source/token-order-prediction/fused_linear_listnet_loss.py,143,marginal,"c_lse_targets = logsumexp_fwd(c_targets, dtype=torch.float).nan_to_num(nan=float(""inf""))"
+archive/project/experiments/P51_mtp_forensic_audit/reports/P51_MuToR_R5_clock_reaudit.md,36,balance,50 个组配对重抽。唯一率复现 P50 的去重差值中心化区间，并保存原重抽差区间。几何用保存的合理唯一代表结构距离，固定代表集合按所属请求组重加权。唯一/训练外每轮重新选代表；几何区间条件于全样本代表集合。
+archive/project/experiments/P51_mtp_forensic_audit/reports/P51_TOP_implementation_difference.md,7,marginal,W−d 后写 FP16 输出张量|NumPy FP16 目标后 FP32 softmax|V0 等值，V1 FP32，V2 减去公共偏移再 logsumexp|
+archive/project/experiments/P51_mtp_forensic_audit/reports/P51_TOP_implementation_difference.md,8,marginal,|目标和预测归一化|ListNet 对 p、预测 log-softmax 的交叉熵|fused loss 的两侧 logsumexp 以 FP32 表示；目标先被 FP16 量化|FP32 softmax/log-softmax|同一目标公式；V2 在数值合理范围和 V1 一致|
+archive/project/experiments/P51_mtp_forensic_audit/reports/P51_TOP_precision_audit.md,6,marginal,- V1 以 FP32 存 4096−d 后稳定归一化。V2 先在整数域消除公共偏移，计算 −d 的 logsumexp，再存 log p。两者实际最大概率差为 1.19e-07。V2 的缺席项为 −∞，实际空目标行的权重全零。
+archive/project/experiments/P51_mtp_forensic_audit/src/reports51.py,28,marginal,- V1 以 FP32 存 4096−d 后稳定归一化。V2 先在整数域消除公共偏移，计算 −d 的 logsumexp，再存 log p。两者实际最大概率差为 {data['runs']['A_train']['metric']['fp32_v2_max_abs']:.3g}。V2 的缺席项为 −∞，实际空目标行的权
+archive/project/experiments/P51_mtp_forensic_audit/src/reports51.py,85,marginal,W−d 后写 FP16 输出张量|NumPy FP16 目标后 FP32 softmax|V0 等值，V1 FP32，V2 减去公共偏移再 logsumexp|
+archive/project/experiments/P51_mtp_forensic_audit/src/reports51.py,86,marginal,|目标和预测归一化|ListNet 对 p、预测 log-softmax 的交叉熵|fused loss 的两侧 logsumexp 以 FP32 表示；目标先被 FP16 量化|FP32 softmax/log-softmax|同一目标公式；V2 在数值合理范围和 V1 一致|
+archive/project/experiments/P51_mtp_forensic_audit/src/reports51.py,149,balance,50 个组配对重抽。唯一率复现 P50 的去重差值中心化区间，并保存原重抽差区间。几何用保存的合理唯一代表结构距离，固定代表集合按所属请求组重加权。唯一/训练外每轮重新选代表；几何区间条件于全样本代表集合。
+archive/project/experiments/P51_mtp_forensic_audit/src/figure_qa/validate_figure.py,514,consistency,"[r""\.dropna\s*\("", r""\bna\.omit\s*\("", r""\bcomplete\.cases\s*\("", r""drop_na\s*\(""],"
+archive/project/experiments/P52_top_fp32_precision/data/protocol.md,715,augment,- 等价序列化预测一致性。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,42,augment,2. 同一个晶体的不同等价序列化是否具有一致的周期图关系表示？
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,141,augment,| P20 Contrastive | 等价序列化表示检索 | 不只是全局结构向量对比 |
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,147,augment,**PGRJP 的潜在区别是：以周期图关系集合为联合监督目标，并要求其在不同等价序列化下保持一致。**
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,252,augment,# 四、P53-B：建立等价序列化与周期图规范化机制
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,572,augment,- 关系目标具有等价序列化一致性。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,749,augment,# 七、P53-E：不同等价序列化下的预测一致性
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,755,augment,使用已经认证的等价序列化视图。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,792,augment,如果同一个晶体有两个等价序列化：
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,895,augment,B3：等价序列化规范化关系特征。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1015,augment,3. 是否已有等价序列化不变的图辅助监督？
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1133,augment,研究同一晶体的不同等价序列化是否能够得到一致的规范化关系预测：
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1178,augment,2. 等价序列化下关系目标具有较高一致性。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1194,augment,- 等价序列化一致性通过。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1205,augment,- 不同等价序列化的关系目标经常冲突。
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1324,augment,3. 不同等价序列化是否能够恢复相同关系集合？
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1390,augment,**从单纯预测未来 Token，转向预测和学习未来周期图关系，并通过等价序列化一致性和因果约束保证辅助监督的可靠性。**
+archive/project/experiments/P53_periodic_graph_relation_prediction/data/protocol.md,1406,augment,现在开始执行 P53，首先审计 SLICES 官方源码和 P20/P29 已认证等价序列化数据，然后完成周期图规范化、因果性和 CPU 信息量验证。
+archive/project/experiments/P53_periodic_graph_relation_prediction/reports/P53_preregistered_cpu_gate.md,6,consistency,边多重集合。只在真正相同信息条件下比较未来关系。至少 15% 唯一认证替代视图在这三个固定事件之一形成有效的等价前缀对，才考虑以真实多视图的一致性损失进入 GPU。
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,34,augment,2. 跨等价序列化的一致性。
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,104,augment,第二，等价序列化之间的早期前缀匹配覆盖不足。
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,314,augment,# 五、P54-C：早期等价序列化覆盖率专项分析
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,341,augment,对于两个等价序列化：
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,603,augment,不能让同一晶体的多个等价序列化视图跨训练和验证集。
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,663,augment,3. P54 是否利用了跨等价序列化的一致性？
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,965,augment,6. 不同等价序列化是否能得到相同的增量关系目标？
+archive/project/experiments/P54_incremental_periodic_relation/data/protocol.md,1036,augment,- 等价序列化目标一致。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,42,augment,2. 同一个晶体的不同等价序列化是否具有一致的周期图关系表示？
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,141,augment,| P20 Contrastive | 等价序列化表示检索 | 不只是全局结构向量对比 |
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,147,augment,**PGRJP 的潜在区别是：以周期图关系集合为联合监督目标，并要求其在不同等价序列化下保持一致。**
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,252,augment,# 四、P53-B：建立等价序列化与周期图规范化机制
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,572,augment,- 关系目标具有等价序列化一致性。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,749,augment,# 七、P53-E：不同等价序列化下的预测一致性
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,755,augment,使用已经认证的等价序列化视图。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,792,augment,如果同一个晶体有两个等价序列化：
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,895,augment,B3：等价序列化规范化关系特征。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1015,augment,3. 是否已有等价序列化不变的图辅助监督？
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1133,augment,研究同一晶体的不同等价序列化是否能够得到一致的规范化关系预测：
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1178,augment,2. 等价序列化下关系目标具有较高一致性。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1194,augment,- 等价序列化一致性通过。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1205,augment,- 不同等价序列化的关系目标经常冲突。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1324,augment,3. 不同等价序列化是否能够恢复相同关系集合？
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1390,augment,**从单纯预测未来 Token，转向预测和学习未来周期图关系，并通过等价序列化一致性和因果约束保证辅助监督的可靠性。**
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/data/protocol.md,1406,augment,现在开始执行 P53，首先审计 SLICES 官方源码和 P20/P29 已认证等价序列化数据，然后完成周期图规范化、因果性和 CPU 信息量验证。
+archive/project/experiments/P54_incremental_periodic_relation/p53_copy/reports/P53_preregistered_cpu_gate.md,6,consistency,边多重集合。只在真正相同信息条件下比较未来关系。至少 15% 唯一认证替代视图在这三个固定事件之一形成有效的等价前缀对，才考虑以真实多视图的一致性损失进入 GPU。
+archive/project/experiments/P54_incremental_periodic_relation/src/contracts54.py,117,marginal,"cost=lambda z,y:np.logaddexp(0,z)-z*y"
+archive/project/experiments/P54_incremental_periodic_relation/src/prefix54.py,109,augment,# over parallel-edge permutations or loop orientations.
+archive/project/experiments/P55_constraint_triggered_mtp/src/metrics55.py,5,marginal,from scipy.special import logsumexp
+archive/project/experiments/P55_constraint_triggered_mtp/src/metrics55.py,19,marginal,"p=np.exp(z.astype(np.float64)-logsumexp(z.astype(np.float64),axis=1,keepdims=True))"
+archive/project/experiments/P55_constraint_triggered_mtp/src/metrics55.py,20,marginal,"z_lse=logsumexp(z.astype(np.float64),axis=1)"
+archive/project/experiments/P56_innovation_discovery/protocol.md,392,augment,研究训练时不同等价序列化的前缀，在相同结构进度下能否获得一致的结构表示。
+archive/project/experiments/P56_innovation_discovery/protocol.md,436,augment,复用 P20/P29/P53 已认证等价序列化。
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,84,consistency,python train_linkpred.py --dataset Pubmed --bn --encoder_dropout 0.2
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,85,consistency,python train_linkpred.py --dataset Pubmed --bn --encoder_dropout 0.2 --mask Edge
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,107,consistency,declas.py --dataset Pubmed --bn --l2_normalize --alpha 0.001  --encoder_dropout 0.5 --decoder_dropout 0.5 --full_data
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,108,consistency,declas.py --dataset Pubmed --bn --l2_normalize --alpha 0.001  --encoder_dropout 0.5 --mask Edge
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,117,consistency,python train_nodeclas.py --dataset Computers --bn --encoder_dropout 0.5 --alpha 0.002 --encoder_channels 128 --hidden_channels 256 --eval_period 20
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,118,consistency,python train_nodeclas.py --dataset Computers --bn --encoder_dropout 0.5 --alpha 0.003 --encoder_channels 128 --hidden_channels 256 --eval_period 10 --mask Edge
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,122,consistency,train_nodeclas.py --dataset arxiv --bn --decoder_channels 128 --decoder_dropout 0. --decoder_layers 4 \
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,123,consistency,--encoder_channels 256 --encoder_dropout 0.2 --encoder_layers 4 \
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,126,consistency,train_nodeclas.py --dataset arxiv --bn --decoder_channels 128 --decoder_dropout 0. --decoder_layers 4 \
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,127,consistency,--encoder_channels 256 --encoder_dropout 0.2 --encoder_layers 4 \
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,134,consistency,--encoder_channels 256 --encoder_dropout 0.7 --epochs 100 \
+archive/project/experiments/P56_innovation_discovery/literature/sources/maskgae/README.md,137,consistency,--encoder_channels 256 --encoder_dropout 0.7 --epochs 100 \
+archive/project/experiments/P59_flowllm_crystalflow_adaptation/configs/user_protocol.md,72,augment,- P29：随机等价序列化。
+archive/project/experiments/P59_flowllm_crystalflow_adaptation/configs/user_protocol.md,864,augment,同一晶体的不同等价序列化必须在同一组。
+archive/project/experiments/P60_structure_aware_discrete_diffusion/configs/user_protocol.md,727,augment,因此不需要 P54 所要求的不同等价序列化早期 Prefix 对齐。
+archive/project/experiments/P60_structure_aware_discrete_diffusion/reports/P60_novelty_audit.md,5,augment,精确周期电压图检查与三维匹配用于排除等价表示，不参与选择。结果若只显示部署便宜或有增量但 B6 更好，应把结论限制在吸收扩散 inpainting 的工程可用性，不将依赖连通性写为已验证的第二核心算法。
+archive/project/experiments/P61C_structure_constrained_joint_denoising/reports/P61C_joint_probability_formulation.md,9,marginal,已知位置因子为 delta，只有未知槽会贡献新的覆盖。P43 当前周期标签独立，归一化后可与端点对因子约掉。以 logsumexp 算端点 \(Z\)，无 Top-k。一次决定揭示两端时，以 \(q(u)q(v|u)\) 抽样；只揭示一端时对另一端完整边际化。归一化范围是类型与声明 Mask 后的 MDLM 乘积分布。多条同时揭
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/joint61.py,52,marginal,"""""""Exact two-role product conditional, marginalized for one-role reveal."""""""
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/joint61.py,56,marginal,"log_z=torch.logsumexp(log_p.flatten(),0)"
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/report61.py,190,balance,"ci(z['centered_interval']),ci(z.get('budget_cost_reweighted_percentile')) if tag.startswith('budget') else '不适用') for tag,z in effects.items()])"
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/stats61.py,146,balance,"reweighted={tag:[] for tag in comparisons if tag.startswith(""budget"")}"
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/stats61.py,165,balance,if tag in reweighted:
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/stats61.py,166,balance,reweighted[tag].append(virtual[left]-virtual[right])
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/stats61.py,176,balance,if tag in reweighted:
+archive/project/experiments/P61C_structure_constrained_joint_denoising/src/stats61.py,177,balance,"result[tag][""budget_cost_reweighted_percentile""]=interval(reweighted[tag])"
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1,marginal,# P62：图序列化顺序优化与等价表示边缘似然训练
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1,augment,# P62：图序列化顺序优化与等价表示边缘似然训练
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,2,marginal,# Topology-aware Serialization and Equivalence-Marginalized Likelihood for SLICES
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,51,marginal,Equivalence-Marginalized Likelihood。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,53,marginal,等价表示边缘似然训练。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,53,augment,等价表示边缘似然训练。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,72,augment,- P29：随机等价序列增强。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,222,marginal,- 边缘似然。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,241,marginal,- Marginal likelihood training。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,275,augment,同一个晶体的所有等价表示必须属于同一数据划分。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,531,marginal,# 六、P62-B：等价表示边缘似然训练
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,531,augment,# 六、P62-B：等价表示边缘似然训练
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,546,augment,普通数据增强将不同等价表示分别作为训练目标。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,548,augment,但从结构概率建模角度，希望提高的是同一个晶体所对应的等价序列集合的总概率质量。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,610,marginal,## 6.5 B2：有限视图边缘似然
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,624,marginal,使用数值稳定的 LogSumExp 实现。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,630,marginal,不能先对每条序列除以长度，再将结果称为结构概率边缘似然。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,642,marginal,**有限认证等价视图集合上的边缘似然目标。**
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,654,marginal,## 6.6 B3：温度控制的边缘似然
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,689,marginal,温度化 LogSumExp 本身不是新数学理论。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,736,marginal,- LogSumExp 数值稳定。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,743,marginal,不要为了使用 LogSumExp 而破坏原始 MatterGPT 的 Token Loss Normalization。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,769,marginal,| B2 | 有限视图边缘似然 | 第二候选 |
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,770,marginal,| B3 | 温度控制边缘似然 | 第二候选改进 |
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,867,marginal,- 边缘似然。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1058,augment,不能将等价表示数量增长计为新颖性增长。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1237,marginal,不扩大为对整个图排序或边缘似然算法家族的否定。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1278,marginal,- GPU5：P62-B 边缘似然实验。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1469,marginal,9. EML 是否正确实现有限视图边缘似然？
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1514,marginal,**Topology-aware Equivalence-Marginalized Training。**
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1516,marginal,将结构局部性排序与等价表示边缘似然结合。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1516,augment,将结构局部性排序与等价表示边缘似然结合。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1561,marginal,16. 不将有限视图 LogSumExp 称为完整图精确边缘似然。
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1587,marginal,**P62-B：等价表示边缘似然训练。**
+archive/project/experiments/P62_serialization_marginal_likelihood/configs/user_protocol.md,1587,augment,**P62-B：等价表示边缘似然训练。**
+archive/project/experiments/P62_serialization_marginal_likelihood/reports/P62_related_work_novelty_matrix.md,12,marginal,【由数据推断】相邻交换、遍历、LogSumExp 及等价隐变量均已有先例。P62 的候选贡献集中在固定周期边语义的可比适配和真实结构级收益证据。没有实证生成增量时，数学和工程成立只能归档为受控研究。
+archive/project/experiments/P62_serialization_marginal_likelihood/reports/P62_source_code_audit.md,13,marginal,- **Graph Generation MLE** 公开的 _statistic 在可枚举分布精确返回 log mean exp(log joint−log proposal)，训练通过可学习排序提议和变分目标。发布仓库根目录未发现许可文件，P62 的训练代码独立实现数学目标。[JMLR 原文](https://jmlr.or
+archive/project/experiments/P62_serialization_marginal_likelihood/src/loss62.py,23,marginal,"result=anchor-tau*(torch.logsumexp(scores,dim=-1)-math.log(2))"
+archive/project/experiments/P62_serialization_marginal_likelihood/src/report_core62.py,55,marginal,- **Graph Generation MLE** 公开的 _statistic 在可枚举分布精确返回 log mean exp(log joint−log proposal)，训练通过可学习排序提议和变分目标。发布仓库根目录未发现许可文件，P62 的训练代码独立实现数学目标。[JMLR 原文](https://jmlr.or
+archive/project/experiments/P62_serialization_marginal_likelihood/src/report_core62.py,69,marginal,【由数据推断】相邻交换、遍历、LogSumExp 及等价隐变量均已有先例。P62 的候选贡献集中在固定周期边语义的可比适配和真实结构级收益证据。没有实证生成增量时，数学和工程成立只能归档为受控研究。
+archive/project/experiments/P62_serialization_marginal_likelihood/src/report_core62.py,143,marginal,"mass=np.logaddexp(-vals[:,0],-vals[:,1])"
+archive/project/experiments/P62_serialization_marginal_likelihood/src/serialize62.py,1,augment,"""""""Certified whole-edge permutations in the original periodic basis."""""""
+archive/project/experiments/P62_serialization_marginal_likelihood/src/serialize62.py,130,augment,"rng = random.Random(sid('edge permutation',row['group']))"
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,2,marginal,# Equivalence-Marginalized Likelihood: Multi-seed Replication and Mechanism Attribution
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,17,marginal,- 第二核心算法优先候选：EML 等价表示边缘似然训练。
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,17,augment,- 第二核心算法优先候选：EML 等价表示边缘似然训练。
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,307,marginal,- 全部晶体结构等价类的精确边缘似然。
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,395,marginal,- 相同 LogSumExp。
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,1048,marginal,| EML | 边缘似然 | 无 |
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,1050,marginal,| EML+K2 | 边缘似然 | MTP |
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/configs/user_protocol.md,1375,marginal,证明软边缘似然是否真的具有独立价值，而不是简单视图选择。
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/reports/P63_view_probability_dynamics.md,44,augment,熵和 ESS 衡量同一晶体内部两条等价序列的软权重，晶体级多样性另行测量。[逐步证据](../metrics/view_dynamics.json)。
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/src/aggregate63.py,142,marginal,"w=np.exp(-np.logaddexp(0,-d))"
+archive/project/experiments/P63_eml_multiseed_mechanism_attribution/src/result_reports63.py,121,augment,熵和 ESS 衡量同一晶体内部两条等价序列的软权重，晶体级多样性另行测量。[逐步证据](../metrics/view_dynamics.json)。
+archive/project/experiments/P64_distribution_preserving_finetuning/.runtime/figure_qa/validate_figure.py,514,consistency,"[r""\.dropna\s*\("", r""\bna\.omit\s*\("", r""\bcomplete\.cases\s*\("", r""drop_na\s*\(""],"
+archive/project/experiments/P65_evaluation_reliability_audit/manifests/user_protocol.md,201,augment,- SLICES 等价表示。
+archive/project/experiments/P65_evaluation_reliability_audit/manifests/user_protocol.md,391,augment,- SLICES 等价表示。
+archive/project/experiments/P65_evaluation_reliability_audit/manifests/user_protocol.md,998,augment,11. P64 的库外结构是否可能是训练集结构的等价表示？
+archive/project/experiments/P65_evaluation_reliability_audit/reports/P65_evidence_boundary.md,11,balance,| 条件响应 | Pearson、Spearman、拟合斜率及低高目标对比。精确组成重加权后另报支持域及覆盖率。 |
+archive/project/experiments/P65_evaluation_reliability_audit/reports/P65_novelty_recalculation.md,20,augment,、周期图和三维匹配的重叠证据分别保留。扩展不等于证明训练记忆，因为外部队列主要确证的是 P27/P60 训练输入。公开作者语料中是否还有未知等价表示仍未核查。[formal_endpoints.csv](../statistics/formal_endpoints.csv) · [逐请求关系](../statistics/cells) · [gr
+archive/project/experiments/P65_evaluation_reliability_audit/reports/P65_research_decision.md,17,augment,11. 【已直接核查】 存在旧库外、扩展库内的结构匹配。对未知上游材料的等价表示仍未知。
+archive/project/experiments/P65_evaluation_reliability_audit/reports/P65_temperature_effect_attribution.md,3,balance,量，0 次新模型前向。数值为各位置平均，JS 单位 nats。K2 固定前缀反事实也已复算，见全表。[prefix_temperature_reweighting.csv](../temperature_analysis/prefix_temperature_reweighting.csv) · [logit_sources.json](../tempe
+archive/project/experiments/P65_evaluation_reliability_audit/src/reports65.py,16,balance,TEMP=rows('temperature_analysis/prefix_temperature_reweighting.csv')
+archive/project/experiments/P65_evaluation_reliability_audit/src/reports65.py,85,balance,| 条件响应 | Pearson、Spearman、拟合斜率及低高目标对比。精确组成重加权后另报支持域及覆盖率。 |
+archive/project/experiments/P65_evaluation_reliability_audit/src/reports65.py,226,augment,"、周期图和三维匹配的重叠证据分别保留。扩展不等于证明训练记忆，因为外部队列主要确证的是 P27/P60 训练输入。公开作者语料中是否还有未知等价表示仍未核查。{out('statistics/formal_endpoints.csv')} · {out('statistics/cells','逐请求关系')} · {out('reference_"
+archive/project/experiments/P65_evaluation_reliability_audit/src/reports65.py,245,balance,nats。K2 固定前缀反事实也已复算，见全表。{out('temperature_analysis/prefix_temperature_reweighting.csv')} · {out('temperature_analysis/logit_sources.json')}
+archive/project/experiments/P65_evaluation_reliability_audit/src/reports65.py,383,augment,11. {Q} 存在旧库外、扩展库内的结构匹配。对未知上游材料的等价表示仍未知。
+archive/project/experiments/P65_evaluation_reliability_audit/src/temperature65.py,1,balance,"""""""Reweight immutable teacher-forced P63 logits on their exact original prefixes."""""""
+archive/project/experiments/P65_evaluation_reliability_audit/src/temperature65.py,67,balance,"table('temperature_analysis/prefix_temperature_reweighting.csv',stats)"
+archive/project/experiments/P66_tls_multiseed_replication/manifests/user_protocol.md,34,augment,- 随机等价序列增强。
+archive/project/experiments/P66_tls_multiseed_replication/manifests/user_protocol.md,347,augment,同一个晶体的所有等价序列必须进入同一个 Crystal Group。
+archive/project/experiments/P67_node_reference_aware_serialization/src/nrls67.py,1,augment,"""""""Reorder frozen Strategy-4 tokens by a certified node bijection and edge permutation."""""""
+archive/project/experiments/P67_node_reference_aware_serialization/src/nrls67.py,50,augment,raise ValueError('Expected bijective node permutation and edge permutation')
+archive/project/experiments/P68_conditional_transformer_vae/src/gpu68.py,110,marginal,"m = torch.logaddexp(p,q)-math.log(2)"
+archive/project/experiments/P74_disconnected_graph_reconstruction_audit/manifests/user_protocol.md,677,augment,如果不同等价序列得到不同结果：
+archive/project/experiments/P76_bidirectional_structure_property_mattergpt/reports/P76_final_decision.md,11,augment,"D 层，44 组、73 对且 |Δy|≥0.05 时 ALIGNN 排序 88.31% [78.90%, 96.43%]。严格兼容协议、排除等价表示的独立组数仍为零。 |"
+archive/project/experiments/P77_finetuning_capability_retention/manifests/user_protocol.md,832,balance,- 数据重加权。
+archive/project/experiments/P77_finetuning_capability_retention/src/probe77.py,189,marginal,"normalizer=np.logaddexp.reduce(logits,axis=-1)"
+archive/project/experiments/P79_lora_low_resource_conditional_generation/manifests/user_protocol.md,767,balance,| 低资源下明显过拟合 | 数据选择与数据重加权 |
+archive/project/experiments/P79_lora_low_resource_conditional_generation/src/common79.py,24,consistency,"rank=8,alpha=16,adapter_dropout=.05,conditions_trainable=False,"
+archive/project/experiments/P79_lora_low_resource_conditional_generation/src/lora79.py,22,consistency,"self.dropout = nn.Dropout(OPTIONS[""adapter_dropout""])"
+archive/project/experiments/P80_lora_k2_low_resource_replication/src/common80.py,108,consistency,"eys=(""batch"",""lr"",""betas"",""weight_decay"",""clip"",""rank"",""alpha"",""adapter_dropout"",""conditions_trainable"")"
+archive/project/experiments/P80_lora_k2_low_resource_replication/src/train80.py,21,consistency,"assert lora79.OPTIONS[""adapter_dropout""]==SETTINGS[""adapter_dropout""]"
+archive/project/experiments/P81_supervised_data_scaling/manifests/user_protocol.md,1193,balance,| 数据选择与重加权 | | |
+archive/project/experiments/P81_supervised_data_scaling/reports/P81_final_decision.md,28,balance,| 数据选择与重加权 | 相同来源，历史 mini 组成与大样本组成有差异 | 本轮无法识别选择因果效应 |
+archive/project/experiments/P81_supervised_data_scaling/src/report81.py,328,balance,"(""数据选择与重加权"",""相同来源，历史 mini 组成与大样本组成有差异"",""本轮无法识别选择因果效应""),"
+archive/project/experiments/P82_large_scale_conditional_control_replication/manifests/historical_overlap.md,7,augment,"价多视图](../../P20_multiview_contrastive_cpu/reports/P20_decision.md) | 图等价序列构造正例和表示对齐 | 原开发 1,903 组，CPU 冻结表征和对齐 | 正例充足，额外下游收益未通过。一个晶体的视图同义与置换真实属性的对比问题不同 |"
+archive/project/experiments/P82_large_scale_conditional_control_replication/manifests/user_protocol.md,927,balance,| 目标窗口偏向常见属性 | 条件分布重加权 |
+archive/project/experiments/P82_large_scale_conditional_control_replication/reports/P82_next_algorithm_recommendation.md,20,augment,"价多视图](../../P20_multiview_contrastive_cpu/reports/P20_decision.md) | 图等价序列构造正例和表示对齐 | 原开发 1,903 组，CPU 冻结表征和对齐 | 正例充足，额外下游收益未通过。一个晶体的视图同义与置换真实属性的对比问题不同 |"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/figure_tools/validate_figure.py,514,consistency,"[r""\.dropna\s*\("", r""\bna\.omit\s*\("", r""\bcomplete\.cases\s*\("", r""drop_na\s*\(""],"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,13266,consistency,"Pixmap(src, alpha=1) - copy and add or drop alpha channel."
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19898,consistency,"def SETATTR_DROP(mod, key, value):"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19915,consistency,"SETATTR_DROP(Widget, ""border_style"", JM_UnicodeFromStr(mupdf.pdf_field_border_style(annot_obj)))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19916,consistency,"SETATTR_DROP(Widget, ""field_type_string"", JM_UnicodeFromStr(JM_field_type_text(field_type)))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19919,consistency,"SETATTR_DROP(Widget, ""field_name"", field_name)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19951,consistency,"SETATTR_DROP(Widget, ""field_label"", label)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19957,consistency,"SETATTR_DROP(Widget, ""rb_parent"", mupdf.pdf_to_num( obj))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19963,consistency,"SETATTR_DROP(Widget, ""field_value"", JM_UnicodeFromStr(fvalue))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19965,consistency,"SETATTR_DROP(Widget, ""field_display"", mupdf.pdf_field_display(annot_obj))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19970,consistency,"SETATTR_DROP(Widget, ""border_width"", border_width)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19978,consistency,"SETATTR_DROP(Widget, ""border_dashes"", d)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19980,consistency,"SETATTR_DROP(Widget, ""text_maxlen"", mupdf.pdf_text_widget_max_len(tw.this))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19982,consistency,"SETATTR_DROP(Widget, ""text_format"", mupdf.pdf_text_widget_format(tw.this))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19990,consistency,"SETATTR_DROP(Widget, ""fill_color"", col)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,19998,consistency,"SETATTR_DROP(Widget, ""border_color"", col)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20000,consistency,"SETATTR_DROP(Widget, ""choice_values"", JM_choice_options(annot))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20003,consistency,"SETATTR_DROP(Widget, ""_text_da"", JM_UnicodeFromStr(da))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20007,consistency,"SETATTR_DROP(Widget, ""button_caption"", JM_UnicodeFromStr(mupdf.pdf_to_text_string(obj)))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20009,consistency,"SETATTR_DROP(Widget, ""field_flags"", mupdf.pdf_field_flags(annot_obj))"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20017,consistency,"SETATTR_DROP(Widget, ""script"", ss)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20019,consistency,"SETATTR_DROP(Widget, ""script_stroke"","
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20023,consistency,"SETATTR_DROP(Widget, ""script_format"","
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20027,consistency,"SETATTR_DROP(Widget, ""script_change"","
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20031,consistency,"SETATTR_DROP(Widget, ""script_calc"","
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20035,consistency,"SETATTR_DROP(Widget, ""script_blur"","
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/__init__.py,20039,consistency,"SETATTR_DROP(Widget, ""script_focus"","
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,3730,consistency,"drop = property(_mupdf.fz_outline_iterator_drop_get, _mupdf.fz_outline_iterator_drop_set)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,3908,consistency,"drop_writer = property(_mupdf.fz_document_writer_drop_writer_get, _mupdf.fz_document_writer_drop_writer_set)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,3920,consistency,"drop = property(_mupdf.fz_band_writer_drop_get, _mupdf.fz_band_writer_drop_set)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,5325,consistency,"drop_processor = property(_mupdf.pdf_processor_drop_processor_get, _mupdf.pdf_processor_drop_processor_set)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,5761,consistency,"drop = property(_mupdf.pdf_pkcs7_signer_drop_get, _mupdf.pdf_pkcs7_signer_drop_set)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,5775,consistency,"drop = property(_mupdf.pdf_pkcs7_verifier_drop_get, _mupdf.pdf_pkcs7_verifier_drop_set)"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,6360,consistency,references are taken or dropped).
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,13350,consistency,"The caller should never drop the fz_output, even if this function throws"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,23804,consistency,references are taken or dropped).
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,38033,consistency,"The caller should never drop the fz_output, even if this function throws"
+archive/project/experiments/P82_large_scale_conditional_control_replication/runtime/pdf_deps/pymupdf/mupdf.py,45027,consistency,references are taken or dropped).
+archive/project/experiments/P89_fixedcoverage_multiseed_validation/src/models_readout.py,53,marginal,"mass=torch.stack([logp[...,ids2].logsumexp(-1) for ids2 in net.structure.groups],dim=-1)"
+archive/project/experiments/P90_beyond_mtp_transformer_component_search/configs/literature_evidence.tsv,19,balance,inherited branch to preserve its function.	Compare channel-selective reweighting with scalar gate recipes and gradient-driven stability claims.
+archive/project/experiments/P90_beyond_mtp_transformer_component_search/manifests/user_protocol.md,239,consistency,- 是否存在 Layer Drop。
+archive/project/experiments/P90_beyond_mtp_transformer_component_search/reports/P90_literature_catalog.md,26,balance,h also changes the class-attention stage. | Compare channel-selective reweighting with scalar gate recipes and gradient-driven stability claims. | [原文索引](https://arxiv.org/pdf/21
+archive/project/experiments/P92_structured_transformer_architecture/configs/literature_facts.tsv,17,marginal,passing and mixture of Bernoullis	p(block)=Σ_k π_k Π_e Bern(A_e;θ_ke)	Graph likelihood over canonical orderings and block configurations	Paper §4 evaluates graph MMD and blocks/stride tr
+archive/project/experiments/P92_structured_transformer_architecture/logs/generation_telemetry_recovery_001/models92_sealed.py,180,marginal,"normalizer = z.logsumexp(-1, keepdim=True)"
+archive/project/experiments/P92_structured_transformer_architecture/logs/generation_telemetry_recovery_001/models92_sealed.py,184,marginal,"mixed_nodes = torch.logaddexp(native_nodes, normalizer + F.logsigmoid(gate) + ptr)"
+archive/project/experiments/P92_structured_transformer_architecture/logs/generation_telemetry_recovery_001/models92_sealed.py,219,marginal,"terms = torch.stack([z[..., ids].logsumexp(-1)-v[..., ids].logsumexp(-1)"
+archive/project/experiments/P92_structured_transformer_architecture/reports/P92_factorized_prediction.md,3,marginal,词元组：元素、索引、周期标签、结束与其他。原索引词元在晶系头部存在多义性，组只按词元类型声明。U/V 使用当前可见语法阶段区分。令 L_r=logsumexp(z_i : group(i)=r)，用一个低秩因果分支预测组增量 a_r 和值增量 b_i。给定可见前缀的词元 likelihood 为 softmax_r(L+a)[r] × softmax_{i
+archive/project/experiments/P92_structured_transformer_architecture/reports/P92_literature_catalog.md,160,marginal,- **训练与规模** Graph likelihood over canonical orderings and block configurations。
+archive/project/experiments/P92_structured_transformer_architecture/sources/MatterGPT_README.md,232,augment,"backend.structure2randomSLICES(structure=original_structure, num=50, shuffle_bond_order=False, flip_bonds=False)"
+archive/project/experiments/P92_structured_transformer_architecture/sources/RNNG_README.md,112,marginal,### Estimate marginal likelihood (final step to get language modeling ppl)
+archive/project/experiments/P92_structured_transformer_architecture/sources/RNNG_README.md,120,marginal,`llh.txt` would contain the final language modeling perplexity after marginalization (see the last lines of the file)
+archive/project/experiments/P92_structured_transformer_architecture/src/models92.py,180,marginal,"normalizer = z.logsumexp(-1, keepdim=True)"
+archive/project/experiments/P92_structured_transformer_architecture/src/models92.py,184,marginal,"mixed_nodes = torch.logaddexp(native_nodes, normalizer + F.logsigmoid(gate) + ptr)"
+archive/project/experiments/P92_structured_transformer_architecture/src/models92.py,219,marginal,"terms = torch.stack([z[..., ids].logsumexp(-1)-v[..., ids].logsumexp(-1)"
+archive/project/experiments/P92_structured_transformer_architecture/src/models_readout.py,53,marginal,"mass=torch.stack([logp[...,ids2].logsumexp(-1) for ids2 in net.structure.groups],dim=-1)"
+archive/project/experiments/P93_pra_k2_synergy_validation/runs/9301/configs/protocol.json,34,consistency,"""adapter_dropout"": 0.05,"
+archive/project/experiments/P93_pra_k2_synergy_validation/runs/9302/configs/protocol.json,34,consistency,"""adapter_dropout"": 0.05,"
+archive/project/experiments/P93_pra_k2_synergy_validation/runs/9303/configs/protocol.json,34,consistency,"""adapter_dropout"": 0.05,"
+archive/project/experiments/P93_pra_k2_synergy_validation/sources/models92.py,180,marginal,"normalizer = z.logsumexp(-1, keepdim=True)"
+archive/project/experiments/P93_pra_k2_synergy_validation/sources/models92.py,184,marginal,"mixed_nodes = torch.logaddexp(native_nodes, normalizer + F.logsigmoid(gate) + ptr)"
+archive/project/experiments/P93_pra_k2_synergy_validation/sources/models92.py,219,marginal,"terms = torch.stack([z[..., ids].logsumexp(-1)-v[..., ids].logsumexp(-1)"
+archive/project/experiments/P98_pra_algorithmic_novelty_audit/reports/P98_compute_value_analysis.md,29,marginal,"s（乘加记为 2），20 个点积共 3,840，Gate 线性 1,024，合计约 201,472；除法、排序、FP32 转换、掩码、词表 logsumexp、logaddexp、scatter、softmax 的额外元素级运算不计入这一数字。指针没有 Value。约 154,160 B/20 请求批的追加已记录缓存来自 153,600 B 的指针键与 5"
+archive/project/experiments/P98_pra_algorithmic_novelty_audit/reports/P98_mechanism_novelty_comparison.md,13,consistency,声明槽和共同主干的上下文；同元素有独立槽，有不同上下文位置。无独立节点状态、消息传递、图关系更新、可学习 ID 表、置换等变性保证或重复引用一致性损失。已有自回归指针、变量修复、实体记忆和语法动作工作覆盖主要建模思想。PRA 的贡献边界是把这些思想落实为 SLICES 编号词项的动态概率读出。
+archive/project/experiments/P98_pra_algorithmic_novelty_audit/reports/P98_pra_algorithm_equations.md,6,marginal,2. a = sigmoid(w_gᵀh+b_g)，b_g 初始化为 −10、w_g 全零；起始门约 4.54×10⁻⁵。Z = logsumexp(z)。普通位置保留 z；开路时 `mixed_logits[v] = log((1−a)exp(z_v) + exp(Z)a P_ref(v))`，P_ref(v)=∑_(j:m(j)=v) p_j
+archive/project/experiments/P98_pra_algorithmic_novelty_audit/reports/P98_pra_algorithm_source_audit.md,11,marginal,| 词表融合 | 门由当前 h 产生，标量按位置，sigmoid；属性和晶系间接经 h 进入。logaddexp 在数字 token 槽融合 | (1−α)P_vocab + α∑_jP_ptr(j)1[token=STOI(j)] | 与 Pointer-Generator 同类概率混合，使用声明身份到编号而
+archive/project/experiments/P98_pra_algorithmic_novelty_audit/src/report_quantitative.py,190,marginal,"s（乘加记为 2），20 个点积共 3,840，Gate 线性 1,024，合计约 201,472；除法、排序、FP32 转换、掩码、词表 logsumexp、logaddexp、scatter、softmax 的额外元素级运算不计入这一数字。指针没有 Value。约 154,160 B/20 请求批的追加已记录缓存来自 153,600 B 的指针键与 5"
+experiments/innovation2-b3-baselines-wave44/frozen-source/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py,725,augment,"shuffle_bond_order=True,"
+experiments/innovation2-b3-baselines-wave44/frozen-source/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py,781,augment,if shuffle_bond_order:
+experiments/innovation2-batch01/Batch01_20_Innovation_Catalog.md,14,marginal,|Batch01-I08|三轴边际似然 Axis Marginal Likelihood|损失|B|自主组合，未主张首创|平移标签整词预测丢失部分正确的信息|对完整词分布按各坐标值分别边际化|固定三轴词典矩阵|L=CE−0.2 mean_a log Σ_{v_a=y_a}p(v
+experiments/innovation2-batch01/Batch01_Implementation_Index.md,12,marginal,|[I08](I08/README.md)|quality|损失|[三轴边际似然 Axis Marginal Likelihood](I08/algorithm.py)|[测试](I08/test.py)|[运行](I08/run.py)|[配置](I08/config.json)|
+experiments/innovation2-batch01/Historical_Innovation_Index.md,10,augment,"|[W04](../innovation2-cross-wave4/reports/Orbit_Evidence.md)|原子声明置换与约束保持生成|orbit,orbit_cpu,orbit_kernel,orbit_live|6|在同一组成和属性条件下，前三个候选槽保留原始提示，后三个候选槽使用少量原子声明置换。算法从循环与反向"
+experiments/innovation2-batch01/I08/README.md,1,marginal,# Batch01-I08 三轴边际似然 Axis Marginal Likelihood
+experiments/innovation2-batch01/config/ideas.tsv,8,marginal,I08	三轴边际似然 Axis Marginal Likelihood	损失	B	平移标签整词预测丢失部分正确的信息	对完整词分布按各坐标值分别边际化	L=CE−0.2 mean_a log Σ_{v_a=y_a}p(v)	固定三轴词典矩阵	按轴反传，区别 W
+experiments/innovation2-batch01/history/proposals.csv,1901,balance,"W38,| 38-50 | 实验与搜索 | **基于熵平衡的协变量重权**。对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度 | 只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标 | 文献和本地准入筛查 | [Entropy Balancing](https://doi."
+experiments/innovation2-batch02/Historical_Innovation_Index.md,10,augment,"|[W04](../innovation2-cross-wave4/reports/Orbit_Evidence.md)|原子声明置换与约束保持生成|orbit,orbit_cpu,orbit_kernel,orbit_live|6|在同一组成和属性条件下，前三个候选槽保留原始提示，后三个候选槽使用少量原子声明置换。算法从循环与反向"
+experiments/innovation2-batch02/history/proposals.csv,1901,balance,"W38,| 38-50 | 实验与搜索 | **基于熵平衡的协变量重权**。对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度 | 只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标 | 文献和本地准入筛查 | [Entropy Balancing](https://doi."
+experiments/innovation2-batch03/Historical_Innovation_Index.md,10,augment,"|[W04](../innovation2-cross-wave4/reports/Orbit_Evidence.md)|原子声明置换与约束保持生成|orbit,orbit_cpu,orbit_kernel,orbit_live|6|在同一组成和属性条件下，前三个候选槽保留原始提示，后三个候选槽使用少量原子声明置换。算法从循环与反向"
+experiments/innovation2-batch03/history/proposals.csv,1901,balance,"W38,| 38-50 | 实验与搜索 | **基于熵平衡的协变量重权**。对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度 | 只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标 | 文献和本地准入筛查 | [Entropy Balancing](https://doi."
+experiments/innovation2-batch04/Historical_Innovation_Index.md,10,augment,"|[W04](../innovation2-cross-wave4/reports/Orbit_Evidence.md)|原子声明置换与约束保持生成|orbit,orbit_cpu,orbit_kernel,orbit_live|6|在同一组成和属性条件下，前三个候选槽保留原始提示，后三个候选槽使用少量原子声明置换。算法从循环与反向"
+experiments/innovation2-batch04/I06/algorithm.py,5,marginal,"return average(ce(z,y),y)+.0002*(z.logsumexp(-1).square()*m).sum()/(y>=0).sum()"
+experiments/innovation2-batch04/I07/algorithm.py,9,marginal,"return average(ce(z,y),y)-.025*torch.logaddexp(p,q).mean()"
+experiments/innovation2-batch04/history/proposals.csv,1901,balance,"W38,| 38-50 | 实验与搜索 | **基于熵平衡的协变量重权**。对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度 | 只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标 | 文献和本地准入筛查 | [Entropy Balancing](https://doi."
+experiments/innovation2-batch05/Batch05_20_Innovation_Catalog.md,71,consistency,## Batch05-I07　双扰动一致性 Dual-Pass R-Drop
+experiments/innovation2-batch05/Batch05_20_Innovation_Catalog.md,72,consistency,领域为优化。Liang 等（2021）[R-Drop: Regularized Dropout for Neural Networks](https://arxiv.org/pdf/2106.14448)
+experiments/innovation2-batch05/Batch05_Implementation_Index.md,13,consistency,|I07|双扰动一致性 Dual-Pass R-Drop|[源码](I07/algorithm.py)|[测试](I07/test.py)|[配置](I07/config.json)|[记录](I07/record.json)|
+experiments/innovation2-batch05/Batch05_Literature_Review.md,23,consistency,### I07　Liang 等（2021）[R-Drop: Regularized Dropout for Neural Networks](https://arxiv.org/pdf/2106.14448)
+experiments/innovation2-batch05/I07/README.md,1,consistency,## Batch05-I07　双扰动一致性 Dual-Pass R-Drop
+experiments/innovation2-batch05/I07/README.md,3,consistency,领域为优化。Liang 等（2021）[R-Drop: Regularized Dropout for Neural Networks](https://arxiv.org/pdf/2106.14448)
+experiments/innovation2-batch05/I13/algorithm.py,10,marginal,"return torch.logsumexp(joint,-2)"
+experiments/innovation2-batch05/config/ideas.tsv,7,consistency,I07	双扰动一致性 Dual-Pass R-Drop	优化	Liang 等	2106.14448	R-Drop: Regularized Dropout for Neural Networks	微调读出对状态缺失不稳	对同一状态独立丢弃两次，最小化对称
+experiments/innovation2-batch05/history/proposals.csv,1601,balance,"W38,| 38-50 | 实验与搜索 | **基于熵平衡的协变量重权**。对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度 | 只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标 | 文献和本地准入筛查 | [Entropy Balancing](https://doi."
+experiments/innovation2-batch06/Rejected_Directions.md,3,augment,xtension.json。Q01、Q07、Q08、Q09、Q10 见 history/qseries.sha256。不重做路由、早末分叉、原子声明置换、注意力硬掩码、单步概率调权、局部编辑、模式条件、自动裁剪选路或 B3 求解器。此前仅列为设想的机制不算已实测。
+experiments/innovation2-batch10/Batch10_20_Innovation_Catalog.md,72,marginal,计算有效位置 logsumexp 的平方均值，辅助约束中层适配器。借用 z-loss，在冻结读出下只训练中层，无专家路由。
+experiments/innovation2-batch10/Batch10_Literature_Review.md,27,marginal,计算有效位置 logsumexp 的平方均值，辅助约束中层适配器。借用 z-loss，在冻结读出下只训练中层，无专家路由。
+experiments/innovation2-batch10/Batch10_Novelty_Comparison.md,12,marginal,|I08|输出配分稳定项反传至主干|计算有效位置 logsumexp 的平方均值，辅助约束中层适配器|借用 z-loss，在冻结读出下只训练中层，无专家路由|
+experiments/innovation2-batch10/Rejected_Directions.md,3,balance,九批 I17 和 I18 更正，不把修订额外计数。固定原始 C2、B3、E3、D4、历史 I11，未重开路由、图编辑、求解器、原子置换、单步重加权或周期图条件标签。不更改输出投影。
+experiments/innovation2-batch10/I08/README.md,5,marginal,计算有效位置 logsumexp 的平方均值，辅助约束中层适配器。借用 z-loss，在冻结读出下只训练中层，无专家路由。
+experiments/innovation2-batch10/I08/algorithm.py,5,marginal,"return l+.0002*torch.logsumexp(z[y>=0],dim=-1).square().mean()"
+experiments/innovation2-batch10/config/ideas.tsv,8,marginal,ST-MoE: Designing Stable and Transferable Sparse Expert Models	计算有效位置 logsumexp 的平方均值，辅助约束中层适配器	借用 z-loss，在冻结读出下只训练中层，无专家路由
+experiments/innovation2-continuous/Innovation2_Implemented_Methods.md,12,marginal,|Batch01-I08|[三轴边际似然 Axis Marginal Likelihood](../innovation2-batch01/I08/README.md)|STOP|
+experiments/innovation2-continuous/Innovation2_Rejected_Methods.md,12,marginal,|Batch01-I08|三轴边际似然 Axis Marginal Likelihood|dev-b seed[0] 18 < 21 (paired no-decline)|
+experiments/innovation2-continuous-v2/Innovation2_Implemented_Methods.md,12,marginal,|Batch01-I08|[三轴边际似然 Axis Marginal Likelihood](../innovation2-batch01/I08/README.md)|STOP|
+experiments/innovation2-continuous-v2/Innovation2_Implemented_Methods.md,91,consistency,|Batch05-I07|[双扰动一致性 Dual-Pass R-Drop](../innovation2-batch05/I07/README.md)|生成初筛 STOP|
+experiments/innovation2-continuous-v2/Innovation2_Paper_Library.md,45,consistency,- [双扰动一致性 Dual-Pass R-Drop](https://arxiv.org/pdf/2106.14448)
+experiments/innovation2-continuous-v2/Innovation2_Rejected_Methods.md,12,marginal,|Batch01-I08|三轴边际似然 Axis Marginal Likelihood|dev-b seed[0] 18 < 21 (paired no-decline)|
+experiments/innovation2-continuous-v2/Innovation2_Rejected_Methods.md,90,consistency,|Batch05-I07|双扰动一致性 Dual-Pass R-Drop|验证 NLL 0.42646 高于冻结 0.42278，未测 B3 产出。|
+experiments/innovation2-cross-domain/reports/Algorithm_Map_50.md,16,augment,| M03 | 01 序列排序边际化 | 对等价序列求可复现的有限和，测试结构事件似然。 | P62/P63、P103–P105；对照单序 MLE、等价增强，独立端点缺收益。 | 历史关闭 | [Order Matters](https://arxiv
+experiments/innovation2-cross-domain/reports/Algorithm_Map_50.md,17,augment,| M04 | 02 等价序列数据增强 | 在保持节点标签与位移证书下，改变合法边序或节点编号。 | P29、P103 的 REVA；历史小试似然离散收敛，C2 生成未改善。 | 历史关闭 | [Janossy Pooling](
+experiments/innovation2-cross-domain/reports/Cross_Domain_Decision.md,15,augment,- **等价序列不变性。** 来源明确的教师强制已确认边序敏感。P103 中，238 个结构的等长等频替代序列，冻结模型 NLL/Token 从 1.0331 变为 3.6917。历史增强与边际化工作也已改变似然分布
+experiments/innovation2-cross-domain/reports/Cross_Domain_Decision.md,69,balance,约束元素计数和提交给 C2 的词元流，再替换一个已有候选位置。目标包括纠正失败以及替换完整但重复的拓扑。与 N02 的单边修复、Q07 的边概率重权和 M42 的整原型移植均有具体对照。当前差异属于算法假设，尚无独立三维验证。
+experiments/innovation2-cross-wave12/config/protocol.md,1,augment,# 第十二轮　保留物理起点的原子声明置换
+experiments/innovation2-cross-wave13/reports/Overview.md,1,augment,# 原子声明置换复验总表
+experiments/innovation2-cross-wave13/src/overview.py,23,augment,"text=['# 原子声明置换复验总表','','## 旧 B 组的具体损失','',"
+experiments/innovation2-cross-wave17/reports/Decision.md,22,augment,**正式结论为 STOP，原子声明置换尚不够作为已通过的创新点 2。** C2、B3、E3、D4 和 checkpoint 冻结，R2 没有变动。按照用户要求继续新一批，正式组的结构结果不会进入后续开发选择。 [50项筛查](Search
+experiments/innovation2-cross-wave17/reports/Formal_Results.md,1,augment,# 正式六组　原子声明置换的完整吞吐
+experiments/innovation2-cross-wave17/src/formal_summary.py,22,augment,"lines=['# 正式六组　原子声明置换的完整吞吐','',"
+experiments/innovation2-cross-wave29/reports/Middle_Decode_Overview.md,3,augment,暂停原子声明置换和首边校准后，新增中段解码系列。试验保持各组成六个候选、三个 B3 请求。原六候选主控实际也使用六个提议，固定共享快版按历史真实三提议配置单独保留。下表开发增量相对于同预算的原六候选。
+experiments/innovation2-cross-wave29/src/round_overview.py,20,augment,"lines=['# 中段无训练解码的复验进度','','暂停原子声明置换和首边校准后，新增中段解码系列。试验保持各组成六个候选、三个 B3 请求。原六候选主控实际也使用六个提议，固定共享快版按历史真实三提议配置单独保留。下表开发增量相对于同预算的原六候选。','',"
+experiments/innovation2-cross-wave38/config/mechanisms.tsv,51,balance,熵平衡的协变量重权	Entropy Balancing	https://doi.org/10.1093/pan/mpr025	对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度	只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标	EXTERNAL
+experiments/innovation2-cross-wave38/reports/Mechanism_Screen.md,54,balance,| 38-50 | 实验与搜索 | **基于熵平衡的协变量重权**。对相近组成进行重加权对照，估计实际达到图多样性后的配对幅度 | 只用于难度匹配诊断；仍使用真实各组数据、固定预算及冻结正式指标 | 文献和本地准入筛查 | [Entropy Balancing](https://doi.
+experiments/innovation2-cross-wave38/src/ratio_edit.py,72,marginal,"score+=float(logits[actual]-torch.logsumexp(logits[legal],0))"
+experiments/innovation2-cross-wave4/reports/Orbit_Evidence.md,1,augment,# 原子声明置换与约束保持生成
+experiments/innovation2-cross-wave4/reports/Orbit_Evidence.md,3,augment,在同一组成和属性条件下，前三个候选槽保留原始提示，后三个候选槽使用少量原子声明置换。算法从循环与反向顺序构造可复现的候选置换，最大化相对于已选顺序的最小 Hamming 距离。原 MatterGPT 权重和生成温度、Top-k、Top-p、候选槽和各槽随机带保持原合同。置换是生成之
+experiments/innovation2-cross-wave4/reports/Search_50.md,3,augment,U01–U50 为本轮编号。先验证原子声明置换、边编号逆映射以及冻结合规性。将历史代表序列的重编码、训练时一致性、同一推理请求的不同条件视图区分为不同机制。
+experiments/innovation2-cross-wave7/config/protocol.md,1,augment,# 第七轮 50 项　选择性原子声明置换
+experiments/innovation2-cross-wave7/reports/Search_50.md,1,augment,# 第七轮50项　原子声明置换的因果触发
+experiments/innovation2-cross-wave7/src/report_screen.py,16,augment,"out=['# 第七轮50项　原子声明置换的因果触发','',"
+experiments/innovation2-historical-audit-wave43/reports/W43_Historical_Contribution_Audit.md,32,balance,age 对同跨度随机 +7.67 pp，后续三种子对 K2 均为负。M01 在训练前保护门停止，结构收益 UNKNOWN。 | 辅助头与位置重加权已有强基线，至少需同角色随机、普通 K2、等时 MLE 及最终端点验证。保留原裁决，不开训练。[历史对照](../../../archive/project/experiments/P371_P375
+experiments/innovation2-historical-audit-wave43/reports/W43_Historical_Contribution_Audit.md,46,augment,| W04–06 | [原子声明置换](../../innovation2-cross-wave4/reports/Orbit_Evidence.md) 开发数量 +3.57%、吞吐 +8.59%。[权重恢复](../../innova
+experiments/innovation2-q08/config/CPU_Protocol.md,5,augment,，保留固定站点编号与表头。概率只在 Q01 已见序列上做冻结 CPU 前向，并用历史公开摘要交叉检查证据边界。只统计完整合法序列的概率，未见等价序列与其它模式的总概率质量保持未知。
+experiments/innovation2-q08/reports/Q08_Training_Distribution_Audit.md,33,augment,动作概率连乘，包含 EOS。同一图下把不同序列的概率相加，重复抽中的同一序列只累加一次。求得的是该图模式真实概率的**下界**，因为未见过的等价序列仍可能贡献质量。截断前保留 C2 与温度 0.9，移除 Top-k 和 Top-p。17 个未满额组成里有 **10** 个在截断前就能确认某一已见图吸收一半以上质量。该结果给出了模型侧集中到单图的直
+experiments/innovation2-q08/src/modes.py,30,augment,rng.shuffle(edges)
+experiments/innovation2-q09/reports/Q09A_Training_Data_Recovery.md,42,balance,"单例。20,000 行重编码候选中观察到 19,994 个单例及 3 个二元类，不能据此认证原训练分布中的等价类频次。在目前证据下，无法证明等价类均衡训练具有足够的监督支撑。 [认证的 D1847 原行](../data/D1847_certified_rows.json) · [认证的 D20000 抽样带](../data/D20000_cer"
+experiments/innovation2-q09/reports/Q09_Final_GO_STOP_Decision.md,22,balance,重分配、前四边统一匹配、原 Top-p 定向分叉和 Q02–Q06 路由改动追求本轮目标。Q09 也关闭当前 Z1–Z3 条件化、未经认证的等价类均衡训练及配套 M0–M4 训练计划。没有启动 Z4、Z5、对比学习、等价类 unlikelihood 或集合多样性目标。Q08 的候选方法与既有实验作为研究记录留档，仍不满足正式创新点 2 验收。
+experiments/innovation2-search50/config/candidates.tsv,41,augment,动的真实成对验证	在同拓扑下有界扰动晶胞/离子初值，两条流程都全松弛	N13和P117重要重叠，比较数据与评价须新	冻结起点、随机方向、规范等价表示	合理唯一且相对参考新颖的恢复率	https://arxiv.org/abs/2605.14759
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/_top_p_renorm_specialized.py,71,consistency,to ``sys.stderr`` (serving frameworks may route or drop library loggers) and to the
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cake_sampling.py,1491,consistency,t 3; its leader-push form is ``_leader_push_block_tail``'s); the caller drops the
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,45,marginal,"r""""""Merge the attention output ``V`` and the logsumexp value ``S`` from the two"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,55,marginal,"The logsumexp value from the KV segment ``A`` is expected to be a float32 tensor,"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,61,marginal,"The logsumexp value from the KV segment ``B``, expected to be a float32 tensor,"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,70,marginal,"The logsumexp value from the merged KV-segment ``[A: B]``, shape:"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,125,marginal,"The partial logsumexp value to be updated in-place, expected to be a float32"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,131,marginal,"The other logsumexp value to be merged, expected to be a float32 tensor,"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,179,marginal,"The logsumexp value from the KV segments, shape:"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cascade.py,188,marginal,"The logsumexp value from the merged KV-segments, shape:"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/decode.py,3313,marginal,"Whether to return the logsumexp of attention scores, defaults to ``False``."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/decode.py,3370,marginal,"* logsumexp of attention scores, shape:"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/decode.py,4489,consistency,after dropping the non-selected pages. Since selected pages are packed in ascending
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/prefill.py,5248,marginal,Whether to return the logsumexp of attention logits
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/prefill.py,5252,marginal,"or ``""ln""`` (natural log, the ``torch.logsumexp`` convention that merge"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/prefill.py,5330,marginal,"* The logsumexp of attention logits, shape: ``[qo_indptr[-1], num_qo_heads]``"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/prefill.py,7666,marginal,Whether to return the logsumexp of attention logits
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/prefill.py,7670,marginal,"or ``""ln""`` (natural log, the ``torch.logsumexp`` convention that merge"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/prefill.py,7704,marginal,"* The logsumexp of attention logits, shape: ``[qo_indptr[-1], num_qo_heads]``"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/sparse.py,1423,marginal,"* The logsumexp of attention output, shape: ``[M, num_qo_heads]``."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/sparse.py,2182,marginal,"* The logsumexp of the attention logits, shape: ``[num_qo_heads, qo_len]``."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/utils.py,66,marginal,"# natural-log form (torch.logsumexp), what merge kernels written with expf take."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/utils.py,1637,consistency,wrapper.dropped_experimental_backends = []
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/utils.py,1661,consistency,wrapper.dropped_experimental_backends = dropped
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/utils.py,1721,consistency,dropped = wrapper.dropped_experimental_backends
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/utils.py,1781,consistency,wrapper.dropped_experimental_backends = []
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/attention/kernels/cutile/fmha_prefill_bsr_cutile.py,667,marginal,# `lse` (= m_i + log2(l_i)) is already log2(sum exp(S)) = logsumexp_natural *
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/autotuner/autotuner.py,5529,consistency,# below; it must not keep an earlier drop's miss reason.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cudnn/decode.py,991,marginal,"contract as every other FlashInfer backend (``torch.logsumexp(...) * log2(e)``),"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cute_dsl/attention/fmha/rubin/blackwell.py,969,consistency,"# The cute.jit AST preprocessor drops class-body `if` statements, so"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cute_dsl/attention/monolithic/mla_reducer.py,100,marginal,# MTP uses the logsumexp identity for requests with no visible keys.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cute_dsl/attention/rubin_mtp/kernel.py,4059,consistency,# without adding another softmax body or dropping any causal checks.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/cute_dsl/sparse/sm100_blk128/softmax.py,122,marginal,"""""""Finalize the online softmax by computing the scale and logsumexp."""""""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/_shared/mla/api.py,1012,marginal,"torch.logsumexp(chunk_lse, dim=-1, out=final_lse)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/_shared/mla/kernel.py,3374,marginal,"torch.logaddexp(lse, attn_sink.view(1, heads), out=lse)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/dense_mla/_reference.py,165,marginal,"lse[q_begin + local_q] = torch.logsumexp(logits, dim=-1)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/paged/reference.py,175,marginal,"scores_for_lse - torch.logsumexp(scores_for_lse, dim=-1, keepdim=True)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/paged/reference.py,179,marginal,"lse = torch.logsumexp(scores_for_lse, dim=-1).to(torch.float32)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/paged/reference.py,418,marginal,"lse[q_row, q_head] = torch.logsumexp(scores, dim=0).to(torch.float32)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/attention/sparse_mla/strided.py,710,marginal,"lse[row] = torch.logsumexp(logits, dim=-1)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/b12x/testing/reference/dsv4_ref.py,280,marginal,"lse_e = torch.logsumexp(P, dim=-1)  # natural-log LSE [t, h]"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/balanced_gqa_decode/cake_backend.py,200,balance,class BalancedGQADecodeRunner:
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/cake_qsa_nvfp4/cake_backend.py,550,consistency,eps hold the storage alone and the caller's tensor dies when the caller drops it.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/api_base.py,57,consistency,documented accessor if a torch build ever drops it.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/_interface_sm100.py,443,marginal,"lse: (bs, seqlen_q, n_heads_q) [FP32], unit innermost stride — logsumexp from forward softmax"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/_interface_sm100.py,888,marginal,"denom_out: required (bs, seqlen_q) [FP32], contiguous — LogSumExp denom"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/_interface_sm100.py,1143,marginal,# must remain outside the softmax/logsumexp domain.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/_interface_sm100.py,1548,marginal,LogSumExp.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/api.py,729,marginal,"ratio-causal mask; returns ``(out, denom)`` with ``denom = logsumexp(S)``."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/api.py,875,marginal,"""""""High-level wrapper. Returns ``{'out': scores, 'denom': logsumexp}``."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/deepseek_sparse_attention/score_recompute/dense_score_recompute_sm100.py,14,marginal,"denom[b,q] = logsumexp_t(S[b,q,t])"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/frost/compiled_cache.py,117,consistency,"# kernels, not the number of plans; only once a caller drops a plan does the memo hold anything the process would not"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/gated_attention_block/api.py,13150,consistency,"""or drop saved="""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/gated_attention_block/kernels/proj_gemm.py,1598,consistency,"refused, never dropped).  The dense 64-byte form exists for a 128-tall CTA in a"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/gemm/frost/compiler.py,393,consistency,"""""""Keep or drop a template's `# @@<marker>:BEGIN/END@@` blocks."""""""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/experimental/qwen_3_5_block/_cudnn_frost/sdpa/fwd/sparse_gqa_sm107.py,1023,consistency,"+ "") -- declare tile_form='lean' to force the lean body, or drop the pin"""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/fused_moe/core.py,446,consistency,"f""hidden_size={hidden_size}. Pass do_finalize=True or drop """
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/fused_moe/runners.py,9167,consistency,"expert id -1 rows, which the router drops."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/fused_moe/cake/cake_mxfp4_situ_moe_plan.py,1882,consistency,0 (``MIXED192_DENSE_WEIGHT_L2_HINT_OFF_MIN_TOKENS``): the mixed192 pair drops the EVICT_FIRST
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/fused_moe/cake_cute/cake_mxfp4_situ_moe_plan.py,1882,consistency,0 (``MIXED192_DENSE_WEIGHT_L2_HINT_OFF_MIN_TOKENS``): the mixed192 pair drops the EVICT_FIRST
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/fused_moe/cute_dsl/fused_moe.py,1723,consistency,# wrapper drops out of scope.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/gemm/svdquant_sm120_cutlass.py,214,consistency,"as a candidate instead of being excluded by a list, and the tuner drops it"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/jit/cake_all_gather_matmul.py,2011,consistency,# default ``-use_fast_math`` would otherwise be added or dropped.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/jit/cake_fp8_rowwise_gemm_allreduce.py,1234,consistency,# default ``-use_fast_math`` would otherwise be added or dropped.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/kda_kernels/sm120_prefill/decomp.py,2662,consistency,freed parameter drops its buffers and two streams never write the same
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/mla/_sparse_mla_sm120/_cake_dsv4_nvfp4.py,46,marginal,"``attn_sink`` ``[H]`` fp32 (sigmoid gate of the output, logaddexp into LSE)."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/mla/_sparse_mla_sm120/cake_dsv41_mixed.py,47,marginal,"(sigmoid gate of the output, logaddexp into LSE)."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/algo_knobs.py,162,balance,"""""""Carries the topk_weights tensor for combine to reweight by."""""""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/config.py,125,balance,combine reweights per-token on receive.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/config.py,265,balance,``topk_ids`` is the routing decision for the iteration; combine reweights
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/backends/split/comm/nccl_ep/fleet.py,317,consistency,"""nccl-extensions wheel, or drop FleetAlgoKnobFaultTolerance."""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/backends/split/comm/nccl_ep/handle.py,718,balance,"""reweight on combine."""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/backends/split/comm/nixl_ep/fleet.py,161,consistency,"""or drop FleetAlgoKnobFaultTolerance.timeout_ms to use the """
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/backends/split/comm/nixl_ep/handle.py,252,balance,"""reweight on combine."""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/backends/split/kernel/fused_moe/bridge.py,12,balance,``topk_weights = 1``.  The real top-k reweight + reduction is owned by EP ``combine``;
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/kernel_src/sm90/pull_style_cutedsl_megakernel/shim/hopper_mxfp4.py,453,consistency,"""""""Fail closed if the clean vendor drop changes the Humming layout."""""""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/moe_ep/kernel_src/sm90/pull_style_cutedsl_megakernel/shim/hopper_nvfp4.py,480,consistency,"""""""Fail closed if the clean vendor drop changes the Humming layout."""""""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/topk_varlen/kernels/gvr2_topk_decode.py,141,consistency,gather_hint contains EXACTLY TWO. Do not add or drop any.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/topk_varlen/kernels/gvr2_topk_decode.py,1249,consistency,add or drop barriers.
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,146,marginal,"lse[b, h] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,2357,marginal,"lse[global_q, h] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,2550,marginal,"lse[global_q, h] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,2742,marginal,"lse[b] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,3029,marginal,"lse[global_q] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,3242,marginal,"lse[t] = torch.logsumexp(logits_scaled, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,6258,marginal,"lse[q_start:q_end, h] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,6860,marginal,"""attention states with logsumexp."""
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/attention.py,6911,marginal,"lse[:, h] = torch.logsumexp(logits, dim=-1) / math.log(2.0)"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,29,marginal,"# s_a, s_b are log2-scale logsumexp values; convert to natural scale"
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,56,marginal,"tests): ``randn`` for V/S, with S kept at float32 (logsumexp scale)."
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,83,marginal,"description=""Logsumexp (base-2) from KV segment A."","
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,92,marginal,"description=""Logsumexp (base-2) from KV segment B."","
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,112,marginal,other rows are returned unchanged. Scales are base-2 logsumexp as in
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,174,marginal,"description=""Logsumexp (base-2) (updated in-place)."","
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,183,marginal,"description=""Other logsumexp (base-2) to merge in."","
+experiments/innovation2-search50/raw/deps/flashinfer/flashinfer/trace/templates/cascade.py,266,marginal,"description=""Logsumexp (base-2) values from all KV segments."","
+experiments/innovation2-search50/raw/deps/flashinfer-core/portalocker/redis.py,1619,consistency,"'explicitly to keep or drop the interrupt.',"
+experiments/innovation2-search50/raw/deps/flashinfer-core/portalocker/utils.py,1814,consistency,still be referenced: a lock collected earlier drops out of the
+experiments/innovation2-search50/raw/deps/flashinfer-core/portalocker/utils.py,2374,consistency,"so re-acquiring while held is cheap and can never drop the lock,"
+experiments/innovation2-search50/raw/deps/flashinfer-core/tvm_ffi/dataclasses/py_class.py,344,consistency,"""``@staticmethod @method`` (or drop @classmethod)."","
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,495,marginal,"def logsumexp(self, a, axis=None, keepdims=False):"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,499,marginal,This function follows the api from :any:`scipy.special.logsumexp`
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,501,marginal,e: https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.logsumexp.html
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,1306,marginal,"def logsumexp(self, a, axis=None, keepdims=False):"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,1307,marginal,"return special.logsumexp(a, axis=axis, keepdims=keepdims)"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,1740,marginal,"def logsumexp(self, a, axis=None, keepdims=False):"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,1741,marginal,"return jspecial.logsumexp(a, axis=axis, keepdims=keepdims)"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,2382,marginal,"def logsumexp(self, a, axis=None, keepdims=False):"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,2384,marginal,"return torch.logsumexp(a, dim=axis, keepdim=keepdims)"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,2386,marginal,"return torch.logsumexp(a, dim=tuple(range(len(a.shape))), keepdim=keepdims)"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,2861,marginal,"def logsumexp(self, a, axis=None):"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,2863,marginal,# https://github.com/scipy/scipy/blob/v1.7.1/scipy/special/_logsumexp.py#L7-L127
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,3319,marginal,"def logsumexp(self, a, axis=None):"
+experiments/innovation2-search50/raw/deps/novelty/ot/backend.py,3320,marginal,"return tf.math.reduce_logsumexp(a, axis=axis)"
+experiments/innovation2-search50/raw/deps/novelty/ot/dr.py,56,marginal,"def logsumexp(M, axis):"
+experiments/innovation2-search50/raw/deps/novelty/ot/dr.py,70,marginal,"vi = log_w2 - logsumexp(Mr + ui[:, None], 0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/dr.py,71,marginal,"ui = log_w1 - logsumexp(Mr + vi[None, :], 1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/semidiscrete.py,93,marginal,"log_w = log_w - nx.logsumexp(log_w, axis=1)[:, None]"
+experiments/innovation2-search50/raw/deps/novelty/ot/semidiscrete.py,315,marginal,"return -reg * nx.logsumexp(score / reg + log_b[None, :], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,268,marginal,"u = nx.zeros((B, n), type_as=K)  # u = nx.log(a) - nx.logsumexp(K, axis=2).squeeze()"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,269,marginal,"v = nx.zeros((B, m), type_as=K)  # v = nx.log(b) - nx.logsumexp(K, axis=1).squeeze()"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,280,marginal,"u = loga - nx.logsumexp(K + v[:, None, :], axis=2)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,281,marginal,"v = logb - nx.logsumexp(K + u[:, :, None], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,293,marginal,"u = loga - nx.logsumexp(summand_u, axis=2)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,295,marginal,"v = logb - nx.logsumexp(summand_v, axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,423,marginal,"u = loga - nx.logsumexp(K_proj + v[:, None, :], axis=2)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,424,marginal,"v = logb - nx.logsumexp(K_proj + u[:, :, None], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,438,marginal,"u = loga - nx.logsumexp(K_proj + v[:, None, :], axis=2)"
+experiments/innovation2-search50/raw/deps/novelty/ot/batch/_utils.py,439,marginal,"v = logb - nx.logsumexp(K_proj + u[:, :, None], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_barycenter.py,442,marginal,"f = logA[:, k] - nx.logsumexp(M + G[None, :, k], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_barycenter.py,443,marginal,"log_KU[:, k] = nx.logsumexp(M + f[:, None], axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_barycenter.py,840,marginal,"f = logA[:, k] - nx.logsumexp(M + G[None, :, k], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_barycenter.py,841,marginal,"log_KU[:, k] = nx.logsumexp(M + f[:, None], axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_barycenter.py,860,marginal,"c = 0.5 * (c + log_bar - nx.logsumexp(M + c[:, None], axis=0))"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_convolutional.py,48,marginal,"log_imgs = nx.logsumexp(M1[:, :, None] + log_imgs[None], axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_convolutional.py,49,marginal,"log_imgs = nx.logsumexp(M2[:, :, None] + log_imgs.T[None], axis=1).T"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_empirical.py,223,marginal,"lse_f_cols.append(nx.logsumexp(g[None, :] - M / reg, axis=1))"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_empirical.py,231,marginal,"lse_g_cols.append(nx.logsumexp(f[:, None] - M / reg, axis=0))"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_sinkhorn.py,881,marginal,"v = logb - nx.logsumexp(Mr + u[:, None], 0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/bregman/_sinkhorn.py,882,marginal,"u = loga - nx.logsumexp(Mr + v[None, :], 1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/partial/partial_solvers.py,771,marginal,LK = LK + nx.log(m) - nx.logsumexp(LK)
+experiments/innovation2-search50/raw/deps/novelty/ot/partial/partial_solvers.py,782,marginal,"LK1 = nx.reshape(nx.minimum(La - nx.logsumexp(LK, 1), Ldx), (-1, 1)) + LK"
+experiments/innovation2-search50/raw/deps/novelty/ot/partial/partial_solvers.py,786,marginal,"LK2 = LK1 + nx.reshape(nx.minimum(Lb - nx.logsumexp(LK1, 0), Ldy), (1, -1))"
+experiments/innovation2-search50/raw/deps/novelty/ot/partial/partial_solvers.py,790,marginal,LK = LK2 + nx.log(m) - nx.logsumexp(LK2)
+experiments/innovation2-search50/raw/deps/novelty/ot/sliced/_sliced_plans.py,491,marginal,weights = nx.exp(log_factors - nx.logsumexp(log_factors))
+experiments/innovation2-search50/raw/deps/novelty/ot/solvers/_linear.py,476,marginal,"v = logb - nx.logsumexp(-M0 / reg + potentials[0][:, None], 0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/solvers/_linear.py,477,marginal,"u = loga - nx.logsumexp(-M0 / reg + potentials[1][None, :], 1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sinkhorn.py,1090,marginal,res = nx.logsumexp(
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,70,balance,"if True, returns the projections used and their associated UOTs and reweighted marginals."
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,77,balance,"ry containing the projection directions used, the projected UOTs, and reweighted marginals on each slices."
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,123,balance,"a_reweighted, b_reweighted, projected_uot = uot_1d("
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,141,balance,"""a_reweighted"": a_reweighted,"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,142,balance,"""b_reweighted"": b_reweighted,"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,149,balance,def get_reweighted_marginals_usot(
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,154,balance,This function computes the reweighted marginals given the current potentials and the translation term.
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,155,balance,"It returns the current potentials, and the reweighted marginals (normalized by the mass, so that they sum to 1)."
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,184,balance,"a_reweighted: array-like shape (n, ...)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,185,balance,Reweighted weights on the source samples (normalized by the mass)
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,186,balance,"b_reweighted: array-like shape (m, ...)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,187,balance,Reweighted weights on the target samples (normalized by the mass)
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,189,balance,Mass of the reweighted measures
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,206,balance,"a_reweighted = (a * nx.exp(-f / reg_m1))[..., X_s_sorter]"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,208,balance,"a_reweighted = a[..., X_s_sorter]"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,211,balance,"b_reweighted = (b * nx.exp(-g / reg_m2))[..., X_t_sorter]"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,213,balance,"b_reweighted = b[..., X_t_sorter]"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,215,balance,"full_mass = nx.sum(a_reweighted, axis=1)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,218,balance,"a_reweighted = a_reweighted / nx.sum(a_reweighted, axis=1, keepdims=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,219,balance,"b_reweighted = b_reweighted / nx.sum(b_reweighted, axis=1, keepdims=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,221,balance,"return f, g, a_reweighted, b_reweighted, full_mass"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,275,balance,", the projections used, their associated EMD and the full mass of the reweighted marginals."
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,279,balance,"a_reweighted: array-like shape (n, ...)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,280,balance,First marginal reweighted
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,281,balance,"b_reweighted: array-like shape (m, ...)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,282,balance,Second marginal reweighted
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,286,balance,"directions used, the 1D OT losses, the SOT loss and the full mass of reweighted marginals."
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,347,balance,"f, g, a_reweighted, b_reweighted, _ = get_reweighted_marginals_usot("
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,354,balance,"u_weights=a_reweighted.T,"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,355,balance,"v_weights=b_reweighted.T,"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,367,balance,"f, g, a_reweighted, b_reweighted, full_mass = get_reweighted_marginals_usot("
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,374,balance,"u_weights=a_reweighted.T,"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,375,balance,"v_weights=b_reweighted.T,"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,383,balance,a_reweighted = a * nx.exp(-f / reg_m1)
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,385,balance,a_reweighted = a
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,388,balance,b_reweighted = b * nx.exp(-g / reg_m2)
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,390,balance,b_reweighted = b
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,395,balance,"uot_loss = sot_loss + reg_m2 * nx.kl_div(b_reweighted, b, mass=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,397,balance,"uot_loss = sot_loss + reg_m1 * nx.kl_div(a_reweighted, a, mass=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,401,balance,"+ reg_m1 * nx.kl_div(a_reweighted, a, mass=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,402,balance,"+ reg_m2 * nx.kl_div(b_reweighted, b, mass=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,412,balance,"return a_reweighted, b_reweighted, uot_loss, dico"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_sliced.py,414,balance,"return a_reweighted, b_reweighted, uot_loss"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,54,marginal,"denom = nx.logsumexp(-g / rho2 + nx.log(b), axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,59,marginal,"num = nx.logsumexp(-f / rho1 + nx.log(a), axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,64,marginal,"num = nx.logsumexp(-f / rho1 + nx.log(a), axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,65,marginal,"denom = nx.logsumexp(-g / rho2 + nx.log(b), axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,72,balance,def get_reweighted_marginal_uot(
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,77,balance,This function computes the reweighted marginals given the current dual potentials.
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,78,balance,"It returns the current potentials, and the reweighted marginals (normalized by the mass so that they sum to 1)."
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,104,balance,"reweighted first marginal, normalized by the mass"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,106,balance,"reweighted second marginal, normalized by the mass"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,108,balance,mass of the reweighted marginals
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,118,balance,u_reweighted = u_weights_sorted * nx.exp(-f / reg_m1)
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,120,balance,u_reweighted = u_weights_sorted
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,123,balance,v_reweighted = v_weights_sorted * nx.exp(-g / reg_m2)
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,125,balance,v_reweighted = v_weights_sorted
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,127,balance,"full_mass = nx.sum(u_reweighted, axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,130,balance,"u_rescaled = u_reweighted / nx.sum(u_reweighted, axis=0, keepdims=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,131,balance,"v_rescaled = v_reweighted / nx.sum(v_reweighted, axis=0, keepdims=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,190,balance,"u_reweighted: array-like shape (n, ...)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,191,balance,First marginal reweighted
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,192,balance,"v_reweighted: array-like shape (m, ...)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,193,balance,Second marginal reweighted
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,247,balance,"f, g, u_rescaled, v_rescaled, _ = get_reweighted_marginal_uot("
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,264,balance,"f, g, u_rescaled, v_rescaled, full_mass = get_reweighted_marginal_uot("
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,280,balance,"u_reweighted = nx.take_along_axis(u_rescaled, u_rev_sorter, 0) * full_mass"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,281,balance,"v_reweighted = nx.take_along_axis(v_rescaled, v_rev_sorter, 0) * full_mass"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,289,balance,"uot_loss = linear_loss + reg_m2 * nx.kl_div(v_reweighted, v_weights, mass=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,291,balance,"uot_loss = linear_loss + reg_m1 * nx.kl_div(u_reweighted, u_weights, mass=True)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,295,balance,"+ reg_m1 * nx.kl_div(u_reweighted, u_weights, mass=True, axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,296,balance,"+ reg_m2 * nx.kl_div(v_reweighted, v_weights, mass=True, axis=0)"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,306,balance,"return u_reweighted, v_reweighted, out_loss, dico"
+experiments/innovation2-search50/raw/deps/novelty/ot/unbalanced/_solver_1d.py,307,balance,"return u_reweighted, v_reweighted, out_loss"
+experiments/innovation2-search50/raw/deps/novelty/sparse/numba_backend/__init__.py,40,marginal,"logaddexp,"
+experiments/innovation2-search50/raw/deps/novelty/sparse/numba_backend/__init__.py,264,marginal,"""logaddexp"","
+experiments/innovation2-search50/raw/deps/novelty/sparse/numba_backend/tests/test_namespace.py,98,marginal,"""logaddexp"","
+experiments/innovation2-search50/raw/deps/numba/numba/core/typing/npydecl.py,270,marginal,"""logaddexp"", ""logaddexp2"", ""true_divide"","
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,370,marginal,# NumPy logaddexp
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,372,marginal,"def _npy_logaddexp(x1, x2):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,375,marginal,"def _generate_logaddexp(fnoverload, const, log1pfn, expfn):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,376,marginal,# Code generation for logaddexp and logaddexp2 is based on:
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,380,marginal,"def ol_npy_logaddexp(x1, x2):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,400,marginal,"def _npy_logaddexp(x1, x2):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,404,marginal,"_generate_logaddexp(_npy_logaddexp, _NPY_LOGE2, np.log1p, np.exp)"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,407,marginal,"def np_real_logaddexp_impl(context, builder, sig, args):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,410,marginal,fnty = context.typing_context.resolve_value_type(_npy_logaddexp)
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,416,marginal,# NumPy logaddexp2
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,417,marginal,"def _npy_logaddexp2(x1, x2):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,434,marginal,"_generate_logaddexp(_npy_logaddexp2, 1.0, npy_log2_1p, np.exp2)"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,437,marginal,"def np_real_logaddexp2_impl(context, builder, sig, args):"
+experiments/innovation2-search50/raw/deps/numba/numba/np/npyfuncs.py,440,marginal,fnty = context.typing_context.resolve_value_type(_npy_logaddexp2)
+experiments/innovation2-search50/raw/deps/numba/numba/np/ufunc_db.py,282,marginal,ufunc_db[np.logaddexp] = {
+experiments/innovation2-search50/raw/deps/numba/numba/np/ufunc_db.py,283,marginal,"'ff->f': npyfuncs.np_real_logaddexp_impl,"
+experiments/innovation2-search50/raw/deps/numba/numba/np/ufunc_db.py,284,marginal,"'dd->d': npyfuncs.np_real_logaddexp_impl,"
+experiments/innovation2-search50/raw/deps/numba/numba/np/ufunc_db.py,287,marginal,ufunc_db[np.logaddexp2] = {
+experiments/innovation2-search50/raw/deps/numba/numba/np/ufunc_db.py,288,marginal,"'ff->f': npyfuncs.np_real_logaddexp2_impl,"
+experiments/innovation2-search50/raw/deps/numba/numba/np/ufunc_db.py,289,marginal,"'dd->d': npyfuncs.np_real_logaddexp2_impl,"
+experiments/innovation2-search50/raw/deps/numba/numba/tests/test_ufuncs.py,341,marginal,def test_logaddexp_ufunc(self):
+experiments/innovation2-search50/raw/deps/numba/numba/tests/test_ufuncs.py,342,marginal,"self.basic_ufunc_test(np.logaddexp, kinds='f')"
+experiments/innovation2-search50/raw/deps/numba/numba/tests/test_ufuncs.py,344,marginal,def test_logaddexp2_ufunc(self):
+experiments/innovation2-search50/raw/deps/numba/numba/tests/test_ufuncs.py,345,marginal,"self.basic_ufunc_test(np.logaddexp2, kinds='f')"
+experiments/innovation2-search50/raw/deps/numba/numba/tests/test_ufuncs.py,1405,marginal,"('logaddexp2', 'd'): 2,"
+experiments/innovation2-search50/raw/deps/soap/sparse/numba_backend/__init__.py,40,marginal,"logaddexp,"
+experiments/innovation2-search50/raw/deps/soap/sparse/numba_backend/__init__.py,264,marginal,"""logaddexp"","
+experiments/innovation2-search50/raw/deps/soap/sparse/numba_backend/tests/test_namespace.py,98,marginal,"""logaddexp"","
+experiments/innovation2-search50/src/branch_condition_decode.py,205,marginal,"lse=loc.logsumexp(dim=-1,keepdim=True)"
+experiments/innovation2-wave2/config/051-100.tsv,33,balance,82	生成	两阶段生成预算的重要性重加权	Rare event simulation	真实采样日志提供路径似然，比较自适应复用和拒采样	I11 仅共随机数、P381 调度已有	直接 Monte Carlo、统一改温度、按权校准	同实测费用下
+experiments/innovation2-wave2/reports/Wave2_Results.md,38,balance,| 82 | 两阶段生成预算的重要性重加权 | 公开基准先导 | 同 256 次真值读取做带完全支持的重要性混合，方差由 6.70e-05 降至 5.29e-05 [证据](../raw/081-094-offline-pilots/081-
+experiments/innovation2-wave5/config/203-252.tsv,10,augment,211	解码算法	候选图的自由节点重编号见证	C2 和 P103 的等价序列证书
+experiments/innovation2-wave7/config/303-352.tsv,21,consistency,322	Transformer 模块	以前缀表示的一致性正则对齐方向等价边	普通增广和监督排序
+experiments/innovation2-wave7/config/assessment.tsv,21,consistency,322	以前缀表示的一致性正则对齐方向等价边	候选设计
