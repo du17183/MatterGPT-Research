@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "src/base.sh": "f40ae86f806b1ef7427ee4dd6702418709edfe4b11ff9744c5e8fa02dc514511",
+    "src/go.sh": "694feac69531bab954d9f22fcb38472fdd1782bfef0ce0e45dc2a8a6a8133ec0",
+    "src/inputs44.py": "ee121fe13a1da59a932b3090dde542522d5fd5c96ec3bf09d03dbd81b334ae69",
+    "src/roster44.py": "e4ad1480874446a1cd003741f48eeede7171032b5345bdad74febf4de479dfff",
+    "src/compare44.py": "e95d40f49a7739846b2bf4c9c424b6c02dcd29116718c775d4933c74f2407b83",
+    "src/monitor44.py": "2e52492e56d0a80a142a2e330fcd11d4faf91735aedab20bbe636330c1115583",
+    "src/pools44.py": "09077297ad39e7d95906d7b9a9974c7f4f12b1d4f601ece91c4869f2bd2b69f4",
+    "src/runtime44.py": "7c051c1ab00303d4871367289945f4a4555ee3e5945e51d13c7d36e55073bcde",
+    "src/strict44.py": "d400551060a957f502632b15cf6e3802895e1a8d0bb82cb996b8342e9d41e220",
+    "config/locked-inputs.json": "2f7e666ea49572b968ee24e7cb1af3d56ddd6dded5d8803995a4a3da307cad9f",
+    "config/schedule.json": "ed87e3206d415b8273e2571607ac8a2f8fa310b8c285e2ab436d6773def74e3c",
+    "config/micro.json": "ec14dc303ff495e09a01f16dd72a13e70f6550fd849487263784b5b4609a2af5",
+    "config/candidate-order.json": "a5a4704d608d02967fcc3e0b438e25b9b48c1772119cfdc2cbc5b7c8a5f62fba",
+    "config/exclusion.json": "525bfab0d9fdc6b7b67a435199295e57fd878c273bedc3554bf12b1e10a948f9",
+    "env/strict/build/batch_reduce.so": "ceb89c9a7a2016697b19ca941e59da5003dd67d92b2cfc4512237d718d310386"
+  },
+  "CPU": [
+    2,
+    4,
+    6,
+    12
+  ],
+  "worker": "persist 3-process ordered scalar pool with resident decoder. A1=A4",
+  "roster": "first four arriving at optimizer by shuffled size band",
+  "protocol": "Native, default maxfun=15000, epsilon=1e-8. Hard separately.",
+  "implementations": "frozen original A3 using strict build. Lean A0/1/2 reuse resident D01 decoder without instantiating the B3-specific Kernel. Keep all GC and helper overhead inside total P96. No subtracting to claim a gain.",
+  "timing": "primary full steady P96 entry to return, paired ratio of sums of within-composition medians, all trials including first. Process CPU+worker CPU+reaped CPU, sampled active RSS. Bootstrap 20000 by composition, stratified.",
+  "numeric": "exact bitwise arrays/trace, additional descriptive tolerance (rtol 1e-7, atol 1e-9) same aligned arrays. Frozen bidirectional matcher and P96 acceptance independent. No change to physical thresholds.",
+  "bridge": "exclude all qualification/bridge/micro/strict budget runs. Bridge only checks numerical endpoints on one input per band. No timing comparison across stacks.",
+  "seed": 44002731,
+  "bootstrap_seed": 441212,
+  "reference_arms": [
+    "A0",
+    "A1",
+    "A2"
+  ],
+  "b3": "A3"
+}

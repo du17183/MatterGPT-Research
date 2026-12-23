@@ -1,0 +1,79 @@
+case_id,stratum,source_id,n,m,rank,parallel_edges,status,history_failure_type,reason,matched_history,traceback,folder
+d_failure_00,failure,P93:9302:test:MLE-u2000:0134,15,47,3,8,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_00
+d_failure_01,failure,P92:9201:test:HET-u2000:0218,8,55,3,31,UNIQUE_CIF,FINAL_CIF,Completed frozen connected optimization and passed geometry,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_01
+d_failure_02,failure,P93:9301:test:K2-u2000:0034,11,23,2,6,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_02
+d_failure_03,failure,P92:9201:test:FEPT-u2000:0281,20,102,3,20,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_03
+d_failure_04,failure,P93:9302:test:K2-u2000:0249,4,16,2,10,NUMERIC_FAILURE,OTHER_RUNTIME_EXCEPTION,"Numerical or nonidentifiable initializer failure, see evidence",True,"Traceback (most recent call last):
+  File ""@PROJECT_ROOT@/scripts/evaluate.py"", line 90, in calculate
+    stages,energy=DECODER.to_structures()
+  File ""@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/src/profile96.py"", line 46, in wrapped
+    return self.observe(label,f,*a,**kw)
+  File ""@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/src/profile96.py"", line 29, in observe
+    return fn(*a,**kw)
+  File ""@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py"", line 141, in to
+    try: return self.span(""to_structures"",old_to,*x,**kw)
+  File ""@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py"", line 110, in span
+    out=fn(*args,**kwargs)
+  File ""@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py"", line 1810, in to_structures
+    net.get_lattice_basis()
+  File ""@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/src/reconstruction_backend.py"", line 41, in certified
+    raise MissingLatticeBasis(""The frozen initializer returned no integer lattice basis"")
+status_contract.MissingLatticeBasis: The frozen initializer returned no integer lattice basis
+",@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_04
+d_failure_05,failure,P92:9201:test:K2-u2000:0236,20,115,3,25,UNIQUE_CIF,FINAL_CIF,Completed frozen connected optimization and passed geometry,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_05
+d_failure_06,failure,P93:9301:test:MLE-u2000:0467,18,86,3,14,PARAMETERIZED_FAMILY,OTHER_RUNTIME_EXCEPTION,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_06
+d_failure_07,failure,P92:9201:test:PRA-u2000:0180,10,13,1,0,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_07
+d_failure_08,failure,P93:9302:test:MLE-u2000:0116,20,111,3,23,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_08
+d_failure_09,failure,P93:9303:test:PRA-u2000:0217,12,69,2,36,PARAMETERIZED_FAMILY,OTHER_RUNTIME_EXCEPTION,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_09
+d_failure_10,failure,P92:9201:test:HET-u2000:0192,8,37,2,22,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_10
+d_failure_11,failure,P93:9301:test:MLE-u2000:0252,16,69,3,31,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_11
+d_failure_12,failure,P92:9201:test:HET-u2000:0145,20,110,3,11,UNIQUE_CIF,FINAL_CIF,Completed frozen connected optimization and passed geometry,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_12
+d_failure_13,failure,P92:9201:test:PRA-u2000:0154,9,34,3,19,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_13
+d_failure_14,failure,P93:9302:test:PRA-u2000:0133,9,10,1,0,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_14
+d_failure_15,failure,P93:9301:test:MLE-u2000:0011,16,83,3,26,PARAMETERIZED_FAMILY,OTHER_RUNTIME_EXCEPTION,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_15
+d_failure_16,failure,P92:9201:test:HET-u2000:0294,20,70,3,16,UNIQUE_CIF,FINAL_CIF,Completed frozen connected optimization and passed geometry,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_16
+d_failure_17,failure,P92:9201:test:HET-u2000:0047,3,7,2,4,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_17
+d_failure_18,failure,P93:9303:test:MLE-u2000:0117,20,107,3,34,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_18
+d_failure_19,failure,P92:9201:test:FT:0126,13,50,3,11,CELL_COLLAPSE,OPTIMIZATION_CELL_COLLAPSE,Relaxation reported collapse,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_19
+d_failure_20,failure,P93:9301:test:PRA-u2000:0011,16,77,3,23,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_20
+d_failure_21,failure,P92:9201:test:F0:0248,3,11,2,7,NUMERIC_FAILURE,OTHER_RUNTIME_EXCEPTION,"Numerical or nonidentifiable initializer failure, see evidence",True,"Traceback (most recent call last):
+  File ""@PROJECT_ROOT@/scripts/evaluate.py"", line 90, in calculate
+    stages,energy=DECODER.to_structures()
+  File ""@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/src/profile96.py"", line 46, in wrapped
+    return self.observe(label,f,*a,**kw)
+  File ""@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/src/profile96.py"", line 29, in observe
+    return fn(*a,**kw)
+  File ""@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py"", line 141, in to
+    try: return self.span(""to_structures"",old_to,*x,**kw)
+  File ""@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py"", line 110, in span
+    out=fn(*args,**kwargs)
+  File ""@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py"", line 1810, in to_structures
+    net.get_lattice_basis()
+  File ""@PROJECT_ROOT@/experiments/P96_component_aware_backend_repair/src/reconstruction_backend.py"", line 41, in certified
+    raise MissingLatticeBasis(""The frozen initializer returned no integer lattice basis"")
+status_contract.MissingLatticeBasis: The frozen initializer returned no integer lattice basis
+",@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_21
+d_failure_22,failure,P93:9302:test:PRA-K2-u2000:0483,20,28,2,0,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_22
+d_failure_23,failure,P92:9201:test:MLE-u2000:0190,16,91,3,44,UNIQUE_CIF,FINAL_CIF,Completed frozen connected optimization and passed geometry,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_23
+d_failure_24,failure,P93:9302:test:PRA-K2-u2000:0310,12,53,3,18,NUMERIC_FAILURE,LINEAR_ALGEBRA,"Numerical or nonidentifiable initializer failure, see evidence",True,"Traceback (most recent call last):
+  File ""@PROJECT_ROOT@/scripts/evaluate.py"", line 90, in calculate
+    stages,energy=DECODER.to_structures()
+  File ""@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/src/profile96.py"", line 46, in wrapped
+    return self.observe(label,f,*a,**kw)
+  File ""@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/src/profile96.py"", line 29, in observe
+    return fn(*a,**kw)
+  File ""@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py"", line 141, in to
+    try: return self.span(""to_structures"",old_to,*x,**kw)
+  File ""@PROJECT_ROOT@/experiments/P95_reconstruction_property_bottleneck_attribution/src/replay95.py"", line 110, in span
+    out=fn(*args,**kwargs)
+  File ""@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py"", line 1826, in to_structures
+    lattice_vectors_std=np.linalg.cholesky(net.metric_tensor)
+  File ""@WORKSPACE@/alm/.venv/lib/python3.10/site-packages/numpy/linalg/_linalg.py"", line 839, in cholesky
+    r = gufunc(a, signature=signature)
+  File ""@WORKSPACE@/alm/.venv/lib/python3.10/site-packages/numpy/linalg/_linalg.py"", line 107, in _raise_linalgerror_nonposdef
+    raise LinAlgError(""Matrix is not positive definite"")
+numpy.linalg.LinAlgError: Matrix is not positive definite
+",@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_24
+d_failure_25,failure,P93:9301:test:MLE-u2000:0146,20,116,3,22,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_25
+d_failure_26,failure,P92:9201:test:K2-u2000:0136,3,14,2,10,INVALID_STRUCTURE,NATIVE_CHECK_REJECTED,Frozen native graph checker rejected input,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_26
+d_failure_27,failure,P93:9301:test:PRA-u2000:0252,16,80,3,36,PARAMETERIZED_FAMILY,P74_ARC_RHS_MISMATCH,Shared-cell structure family with unresolved parameters,True,,@PROJECT_ROOT@/experiments/P314_P337_p96_reconstruction_optimization/P314_p96_source_and_runtime_audit/profile/cases/d_failure_27

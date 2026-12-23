@@ -1,0 +1,45 @@
+--- src/objective_budget.py	2026-12-09 23:08:23.784069400 +0800
++++ src/objective_budget_validated.py	2026-12-09 23:13:17.982126512 +0800
+@@ -36,7 +36,7 @@
+         return min(n,cap//row,reserved)
+     return n
+ 
+-def run_fit(fn,x0,opt,decoder,arm,orig_fit,case,dir_,verbose,solver_id):
++def run_fit(fn,x0,opt,decoder,arm,orig_fit,case,dir_,verbose,solver_id,*,journal=None):
+     opt=opt.copy()
+     mode,method=arm.split("_",1)
+     hard=mode in ("hard","cap","edge")
+@@ -45,7 +45,7 @@
+     ctx=Context(opt["args"],opt)
+     q=Kernel(ctx)
+     lo,hi=np.asarray(opt["bounds"]).T
+-    accounting=BudgetController(cap if hard else None)
++    accounting=BudgetController(cap if hard else None,journal=journal)
+     native=method=="serial" and not hard
+     opt_core=_lbfgsb.setulb
+     orig_prepare=_lbfgsb_py._prepare_scalar_function
+@@ -167,11 +167,14 @@
+             before=physical_native if native else accounting.used
+             current_owner=np.array(x).copy()
+             t=perf_counter()
++            completed=False
+             try:
+                 f,g=self.sf.fun_and_grad(x)
++                completed=True
+             finally:
+                 after=physical_native if native else accounting.used
+-                accounting.emit("fg",cache=before==after if native else before==after and last_eval is not None)
++                accounting.emit("fg",cache=completed and before==after and (native or last_eval is not None),
++                                returned=completed)
+             if native:timing.append(perf_counter()-t)
+             row=(request,digest(x),float(f),digest(g))
+             gradients.update(repr(row).encode())
+@@ -206,7 +209,7 @@
+             endpoint,value,g=selected
+             info=dict(grad=g,nit=accepted_count,
+                       task="PHYSICAL_BUDGET_ATOMIC_FG",funcalls=inner.nfev if inner is not None else 1,warnflag=1)
+-    except (FloatingPointError,MemoryError) as error:
++    except Exception as error:
+         failure=repr(error)
+         endpoint=np.array(x0);value=None
+         info=dict(grad=np.full_like(x0,np.nan),nit=0,task=failure,funcalls=inner.nfev if inner else 0,warnflag=2)

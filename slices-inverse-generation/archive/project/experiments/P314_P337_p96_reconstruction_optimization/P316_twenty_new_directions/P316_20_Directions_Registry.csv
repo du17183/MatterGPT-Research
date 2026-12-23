@@ -1,0 +1,21 @@
+id,phase,hotspot,name,mechanism,strong_baseline,main_metric,risk,refs
+D01,P317,Stage2 tree 24.92%,保序根路径共享,把共同根前缀编译成 parent-arc-sign DAG并保留每路 FP64 左结合,原生树扫描/有序独立路径/P6 稠密路径投影,位级坐标与完整P96,重排求和会改变数值差分,SLICES|SCAN|SUM
+D02,P318,Stage2 objective,稀疏目标保序累加,原 Gram 值不改并按原始项顺序用 C 标量合并 bond及angle损失,原 Python 项/NumPy cumsum/P6 向量归约,目标位级与耗时,libm 与 SIMD 幂次结果差异,SLICES|SUM|PYTHRAN
+D03,P319,Stage2 objective,差分弧列秩一更新,固定基点后用 A列乘步长只更新 arc 的一列,原 dense forward /缓存分块matmul/P6 affine,梯度有误差和算术量,低位误差会放大,BFGS|NUMDIFF|HIGHAM
+D04,P320,Stage2 repulsion,有限差分盒活跃集证书,按三角不等式为全 stencil 删掉确定永不进入 LJ cutoff 的对,全距离/逐点活跃筛选/全 stencil扫描,零漏相互作用和省比较,空间变化与阈值近切换,VERLET|ASE|HIGHAM
+D05,P321,Stage2 repeated FD,差分槽批量张量化,批量生成不同变量的试探点和相同 Gram/SLICES 回路,原逐点/广播Gram/NumPy 目标,耗时临界和重构 valid,矩阵批相乘累加次序,NUMDIFF|BLAS|PYTHRAN
+D06,P322,Stage2 repeated FD,优化器重复试探精确记忆,逐字节参数键去掉优化器回退到同一目标点的重算,原生/容量LRU/精确全部字典,真实 SciPy 重复点数,冷门命中与地图开销,BFGS|CACHE|LICM
+D07,P323,Stage2 repeated FD,度量种类缓存,由参数位图确定同一 stencil 下复用静态度量和周期首块,原 convert /精确 x 缓存/常量基本无缓存,fixed stencil缓存效率,键包含初始度量和 lattice_type,LICM|BFGS|PYTHRAN
+D08,P324,Stage2 repeated FD,零影响变量消元,只消除 A 对应列严格为零的 cocycle 变量；盒外拒绝,原 full /结构零模式/数值SVD,可删变量数及 exact f,近零不是严格不影响,COLPACK|NUMDIFF|BLAS
+D09,P325,NBF 构造 1.95%,保序有界邻接表,超胞边用词典索引和稳定两趟 CSR 保留前19及原分量,原 NBF/向量边表/稳定分组,NBF 字节与中心槽,有向边顺序及 self loop,SLICES|GFN|CSR
+D10,P326,GFN-FF helper,无文本拓扑入参,用同 Z 和 20×N int32 直接进 frozen ctypes ISA,旧文本/矢量文本解码/typed ABI,输入逐位与解析耗时,原包默认参数环境不能更换,GFN|VENDOR|CSR
+D11,P327,GFN-FF target assembly,带方向优先的目标槽连接,字典 first-hit 精确保持 forward 优先再 reverse；重复角顺序照旧,np.where/稳定 sorted merge/hash index,原 bond 与 angle 输出逐位,反号和零电压自环 alias,SLICES|GFN|HASHJOIN
+D12,P328,GFN Native 36.11%,商图原生周期拓扑初始化,同原子与有向整数 shifts 送 vendor periodic_edges API，核查中心键身份及半径,有限27块/直接 PBC/同参数纯音对照,GFN目标与结构身份,电荷及PBC参数能改变目标,GFN|VENDOR|SLICES
+D13,P329,GFN Native 36.11%,有限拓扑分量去旁观节点,删除不含中心边的连通分量后再从原 NBF初始化,完整NBF/逐分量并保留全部/中心分量 union,合格结构的 GFN输出,全局整体归一和charge耦合,GFN|EEQ|DFS
+D14,P330,GFN Native 36.11%,原参数签名严格跨请求去重,对原始生成池逐请求统计稳定 NBF 内容键；用已认证的逐请求 signature cache 不拿结构标签作证,无缓存/原 SLICES hash/图凭据和有序NBF,新增可共享命中,按编译/参数/邻居序版本键,ISOM|CACHE|SLICES
+D15,P331,GFN Native 36.11%,目标槽驱动 native 输出裁剪,只为中心键及其角度导出数值输出；实际 ctypes ABI 无槽选择则保留阻断,现 API 全导/事后 Python 过滤/CFFI typed 全量,外部导出规模与可行性,缺少可认证源码 ABI,GFN|VENDOR|CSR
+D16,P332,NequIP calculator,同状态力应力请求合并,固定 atom 快照下用 ASE 单计算缓存复用输出,拆分 forced /ASE native cache/显式单 calculate,真实模型调用数,ASE 已自动支持,ASE|NEQUIP|CACHE
+D17,P333,NequIP neighbor,可证周期邻域复用,带 skin 的候选对集合按分数位移和晶胞变形界失效再精筛,每步 ASE rebuild/标准 Verlet/fixed skin filter,邻域相同与摊销,换基和高压时需重建,VERLET|ASE|NEQUIP
+D18,P334,ASE optimizer,正定 BFGS 免对角化,只在正定证书下 Cholesky 解代替 abs-eig；失败回原 eig,ASE eigh/LAPACK求解/Cholesky,方向误差和全步代价,若不定则 abs-eig 不等价,ASE|BFGS|HIGHAM
+D19,P335,NequIP calculator,同权批量图属性执行,冻结 TorchScript 多图 offset/图ID，同势输出回填，未开放则记阻断,原逐CIF/手动合图/已发布图 batch,CPU per structure和输出,应力按图聚合和许可证接口,NEQUIP|ASE|PYG
+D20,P336,ASE optimizer,平移零空间约化,受力和 Hessian 同时用正交位移基去掉整体平移三个模式,原全空间/投影/Householder reduced,有效坐标步和数值偏差,耦合应变及初始对称数值,ASE|BFGS|HIGHAM

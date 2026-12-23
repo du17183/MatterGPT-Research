@@ -1,0 +1,6 @@
+layer,entry,energy_calls,gradient_calls,numeric,scope
+GFN topology-only P96,GFNFFTopology.from_nbf,0,0,not applicable,frozen Stage1
+GFN separate Cartesian,GFNFFCalculator.singlepoint,joint,analytic joint,native backend,standalone probe only
+P96 Stage2,SLICES.func + SciPy approx_derivative,no material energy,2-point absolute epsilon,FD baseline,frozen
+historical P6,GeometryObjective.analytic/TorchGeometry,same mathematical Stage2 model,analytic / historical AD,smooth active branch,strong comparator
+Stage3,OAM-S TorchScript/ASE,joint forces/stress,model derivative,CPU frozen,geometry; no terminal L checkpoint evaluation

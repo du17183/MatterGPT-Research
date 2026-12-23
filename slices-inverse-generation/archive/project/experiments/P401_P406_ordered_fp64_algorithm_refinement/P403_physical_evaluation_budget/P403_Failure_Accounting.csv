@@ -1,0 +1,4 @@
+case,result,physical_scalar_evaluations,batch_invocations,perturbation_evaluations,line_search_evaluations,retry_evaluations,failed_evaluations,uncertain_executed_rows,physical_lower_bound,unused_reservation_to_release,log
+partial_retry,PASS,8,2,6,0,5,1,0,8,0,@PROJECT_ROOT@/experiments/P401_P406_ordered_fp64_algorithm_refinement/raw/budget_partial_retry.json
+nonfinite,PASS,5,1,4,4,0,2,0,5,0,@PROJECT_ROOT@/experiments/P401_P406_ordered_fp64_algorithm_refinement/raw/budget_nonfinite.json
+exception_uncertain,PASS,4,1,3,0,0,3,3,1,0,@PROJECT_ROOT@/experiments/P401_P406_ordered_fp64_algorithm_refinement/raw/budget_exception_uncertain.json

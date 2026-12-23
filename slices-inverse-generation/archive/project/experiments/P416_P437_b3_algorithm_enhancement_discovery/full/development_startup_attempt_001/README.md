@@ -1,0 +1,3 @@
+# CPU startup attempt 001
+
+Four lanes exceeded a 160-second cold initialization guard during the import/initialization of the frozen NequIP backend. These four WORKER_FAILURE records reached zero P96 solves. The task-owned coordinator was stopped. The second worker startup group had no completed P96 receipt at stop. This directory retains unchanged logs and partial records. It is outside the efficacy comparison. The retry uses the 420-second readiness guard from the previous frozen P96 worker, waits at a shared barrier before measuring any trial, and reads the same hashed roster. Per-request and physics budgets remain unchanged.

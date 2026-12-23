@@ -1,0 +1,11 @@
+编号,技术对象,上游原位,B3及历史实现,原SLICES,SciPy,其他成熟先例,本项目定义或改动,原始记录,受控对照,计算收益,数值或资源收益,论文价值与局限
+M1,扰动矩阵,core.py:1879,objective_budget_validated.py:14-27及120-150,委托SciPy逐点,1.15.3逐点与1.16有序map,optimParallel,用有界扰动的实际浮点增量作分母并按原索引回填,results/W47_perturb.csv,T→B连同驱动,同点8.41%不能单归矩阵,扰动目标116572/116572一致,改进流程组成部分无纯构造消融
+M2,跨扰动批几何,core.py:1579-1608,P348/src/derivatives.py:127及W47/src/variants47.py,单点矩阵,支持用户批回调,NumPy堆叠矩阵乘,批建度量与余循环再作树提升Gram与距离,results/fixed_raw.csv,G→B及GR→R,同点28.07%及28.02%,原生同点核秒节约28.04%,独立局部收益但全程区间跨零
+M3,参考点内算术,core.py:1588-1608,P348/src/batch_reduce.c:6-31及W47/src/reverse_reduce.c,原序标量,标量workers可保留,ReproBLAS及ExBLAS目标不同,复刻项内幂和夹紧并固定项序,results/historical_exact.csv,R→B同项反序与M→B,纯次序同点0.11%区间跨零,轨迹0到84且双向匹配81到84,参考保真核心但不具任意序不变性
+M4,确定性回填,scipy/optimize/_numdiff.py的_dense_difference,objective_budget_validated.py:62-66及139-150,坐标顺序,有序workers,Pool.map,结果写入ids再用实际dx作差,raw/W43/p402-p403-mechanism.json,P402行重排与W47 T→B,纯回填UNKNOWN,保序配置506/506,必要接口条件不单列原创
+M5,整组预算与终点,core.py:1879的maxfun,P403_Budget_Controller.py及objective_budget_validated.py:96-215,无整组硬界,原生maxfun软上限,通用容量预约可实现,在新FG前预留并分基点及批计费后提交,B3_05_Budget_Boundary_Tests.csv,B0至B3,不主张加速,392/420超限到0且与通用包装相同,契约与故障审计有价值非独占
+M6,生命周期,P348/src/derivatives.py:27-40,W45/src/resident45.py,无本项目对象对,无专用对象对,常驻池,单服务单租约两对象并复原字段,results/W46_raw.csv,A3→A5,全程27.34%及27.20%,轨迹保持,工程收益不并入核心
+M7,工作区与分块,P401/src/kernel.py:11-18,P401/src/objective_budget_validated.py:29及P441,未见批工作区,依赖调用方,NumPy预分配,按行内存估计切块并保留整组预约,raw/W43/p406-all-arms.csv,original→m512,0.59%及0.44%区间跨零,峰值进程收益UNKNOWN,可选扩展非冻结默认
+M8,有序树路径,core.py:get_coordinates,P314/src/algebra.py:14-70,逐路径,无图专用方法,树上动态规划,复用父节点前缀并保持符号,历史P337及W47/src/variants47.py,D01共同基座,本轮未独立估计,保持参考路径,不能给B3重复计功
+M9,专用驱动与缓存接口,scipy/optimize/_lbfgsb_py.py,P401/src/objective_budget_validated.py:158-215,原生缓存,ScalarFunction与workers,optimParallel联合缓存,联合FG接回物理nfev及已接受状态,results/new_raw.csv,同核T→B,新例求解3.71%和4.14%,两臂同协议均精确,驱动整体可识别不含独占预算收益
+M10,度量向量化及共享,core.py:1387,W47/src/variants47.py及P432/P441,单行,依赖用户实现,数组广播,前k项影响度量并对重复前缀复用,results/fixed_raw.csv,Y→Z,额外共享反慢2.09%,保持中间数组身份,非原B3且不扩展

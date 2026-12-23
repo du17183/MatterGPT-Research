@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "config/W44_SHA256SUMS": "2d442236f98e1fe755d320d0d617a1cdaa9e9a57d679e15d7e30cb3906c2a196",
+    "config/candidate-order.json": "fbe50f8d0ad95ffca0204722a3be0f91ed4555fe080efc04a89be913e14a6986",
+    "config/exclusion.json": "8cfb742d3928408512c7d7b19f138fe01f278faf667b19a6c92c067b32b8a67a",
+    "config/external.sha256": "266c762dbec047976bef206620781649acd2425b0d0bb421602188f108d24f72",
+    "config/locked-inputs.json": "6ee3a1d4cffb8ee306b3c688dd3bcb8621510f5db5100ead9dc56b065f89f4b0",
+    "config/micro.json": "ec14dc303ff495e09a01f16dd72a13e70f6550fd849487263784b5b4609a2af5",
+    "config/prior.json": "f4b711072baf800c9e0849c2327aaa6c24a3bf856d582304c986bbacaef30cee",
+    "config/schedule.json": "7527a8583b279e0f893730913ed3bb362d5f4f794e21f77c4b5cdfd2accad18c",
+    "env/freeze-E1.txt": "a6cc9edbf5daa040e8535f9053be15856fd6439151d7dd29710cd1cdc88fef21",
+    "env/strict/build/batch_reduce.so": "ceb89c9a7a2016697b19ca941e59da5003dd67d92b2cfc4512237d718d310386",
+    "src/base.sh": "f40ae86f806b1ef7427ee4dd6702418709edfe4b11ff9744c5e8fa02dc514511",
+    "src/compare45.py": "01468608427d2057a902fcf61b43df3073daec0042fffbd44f35c445921d19b3",
+    "src/inputs45.py": "b070c8267919e7aa147d2ac82593a5d2e2a106303420a2dd990ec11f2424ae9c",
+    "src/monitor44.py": "2e52492e56d0a80a142a2e330fcd11d4faf91735aedab20bbe636330c1115583",
+    "src/pools44.py": "09077297ad39e7d95906d7b9a9974c7f4f12b1d4f601ece91c4869f2bd2b69f4",
+    "src/precheck45.py": "88351d1666fe4f2f24c81557d2d2c67d9ed40580d84a1bd1fee7445f7bfe89ca",
+    "src/resident45.py": "ba00947b7e6f6bfab4bca0400846b2fb6ac9cee82a2707feee762a1a5ff96e85",
+    "src/roster45.py": "51df0d6554426dd64f955b6f4a9810692ee580f9aa444420051f5d1730cf263d",
+    "src/run45.sh": "29257963ecba0ce5e6ceed9694345cfd7f6041ceea80b19f1717a6992fa241d3",
+    "src/runtime44.py": "7c051c1ab00303d4871367289945f4a4555ee3e5945e51d13c7d36e55073bcde",
+    "src/seal45.py": "99d4a438b6ac385a1a89064fa44d6668d456435ff5d3a60d7593728de222476d",
+    "src/strict44.py": "d400551060a957f502632b15cf6e3802895e1a8d0bb82cb996b8342e9d41e220"
+  },
+  "design": "W45 CPU development, 48 new reduced compositions. Source & actual primitive site bands 3-5,7-10,12-18; first 16 eligible per stratum before optimization; exclude all W44 candidates and known earlier keys.",
+  "main": "P96 reconstruction entry to return, native protocol, all attempted cases included. E1, 3 persistent process workers. Compare A5 vs A1 primary, A3 and A2 secondary. Three repeats, Latin-balanced random order. Once-only pool and pair startup separate, sensitivity includes setup.",
+  "arms": {
+    "A1": "ordered SciPy 1.16.3 D01 workers",
+    "A2": "NumPy vector map",
+    "A3": "frozen strict-build original B3",
+    "A5": "same code with two process-owned SLICES objects"
+  },
+  "stats": "1 - sum of per-case median A5 time / sum of baseline medians. 20000 paired composition bootstrap draws stratified 16/16/16. Also CPU, GC, optimizer, nonoptimizer, quantiles and repeats. No threshold change.",
+  "bootstrap": 450278,
+  "resources": "2,4,6,12; BLAS/OMP 1, GC enabled. Strict shared object from W44, installed reducer excluded.",
+  "guards": "Same inputs, aims for exact physical values, gradients, trajectory, endpoint, budget, stop, CIF and structure. All arms vs A1, independent serial D01 solver reference for all 48.",
+  "strict": "Separate Stage 2: all 48 at 15000, B3 and A5 vs ordered workers with whole-FG reservation; controlled boundaries d, d+1, 2d+1 and 2d+2. Historical 36D witness extras. Same receipt denominators. No hard-protocol speed inference.",
+  "scope": "No training, GPU, R3, new official gate or W46."
+}

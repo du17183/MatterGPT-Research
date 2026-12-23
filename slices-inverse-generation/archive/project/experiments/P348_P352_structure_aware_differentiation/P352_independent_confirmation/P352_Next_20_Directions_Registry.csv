@@ -1,0 +1,21 @@
+id,proposal,cpu_entry_gate,status,overlap_not_ruled_out
+Q01,单轴差分到 SIMD 的可执行 FP 合同,独立 CPU ISA、SciPy/BLAS 组合和 libm 都通过位级对照,DESIGN_ONLY,True
+Q02,耗时敏感的 Gram 工作区布局,优化器长轨迹实测矩阵内存流量，有超出普通向量化的执行计划才考虑,DESIGN_ONLY,True
+Q03,无重排的跨规模核选择,在静态 shape 预算与 CPU 动态缓存下验证原逐位输出,DESIGN_ONLY,True
+Q04,预算感知的同物化 F 联合协议,冻结 maxfun=15000 接近边界时，比较 SciPy 两种调用模式和受控退出,DESIGN_ONLY,True
+Q05,线搜索事件的整数审计,保存明确 FG/NEW_X 事件和输入，无需改变优化器判断,DESIGN_ONLY,True
+Q06,位级目标低位变化的端点敏感性,自然扰动配对，区分 f 低位、g 和结构状态,DESIGN_ONLY,True
+Q07,残差支撑对周期基变换的下界,检验周期商图稠密与切换参数化保持盒之间的矛盾,DESIGN_ONLY,True
+Q08,硬分支位置的跨结构稳定性,实际梯度轨迹分层复验证书，区别 P347 单段事件根,DESIGN_ONLY,True
+Q09,局部目标非光滑边界的可证规模效应,测不同非键 cutoff 分层，并保留原参数,DESIGN_ONLY,True
+Q10,原生数组写出的位级可审计转码,整数像移及浮点值联合签名，有可移植 CV 再试,DESIGN_ONLY,True
+Q11,点级证书对真实最终结构的覆盖,预定义局部到端点的充分条件及反例,DESIGN_ONLY,True
+Q12,皮尔逊之外的几何对应敏感度,组成相同的轨迹映射质量和失败度量必须独立认证,DESIGN_ONLY,True
+Q13,原位作用边靠近退化的差分稳定性,不靠普通尺度步长选取，先测真实尾部可辨识性,DESIGN_ONLY,True
+Q14,GFN 原生二进制匹配的剖析符号,能取得同配置源码或实验阶段计时才能开始,DESIGN_ONLY,True
+Q15,局部 Cholesky 轨迹的周期规约容错,比对原始盒与 L0 回放，保留同实际原点,DESIGN_ONLY,True
+Q16,Stage2 数值日志压缩而保持反向通信可重放,不改变模型状态；需超过普通 gzip 的端点审计,DESIGN_ONLY,True
+Q17,生成候选难度与求解失败联合的成本效应,必须包含全量早期失败和实际超时，不行使新阈值,DESIGN_ONLY,True
+Q18,能量函数与验收几何的跨后端证据校准,只启动可独立势评价，两类目标不混用,DESIGN_ONLY,True
+Q19,按结构族估计可复现加速的统计外推,新运行中校准层权重和三臂配对的可移植性,DESIGN_ONLY,True
+Q20,异常构建上下文的 CPU 可复现单例化,分类导入与 native 缓存，对照不共享状态的入场,DESIGN_ONLY,True

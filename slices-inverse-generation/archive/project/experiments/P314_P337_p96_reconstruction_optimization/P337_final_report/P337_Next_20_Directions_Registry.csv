@@ -1,0 +1,21 @@
+id,bottleneck,proposal,gate,status
+N01,GFN,中心局部目标对全局电荷扰动的可证偏差界,固定 GFN 结果与有限场扰动对比；冻结参数/原子域,DESIGN_ONLY
+N02,GFN,本地电荷线性解的条件数和残差驱动后端选择,CC 线性系统的 Jacobian 可读取才测,DESIGN_ONLY
+N03,GFN,周期拓扑参数构建的成本分类器和拒判,按复杂度预测重建用时和 90 秒尾部风险；不得跳过有效结构,DESIGN_ONLY
+N04,GFN,多尺寸超胞目标收敛的上下界,27 区域外影响由真实参数目标收敛验证；区别永久切到 periodic API,DESIGN_ONLY
+N05,GFN,对称轨道中 GFN 目标的可验证参数共享,叠加实际中心边目标的周期和元素标记,DESIGN_ONLY
+N06,GFN,分布式可重现目标检查点与中断续算,native 安全挂起边界及确定性返回，区别跨请求缓存,DESIGN_ONLY
+N07,Stage2,目标域内可行路径的约束区间认证,证明找到的 x 满足盒、晶胞 SPD 和成对几何；不删目标项,DESIGN_ONLY
+N08,Stage2,取值尺度控制的混合绝对相对差分,仅在预注册质量合同下比较；区别列秩一计算,DESIGN_ONLY
+N09,Stage2,可认证目标下降停止和残差反校准,用误差界决定早停；要求原生结果等价或同一质量合同,DESIGN_ONLY
+N10,Stage2,各向异性信赖域与晶胞条件数,新的求解器 vs 原 L-BFGS-B/P6 解析导数,DESIGN_ONLY
+N11,Stage2,连续化推断负载并预测原生求解尾时延,用独立校准验证风险分类；不改变目标,DESIGN_ONLY
+N12,Stage2,约束解集的证书校验器,有限差分路径完整重建 vs 外部可验证证书,DESIGN_ONLY
+N13,Stage2,结构目标上同伦 continuation,额外迭代需在相同预算和端点护栏下胜过原生和固定重启,DESIGN_ONLY
+N14,Stage2,晶胞 Cholesky 尺度作为状态重参数,用相同修正容差与旧 RP-QTFG 去重审计，不把尺度更改当无损,DESIGN_ONLY
+N15,Stage3,以位移和应力反馈分配几何松弛迭代,检验尾部结构和独立势，区别固定数值维数约简,DESIGN_ONLY
+N16,Stage3,力场 cutoff 边缘的归约误差证书,检测图相同但 sum 顺序改变时的输出，区别 skin 近邻复用,DESIGN_ONLY
+N17,Stage3,不同力场与固定势子空间的局部一致性诊断,先核实无原生证明；只做评价可复现性控制,DESIGN_ONLY
+N18,Stage3,高对称应变方向受力相关的步态选择,座标应变动态决策；不预设物理质量,DESIGN_ONLY
+N19,全路径,低秩/慢故障差异化的结果身份断言,依靠真实失败标注构造保证不增删成功的判定器,DESIGN_ONLY
+N20,全路径,系统 CPU 调度中的不确定长任务隔离,固定 90 秒与前台完成顺序，须以冻结失败队列作端到端测量,DESIGN_ONLY

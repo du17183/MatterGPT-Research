@@ -1,0 +1,61 @@
+{
+  "summary": [
+    {
+      "stage": "gfnff_target",
+      "arm": "frozen_topology_bypass_ceiling",
+      "p50": 0.11848121550000001,
+      "p95": 0.27912748295,
+      "mean": 0.12852034127777778,
+      "n": 18
+    },
+    {
+      "stage": "gfnff_target",
+      "arm": "native",
+      "p50": 1.705933705,
+      "p95": 8.10391332775,
+      "mean": 2.565121854888889,
+      "n": 18
+    },
+    {
+      "stage": "lbfgsb_objective",
+      "arm": "native_f",
+      "p50": 0.000319541,
+      "p95": 0.0007145527500000001,
+      "mean": 0.0003285155,
+      "n": 42
+    },
+    {
+      "stage": "lbfgsb_objective",
+      "arm": "same_probe_coordinate_snapshot",
+      "p50": 0.000161058,
+      "p95": 0.0003086959,
+      "mean": 0.0001737506904761905,
+      "n": 42
+    },
+    {
+      "stage": "lbfgsb_objective",
+      "arm": "same_probe_objective_snapshot_ceiling",
+      "p50": 4.585e-07,
+      "p95": 5.3395e-07,
+      "mean": 4.5452380952380954e-07,
+      "n": 42
+    },
+    {
+      "stage": "nequip_relax_force_substage",
+      "arm": "native_forward",
+      "p50": 0.0073621555,
+      "p95": 0.00961329225,
+      "mean": 0.007488575333333333,
+      "n": 12
+    },
+    {
+      "stage": "nequip_relax_force_substage",
+      "arm": "same_configuration_ASE_cache",
+      "p50": 0.0002182745,
+      "p95": 0.00030988534999999993,
+      "mean": 0.00021556141666666666,
+      "n": 12
+    }
+  ],
+  "failures": []
+}

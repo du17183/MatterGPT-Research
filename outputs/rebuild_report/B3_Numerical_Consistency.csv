@@ -1,0 +1,7 @@
+scope,protocol,objective_exact,gradient_exact,trace_exact,cif_bytes_exact,structure_equivalent,physical_evaluations_d01,physical_evaluations_b3,note
+"new machine, frozen P406 input",native,True,True,True,True,True,247,247,Compared D01 and B3 in the same runtime
+"new machine vs original host, same P406 request",native,False,False,False,False,True,247,247,Same graph certificate; first observed divergence at Stage 2 x0/bounds
+"new machine, frozen P406 input",hard,True,True,True,True,True,247,247,Compared D01 and B3 in the same runtime
+"new machine vs original host, same P406 request",hard,False,False,False,False,True,247,247,Same graph certificate; first observed divergence at Stage 2 x0/bounds
+"new machine, freshly generated seed 9301",native,True,True,True,True,True,285,285,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH
+"new machine, freshly generated seed 9301",hard,True,True,True,True,True,285,285,CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH

@@ -1,0 +1,9 @@
+step,scalar_D01,P400_NumPy,P400_B,mechanism
+1 bounded step,SciPy one-sided FP64,same point helper,same point helper,actual rounded dx
+2 metric and periodic,SLICES convert then concatenate,per-lane convert and batch storage,per-lane convert and batch storage,same slot shape
+3 Gram,np.dot(np.dot(A G) A.T),batched matmul in same parenthesization,batched matmul in same parenthesization,library-dependent per-lane validation
+4 repulsion distances,D01 signed path and dense distances,batched paths and selected pair distances,batched paths and selected pair distances,three-coordinate sum
+5 term computation,scalar power and native coefficient order,array ufunc square and 12th power and broadcasting,libm pow and matching coefficient order,investigate terms before accumulation
+6 reduction,native slot left fold then active pairs,np.add.accumulate over slots and zeros,C left fold then active pairs,R2 reverses within objective
+7 gradient,subtract and divide actual step,scatter then subtract and divide,scatter then subtract and divide,request order distinct from index
+8 termination,L-BFGS-B acceptance and native limits,same with physical counter,same with physical counter or separate strict controller,paired stop protocols

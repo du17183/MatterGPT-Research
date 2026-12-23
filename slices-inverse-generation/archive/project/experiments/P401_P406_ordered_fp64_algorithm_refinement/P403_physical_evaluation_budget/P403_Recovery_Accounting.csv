@@ -1,0 +1,4 @@
+exit_code,case,result,physical_lower_bound,unused_reservation_to_release,resumed_accounted,journal,physical_scalar_evaluations,batch_invocations,perturbation_evaluations,line_search_evaluations,retry_evaluations,failed_evaluations,uncertain_executed_rows
+41,after_reserve,PASS,0,6,10,@PROJECT_ROOT@/experiments/P401_P406_ordered_fp64_algorithm_refinement/raw/fault_after_reserve.jsonl,,,,,,,
+41,mid_block,PASS,1,2,10,@PROJECT_ROOT@/experiments/P401_P406_ordered_fp64_algorithm_refinement/raw/fault_mid_block.jsonl,4,1,3,0,0,0,3
+41,after_block,PASS,2,4,10,@PROJECT_ROOT@/experiments/P401_P406_ordered_fp64_algorithm_refinement/raw/fault_after_block.jsonl,2,1,0,0,0,0,0

@@ -1,0 +1,3 @@
+# 盒变量
+
+x=(m,z)。m 为 1、2 或 3 个晶胞度量张量对角项，即长度平方 Å²，由 lattice_type 1、21/22/23 或 3 映射到等长组。非对角 (G_{ij}=r_{ij}\sqrt{m_i m_j})，相关系数 r 来自初始化。z 通常有 3(n−1) 个无量纲余环系数，z 不是原子的分数坐标本身。P96 通过周期环/余环矩阵映射到 arc，再做 signed tree path 落到分数坐标。原始 metric 盒按 lattice shrink/expand 的平方约束，z 按原 delta_x（历史实际 ±0.45）。在一个请求内，LJ 中的 scaled L₀ 固定而变化的 G 进入 Gram 部分，存在耦合。冻结上下界、维度和输出终止逐结构保存在 P338 原日志。 [定义](@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py#L1383) · [盒](@PROJECT_ROOT@/repositories/SLICES-v4.0.2/src/slices/core.py#L1440) · [P338 数值收据](@PROJECT_ROOT@/experiments/P338_P342_p96_dependency_solver_optimization/P340_lbfgsb_gfnff_algorithm_analysis/P340_LBFGSB_Profile.csv)
