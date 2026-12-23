@@ -1,0 +1,26 @@
+{
+ "stage": "geom",
+ "mode": "test3-0",
+ "cold": 4.4931722409965005,
+ "loaded": [
+  "matplotlib.pyplot",
+  "torchmetrics",
+  "pandas",
+  "matplotlib",
+  "ase.neighborlist",
+  "scipy.optimize",
+  "nequip"
+ ],
+ "events": [
+  [
+   "call",
+   "slices.core",
+   "pymatgen.analysis.dimensionality"
+  ],
+  [
+   "plot",
+   "slices.core",
+   "matplotlib.pyplot"
+  ]
+ ]
+}

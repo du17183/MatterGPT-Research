@@ -1,0 +1,679 @@
+{
+ "geom": {
+  "auto": [
+   {
+    "op": "call",
+    "caller": "slices.core",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py",
+    "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3",
+    "module": "pymatgen.analysis.dimensionality",
+    "fields": [
+     "get_dimensionality_larsen",
+     "get_structure_components"
+    ],
+    "uses": [
+     "check_2D",
+     "check_3D",
+     "get_dim"
+    ]
+   },
+   {
+    "op": "plot",
+    "caller": "slices.core",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py",
+    "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3",
+    "module": "matplotlib.pyplot",
+    "fields": [],
+    "uses": [
+     "SLICES2space_group_number",
+     "to_structures"
+    ]
+   },
+   {
+    "op": "cap",
+    "consumers": [
+     "torchmetrics.aggregation",
+     "torchmetrics.audio.pit",
+     "torchmetrics.audio.sdr",
+     "torchmetrics.audio.snr",
+     "torchmetrics.classification.accuracy",
+     "torchmetrics.classification.auroc",
+     "torchmetrics.classification.average_precision",
+     "torchmetrics.classification.calibration_error",
+     "torchmetrics.classification.cohen_kappa",
+     "torchmetrics.classification.confusion_matrix",
+     "torchmetrics.classification.eer",
+     "torchmetrics.classification.exact_match",
+     "torchmetrics.classification.f_beta",
+     "torchmetrics.classification.group_fairness",
+     "torchmetrics.classification.hamming",
+     "torchmetrics.classification.hinge",
+     "torchmetrics.classification.jaccard",
+     "torchmetrics.classification.logauc",
+     "torchmetrics.classification.matthews_corrcoef",
+     "torchmetrics.classification.negative_predictive_value",
+     "torchmetrics.classification.precision_fixed_recall",
+     "torchmetrics.classification.precision_recall",
+     "torchmetrics.classification.precision_recall_curve",
+     "torchmetrics.classification.ranking",
+     "torchmetrics.classification.recall_fixed_precision",
+     "torchmetrics.classification.roc",
+     "torchmetrics.classification.sensitivity_specificity",
+     "torchmetrics.classification.specificity",
+     "torchmetrics.classification.specificity_sensitivity",
+     "torchmetrics.collections",
+     "torchmetrics.detection.panoptic_qualities",
+     "torchmetrics.image.d_lambda",
+     "torchmetrics.image.d_s",
+     "torchmetrics.image.dists",
+     "torchmetrics.image.ergas",
+     "torchmetrics.image.fid",
+     "torchmetrics.image.mifid",
+     "torchmetrics.image.psnr",
+     "torchmetrics.image.psnrb",
+     "torchmetrics.image.qnr",
+     "torchmetrics.image.rase",
+     "torchmetrics.image.rmse_sw",
+     "torchmetrics.image.sam",
+     "torchmetrics.image.ssim",
+     "torchmetrics.image.tv",
+     "torchmetrics.image.uqi",
+     "torchmetrics.nominal.cramers",
+     "torchmetrics.nominal.fleiss_kappa",
+     "torchmetrics.nominal.pearson",
+     "torchmetrics.nominal.theils_u",
+     "torchmetrics.nominal.tschuprows",
+     "torchmetrics.regression.concordance",
+     "torchmetrics.regression.cosine_similarity",
+     "torchmetrics.regression.crps",
+     "torchmetrics.regression.explained_variance",
+     "torchmetrics.regression.js_divergence",
+     "torchmetrics.regression.kendall",
+     "torchmetrics.regression.kl_divergence",
+     "torchmetrics.regression.log_cosh",
+     "torchmetrics.regression.log_mse",
+     "torchmetrics.regression.mae",
+     "torchmetrics.regression.mape",
+     "torchmetrics.regression.minkowski",
+     "torchmetrics.regression.mse",
+     "torchmetrics.regression.nrmse",
+     "torchmetrics.regression.pearson",
+     "torchmetrics.regression.r2",
+     "torchmetrics.regression.rse",
+     "torchmetrics.regression.spearman",
+     "torchmetrics.regression.symmetric_mape",
+     "torchmetrics.regression.tweedie_deviance",
+     "torchmetrics.regression.wmape",
+     "torchmetrics.retrieval.auroc",
+     "torchmetrics.retrieval.average_precision",
+     "torchmetrics.retrieval.fall_out",
+     "torchmetrics.retrieval.hit_rate",
+     "torchmetrics.retrieval.ndcg",
+     "torchmetrics.retrieval.precision",
+     "torchmetrics.retrieval.precision_recall_curve",
+     "torchmetrics.retrieval.r_precision",
+     "torchmetrics.retrieval.recall",
+     "torchmetrics.retrieval.reciprocal_rank",
+     "torchmetrics.text.bleu",
+     "torchmetrics.text.cer",
+     "torchmetrics.text.chrf",
+     "torchmetrics.text.edit",
+     "torchmetrics.text.eed",
+     "torchmetrics.text.mer",
+     "torchmetrics.text.perplexity",
+     "torchmetrics.text.rouge",
+     "torchmetrics.text.sacre_bleu",
+     "torchmetrics.text.squad",
+     "torchmetrics.text.ter",
+     "torchmetrics.text.wer",
+     "torchmetrics.text.wil",
+     "torchmetrics.text.wip",
+     "torchmetrics.utilities.plot",
+     "torchmetrics.wrappers.bootstrapping",
+     "torchmetrics.wrappers.classwise",
+     "torchmetrics.wrappers.minmax",
+     "torchmetrics.wrappers.multioutput",
+     "torchmetrics.wrappers.multitask",
+     "torchmetrics.wrappers.running",
+     "torchmetrics.wrappers.tracker"
+    ]
+   }
+  ],
+  "ordinary": [
+   {
+    "op": "call",
+    "caller": "slices.core",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py",
+    "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3",
+    "module": "pymatgen.analysis.dimensionality",
+    "fields": [
+     "get_dimensionality_larsen",
+     "get_structure_components"
+    ],
+    "uses": [
+     "check_2D",
+     "check_3D",
+     "get_dim"
+    ]
+   },
+   {
+    "op": "plot",
+    "caller": "slices.core",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/local_runs/run-fetch-resumed/assets/SLICES-v4.0.2/src/slices/core.py",
+    "sha256": "62355c448989d174af7075ce867aadeeb4089edd0395597946b1831c67a52cd3",
+    "module": "matplotlib.pyplot",
+    "fields": [],
+    "uses": [
+     "SLICES2space_group_number",
+     "to_structures"
+    ]
+   }
+  ],
+  "scores": [
+   {
+    "mask": "0",
+    "t": [
+     4.638358818978304,
+     4.532747356017353,
+     4.433908442995744
+    ],
+    "median": 4.532747356017353,
+    "size": 0,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "1",
+    "t": [
+     4.69370864101802,
+     4.486035486013861,
+     4.4392279390012845
+    ],
+    "median": 4.486035486013861,
+    "size": 1,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "2",
+    "t": [
+     4.545286797016161,
+     4.495865581004182,
+     4.496577098994749
+    ],
+    "median": 4.496577098994749,
+    "size": 1,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "3",
+    "t": [
+     4.4931722409965005,
+     4.474348358984571,
+     4.403511383978184
+    ],
+    "median": 4.474348358984571,
+    "size": 2,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "4",
+    "t": [
+     4.486493122007232,
+     4.500105765997432,
+     4.62279077898711
+    ],
+    "median": 4.500105765997432,
+    "size": 1,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "5",
+    "t": [
+     4.627846534975106,
+     4.51459430300747,
+     4.490365803998429
+    ],
+    "median": 4.51459430300747,
+    "size": 2,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "6",
+    "t": [
+     4.744110822008224,
+     4.526358028000686,
+     4.551796318002744
+    ],
+    "median": 4.551796318002744,
+    "size": 2,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "pandas",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "7",
+    "t": [
+     4.179018971975893,
+     4.017371208989061,
+     4.061810334009351
+    ],
+    "median": 4.061810334009351,
+    "size": 3,
+    "loaded": [
+     "torchmetrics",
+     "pandas",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   }
+  ],
+  "mask": "7"
+ },
+ "p0": {
+  "auto": [
+   {
+    "op": "cap",
+    "consumers": [
+     "torchmetrics.aggregation",
+     "torchmetrics.audio.pit",
+     "torchmetrics.audio.sdr",
+     "torchmetrics.audio.snr",
+     "torchmetrics.classification.accuracy",
+     "torchmetrics.classification.auroc",
+     "torchmetrics.classification.average_precision",
+     "torchmetrics.classification.calibration_error",
+     "torchmetrics.classification.cohen_kappa",
+     "torchmetrics.classification.confusion_matrix",
+     "torchmetrics.classification.eer",
+     "torchmetrics.classification.exact_match",
+     "torchmetrics.classification.f_beta",
+     "torchmetrics.classification.group_fairness",
+     "torchmetrics.classification.hamming",
+     "torchmetrics.classification.hinge",
+     "torchmetrics.classification.jaccard",
+     "torchmetrics.classification.logauc",
+     "torchmetrics.classification.matthews_corrcoef",
+     "torchmetrics.classification.negative_predictive_value",
+     "torchmetrics.classification.precision_fixed_recall",
+     "torchmetrics.classification.precision_recall",
+     "torchmetrics.classification.precision_recall_curve",
+     "torchmetrics.classification.ranking",
+     "torchmetrics.classification.recall_fixed_precision",
+     "torchmetrics.classification.roc",
+     "torchmetrics.classification.sensitivity_specificity",
+     "torchmetrics.classification.specificity",
+     "torchmetrics.classification.specificity_sensitivity",
+     "torchmetrics.collections",
+     "torchmetrics.detection.panoptic_qualities",
+     "torchmetrics.image.d_lambda",
+     "torchmetrics.image.d_s",
+     "torchmetrics.image.dists",
+     "torchmetrics.image.ergas",
+     "torchmetrics.image.fid",
+     "torchmetrics.image.mifid",
+     "torchmetrics.image.psnr",
+     "torchmetrics.image.psnrb",
+     "torchmetrics.image.qnr",
+     "torchmetrics.image.rase",
+     "torchmetrics.image.rmse_sw",
+     "torchmetrics.image.sam",
+     "torchmetrics.image.ssim",
+     "torchmetrics.image.tv",
+     "torchmetrics.image.uqi",
+     "torchmetrics.nominal.cramers",
+     "torchmetrics.nominal.fleiss_kappa",
+     "torchmetrics.nominal.pearson",
+     "torchmetrics.nominal.theils_u",
+     "torchmetrics.nominal.tschuprows",
+     "torchmetrics.regression.concordance",
+     "torchmetrics.regression.cosine_similarity",
+     "torchmetrics.regression.crps",
+     "torchmetrics.regression.explained_variance",
+     "torchmetrics.regression.js_divergence",
+     "torchmetrics.regression.kendall",
+     "torchmetrics.regression.kl_divergence",
+     "torchmetrics.regression.log_cosh",
+     "torchmetrics.regression.log_mse",
+     "torchmetrics.regression.mae",
+     "torchmetrics.regression.mape",
+     "torchmetrics.regression.minkowski",
+     "torchmetrics.regression.mse",
+     "torchmetrics.regression.nrmse",
+     "torchmetrics.regression.pearson",
+     "torchmetrics.regression.r2",
+     "torchmetrics.regression.rse",
+     "torchmetrics.regression.spearman",
+     "torchmetrics.regression.symmetric_mape",
+     "torchmetrics.regression.tweedie_deviance",
+     "torchmetrics.regression.wmape",
+     "torchmetrics.retrieval.auroc",
+     "torchmetrics.retrieval.average_precision",
+     "torchmetrics.retrieval.fall_out",
+     "torchmetrics.retrieval.hit_rate",
+     "torchmetrics.retrieval.ndcg",
+     "torchmetrics.retrieval.precision",
+     "torchmetrics.retrieval.precision_recall_curve",
+     "torchmetrics.retrieval.r_precision",
+     "torchmetrics.retrieval.recall",
+     "torchmetrics.retrieval.reciprocal_rank",
+     "torchmetrics.text.bleu",
+     "torchmetrics.text.cer",
+     "torchmetrics.text.chrf",
+     "torchmetrics.text.edit",
+     "torchmetrics.text.eed",
+     "torchmetrics.text.mer",
+     "torchmetrics.text.perplexity",
+     "torchmetrics.text.rouge",
+     "torchmetrics.text.sacre_bleu",
+     "torchmetrics.text.squad",
+     "torchmetrics.text.ter",
+     "torchmetrics.text.wer",
+     "torchmetrics.text.wil",
+     "torchmetrics.text.wip",
+     "torchmetrics.utilities.plot",
+     "torchmetrics.wrappers.bootstrapping",
+     "torchmetrics.wrappers.classwise",
+     "torchmetrics.wrappers.minmax",
+     "torchmetrics.wrappers.multioutput",
+     "torchmetrics.wrappers.multitask",
+     "torchmetrics.wrappers.running",
+     "torchmetrics.wrappers.tracker"
+    ]
+   }
+  ],
+  "ordinary": [],
+  "scores": [
+   {
+    "mask": "0",
+    "t": [
+     4.454529642011039,
+     4.474126585002523,
+     4.491617136023706
+    ],
+    "median": 4.474126585002523,
+    "size": 0,
+    "loaded": [
+     "matplotlib.pyplot",
+     "torchmetrics",
+     "matplotlib",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   },
+   {
+    "mask": "1",
+    "t": [
+     3.9658607760211453,
+     3.988101936993189,
+     4.047630333021516
+    ],
+    "median": 3.988101936993189,
+    "size": 1,
+    "loaded": [
+     "torchmetrics",
+     "ase.neighborlist",
+     "scipy.optimize",
+     "nequip"
+    ]
+   }
+  ],
+  "mask": "1"
+ },
+ "alignn": {
+  "auto": [
+   {
+    "op": "plot",
+    "caller": "jarvis.analysis.structure.neighbors",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/.venv-alignn/lib/python3.10/site-packages/jarvis/analysis/structure/neighbors.py",
+    "sha256": "e15629254b2371fd11ccaf8e9328a1852f9aa03e22db15610778bd7a013a9bcc",
+    "module": "matplotlib.pyplot",
+    "fields": [],
+    "uses": [
+     "ang_dist_first",
+     "ang_dist_second",
+     "get_ddf",
+     "get_rdf"
+    ]
+   },
+   {
+    "op": "call",
+    "caller": "benchmark",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/archive/project/experiments/P76_bidirectional_structure_property_mattergpt/src/benchmark.py",
+    "sha256": "1f04d387397093dfbbe8b742a103c3ffe31cfbfc7e09cb84e3c6faf87fa0ab72",
+    "module": "sklearn.linear_model",
+    "fields": [
+     "Ridge"
+    ],
+    "uses": [
+     "main"
+    ]
+   }
+  ],
+  "ordinary": [
+   {
+    "op": "call",
+    "caller": "jarvis.core.atoms",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/.venv-alignn/lib/python3.10/site-packages/jarvis/core/atoms.py",
+    "sha256": "0f66b9234874e942f6a8119c98e633712417f8a721e78914b1e4e65ca911d753",
+    "module": "sklearn.metrics",
+    "fields": [
+     "mean_absolute_error"
+    ],
+    "uses": [
+     "get_minaral_name"
+    ]
+   },
+   {
+    "op": "plot",
+    "caller": "jarvis.analysis.structure.neighbors",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/.venv-alignn/lib/python3.10/site-packages/jarvis/analysis/structure/neighbors.py",
+    "sha256": "e15629254b2371fd11ccaf8e9328a1852f9aa03e22db15610778bd7a013a9bcc",
+    "module": "matplotlib.pyplot",
+    "fields": [],
+    "uses": [
+     "ang_dist_first",
+     "ang_dist_second",
+     "get_ddf",
+     "get_rdf"
+    ]
+   },
+   {
+    "op": "call",
+    "caller": "benchmark",
+    "source": "/PROJECT_ROOT/slices-inverse-generation/archive/project/experiments/P76_bidirectional_structure_property_mattergpt/src/benchmark.py",
+    "sha256": "1f04d387397093dfbbe8b742a103c3ffe31cfbfc7e09cb84e3c6faf87fa0ab72",
+    "module": "sklearn.linear_model",
+    "fields": [
+     "Ridge"
+    ],
+    "uses": [
+     "main"
+    ]
+   }
+  ],
+  "scores": [
+   {
+    "mask": "0",
+    "t": [
+     4.615450987999793,
+     4.447610903996974,
+     4.4378182210202795
+    ],
+    "median": 4.447610903996974,
+    "size": 0,
+    "loaded": [
+     "matplotlib.pyplot",
+     "sklearn",
+     "pandas",
+     "matplotlib",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "1",
+    "t": [
+     4.6449051719973795,
+     4.458100429998012,
+     4.423953709017951
+    ],
+    "median": 4.458100429998012,
+    "size": 1,
+    "loaded": [
+     "matplotlib.pyplot",
+     "sklearn",
+     "pandas",
+     "matplotlib",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "2",
+    "t": [
+     4.053251178003848,
+     4.083652425004402,
+     4.165969832014525
+    ],
+    "median": 4.083652425004402,
+    "size": 1,
+    "loaded": [
+     "sklearn",
+     "pandas",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "3",
+    "t": [
+     4.203209778992459,
+     4.069100323016755,
+     4.171679699997185
+    ],
+    "median": 4.171679699997185,
+    "size": 2,
+    "loaded": [
+     "sklearn",
+     "pandas",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "4",
+    "t": [
+     4.396891373995459,
+     4.463969128992176,
+     4.406318279012339
+    ],
+    "median": 4.406318279012339,
+    "size": 1,
+    "loaded": [
+     "matplotlib.pyplot",
+     "sklearn",
+     "pandas",
+     "matplotlib",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "5",
+    "t": [
+     4.397718349006027,
+     4.362261893984396,
+     4.366994207986863
+    ],
+    "median": 4.366994207986863,
+    "size": 2,
+    "loaded": [
+     "matplotlib.pyplot",
+     "pandas",
+     "matplotlib",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "6",
+    "t": [
+     4.181428626994602,
+     3.9936698059900664,
+     4.0251738100196235
+    ],
+    "median": 4.0251738100196235,
+    "size": 2,
+    "loaded": [
+     "sklearn",
+     "pandas",
+     "scipy.optimize"
+    ]
+   },
+   {
+    "mask": "7",
+    "t": [
+     4.056003039993811,
+     3.8874647679913323,
+     3.989162106998265
+    ],
+    "median": 3.989162106998265,
+    "size": 3,
+    "loaded": [
+     "pandas",
+     "scipy.optimize"
+    ]
+   }
+  ],
+  "mask": "6"
+ }
+}

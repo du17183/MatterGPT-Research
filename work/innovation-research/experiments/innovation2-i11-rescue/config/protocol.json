@@ -1,0 +1,171 @@
+{
+ "order": [
+  {
+   "block": "dev-a",
+   "k": 0,
+   "seed": 641346840,
+   "order": [
+    "auto",
+    "fixed",
+    "prior",
+    "six",
+    "ordinary",
+    "manual"
+   ]
+  },
+  {
+   "block": "dev-b",
+   "k": 0,
+   "seed": 641347757,
+   "order": [
+    "fixed",
+    "prior",
+    "six",
+    "ordinary",
+    "manual",
+    "auto"
+   ]
+  },
+  {
+   "block": "dev-a",
+   "k": 1,
+   "seed": 641367014,
+   "order": [
+    "prior",
+    "six",
+    "ordinary",
+    "manual",
+    "auto",
+    "fixed"
+   ]
+  },
+  {
+   "block": "dev-b",
+   "k": 1,
+   "seed": 641367931,
+   "order": [
+    "six",
+    "ordinary",
+    "manual",
+    "auto",
+    "fixed",
+    "prior"
+   ]
+  },
+  {
+   "block": "formal-a",
+   "k": 0,
+   "seed": 641348674,
+   "order": [
+    "manual",
+    "prior",
+    "six",
+    "auto",
+    "ordinary",
+    "fixed"
+   ]
+  },
+  {
+   "block": "formal-b",
+   "k": 0,
+   "seed": 641349591,
+   "order": [
+    "prior",
+    "six",
+    "auto",
+    "ordinary",
+    "fixed",
+    "manual"
+   ]
+  },
+  {
+   "block": "formal-c",
+   "k": 0,
+   "seed": 641350508,
+   "order": [
+    "six",
+    "auto",
+    "ordinary",
+    "fixed",
+    "manual",
+    "prior"
+   ]
+  },
+  {
+   "block": "formal-d",
+   "k": 0,
+   "seed": 641351425,
+   "order": [
+    "auto",
+    "ordinary",
+    "fixed",
+    "manual",
+    "prior",
+    "six"
+   ]
+  },
+  {
+   "block": "formal-e",
+   "k": 0,
+   "seed": 641352342,
+   "order": [
+    "ordinary",
+    "fixed",
+    "manual",
+    "prior",
+    "six",
+    "auto"
+   ]
+  },
+  {
+   "block": "formal-f",
+   "k": 0,
+   "seed": 641353259,
+   "order": [
+    "fixed",
+    "manual",
+    "prior",
+    "six",
+    "auto",
+    "ordinary"
+   ]
+  }
+ ],
+ "arms": [
+  "fixed",
+  "six",
+  "prior",
+  "ordinary",
+  "manual",
+  "auto"
+ ],
+ "deadline_seconds": 180,
+ "cores": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16
+ ],
+ "checkpoint": 9301,
+ "workers": 6,
+ "candidates": {
+  "fixed": 3,
+  "six": 6,
+  "prior": 6,
+  "ordinary": 6,
+  "manual": 6,
+  "auto": 6
+ },
+ "slots": 3,
+ "timing": "Wave1: runtime.start to max D4 delivered per 8 targets. Cold processes, no cache flush. Serial, Latin rotation, one run.",
+ "primary": "auto vs fixed strictly >10% in EACH formal panel. Per panel valid, gap, eform, joint no loss vs fixed. Report unique separately. No substitution of manual for auto.",
+ "paired": "all six-proposal arms identical proposal tape and final scores/outputs to six. Compare >10% vs six separately.",
+ "secondary": "Keep speed-class pooled >=5% vs faster of fixed/six, no quality loss vs six and strictly faster than prior, on dev and formal separately. No aggregate can overrule the formal per-panel requirement.",
+ "ablation": "Report observed paired and bootstrap effects vs ordinary, manual, prior on 6 formal groups. No model changes. No reruns, no tuning. Require correct repaired system and complete dev parity before formal.",
+ "mode": "no Batch05, training or R3"
+}

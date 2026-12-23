@@ -1,0 +1,56 @@
+{
+ "stage": "geom",
+ "mode": "ordinary",
+ "cold": 4.247934684011852,
+ "loaded": [
+  "matplotlib.pyplot",
+  "torchmetrics",
+  "pandas",
+  "matplotlib",
+  "ase.neighborlist",
+  "scipy.optimize",
+  "nequip"
+ ],
+ "checks": [
+  {
+   "index": 0,
+   "cif_sha": "a15fa7149b340d9856fc6ce23b3eb5e8f27cf277a9c95c3141c102569002b193",
+   "reasonable": true,
+   "minimum_periodic_distance_A": 1.238983352417927,
+   "lattice_condition": 4.424814631890271,
+   "collision": false,
+   "wall_s": 0.8053131169872358
+  },
+  {
+   "index": 1,
+   "cif_sha": "c8dc42591a2aca377e9ef84b74c610c4243aef57aa44476dc25259357d50be80",
+   "reasonable": false,
+   "minimum_periodic_distance_A": 0.2718699650279426,
+   "lattice_condition": 216.47444707203738,
+   "collision": true,
+   "wall_s": 0.8162883089971729
+  },
+  {
+   "index": 2,
+   "cif_sha": "3da5d240573c8b2a0d64cb14ee9b0fe959acf35176a6aa60582b2543c1c3477d",
+   "reasonable": true,
+   "minimum_periodic_distance_A": 1.228049891590974,
+   "lattice_condition": 7.041286537737431,
+   "collision": false,
+   "wall_s": 0.7164203949796502
+  }
+ ],
+ "peak_kib": 652632,
+ "events": [
+  [
+   "call",
+   "slices.core",
+   "pymatgen.analysis.dimensionality"
+  ],
+  [
+   "plot",
+   "slices.core",
+   "matplotlib.pyplot"
+  ]
+ ]
+}

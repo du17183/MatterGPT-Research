@@ -1,0 +1,92 @@
+{
+ "geom-ordinary": [
+  [
+   "call",
+   "slices.core",
+   "pymatgen.analysis.dimensionality"
+  ],
+  [
+   "plot",
+   "slices.core",
+   "matplotlib.pyplot"
+  ],
+  [
+   "force",
+   "matplotlib.pyplot",
+   "plot"
+  ]
+ ],
+ "geom-auto": [
+  [
+   "call",
+   "slices.core",
+   "pymatgen.analysis.dimensionality"
+  ],
+  [
+   "plot",
+   "slices.core",
+   "matplotlib.pyplot"
+  ],
+  [
+   "force",
+   "matplotlib.pyplot",
+   "plot"
+  ]
+ ],
+ "p0-ordinary": [],
+ "p0-auto": [],
+ "alignn-ordinary": [
+  [
+   "call",
+   "jarvis.core.atoms",
+   "sklearn.metrics"
+  ],
+  [
+   "force",
+   "sklearn.metrics",
+   "mean_absolute_error"
+  ],
+  [
+   "plot",
+   "jarvis.analysis.structure.neighbors",
+   "matplotlib.pyplot"
+  ],
+  [
+   "force",
+   "matplotlib.pyplot",
+   "plot"
+  ],
+  [
+   "call",
+   "benchmark",
+   "sklearn.linear_model"
+  ],
+  [
+   "force",
+   "sklearn.linear_model",
+   "Ridge"
+  ]
+ ],
+ "alignn-auto": [
+  [
+   "plot",
+   "jarvis.analysis.structure.neighbors",
+   "matplotlib.pyplot"
+  ],
+  [
+   "force",
+   "matplotlib.pyplot",
+   "plot"
+  ],
+  [
+   "call",
+   "benchmark",
+   "sklearn.linear_model"
+  ],
+  [
+   "force",
+   "sklearn.linear_model",
+   "Ridge"
+  ]
+ ]
+}

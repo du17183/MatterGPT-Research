@@ -1,0 +1,5 @@
+study,scope,baseline,candidate,n_per_decode,metric,source
+P15,fixed-weight development,C0,C2,60,17 → 50 reasonable CIF; development,p15_20261122/reports/P15_constraint_decoding_experiment.md
+P16,six-arm held-out comparison,C0,C2,300,101 → 244 reasonable CIF; three historical checkpoint labels,experiments/P30_constrained_curriculum/reports/P30_C2_algorithm_audit.md
+P115,known 104 targets × 3,C0,C2,2496,76.20% → 92.79% RAW reasonable CIF,experiments/P115_c2_d4_integrated_validation/README.md
+P116,128 external held-out targets × 3,C0,C2,3072,"69.34% → 90.01%; +20.67 pp, 95% CI [16.93,24.61]",experiments/P116_independent_target_generalization/reports/P116_Statistics.md

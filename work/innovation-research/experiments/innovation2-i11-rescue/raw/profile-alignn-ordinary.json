@@ -1,0 +1,27 @@
+{
+ "stage": "alignn",
+ "mode": "ordinary",
+ "cold": 3.903311214991845,
+ "loaded": [
+  "pandas",
+  "scipy.optimize"
+ ],
+ "checks": 91,
+ "events": [
+  [
+   "call",
+   "jarvis.core.atoms",
+   "sklearn.metrics"
+  ],
+  [
+   "plot",
+   "jarvis.analysis.structure.neighbors",
+   "matplotlib.pyplot"
+  ],
+  [
+   "call",
+   "benchmark",
+   "sklearn.linear_model"
+  ]
+ ]
+}

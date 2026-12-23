@@ -1,0 +1,315 @@
+{
+ "arms": [
+  "fixed",
+  "six",
+  "d",
+  "p",
+  "c",
+  "dp",
+  "dc",
+  "pc",
+  "auto",
+  "ordinary"
+ ],
+ "cells": {
+  "six": "000",
+  "d": "100",
+  "p": "010",
+  "c": "001",
+  "dp": "110",
+  "dc": "101",
+  "pc": "011",
+  "auto": "111"
+ },
+ "factors": [
+  "D shared D4 warmup via geometry fork",
+  "P total energy only for P0",
+  "C frozen auto import policy from rescue"
+ ],
+ "order": [
+  {
+   "block": "formal-a",
+   "k": 0,
+   "seed": 764181852,
+   "order": [
+    "ordinary",
+    "dp",
+    "d",
+    "dc",
+    "fixed",
+    "six",
+    "auto",
+    "p",
+    "pc",
+    "c"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-e",
+   "k": 0,
+   "seed": 764185520,
+   "order": [
+    "dc",
+    "six",
+    "dp",
+    "p",
+    "ordinary",
+    "c",
+    "d",
+    "pc",
+    "fixed",
+    "auto"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-c",
+   "k": 0,
+   "seed": 764183686,
+   "order": [
+    "p",
+    "c",
+    "six",
+    "pc",
+    "dc",
+    "auto",
+    "dp",
+    "fixed",
+    "ordinary",
+    "d"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-b",
+   "k": 0,
+   "seed": 764182769,
+   "order": [
+    "pc",
+    "auto",
+    "c",
+    "fixed",
+    "p",
+    "d",
+    "six",
+    "ordinary",
+    "dc",
+    "dp"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-d",
+   "k": 0,
+   "seed": 764184603,
+   "order": [
+    "fixed",
+    "d",
+    "auto",
+    "ordinary",
+    "pc",
+    "dp",
+    "c",
+    "dc",
+    "p",
+    "six"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-f",
+   "k": 0,
+   "seed": 764186437,
+   "order": [
+    "auto",
+    "fixed",
+    "pc",
+    "d",
+    "c",
+    "ordinary",
+    "p",
+    "dp",
+    "six",
+    "dc"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-f",
+   "k": 1,
+   "seed": 764206611,
+   "order": [
+    "dc",
+    "six",
+    "dp",
+    "p",
+    "ordinary",
+    "c",
+    "d",
+    "pc",
+    "fixed",
+    "auto"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-d",
+   "k": 1,
+   "seed": 764204777,
+   "order": [
+    "six",
+    "p",
+    "dc",
+    "c",
+    "dp",
+    "pc",
+    "ordinary",
+    "auto",
+    "d",
+    "fixed"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-b",
+   "k": 1,
+   "seed": 764202943,
+   "order": [
+    "dp",
+    "dc",
+    "ordinary",
+    "six",
+    "d",
+    "p",
+    "fixed",
+    "c",
+    "auto",
+    "pc"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-c",
+   "k": 1,
+   "seed": 764203860,
+   "order": [
+    "d",
+    "ordinary",
+    "fixed",
+    "dp",
+    "auto",
+    "dc",
+    "pc",
+    "six",
+    "c",
+    "p"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-e",
+   "k": 1,
+   "seed": 764205694,
+   "order": [
+    "auto",
+    "fixed",
+    "pc",
+    "d",
+    "c",
+    "ordinary",
+    "p",
+    "dp",
+    "six",
+    "dc"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-a",
+   "k": 1,
+   "seed": 764202026,
+   "order": [
+    "c",
+    "pc",
+    "p",
+    "auto",
+    "six",
+    "fixed",
+    "dc",
+    "d",
+    "dp",
+    "ordinary"
+   ],
+   "kind": "formal"
+  },
+  {
+   "block": "formal-c",
+   "k": 2,
+   "seed": 764183686,
+   "order": [
+    "fixed",
+    "dp",
+    "auto",
+    "six"
+   ],
+   "kind": "repeat"
+  },
+  {
+   "block": "formal-a",
+   "k": 2,
+   "seed": 764181852,
+   "order": [
+    "auto",
+    "six",
+    "fixed",
+    "dp"
+   ],
+   "kind": "repeat"
+  },
+  {
+   "block": "formal-e",
+   "k": 2,
+   "seed": 764185520,
+   "order": [
+    "auto",
+    "fixed",
+    "dp",
+    "six"
+   ],
+   "kind": "repeat"
+  }
+ ],
+ "deadline_seconds": 180,
+ "cores": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  12,
+  14,
+  16
+ ],
+ "workers": 6,
+ "checkpoint": 9301,
+ "slots": 3,
+ "candidates": {
+  "fixed": 3,
+  "six": 6,
+  "d": 6,
+  "p": 6,
+  "c": 6,
+  "dp": 6,
+  "dc": 6,
+  "pc": 6,
+  "auto": 6,
+  "ordinary": 6
+ },
+ "strata": "Original sampler picks 48 new reduced compositions. Within each binary/ternary/quaternary stratum sort by atom declarations and alternate the low, middle, high thirds across two panels each. No exclusions based on outcomes. Two fresh seed rounds. A,C,E additionally repeat first tape for four prespecified arms as noise diagnostic, never pooled in primary results.",
+ "timing": "Fresh process runtime.start to last pool delivered per block. No OS cache flush. Single serial GPU, no retries, no refit or test selection.",
+ "primary": "Same gates applied separately for both six-panel rounds. auto vs fixed strictly >10% for every panel, no loss in valid, eform, gap, joint vs fixed within any panel. Pooled speed >=5% vs faster of fixed/six, strictly faster than dp and no quality loss vs six per round. Require six proposal, solver, physics and D4 parity. Show vs six separately. No pooled rescue.",
+ "estimation": "Exact cell contrasts within pair for all three switches. Report marginal wall saving, single addition, removal from full, 2- and 3-way interactions and Shapley time allocation. Use 6 independent composition panels as paired clusters for bootstrap, keeping both seeds. 3 repeat panels only descriptive. Report per-load variation. No post hoc replacements.",
+ "identity": "No training, no Batch05 or R3, no changed physics. Reuse I11 guard across all arms. Fixed original 3 proposals. All other arms original 6, at most three B3 slots."
+}

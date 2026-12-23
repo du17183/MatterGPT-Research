@@ -1,0 +1,198 @@
+{
+ "geom": {
+  "auto": {
+   "mask": "7",
+   "calibration_median": 4.061810334009351,
+   "t": [
+    4.179018971975893,
+    4.017371208989061,
+    4.061810334009351
+   ],
+   "modules": [
+    "torchmetrics",
+    "pandas",
+    "ase.neighborlist",
+    "scipy.optimize",
+    "nequip"
+   ],
+   "ops": [
+    "call:pymatgen.analysis.dimensionality",
+    "plot:matplotlib.pyplot",
+    "cap:torchmetrics plotting"
+   ]
+  },
+  "ordinary": {
+   "mask": "3",
+   "calibration_median": 4.474348358984571,
+   "t": [
+    4.4931722409965005,
+    4.474348358984571,
+    4.403511383978184
+   ],
+   "modules": [
+    "matplotlib.pyplot",
+    "torchmetrics",
+    "pandas",
+    "matplotlib",
+    "ase.neighborlist",
+    "scipy.optimize",
+    "nequip"
+   ],
+   "ops": [
+    "call:pymatgen.analysis.dimensionality",
+    "plot:matplotlib.pyplot"
+   ]
+  },
+  "all_actions": {
+   "mask": "7",
+   "calibration_median": 4.061810334009351,
+   "t": [
+    4.179018971975893,
+    4.017371208989061,
+    4.061810334009351
+   ],
+   "modules": [
+    "torchmetrics",
+    "pandas",
+    "ase.neighborlist",
+    "scipy.optimize",
+    "nequip"
+   ],
+   "ops": [
+    "call:pymatgen.analysis.dimensionality",
+    "plot:matplotlib.pyplot",
+    "cap:torchmetrics plotting"
+   ]
+  },
+  "omit_one": [
+   "7",
+   "7",
+   "7"
+  ],
+  "n": 24
+ },
+ "p0": {
+  "auto": {
+   "mask": "1",
+   "calibration_median": 3.988101936993189,
+   "t": [
+    3.9658607760211453,
+    3.988101936993189,
+    4.047630333021516
+   ],
+   "modules": [
+    "torchmetrics",
+    "ase.neighborlist",
+    "scipy.optimize",
+    "nequip"
+   ],
+   "ops": [
+    "cap:torchmetrics plotting"
+   ]
+  },
+  "ordinary": {
+   "mask": "0",
+   "calibration_median": 4.474126585002523,
+   "t": [
+    4.454529642011039,
+    4.474126585002523,
+    4.491617136023706
+   ],
+   "modules": [
+    "matplotlib.pyplot",
+    "torchmetrics",
+    "matplotlib",
+    "ase.neighborlist",
+    "scipy.optimize",
+    "nequip"
+   ],
+   "ops": []
+  },
+  "all_actions": {
+   "mask": "1",
+   "calibration_median": 3.988101936993189,
+   "t": [
+    3.9658607760211453,
+    3.988101936993189,
+    4.047630333021516
+   ],
+   "modules": [
+    "torchmetrics",
+    "ase.neighborlist",
+    "scipy.optimize",
+    "nequip"
+   ],
+   "ops": [
+    "cap:torchmetrics plotting"
+   ]
+  },
+  "omit_one": [
+   "1",
+   "1",
+   "1"
+  ],
+  "n": 6
+ },
+ "alignn": {
+  "auto": {
+   "mask": "6",
+   "calibration_median": 4.0251738100196235,
+   "t": [
+    4.181428626994602,
+    3.9936698059900664,
+    4.0251738100196235
+   ],
+   "modules": [
+    "sklearn",
+    "pandas",
+    "scipy.optimize"
+   ],
+   "ops": [
+    "plot:matplotlib.pyplot",
+    "call:sklearn.linear_model"
+   ]
+  },
+  "ordinary": {
+   "mask": "7",
+   "calibration_median": 3.989162106998265,
+   "t": [
+    4.056003039993811,
+    3.8874647679913323,
+    3.989162106998265
+   ],
+   "modules": [
+    "pandas",
+    "scipy.optimize"
+   ],
+   "ops": [
+    "call:sklearn.metrics",
+    "plot:matplotlib.pyplot",
+    "call:sklearn.linear_model"
+   ]
+  },
+  "all_actions": {
+   "mask": "7",
+   "calibration_median": 3.989162106998265,
+   "t": [
+    4.056003039993811,
+    3.8874647679913323,
+    3.989162106998265
+   ],
+   "modules": [
+    "pandas",
+    "scipy.optimize"
+   ],
+   "ops": [
+    "call:sklearn.metrics",
+    "plot:matplotlib.pyplot",
+    "call:sklearn.linear_model"
+   ]
+  },
+  "omit_one": [
+   "7",
+   "7",
+   "7"
+  ],
+  "n": 24
+ }
+}

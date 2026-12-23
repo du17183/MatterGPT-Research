@@ -1,0 +1,8491 @@
+{
+  "positions": [
+    {
+      "category": "Node",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_1",
+      "sample_id": "A:bandgap_42_1:C2:016",
+      "position": 29,
+      "reference": 120,
+      "alternatives": [
+        114
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "ouaODDaDODbOOOcOOOhBBB+ZZZ",
+        "n": 15,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 15,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 15,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb"
+        ]
+      },
+      "n_legal": 101,
+      "top1": 0.9819881319999695,
+      "entropy_norm": 0.01954385910812505,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_1.npz",
+      "tape_index": 1173,
+      "tiebreak": 1125959142135825505,
+      "original_probability": {
+        "120": 0.8661129474639893,
+        "114": 0.015886424109339714
+      },
+      "c2_probability": {
+        "120": 0.9819881319999695,
+        "114": 0.018011830747127533
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:000",
+      "seeds": [
+        3765462687314547109,
+        3701060100927496224
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_0",
+      "sample_id": "A:bandgap_42_0:C2:009",
+      "position": 7,
+      "reference": 69,
+      "alternatives": [
+        49,
+        76
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+xbDODcODOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.15400078892707825,
+      "entropy_norm": 0.6727284821603721,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_0.npz",
+      "tape_index": 1669,
+      "tiebreak": 1364255684356271251,
+      "original_probability": {
+        "69": 0.04041494056582451,
+        "49": 0.13670913875102997,
+        "76": 0.007528749760240316
+      },
+      "c2_probability": {
+        "69": 0.04552682116627693,
+        "49": 0.15400078892707825,
+        "76": 0.008481022901833057
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:001",
+      "seeds": [
+        875872122970275743,
+        2612114252680717466
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_2",
+      "sample_id": "A:bandgap_42_2:C2:025",
+      "position": 293,
+      "reference": 36,
+      "alternatives": [
+        32
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+waECCnOOOeOOOo",
+        "n": 14,
+        "edge_count": 90,
+        "coverage": 12,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 14,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Cr",
+          "Cr",
+          "Cr",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 14,
+      "top1": 0.9650581479072571,
+      "entropy_norm": 0.057414987776248365,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_2.npz",
+      "tape_index": 987,
+      "tiebreak": 1042460581522999470,
+      "original_probability": {
+        "36": 0.8524585366249084,
+        "32": 0.03086492046713829
+      },
+      "c2_probability": {
+        "36": 0.9650581479072571,
+        "32": 0.03494180738925934
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:002",
+      "seeds": [
+        7995264068275784760,
+        4232633464422055729
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_0",
+      "sample_id": "A:bandgap_42_0:C2:004",
+      "position": 122,
+      "reference": 33,
+      "alternatives": [
+        32,
+        35
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaECCnOOOkOOOo",
+        "n": 8,
+        "edge_count": 35,
+        "coverage": 6,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 8,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Mg",
+          "Mg",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "C",
+          "C"
+        ]
+      },
+      "n_legal": 8,
+      "top1": 0.4140060245990753,
+      "entropy_norm": 0.631173978236946,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_0.npz",
+      "tape_index": 890,
+      "tiebreak": 1821848439908394256,
+      "original_probability": {
+        "33": 0.0006903139874339104,
+        "32": 0.0004016718885395676,
+        "35": 0.00025783554883673787
+      },
+      "c2_probability": {
+        "33": 0.4140060245990753,
+        "32": 0.2408970147371292,
+        "35": 0.1546332836151123
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:003",
+      "seeds": [
+        2306418083805705180,
+        8631091838323303790
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_1",
+      "sample_id": "A:bandgap_42_1:C2:019",
+      "position": 33,
+      "reference": 34,
+      "alternatives": [
+        35
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+wnOOObOODeOOOo",
+        "n": 8,
+        "edge_count": 5,
+        "coverage": 4,
+        "covered": [
+          0,
+          4,
+          6,
+          7
+        ],
+        "components": 5,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 8,
+          "committed": [
+            0,
+            4,
+            6,
+            7
+          ],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 8,
+      "top1": 0.9561126232147217,
+      "entropy_norm": 0.0866133866795751,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_1.npz",
+      "tape_index": 1902,
+      "tiebreak": 2405419705255295119,
+      "original_probability": {
+        "34": 0.8654037117958069,
+        "35": 0.039723653346300125
+      },
+      "c2_probability": {
+        "34": 0.9561126232147217,
+        "35": 0.043887365609407425
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:004",
+      "seeds": [
+        1062884748155997443,
+        8746050138038224197
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_2",
+      "sample_id": "A:bandgap_42_2:C2:023",
+      "position": 199,
+      "reference": 26,
+      "alternatives": [
+        37,
+        23
+      ],
+      "state": {
+        "phase": "second",
+        "header": "owaODDbOOOjOOOo",
+        "n": 18,
+        "edge_count": 57,
+        "coverage": 15,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 4,
+        "partial": [
+          4
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": [
+            4
+          ]
+        },
+        "declared_species": [
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr",
+          "Co",
+          "Co",
+          "Co",
+          "Co",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 18,
+      "top1": 0.1444396823644638,
+      "entropy_norm": 0.7835406540989166,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_2.npz",
+      "tape_index": 357,
+      "tiebreak": 6619850230827994854,
+      "original_probability": {
+        "26": 0.1322251558303833,
+        "37": 0.12160225212574005,
+        "23": 0.05940498784184456
+      },
+      "c2_probability": {
+        "26": 0.1444396823644638,
+        "37": 0.13283546268939972,
+        "23": 0.06489265710115433
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:005",
+      "seeds": [
+        3086672926314112433,
+        3701835591650440564
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_1",
+      "sample_id": "A:bandgap_42_1:C2:014",
+      "position": 166,
+      "reference": 174,
+      "alternatives": [
+        18
+      ],
+      "state": {
+        "phase": "image",
+        "header": "ozo",
+        "n": 20,
+        "edge_count": 47,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "components": 4,
+        "partial": [
+          5,
+          9
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "pending": [
+            5,
+            9
+          ]
+        },
+        "declared_species": [
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Mo",
+          "Mo",
+          "Mo",
+          "Mo",
+          "Mo",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9647942185401917,
+      "entropy_norm": 0.0462390636732015,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_1.npz",
+      "tape_index": 566,
+      "tiebreak": 2835223675666399200,
+      "original_probability": {
+        "174": 0.8757930994033813,
+        "18": 0.03195812925696373
+      },
+      "c2_probability": {
+        "174": 0.9647942185401917,
+        "18": 0.035205792635679245
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:006",
+      "seeds": [
+        5840490583352001809,
+        7043973129360060278
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_0",
+      "sample_id": "A:bandgap_42_0:C2:001",
+      "position": 372,
+      "reference": 166,
+      "alternatives": [
+        3,
+        10
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+xaDDOcOOOo",
+        "n": 18,
+        "edge_count": 115,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17
+        ],
+        "components": 2,
+        "partial": [
+          14,
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "pending": [
+            14,
+            0
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Cr",
+          "Cr",
+          "Cr",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.22414670884609222,
+      "entropy_norm": 0.7302712378641192,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_0.npz",
+      "tape_index": 404,
+      "tiebreak": 3453886092138805254,
+      "original_probability": {
+        "166": 8.626766066299751e-05,
+        "3": 7.961245864862576e-05,
+        "10": 5.891834007343277e-06
+      },
+      "c2_probability": {
+        "166": 0.22414670884609222,
+        "3": 0.2068546861410141,
+        "10": 0.015308573842048645
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:007",
+      "seeds": [
+        2760526993420339977,
+        3877727730085183101
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_0",
+      "sample_id": "A:bandgap_42_0:C2:002",
+      "position": 251,
+      "reference": 26,
+      "alternatives": [
+        39
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xbDODcODOo",
+        "n": 16,
+        "edge_count": 76,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 16,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 17,
+      "top1": 0.9365891814231873,
+      "entropy_norm": 0.0833862780911223,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_0.npz",
+      "tape_index": 696,
+      "tiebreak": 97555389350178998,
+      "original_probability": {
+        "26": 0.05937877669930458,
+        "39": 0.8770347833633423
+      },
+      "c2_probability": {
+        "26": 0.06341079622507095,
+        "39": 0.9365891814231873
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:008",
+      "seeds": [
+        3049458948707050861,
+        8240770529383378255
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_bandgap_seed42",
+      "block": "bandgap_42_2",
+      "sample_id": "A:bandgap_42_2:C2:026",
+      "position": 41,
+      "reference": 39,
+      "alternatives": [
+        20
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "ownOOObOODkOOOo",
+        "n": 2,
+        "edge_count": 10,
+        "coverage": 2,
+        "covered": [
+          0,
+          1
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 2,
+          "committed": [
+            0,
+            1
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Ga",
+          "S"
+        ]
+      },
+      "n_legal": 3,
+      "top1": 0.665351927280426,
+      "entropy_norm": 0.5802061514749324,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "ad409397ef4f64398c3563f45a7c92fb57647d6140e114232e1e59336f1754b3",
+      "tape": "runs/replay/C2/bandgap_42_2.npz",
+      "tape_index": 1101,
+      "tiebreak": 6478894514118501412,
+      "original_probability": {
+        "39": 0.3020733892917633,
+        "20": 0.6005865335464478
+      },
+      "c2_probability": {
+        "39": 0.3346480429172516,
+        "20": 0.665351927280426
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:009",
+      "seeds": [
+        7535689821430768300,
+        6383516033015927092
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_1",
+      "sample_id": "A:bandgap_43_1:C2:051",
+      "position": 20,
+      "reference": 120,
+      "alternatives": [
+        138
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "+xbDODcODOo",
+        "n": 13,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 13,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 13,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb"
+        ]
+      },
+      "n_legal": 99,
+      "top1": 0.978461742401123,
+      "entropy_norm": 0.02262550489596273,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_1.npz",
+      "tape_index": 1441,
+      "tiebreak": 2386437849285118709,
+      "original_probability": {
+        "120": 0.8736889362335205,
+        "138": 0.01923198252916336
+      },
+      "c2_probability": {
+        "120": 0.978461742401123,
+        "138": 0.02153828553855419
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:010",
+      "seeds": [
+        3073514247564788916,
+        2966764254446401643
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_2",
+      "sample_id": "A:bandgap_43_2:C2:065",
+      "position": 7,
+      "reference": 143,
+      "alternatives": [
+        90,
+        126
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+xbDODcODOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.13081993162631989,
+      "entropy_norm": 0.6772230231501544,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_2.npz",
+      "tape_index": 2189,
+      "tiebreak": 664102892089191087,
+      "original_probability": {
+        "143": 0.04517620801925659,
+        "90": 0.11610247194766998,
+        "126": 0.011532981880009174
+      },
+      "c2_probability": {
+        "143": 0.050902873277664185,
+        "90": 0.13081993162631989,
+        "126": 0.012994939461350441
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:011",
+      "seeds": [
+        1949481754778167919,
+        1002115534996048111
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_1",
+      "sample_id": "A:bandgap_43_1:C2:046",
+      "position": 123,
+      "reference": 35,
+      "alternatives": [
+        34
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xnOOOeOOOo",
+        "n": 14,
+        "edge_count": 34,
+        "coverage": 13,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 14,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "Al",
+          "Al",
+          "Al",
+          "Fe",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 14,
+      "top1": 0.9539729952812195,
+      "entropy_norm": 0.07072465974496459,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_1.npz",
+      "tape_index": 891,
+      "tiebreak": 25714494374350417,
+      "original_probability": {
+        "35": 0.04257611557841301,
+        "34": 0.0020541984122246504
+      },
+      "c2_probability": {
+        "35": 0.9539729952812195,
+        "34": 0.04602697119116783
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:012",
+      "seeds": [
+        2016219531016907390,
+        6148060052193549537
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_0",
+      "sample_id": "A:bandgap_43_0:C2:037",
+      "position": 411,
+      "reference": 28,
+      "alternatives": [
+        27
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaDDDbDODcODDo",
+        "n": 18,
+        "edge_count": 128,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al"
+        ]
+      },
+      "n_legal": 2,
+      "top1": 0.5353530645370483,
+      "entropy_norm": 0.9963906028541776,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_0.npz",
+      "tape_index": 989,
+      "tiebreak": 1882598863171821115,
+      "original_probability": {
+        "28": 0.0010827373480424285,
+        "27": 0.001247498905286193
+      },
+      "c2_probability": {
+        "28": 0.46464696526527405,
+        "27": 0.5353530645370483
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:013",
+      "seeds": [
+        4454107881716178709,
+        4089194380710395357
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_0",
+      "sample_id": "A:bandgap_43_0:C2:039",
+      "position": 201,
+      "reference": 28,
+      "alternatives": [
+        30
+      ],
+      "state": {
+        "phase": "second",
+        "header": "owaECCnOOOkOOOo",
+        "n": 20,
+        "edge_count": 57,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 3,
+        "partial": [
+          16
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": [
+            16
+          ]
+        },
+        "declared_species": [
+          "V",
+          "V",
+          "Fe",
+          "Fe",
+          "Si",
+          "Si",
+          "C",
+          "C",
+          "C",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 20,
+      "top1": 0.968035876750946,
+      "entropy_norm": 0.04723540607938233,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_0.npz",
+      "tape_index": 1355,
+      "tiebreak": 2616652637698488713,
+      "original_probability": {
+        "28": 0.8791045546531677,
+        "30": 0.02902759052813053
+      },
+      "c2_probability": {
+        "28": 0.968035876750946,
+        "30": 0.031964078545570374
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:014",
+      "seeds": [
+        7249214925558644832,
+        6382461641316954761
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_1",
+      "sample_id": "A:bandgap_43_1:C2:052",
+      "position": 24,
+      "reference": 38,
+      "alternatives": [
+        31,
+        32
+      ],
+      "state": {
+        "phase": "second",
+        "header": "owaDDDbOOOmOOOo",
+        "n": 14,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 14,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 14,
+          "committed": [],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "Br",
+          "Br",
+          "Br"
+        ]
+      },
+      "n_legal": 14,
+      "top1": 0.2174779176712036,
+      "entropy_norm": 0.7964182907347317,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_1.npz",
+      "tape_index": 1677,
+      "tiebreak": 4522145394507880076,
+      "original_probability": {
+        "38": 0.10038238763809204,
+        "31": 0.19466863572597504,
+        "32": 0.04208645969629288
+      },
+      "c2_probability": {
+        "38": 0.11214423179626465,
+        "31": 0.2174779176712036,
+        "32": 0.047017719596624374
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:015",
+      "seeds": [
+        1682618762600150758,
+        3573467096827450894
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_1",
+      "sample_id": "A:bandgap_43_1:C2:049",
+      "position": 103,
+      "reference": 174,
+      "alternatives": [
+        18
+      ],
+      "state": {
+        "phase": "image",
+        "header": "ozo",
+        "n": 20,
+        "edge_count": 26,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 5,
+        "partial": [
+          4,
+          9
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": [
+            4,
+            9
+          ]
+        },
+        "declared_species": [
+          "Sr",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ti",
+          "Si",
+          "Si",
+          "Si",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9744024276733398,
+      "entropy_norm": 0.036133143906893636,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_1.npz",
+      "tape_index": 1252,
+      "tiebreak": 5976384500699087829,
+      "original_probability": {
+        "174": 0.8935451507568359,
+        "18": 0.02347346767783165
+      },
+      "c2_probability": {
+        "174": 0.9744024276733398,
+        "18": 0.025597617030143738
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:016",
+      "seeds": [
+        2202692444031539523,
+        1121298408609765185
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_1",
+      "sample_id": "A:bandgap_43_1:C2:044",
+      "position": 403,
+      "reference": 14,
+      "alternatives": [
+        166,
+        12
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+waDDDbOOOcOOOo",
+        "n": 20,
+        "edge_count": 124,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          17
+        ],
+        "components": 4,
+        "partial": [
+          13,
+          14
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            17
+          ],
+          "pending": [
+            13,
+            14
+          ]
+        },
+        "declared_species": [
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F",
+          "F"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.1356896162033081,
+      "entropy_norm": 0.8435490340115592,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_1.npz",
+      "tape_index": 403,
+      "tiebreak": 2838179185180217407,
+      "original_probability": {
+        "14": 0.0002822126552928239,
+        "166": 0.0009867780609056354,
+        "12": 0.00018816650845110416
+      },
+      "c2_probability": {
+        "14": 0.03880641981959343,
+        "166": 0.1356896162033081,
+        "12": 0.025874348357319832
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:017",
+      "seeds": [
+        955407396173453457,
+        1286243930819574010
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_1",
+      "sample_id": "A:bandgap_43_1:C2:053",
+      "position": 210,
+      "reference": 39,
+      "alternatives": [
+        26
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "oxnOOEeOOOo",
+        "n": 20,
+        "edge_count": 61,
+        "coverage": 20,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 21,
+      "top1": 0.9383031129837036,
+      "entropy_norm": 0.07607472986861029,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_1.npz",
+      "tape_index": 1983,
+      "tiebreak": 3776859773114084590,
+      "original_probability": {
+        "39": 0.8832656741142273,
+        "26": 0.05807800218462944
+      },
+      "c2_probability": {
+        "39": 0.9383031129837036,
+        "26": 0.061696864664554596
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:018",
+      "seeds": [
+        8947897485205017685,
+        3367642949625719702
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_bandgap_seed43",
+      "block": "bandgap_43_0",
+      "sample_id": "A:bandgap_43_0:C2:043",
+      "position": 243,
+      "reference": 24,
+      "alternatives": [
+        39,
+        25
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+ycODDo",
+        "n": 16,
+        "edge_count": 74,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 16,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "As",
+          "As",
+          "As",
+          "As",
+          "As",
+          "As"
+        ]
+      },
+      "n_legal": 17,
+      "top1": 0.3092884421348572,
+      "entropy_norm": 0.48009994063262307,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "7abb4be41104364ba40ada156f6c6ca4b167d407b34ebfe8003083ca16785a1d",
+      "tape": "runs/replay/C2/bandgap_43_0.npz",
+      "tape_index": 2150,
+      "tiebreak": 1474023169075558744,
+      "original_probability": {
+        "24": 0.20090962946414948,
+        "39": 0.16101613640785217,
+        "25": 0.2760985493659973
+      },
+      "c2_probability": {
+        "24": 0.21750040352344513,
+        "39": 0.174312561750412,
+        "25": 0.2988985478878021
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:019",
+      "seeds": [
+        7672939035224915812,
+        1920777137622828158
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_2",
+      "sample_id": "A:bandgap_44_2:C2:099",
+      "position": 9,
+      "reference": 96,
+      "alternatives": [
+        90
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "+xaDDOcOODo",
+        "n": 2,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 2,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Na",
+          "Na"
+        ]
+      },
+      "n_legal": 88,
+      "top1": 0.986702024936676,
+      "entropy_norm": 0.015781354147673246,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_2.npz",
+      "tape_index": 2311,
+      "tiebreak": 4299929662235526035,
+      "original_probability": {
+        "96": 0.8930768370628357,
+        "90": 0.012036202475428581
+      },
+      "c2_probability": {
+        "96": 0.986702024936676,
+        "90": 0.01329801045358181
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:020",
+      "seeds": [
+        8590486430494753237,
+        915301417617256238
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_0",
+      "sample_id": "A:bandgap_44_0:C2:069",
+      "position": 18,
+      "reference": 143,
+      "alternatives": [
+        90,
+        126
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "+taODDaDODbOOOcOOOdOOOeOOOo",
+        "n": 3,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 3,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "Li"
+        ]
+      },
+      "n_legal": 89,
+      "top1": 0.2163669764995575,
+      "entropy_norm": 0.6556507729426655,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "cubic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_0.npz",
+      "tape_index": 430,
+      "tiebreak": 2843402264550937840,
+      "original_probability": {
+        "143": 0.025890374556183815,
+        "90": 0.18635229766368866,
+        "126": 0.00782580953091383
+      },
+      "c2_probability": {
+        "143": 0.03006039746105671,
+        "90": 0.2163669764995575,
+        "126": 0.009086266160011292
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:021",
+      "seeds": [
+        5892129249292523962,
+        6576189830639369347
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_0",
+      "sample_id": "A:bandgap_44_0:C2:071",
+      "position": 364,
+      "reference": 22,
+      "alternatives": [
+        21
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "oycODOo",
+        "n": 14,
+        "edge_count": 115,
+        "coverage": 12,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 14,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Cs",
+          "Cs",
+          "Cs",
+          "Cs",
+          "Cs",
+          "Cs",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 14,
+      "top1": 0.9544922709465027,
+      "entropy_norm": 0.07012706784030447,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_0.npz",
+      "tape_index": 1114,
+      "tiebreak": 8695365041768723651,
+      "original_probability": {
+        "22": 0.03654089942574501,
+        "21": 0.0017421765951439738
+      },
+      "c2_probability": {
+        "22": 0.9544922709465027,
+        "21": 0.045507755130529404
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:022",
+      "seeds": [
+        6422716368001132304,
+        7131107258725370998
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_1",
+      "sample_id": "A:bandgap_44_1:C2:079",
+      "position": 408,
+      "reference": 31,
+      "alternatives": [
+        32,
+        19
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xbDODcODOo",
+        "n": 20,
+        "edge_count": 127,
+        "coverage": 16,
+        "covered": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 9,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb",
+          "Rb"
+        ]
+      },
+      "n_legal": 4,
+      "top1": 0.32096701860427856,
+      "entropy_norm": 0.9550881093362198,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_1.npz",
+      "tape_index": 823,
+      "tiebreak": 5337792148103726152,
+      "original_probability": {
+        "31": 0.00017446580750402063,
+        "32": 0.00020182192383799702,
+        "19": 7.007989916019142e-05
+      },
+      "c2_probability": {
+        "31": 0.27746137976646423,
+        "32": 0.32096701860427856,
+        "19": 0.1114513948559761
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:023",
+      "seeds": [
+        3438178931591837784,
+        1254220582741862162
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_2",
+      "sample_id": "A:bandgap_44_2:C2:092",
+      "position": 350,
+      "reference": 28,
+      "alternatives": [
+        26
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+ycODOo",
+        "n": 20,
+        "edge_count": 108,
+        "coverage": 19,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          19
+        ],
+        "components": 2,
+        "partial": [
+          16
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            19
+          ],
+          "pending": [
+            16
+          ]
+        },
+        "declared_species": [
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "B",
+          "B",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 20,
+      "top1": 0.9672250151634216,
+      "entropy_norm": 0.04815506796515586,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_2.npz",
+      "tape_index": 813,
+      "tiebreak": 3076007056350008475,
+      "original_probability": {
+        "28": 0.8877424001693726,
+        "26": 0.030081642791628838
+      },
+      "c2_probability": {
+        "28": 0.9672250151634216,
+        "26": 0.03277495503425598
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:024",
+      "seeds": [
+        4995563690934280558,
+        8164264746454439670
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_0",
+      "sample_id": "A:bandgap_44_0:C2:067",
+      "position": 94,
+      "reference": 36,
+      "alternatives": [
+        27,
+        23
+      ],
+      "state": {
+        "phase": "second",
+        "header": "owaECCnOOOkOOOo",
+        "n": 18,
+        "edge_count": 22,
+        "coverage": 14,
+        "covered": [
+          0,
+          1,
+          2,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17
+        ],
+        "components": 5,
+        "partial": [
+          2
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16,
+            17
+          ],
+          "pending": [
+            2
+          ]
+        },
+        "declared_species": [
+          "Mg",
+          "Mg",
+          "Mn",
+          "Mn",
+          "Mn",
+          "V",
+          "V",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 18,
+      "top1": 0.1416277438402176,
+      "entropy_norm": 0.8128012445108841,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_0.npz",
+      "tape_index": 94,
+      "tiebreak": 1301090889362090373,
+      "original_probability": {
+        "36": 0.11075642704963684,
+        "27": 0.12961216270923615,
+        "23": 0.05149633064866066
+      },
+      "c2_probability": {
+        "36": 0.1210240051150322,
+        "27": 0.1416277438402176,
+        "23": 0.05627019703388214
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:025",
+      "seeds": [
+        7118276652980471226,
+        6496833514922361448
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_1",
+      "sample_id": "A:bandgap_44_1:C2:085",
+      "position": 336,
+      "reference": 9,
+      "alternatives": [
+        174
+      ],
+      "state": {
+        "phase": "image",
+        "header": "oyjOODo",
+        "n": 20,
+        "edge_count": 103,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 3,
+        "partial": [
+          13,
+          16
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": [
+            13,
+            16
+          ]
+        },
+        "declared_species": [
+          "La",
+          "La",
+          "La",
+          "La",
+          "La",
+          "La",
+          "Hf",
+          "Hf",
+          "Hf",
+          "Hf",
+          "Hf",
+          "Hf",
+          "Hf",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9711682796478271,
+      "entropy_norm": 0.03964309717251311,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_1.npz",
+      "tape_index": 2120,
+      "tiebreak": 4286075934772499355,
+      "original_probability": {
+        "9": 0.8918813467025757,
+        "174": 0.026477813720703125
+      },
+      "c2_probability": {
+        "9": 0.9711682796478271,
+        "174": 0.02883165143430233
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:026",
+      "seeds": [
+        3449060554879749723,
+        1743635700840817019
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_2",
+      "sample_id": "A:bandgap_44_2:C2:097",
+      "position": 271,
+      "reference": 18,
+      "alternatives": [
+        172,
+        10
+      ],
+      "state": {
+        "phase": "image",
+        "header": "otaODDaDODbOOOcOOOdOOOlOOOo",
+        "n": 17,
+        "edge_count": 79,
+        "coverage": 14,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "components": 4,
+        "partial": [
+          13,
+          14
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 17,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "pending": [
+            13,
+            14
+          ]
+        },
+        "declared_species": [
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr",
+          "Ca",
+          "Eu",
+          "Tl",
+          "Mo",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.15132781863212585,
+      "entropy_norm": 0.7840191314094337,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "cubic",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_2.npz",
+      "tape_index": 2018,
+      "tiebreak": 2062570026964050160,
+      "original_probability": {
+        "18": 0.07827232778072357,
+        "172": 0.1352808177471161,
+        "10": 0.017075033858418465
+      },
+      "c2_probability": {
+        "18": 0.08755702525377274,
+        "172": 0.15132781863212585,
+        "10": 0.019100472331047058
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:027",
+      "seeds": [
+        430290857850234534,
+        1215664049318119424
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_1",
+      "sample_id": "A:bandgap_44_1:C2:088",
+      "position": 83,
+      "reference": 32,
+      "alternatives": [
+        39
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xaECCnOOOo",
+        "n": 10,
+        "edge_count": 22,
+        "coverage": 10,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "P",
+          "P",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 11,
+      "top1": 0.9060586094856262,
+      "entropy_norm": 0.12993193136084927,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_1.npz",
+      "tape_index": 2770,
+      "tiebreak": 8306673092334305529,
+      "original_probability": {
+        "32": 0.09019463509321213,
+        "39": 0.8699221611022949
+      },
+      "c2_probability": {
+        "32": 0.09394140541553497,
+        "39": 0.9060586094856262
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:028",
+      "seeds": [
+        4371428997735924306,
+        1856013069008838513
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_bandgap_seed44",
+      "block": "bandgap_44_2",
+      "sample_id": "A:bandgap_44_2:C2:089",
+      "position": 105,
+      "reference": 32,
+      "alternatives": [
+        39,
+        33
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "ownOOOiOOOkOOOo",
+        "n": 6,
+        "edge_count": 30,
+        "coverage": 6,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 6,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Lu",
+          "Mg",
+          "Cd",
+          "Hg",
+          "I",
+          "I"
+        ]
+      },
+      "n_legal": 7,
+      "top1": 0.47841155529022217,
+      "entropy_norm": 0.5407946334030613,
+      "condition": {
+        "band_gap": 2.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "7815977f1dd78358bca83232c4e33a28913f6149cbc5a8ef2638ff1e6d0f0b87",
+      "tape": "runs/replay/C2/bandgap_44_2.npz",
+      "tape_index": 105,
+      "tiebreak": 6978397355393355044,
+      "original_probability": {
+        "32": 0.23975133895874023,
+        "39": 0.2778547704219818,
+        "33": 0.4747588336467743
+      },
+      "c2_probability": {
+        "32": 0.24159595370292664,
+        "39": 0.2799925208091736,
+        "33": 0.47841155529022217
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:029",
+      "seeds": [
+        5177681065030645105,
+        8530867073639381432
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_2",
+      "sample_id": "A:eform_42_2:C2:029",
+      "position": 9,
+      "reference": 131,
+      "alternatives": [
+        55
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "oyjOODo",
+        "n": 4,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 4,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 4,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr"
+        ]
+      },
+      "n_legal": 90,
+      "top1": 0.9844382405281067,
+      "entropy_norm": 0.017828034738909326,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_2.npz",
+      "tape_index": 1682,
+      "tiebreak": 7542324894803619321,
+      "original_probability": {
+        "131": 0.8873568773269653,
+        "55": 0.014027141965925694
+      },
+      "c2_probability": {
+        "131": 0.9844382405281067,
+        "55": 0.015561782754957676
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:030",
+      "seeds": [
+        5082687648667018619,
+        4035346953783807287
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_0",
+      "sample_id": "A:eform_42_0:C2:004",
+      "position": 9,
+      "reference": 56,
+      "alternatives": [
+        92,
+        87
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+waECCnOOOeOOOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.08926751464605331,
+      "entropy_norm": 0.7430919662606076,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_0.npz",
+      "tape_index": 1372,
+      "tiebreak": 45677498084883283,
+      "original_probability": {
+        "56": 0.057637739926576614,
+        "92": 0.0782993882894516,
+        "87": 0.010322019457817078
+      },
+      "c2_probability": {
+        "56": 0.0657116025686264,
+        "92": 0.08926751464605331,
+        "87": 0.011767921037971973
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:031",
+      "seeds": [
+        4732988081585112781,
+        1855166384350349395
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_0",
+      "sample_id": "A:eform_42_0:C2:008",
+      "position": 148,
+      "reference": 36,
+      "alternatives": [
+        37
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xaDDOcOOOo",
+        "n": 18,
+        "edge_count": 41,
+        "coverage": 14,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "components": 5,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Na",
+          "Na",
+          "Na",
+          "Na",
+          "Na",
+          "Na",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br"
+        ]
+      },
+      "n_legal": 18,
+      "top1": 0.9398311972618103,
+      "entropy_norm": 0.07868597314980058,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_0.npz",
+      "tape_index": 2474,
+      "tiebreak": 1898689730469435247,
+      "original_probability": {
+        "36": 0.8946631550788879,
+        "37": 0.05727709084749222
+      },
+      "c2_probability": {
+        "36": 0.9398311972618103,
+        "37": 0.060168784111738205
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:032",
+      "seeds": [
+        5610824056955361489,
+        8019834251434386766
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_2",
+      "sample_id": "A:eform_42_2:C2:024",
+      "position": 411,
+      "reference": 22,
+      "alternatives": [
+        37
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+wbOOOgOOOcDDOo",
+        "n": 12,
+        "edge_count": 130,
+        "coverage": 10,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          9,
+          10
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 12,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            9,
+            10
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Sm",
+          "Pt",
+          "Pt",
+          "Pt",
+          "Pt"
+        ]
+      },
+      "n_legal": 2,
+      "top1": 0.7205135822296143,
+      "entropy_norm": 0.8547500771611654,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_2.npz",
+      "tape_index": 874,
+      "tiebreak": 5929559232031158108,
+      "original_probability": {
+        "22": 1.8281374423168018e-06,
+        "37": 7.091328484420956e-07
+      },
+      "c2_probability": {
+        "22": 0.7205135822296143,
+        "37": 0.27948644757270813
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:033",
+      "seeds": [
+        6089528752048960798,
+        570808915746864275
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_1",
+      "sample_id": "A:eform_42_1:C2:012",
+      "position": 42,
+      "reference": 35,
+      "alternatives": [
+        31
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+wnOOObOODeOOOo",
+        "n": 14,
+        "edge_count": 6,
+        "coverage": 4,
+        "covered": [
+          0,
+          1,
+          6,
+          7
+        ],
+        "components": 11,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 14,
+          "committed": [
+            0,
+            1,
+            6,
+            7
+          ],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Er",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge"
+        ]
+      },
+      "n_legal": 14,
+      "top1": 0.9732682704925537,
+      "entropy_norm": 0.04667992813161327,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_1.npz",
+      "tape_index": 216,
+      "tiebreak": 2568375251793115825,
+      "original_probability": {
+        "35": 0.8826156854629517,
+        "31": 0.02424187958240509
+      },
+      "c2_probability": {
+        "35": 0.9732682704925537,
+        "31": 0.026731742545962334
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:034",
+      "seeds": [
+        983807113483951840,
+        4542027858873833118
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_1",
+      "sample_id": "A:eform_42_1:C2:018",
+      "position": 14,
+      "reference": 32,
+      "alternatives": [
+        33,
+        34
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+xnOOOeOOOo",
+        "n": 6,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 6,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 6,
+          "committed": [],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Zn",
+          "Sn"
+        ]
+      },
+      "n_legal": 6,
+      "top1": 0.2639302909374237,
+      "entropy_norm": 0.8725457792593977,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_1.npz",
+      "tape_index": 1759,
+      "tiebreak": 2407706376064637446,
+      "original_probability": {
+        "32": 0.20144212245941162,
+        "33": 0.25633156299591064,
+        "34": 0.11200892180204391
+      },
+      "c2_probability": {
+        "32": 0.207413911819458,
+        "33": 0.2639302909374237,
+        "34": 0.11532944440841675
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:035",
+      "seeds": [
+        1946070921424097953,
+        6585099656066155826
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_2",
+      "sample_id": "A:eform_42_2:C2:025",
+      "position": 129,
+      "reference": 174,
+      "alternatives": [
+        9
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+waECCnOOOeOOOo",
+        "n": 16,
+        "edge_count": 34,
+        "coverage": 12,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "components": 5,
+        "partial": [
+          3,
+          10
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 16,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "pending": [
+            3,
+            10
+          ]
+        },
+        "declared_species": [
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "Cr",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9682301878929138,
+      "entropy_norm": 0.04273308002745707,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_2.npz",
+      "tape_index": 1007,
+      "tiebreak": 2785021785523067604,
+      "original_probability": {
+        "174": 0.880997896194458,
+        "9": 0.028907502070069313
+      },
+      "c2_probability": {
+        "174": 0.9682301878929138,
+        "9": 0.031769759953022
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:036",
+      "seeds": [
+        639486760056852279,
+        8590905268017760390
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_0",
+      "sample_id": "A:eform_42_0:C2:000",
+      "position": 409,
+      "reference": 6,
+      "alternatives": [
+        171,
+        173
+      ],
+      "state": {
+        "phase": "image",
+        "header": "ozo",
+        "n": 20,
+        "edge_count": 128,
+        "coverage": 20,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 1,
+        "partial": [
+          17,
+          17
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": [
+            17,
+            17
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Bi",
+          "Bi",
+          "Bi",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.1402589976787567,
+      "entropy_norm": 0.7614316868783392,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_0.npz",
+      "tape_index": 409,
+      "tiebreak": 5246446182814080437,
+      "original_probability": {
+        "6": 6.476063572335988e-05,
+        "171": 6.600234337383881e-05,
+        "173": 1.5101207281986717e-05
+      },
+      "c2_probability": {
+        "6": 0.1376202255487442,
+        "171": 0.1402589976787567,
+        "173": 0.03209098428487778
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:037",
+      "seeds": [
+        7757571224792228542,
+        2402658251897202689
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_2",
+      "sample_id": "A:eform_42_2:C2:028",
+      "position": 389,
+      "reference": 39,
+      "alternatives": [
+        26,
+        25
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+zo",
+        "n": 20,
+        "edge_count": 122,
+        "coverage": 20,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Ge",
+          "Pt",
+          "Pt"
+        ]
+      },
+      "n_legal": 21,
+      "top1": 0.9196171760559082,
+      "entropy_norm": 0.11010777190181313,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_2.npz",
+      "tape_index": 1672,
+      "tiebreak": 8738968721844392819,
+      "original_probability": {
+        "39": 0.8564828634262085,
+        "26": 0.04003829509019852,
+        "25": 0.034826092422008514
+      },
+      "c2_probability": {
+        "39": 0.9196171760559082,
+        "26": 0.042989641427993774,
+        "25": 0.037393223494291306
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:038",
+      "seeds": [
+        1604566924620701053,
+        2931741023137389229
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_eform_seed42",
+      "block": "eform_42_2",
+      "sample_id": "A:eform_42_2:C2:026",
+      "position": 76,
+      "reference": 39,
+      "alternatives": [
+        31,
+        32
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+wnOOObOODeOOOo",
+        "n": 4,
+        "edge_count": 21,
+        "coverage": 4,
+        "covered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 4,
+          "committed": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Ce",
+          "Ce",
+          "Si",
+          "Si"
+        ]
+      },
+      "n_legal": 5,
+      "top1": 0.4668874442577362,
+      "entropy_norm": 0.6076021908741249,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "9ad96e171646421ddf61bed23ec85a90f61217054cc565aa5773df33901858ab",
+      "tape": "runs/replay/C2/eform_42_2.npz",
+      "tape_index": 1178,
+      "tiebreak": 4318238859837423558,
+      "original_probability": {
+        "39": 0.4649248421192169,
+        "31": 0.4092232584953308,
+        "32": 0.12164835631847382
+      },
+      "c2_probability": {
+        "39": 0.4668874442577362,
+        "31": 0.4109506905078888,
+        "32": 0.12216189503669739
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:039",
+      "seeds": [
+        4746123392545180189,
+        862436345819495574
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_1",
+      "sample_id": "A:eform_43_1:C2:047",
+      "position": 14,
+      "reference": 92,
+      "alternatives": [
+        55
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "ownOOOiOOOeOOOo",
+        "n": 5,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 5,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 5,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Mg",
+          "Mg",
+          "Mg",
+          "Mg",
+          "Mg"
+        ]
+      },
+      "n_legal": 91,
+      "top1": 0.9806398749351501,
+      "entropy_norm": 0.02117963610319832,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_1.npz",
+      "tape_index": 493,
+      "tiebreak": 7140590175482890977,
+      "original_probability": {
+        "92": 0.8968489766120911,
+        "55": 0.017705924808979034
+      },
+      "c2_probability": {
+        "92": 0.9806398749351501,
+        "55": 0.019360153004527092
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:040",
+      "seeds": [
+        3168567616883394414,
+        4264983677360119651
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_2",
+      "sample_id": "A:eform_43_2:C2:066",
+      "position": 9,
+      "reference": 137,
+      "alternatives": [
+        126,
+        99
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+wbOOOgOOOcOOOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.08392536640167236,
+      "entropy_norm": 0.7488112644514259,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_2.npz",
+      "tape_index": 2142,
+      "tiebreak": 1894108284543218725,
+      "original_probability": {
+        "137": 0.06376340985298157,
+        "126": 0.07410021871328354,
+        "99": 0.009144267067313194
+      },
+      "c2_probability": {
+        "137": 0.07221800088882446,
+        "126": 0.08392536640167236,
+        "99": 0.010356733575463295
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:041",
+      "seeds": [
+        2055848487927329087,
+        3106186152544461060
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_2",
+      "sample_id": "A:eform_43_2:C2:058",
+      "position": 285,
+      "reference": 22,
+      "alternatives": [
+        23
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xbDODcODOo",
+        "n": 20,
+        "edge_count": 86,
+        "coverage": 20,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Ca",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Au",
+          "Au",
+          "Au",
+          "Au"
+        ]
+      },
+      "n_legal": 21,
+      "top1": 0.955209493637085,
+      "entropy_norm": 0.06006868563357473,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_2.npz",
+      "tape_index": 586,
+      "tiebreak": 4133482315350899483,
+      "original_probability": {
+        "22": 0.8681572079658508,
+        "23": 0.04070849344134331
+      },
+      "c2_probability": {
+        "22": 0.955209493637085,
+        "23": 0.04479043930768967
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:042",
+      "seeds": [
+        4136021265789354383,
+        4550200963454394018
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_1",
+      "sample_id": "A:eform_43_1:C2:052",
+      "position": 397,
+      "reference": 27,
+      "alternatives": [
+        25,
+        29
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+waDDDbOOOgOOOo",
+        "n": 19,
+        "edge_count": 123,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18
+        ],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 19,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "U",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si"
+        ]
+      },
+      "n_legal": 19,
+      "top1": 0.3574267029762268,
+      "entropy_norm": 0.6020379309819963,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_1.npz",
+      "tape_index": 1981,
+      "tiebreak": 3800284780702858335,
+      "original_probability": {
+        "27": 3.416332765482366e-05,
+        "25": 8.848524157656357e-05,
+        "29": 7.884897058829665e-06
+      },
+      "c2_probability": {
+        "27": 0.13799911737442017,
+        "25": 0.3574267029762268,
+        "29": 0.03185019642114639
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:043",
+      "seeds": [
+        2323816944022612006,
+        8745126967796380619
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_0",
+      "sample_id": "A:eform_43_0:C2:044",
+      "position": 235,
+      "reference": 26,
+      "alternatives": [
+        25
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+waDDDbODOcODOo",
+        "n": 18,
+        "edge_count": 69,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "components": 3,
+        "partial": [
+          14
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pending": [
+            14
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Al",
+          "Pt",
+          "N"
+        ]
+      },
+      "n_legal": 18,
+      "top1": 0.9543096423149109,
+      "entropy_norm": 0.06422175038907446,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_0.npz",
+      "tape_index": 1766,
+      "tiebreak": 8977007789318539647,
+      "original_probability": {
+        "26": 0.874810516834259,
+        "25": 0.041884131729602814
+      },
+      "c2_probability": {
+        "26": 0.9543096423149109,
+        "25": 0.045690372586250305
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:044",
+      "seeds": [
+        1328111153756213221,
+        4689782672509900005
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_2",
+      "sample_id": "A:eform_43_2:C2:063",
+      "position": 48,
+      "reference": 37,
+      "alternatives": [
+        26,
+        38
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+zo",
+        "n": 20,
+        "edge_count": 8,
+        "coverage": 8,
+        "covered": [
+          0,
+          8,
+          9,
+          10,
+          12,
+          13,
+          14,
+          15
+        ],
+        "components": 13,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            8,
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Sc",
+          "Au",
+          "Au"
+        ]
+      },
+      "n_legal": 20,
+      "top1": 0.17541003227233887,
+      "entropy_norm": 0.8407545587281638,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_2.npz",
+      "tape_index": 1368,
+      "tiebreak": 5592876298996332033,
+      "original_probability": {
+        "37": 0.06386007368564606,
+        "26": 0.16238027811050415,
+        "38": 0.03242053836584091
+      },
+      "c2_probability": {
+        "37": 0.06898435205221176,
+        "26": 0.17541003227233887,
+        "38": 0.03502205014228821
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:045",
+      "seeds": [
+        8921309772316791233,
+        3867664597280288273
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_0",
+      "sample_id": "A:eform_43_0:C2:040",
+      "position": 150,
+      "reference": 174,
+      "alternatives": [
+        171
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+wnOOObOODeOODo",
+        "n": 10,
+        "edge_count": 43,
+        "coverage": 10,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "components": 1,
+        "partial": [
+          4,
+          8
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pending": [
+            4,
+            8
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "As",
+          "As",
+          "As"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9675174951553345,
+      "entropy_norm": 0.04346947616272803,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_0.npz",
+      "tape_index": 1191,
+      "tiebreak": 4596050824400972042,
+      "original_probability": {
+        "174": 0.8848273158073425,
+        "171": 0.02970626950263977
+      },
+      "c2_probability": {
+        "174": 0.9675174951553345,
+        "171": 0.03248245269060135
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:046",
+      "seeds": [
+        578278418555426718,
+        1786060049641071962
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_2",
+      "sample_id": "A:eform_43_2:C2:064",
+      "position": 285,
+      "reference": 12,
+      "alternatives": [
+        6,
+        167
+      ],
+      "state": {
+        "phase": "image",
+        "header": "oxaDDOjOOOo",
+        "n": 18,
+        "edge_count": 86,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "components": 2,
+        "partial": [
+          15,
+          14
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pending": [
+            15,
+            14
+          ]
+        },
+        "declared_species": [
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "Mn",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.17297780513763428,
+      "entropy_norm": 0.7348425038166271,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_2.npz",
+      "tape_index": 2019,
+      "tiebreak": 8565594824250368999,
+      "original_probability": {
+        "12": 0.12573789060115814,
+        "6": 0.1597435623407364,
+        "167": 0.027592038735747337
+      },
+      "c2_probability": {
+        "12": 0.13615500926971436,
+        "6": 0.17297780513763428,
+        "167": 0.02987796626985073
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:047",
+      "seeds": [
+        2608038738804273389,
+        2382485881239031515
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_0",
+      "sample_id": "A:eform_43_0:C2:037",
+      "position": 193,
+      "reference": 39,
+      "alternatives": [
+        38
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+waDDDbOOOcOOOo",
+        "n": 10,
+        "edge_count": 58,
+        "coverage": 10,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Yb",
+          "Yb",
+          "Ni",
+          "Ni",
+          "Ni",
+          "Ni",
+          "Ni",
+          "Ni",
+          "Sn",
+          "Sn"
+        ]
+      },
+      "n_legal": 11,
+      "top1": 0.8750342130661011,
+      "entropy_norm": 0.15709763634589327,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_0.npz",
+      "tape_index": 545,
+      "tiebreak": 6954179559574833940,
+      "original_probability": {
+        "39": 0.8696460127830505,
+        "38": 0.1241963654756546
+      },
+      "c2_probability": {
+        "39": 0.8750342130661011,
+        "38": 0.1249658614397049
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:048",
+      "seeds": [
+        5901074413598021336,
+        3732711404931973059
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_eform_seed43",
+      "block": "eform_43_2",
+      "sample_id": "A:eform_43_2:C2:065",
+      "position": 105,
+      "reference": 39,
+      "alternatives": [
+        32,
+        33
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaODDbOOOjOOOo",
+        "n": 6,
+        "edge_count": 30,
+        "coverage": 6,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 6,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Ce",
+          "Ce",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "n_legal": 7,
+      "top1": 0.4038965404033661,
+      "entropy_norm": 0.5586933930888364,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "a59aff4646239c4a903ced93a7da4e9904de180537ac186208a739f035015fc8",
+      "tape": "runs/replay/C2/eform_43_2.npz",
+      "tape_index": 2132,
+      "tiebreak": 8114456902426076313,
+      "original_probability": {
+        "39": 0.40336915850639343,
+        "32": 0.31079480051994324,
+        "33": 0.28453004360198975
+      },
+      "c2_probability": {
+        "39": 0.4038965404033661,
+        "32": 0.31120115518569946,
+        "33": 0.28490233421325684
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:049",
+      "seeds": [
+        3512375336343157683,
+        8184702292521546505
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_2",
+      "sample_id": "A:eform_44_2:C2:096",
+      "position": 13,
+      "reference": 98,
+      "alternatives": [
+        51
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "ownOOOiOOOeOOOo",
+        "n": 4,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 4,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 4,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Nd",
+          "Nd",
+          "Nd",
+          "Nd"
+        ]
+      },
+      "n_legal": 90,
+      "top1": 0.9816136360168457,
+      "entropy_norm": 0.020376607002441528,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_2.npz",
+      "tape_index": 1697,
+      "tiebreak": 4461761070954863167,
+      "original_probability": {
+        "98": 0.877833902835846,
+        "51": 0.01644248142838478
+      },
+      "c2_probability": {
+        "98": 0.9816136360168457,
+        "51": 0.0183863528072834
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:050",
+      "seeds": [
+        2879350022086786421,
+        6919361343859490729
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_1",
+      "sample_id": "A:eform_44_1:C2:081",
+      "position": 9,
+      "reference": 97,
+      "alternatives": [
+        133,
+        59
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+waECCnOOOeOOOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.08796785771846771,
+      "entropy_norm": 0.7513207802879164,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_1.npz",
+      "tape_index": 403,
+      "tiebreak": 1229770151874888899,
+      "original_probability": {
+        "97": 0.024309948086738586,
+        "133": 0.0777275338768959,
+        "59": 0.010497760958969593
+      },
+      "c2_probability": {
+        "97": 0.027512695640325546,
+        "133": 0.08796785771846771,
+        "59": 0.011880803853273392
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:051",
+      "seeds": [
+        2950951786594808099,
+        3305548456883564217
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_2",
+      "sample_id": "A:eform_44_2:C2:095",
+      "position": 174,
+      "reference": 34,
+      "alternatives": [
+        35
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xnOOOeOOOo",
+        "n": 8,
+        "edge_count": 53,
+        "coverage": 8,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 8,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Yb",
+          "Yb",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn"
+        ]
+      },
+      "n_legal": 9,
+      "top1": 0.9415753483772278,
+      "entropy_norm": 0.10131449440644341,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_2.npz",
+      "tape_index": 1677,
+      "tiebreak": 4534316342905645857,
+      "original_probability": {
+        "34": 0.8867601156234741,
+        "35": 0.05502336472272873
+      },
+      "c2_probability": {
+        "34": 0.9415753483772278,
+        "35": 0.05842464417219162
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:052",
+      "seeds": [
+        1042949021405622032,
+        7864733887362879678
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_0",
+      "sample_id": "A:eform_44_0:C2:069",
+      "position": 53,
+      "reference": 20,
+      "alternatives": [
+        19
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+taODDaDODbOOOcOOOdOOOeOOOo",
+        "n": 2,
+        "edge_count": 12,
+        "coverage": 2,
+        "covered": [
+          0,
+          1
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 2,
+          "committed": [
+            0,
+            1
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "U",
+          "S"
+        ]
+      },
+      "n_legal": 3,
+      "top1": 0.6005217432975769,
+      "entropy_norm": 0.6124085759730731,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "cubic",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_0.npz",
+      "tape_index": 348,
+      "tiebreak": 7828546099355918534,
+      "original_probability": {
+        "20": 0.5985028147697449,
+        "19": 0.398135244846344
+      },
+      "c2_probability": {
+        "20": 0.6005217432975769,
+        "19": 0.3994782865047455
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:053",
+      "seeds": [
+        2104925000536330548,
+        261155413370556545
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_1",
+      "sample_id": "A:eform_44_1:C2:079",
+      "position": 65,
+      "reference": 36,
+      "alternatives": [
+        37
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+waDDDbOOOcOOOo",
+        "n": 10,
+        "edge_count": 15,
+        "coverage": 9,
+        "covered": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "components": 2,
+        "partial": [
+          1
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pending": [
+            1
+          ]
+        },
+        "declared_species": [
+          "Tm",
+          "Tm",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si"
+        ]
+      },
+      "n_legal": 10,
+      "top1": 0.9653744697570801,
+      "entropy_norm": 0.06534838280668286,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_1.npz",
+      "tape_index": 221,
+      "tiebreak": 4877228399879651464,
+      "original_probability": {
+        "36": 0.8765119910240173,
+        "37": 0.031438183039426804
+      },
+      "c2_probability": {
+        "36": 0.9653744697570801,
+        "37": 0.03462546691298485
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:054",
+      "seeds": [
+        1859091385204366269,
+        1947240639603097516
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_0",
+      "sample_id": "A:eform_44_0:C2:068",
+      "position": 35,
+      "reference": 36,
+      "alternatives": [
+        31,
+        34
+      ],
+      "state": {
+        "phase": "second",
+        "header": "ownOOOiOOOkOOOo",
+        "n": 10,
+        "edge_count": 5,
+        "coverage": 3,
+        "covered": [
+          0,
+          2,
+          8
+        ],
+        "components": 8,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            2,
+            8
+          ],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "Nd",
+          "Nd",
+          "Nd",
+          "Al",
+          "Al",
+          "Al",
+          "Se",
+          "Se",
+          "Se",
+          "Se"
+        ]
+      },
+      "n_legal": 10,
+      "top1": 0.18948505818843842,
+      "entropy_norm": 0.8868145492947387,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_0.npz",
+      "tape_index": 142,
+      "tiebreak": 2955071466877420639,
+      "original_probability": {
+        "36": 0.12618285417556763,
+        "31": 0.16484764218330383,
+        "34": 0.05732934549450874
+      },
+      "c2_probability": {
+        "36": 0.14504165947437286,
+        "31": 0.18948505818843842,
+        "34": 0.06589753180742264
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:055",
+      "seeds": [
+        1809193266682769893,
+        8318543477176422950
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_2",
+      "sample_id": "A:eform_44_2:C2:099",
+      "position": 69,
+      "reference": 18,
+      "alternatives": [
+        15
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+xaDDOcOOOo",
+        "n": 18,
+        "edge_count": 14,
+        "coverage": 10,
+        "covered": [
+          0,
+          1,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 9,
+        "partial": [
+          2,
+          15
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": [
+            2,
+            15
+          ]
+        },
+        "declared_species": [
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "Zn",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9587618112564087,
+      "entropy_norm": 0.052144379612532044,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_2.npz",
+      "tape_index": 2481,
+      "tiebreak": 3992232464563001767,
+      "original_probability": {
+        "18": 0.8801891803741455,
+        "15": 0.03785857930779457
+      },
+      "c2_probability": {
+        "18": 0.9587618112564087,
+        "15": 0.04123816639184952
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:056",
+      "seeds": [
+        7538374096092776805,
+        20487259663127475
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_2",
+      "sample_id": "A:eform_44_2:C2:091",
+      "position": 412,
+      "reference": 166,
+      "alternatives": [
+        6,
+        167
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+zo",
+        "n": 20,
+        "edge_count": 129,
+        "coverage": 19,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 2,
+        "partial": [
+          19,
+          13
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": [
+            19,
+            13
+          ]
+        },
+        "declared_species": [
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sr",
+          "Sb",
+          "Sb",
+          "Sb",
+          "Sb",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.22078900039196014,
+      "entropy_norm": 0.6791032536258411,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_2.npz",
+      "tape_index": 930,
+      "tiebreak": 3768889089438124148,
+      "original_probability": {
+        "166": 2.0746123482240364e-05,
+        "6": 0.00014668874791823328,
+        "167": 1.2752910151903052e-05
+      },
+      "c2_probability": {
+        "166": 0.031226065009832382,
+        "6": 0.22078900039196014,
+        "167": 0.019195079803466797
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:057",
+      "seeds": [
+        2054135339759934527,
+        941601397658432711
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_1",
+      "sample_id": "A:eform_44_1:C2:087",
+      "position": 96,
+      "reference": 32,
+      "alternatives": [
+        39
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+vaDDDbOOOgOOOcOODo",
+        "n": 10,
+        "edge_count": 25,
+        "coverage": 10,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Nb",
+          "Nb",
+          "Nb",
+          "Nb",
+          "Se",
+          "Se",
+          "Se",
+          "Se",
+          "Se",
+          "Se"
+        ]
+      },
+      "n_legal": 11,
+      "top1": 0.9204657077789307,
+      "entropy_norm": 0.11578090223252083,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_1.npz",
+      "tape_index": 1775,
+      "tiebreak": 3862738206641320105,
+      "original_probability": {
+        "32": 0.8869966268539429,
+        "39": 0.07664241641759872
+      },
+      "c2_probability": {
+        "32": 0.9204657077789307,
+        "39": 0.07953429967164993
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:058",
+      "seeds": [
+        2512852708867372907,
+        4673229531978360927
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_eform_seed44",
+      "block": "eform_44_1",
+      "sample_id": "A:eform_44_1:C2:085",
+      "position": 235,
+      "reference": 24,
+      "alternatives": [
+        39,
+        28
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+ycODOo",
+        "n": 20,
+        "edge_count": 70,
+        "coverage": 20,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Fe",
+          "Fe",
+          "Fe",
+          "Fe",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P"
+        ]
+      },
+      "n_legal": 21,
+      "top1": 0.31836044788360596,
+      "entropy_norm": 0.5992968420180281,
+      "condition": {
+        "formation_energy_per_atom": -1.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "0dab3a2be95145ef62619c00c0af12a51b2f06a9859c75b477254a1b771b68dc",
+      "tape": "runs/replay/C2/eform_44_1.npz",
+      "tape_index": 1389,
+      "tiebreak": 8101120985688740399,
+      "original_probability": {
+        "24": 0.1399671584367752,
+        "39": 0.1297546774148941,
+        "28": 0.05820910632610321
+      },
+      "c2_probability": {
+        "24": 0.1499439775943756,
+        "39": 0.1390034705400467,
+        "28": 0.062358226627111435
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:059",
+      "seeds": [
+        5006794958366339034,
+        7508492184866344615
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:029",
+      "position": 11,
+      "reference": 87,
+      "alternatives": [
+        44
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "+xaDDOcOODo",
+        "n": 4,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 4,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 4,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K"
+        ]
+      },
+      "n_legal": 90,
+      "top1": 0.9729814529418945,
+      "entropy_norm": 0.027605721031865385,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 2481,
+      "tiebreak": 4741967818605778373,
+      "original_probability": {
+        "87": 0.8871680498123169,
+        "44": 0.02463562600314617
+      },
+      "c2_probability": {
+        "87": 0.9729814529418945,
+        "44": 0.027018563821911812
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:060",
+      "seeds": [
+        7594301701714687455,
+        4121633901327785138
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:023",
+      "position": 7,
+      "reference": 96,
+      "alternatives": [
+        87,
+        132
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+xbDODcODOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.19741401076316833,
+      "entropy_norm": 0.5828803217253252,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 421,
+      "tiebreak": 2651494250156584045,
+      "original_probability": {
+        "96": 0.1087440699338913,
+        "87": 0.17503008246421814,
+        "132": 0.006375212222337723
+      },
+      "c2_probability": {
+        "96": 0.1226508766412735,
+        "87": 0.19741401076316833,
+        "132": 0.00719051156193018
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:061",
+      "seeds": [
+        6027274356462446144,
+        8929122839461374674
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:022",
+      "position": 338,
+      "reference": 26,
+      "alternatives": [
+        24
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+ycODDo",
+        "n": 18,
+        "edge_count": 105,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 18,
+      "top1": 0.972612202167511,
+      "entropy_norm": 0.04343425728090227,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 338,
+      "tiebreak": 93978618826223056,
+      "original_probability": {
+        "26": 0.6101322770118713,
+        "24": 0.017180699855089188
+      },
+      "c2_probability": {
+        "26": 0.972612202167511,
+        "24": 0.027387777343392372
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:062",
+      "seeds": [
+        5236959454766626581,
+        1544818451113991279
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_0",
+      "sample_id": "A:joint_42_0:C2:002",
+      "position": 411,
+      "reference": 29,
+      "alternatives": [
+        30
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xbDODcODOo",
+        "n": 20,
+        "edge_count": 128,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Ba",
+          "Ba",
+          "Ba",
+          "Ba",
+          "Si",
+          "Si",
+          "Si",
+          "Si",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "n_legal": 2,
+      "top1": 0.6112805604934692,
+      "entropy_norm": 0.9639681755395446,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_0.npz",
+      "tape_index": 1103,
+      "tiebreak": 6216148849252899693,
+      "original_probability": {
+        "29": 1.2041818081343081e-05,
+        "30": 7.657508831471205e-06
+      },
+      "c2_probability": {
+        "29": 0.6112805604934692,
+        "30": 0.38871943950653076
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:063",
+      "seeds": [
+        3113372877674749429,
+        8207478489303264725
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:027",
+      "position": 369,
+      "reference": 26,
+      "alternatives": [
+        27
+      ],
+      "state": {
+        "phase": "second",
+        "header": "otaODDaDODbOOOcOOOdOOOlOOOo",
+        "n": 20,
+        "edge_count": 111,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "components": 4,
+        "partial": [
+          14
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pending": [
+            14
+          ]
+        },
+        "declared_species": [
+          "Na",
+          "Tl",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H"
+        ]
+      },
+      "n_legal": 20,
+      "top1": 0.9760951995849609,
+      "entropy_norm": 0.03767681482150623,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "cubic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 2077,
+      "tiebreak": 2677125197124112416,
+      "original_probability": {
+        "26": 0.8848847150802612,
+        "27": 0.021671056747436523
+      },
+      "c2_probability": {
+        "26": 0.9760951995849609,
+        "27": 0.023904835805296898
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:064",
+      "seeds": [
+        8952378540653240534,
+        4967992484281038460
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:026",
+      "position": 89,
+      "reference": 32,
+      "alternatives": [
+        38,
+        24
+      ],
+      "state": {
+        "phase": "second",
+        "header": "ownOOOiOOOeOOOo",
+        "n": 16,
+        "edge_count": 21,
+        "coverage": 11,
+        "covered": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          12,
+          13
+        ],
+        "components": 6,
+        "partial": [
+          1
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 16,
+          "committed": [
+            0,
+            1,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10,
+            12,
+            13
+          ],
+          "pending": [
+            1
+          ]
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "As",
+          "As",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl"
+        ]
+      },
+      "n_legal": 16,
+      "top1": 0.1798606663942337,
+      "entropy_norm": 0.8257098606584004,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 1453,
+      "tiebreak": 5338988893814276690,
+      "original_probability": {
+        "32": 0.14129500091075897,
+        "38": 0.1651606559753418,
+        "24": 0.04442878067493439
+      },
+      "c2_probability": {
+        "32": 0.1538708508014679,
+        "38": 0.1798606663942337,
+        "24": 0.048383135348558426
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:065",
+      "seeds": [
+        2561744460072775378,
+        8186084373318854644
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:028",
+      "position": 100,
+      "reference": 174,
+      "alternatives": [
+        171
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+zo",
+        "n": 20,
+        "edge_count": 25,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 5,
+        "partial": [
+          1,
+          16
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": [
+            1,
+            16
+          ]
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "Tc",
+          "Tc",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl",
+          "Cl"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9753546714782715,
+      "entropy_norm": 0.03507603142144475,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 2222,
+      "tiebreak": 214515866093769013,
+      "original_probability": {
+        "174": 0.887530505657196,
+        "171": 0.022426174953579903
+      },
+      "c2_probability": {
+        "174": 0.9753546714782715,
+        "171": 0.024645322933793068
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:066",
+      "seeds": [
+        1181459610200262879,
+        5617935880078053613
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_0",
+      "sample_id": "A:joint_42_0:C2:000",
+      "position": 406,
+      "reference": 171,
+      "alternatives": [
+        15,
+        172
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+zo",
+        "n": 20,
+        "edge_count": 127,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 3,
+        "partial": [
+          1,
+          5
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": [
+            1,
+            5
+          ]
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "Ge",
+          "Ge",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.20949749648571014,
+      "entropy_norm": 0.6996793035213886,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_0.npz",
+      "tape_index": 406,
+      "tiebreak": 1491518875399520977,
+      "original_probability": {
+        "171": 0.004660964943468571,
+        "15": 0.011973738670349121,
+        "172": 0.002023921115323901
+      },
+      "c2_probability": {
+        "171": 0.08155018091201782,
+        "15": 0.20949749648571014,
+        "172": 0.03541135787963867
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:067",
+      "seeds": [
+        3268794290427247391,
+        3318219300695845386
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_0",
+      "sample_id": "A:joint_42_0:C2:001",
+      "position": 277,
+      "reference": 39,
+      "alternatives": [
+        26
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+xaDDOcOOOo",
+        "n": 18,
+        "edge_count": 84,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "H",
+          "Br",
+          "Br",
+          "Br",
+          "Br",
+          "Br"
+        ]
+      },
+      "n_legal": 19,
+      "top1": 0.9291815161705017,
+      "entropy_norm": 0.08685899608223516,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_0.npz",
+      "tape_index": 691,
+      "tiebreak": 4940782923782486491,
+      "original_probability": {
+        "39": 0.8888164758682251,
+        "26": 0.06774203479290009
+      },
+      "c2_probability": {
+        "39": 0.9291815161705017,
+        "26": 0.07081849873065948
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:068",
+      "seeds": [
+        8668980993312387806,
+        6772349762846751942
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_joint_seed42",
+      "block": "joint_42_2",
+      "sample_id": "A:joint_42_2:C2:031",
+      "position": 42,
+      "reference": 20,
+      "alternatives": [
+        39,
+        31
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaDDDbOOOmOOOo",
+        "n": 6,
+        "edge_count": 9,
+        "coverage": 6,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 6,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Al",
+          "Al",
+          "Cu",
+          "Se",
+          "Se",
+          "Se"
+        ]
+      },
+      "n_legal": 7,
+      "top1": 0.5726058483123779,
+      "entropy_norm": 0.48805525829306756,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "0e754948f630b655ecb002632c8cb2c7b702cbfe0e5c3782b5f5bbb2b92ff0b2",
+      "tape": "runs/replay/C2/joint_42_2.npz",
+      "tape_index": 3101,
+      "tiebreak": 264445607591914521,
+      "original_probability": {
+        "20": 0.29137471318244934,
+        "39": 0.13561725616455078,
+        "31": 0.572067141532898
+      },
+      "c2_probability": {
+        "20": 0.2916490435600281,
+        "39": 0.1357450932264328,
+        "31": 0.5726058483123779
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:069",
+      "seeds": [
+        3676021672555138370,
+        8200695163602349361
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_0",
+      "sample_id": "A:joint_43_0:C2:041",
+      "position": 17,
+      "reference": 149,
+      "alternatives": [
+        43
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "otaODDaDODbOOOcOOOdOOOlOOOo",
+        "n": 2,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 2,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Al",
+          "Al"
+        ]
+      },
+      "n_legal": 88,
+      "top1": 0.9829219579696655,
+      "entropy_norm": 0.01930577944456269,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "cubic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_0.npz",
+      "tape_index": 1423,
+      "tiebreak": 8217436300289132488,
+      "original_probability": {
+        "149": 0.015459058806300163,
+        "43": 0.8897402286529541
+      },
+      "c2_probability": {
+        "149": 0.017078083008527756,
+        "43": 0.9829219579696655
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:070",
+      "seeds": [
+        6047622388947961670,
+        7152152868624166070
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_1",
+      "sample_id": "A:joint_43_1:C2:044",
+      "position": 7,
+      "reference": 49,
+      "alternatives": [
+        87,
+        59
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+xbDODcODOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.159278005361557,
+      "entropy_norm": 0.6653961034797529,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_1.npz",
+      "tape_index": 7,
+      "tiebreak": 3665812990278093937,
+      "original_probability": {
+        "49": 0.14090976119041443,
+        "87": 0.09227191656827927,
+        "59": 0.007341017015278339
+      },
+      "c2_probability": {
+        "49": 0.159278005361557,
+        "87": 0.10429998487234116,
+        "59": 0.008297949098050594
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:071",
+      "seeds": [
+        8028482612041366786,
+        6062572135748264439
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_0",
+      "sample_id": "A:joint_43_0:C2:035",
+      "position": 69,
+      "reference": 33,
+      "alternatives": [
+        35
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "ozo",
+        "n": 12,
+        "edge_count": 18,
+        "coverage": 8,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "components": 5,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 12,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Hg",
+          "Hg",
+          "Hg",
+          "Hg",
+          "Hg",
+          "Hg",
+          "Se",
+          "Se",
+          "Se",
+          "Se",
+          "Se",
+          "Se"
+        ]
+      },
+      "n_legal": 12,
+      "top1": 0.9661581516265869,
+      "entropy_norm": 0.059500503038969664,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_0.npz",
+      "tape_index": 436,
+      "tiebreak": 1340079686131112749,
+      "original_probability": {
+        "33": 0.00711111631244421,
+        "35": 0.0002490832412149757
+      },
+      "c2_probability": {
+        "33": 0.9661581516265869,
+        "35": 0.033841900527477264
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:072",
+      "seeds": [
+        6777334868177061211,
+        3152233017446086337
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_2",
+      "sample_id": "A:joint_43_2:C2:065",
+      "position": 312,
+      "reference": 26,
+      "alternatives": [
+        22,
+        19
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaDDObOODjOODo",
+        "n": 18,
+        "edge_count": 95,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "components": 3,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 18,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Na",
+          "Na",
+          "Na",
+          "Na",
+          "In",
+          "In",
+          "Au",
+          "Au",
+          "Au",
+          "Au",
+          "Au",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 18,
+      "top1": 0.24667280912399292,
+      "entropy_norm": 0.7175626333401528,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_2.npz",
+      "tape_index": 1757,
+      "tiebreak": 2578024163884018981,
+      "original_probability": {
+        "26": 0.036620836704969406,
+        "22": 0.027396824210882187,
+        "19": 0.004625783301889896
+      },
+      "c2_probability": {
+        "26": 0.24667280912399292,
+        "22": 0.18454116582870483,
+        "19": 0.031158633530139923
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:073",
+      "seeds": [
+        1568632350767919407,
+        7551022447695621441
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_2",
+      "sample_id": "A:joint_43_2:C2:063",
+      "position": 213,
+      "reference": 26,
+      "alternatives": [
+        25
+      ],
+      "state": {
+        "phase": "second",
+        "header": "ozo",
+        "n": 20,
+        "edge_count": 63,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          19
+        ],
+        "components": 3,
+        "partial": [
+          14
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            19
+          ],
+          "pending": [
+            14
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Sb",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "n_legal": 20,
+      "top1": 0.9700413346290588,
+      "entropy_norm": 0.044930115775832315,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_2.npz",
+      "tape_index": 1190,
+      "tiebreak": 4456503493269990395,
+      "original_probability": {
+        "26": 0.8961995840072632,
+        "25": 0.027678199112415314
+      },
+      "c2_probability": {
+        "26": 0.9700413346290588,
+        "25": 0.02995872311294079
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:074",
+      "seeds": [
+        9129634485461746311,
+        5862533962955577116
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_1",
+      "sample_id": "A:joint_43_1:C2:046",
+      "position": 22,
+      "reference": 19,
+      "alternatives": [
+        31,
+        20
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+waECCnOOOeOOOo",
+        "n": 3,
+        "edge_count": 3,
+        "coverage": 2,
+        "covered": [
+          0,
+          2
+        ],
+        "components": 2,
+        "partial": [
+          0
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 3,
+          "committed": [
+            0,
+            2
+          ],
+          "pending": [
+            0
+          ]
+        },
+        "declared_species": [
+          "Na",
+          "Sb",
+          "O"
+        ]
+      },
+      "n_legal": 3,
+      "top1": 0.452721506357193,
+      "entropy_norm": 0.9694345599000866,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_1.npz",
+      "tape_index": 606,
+      "tiebreak": 159179112230891778,
+      "original_probability": {
+        "19": 0.22879891097545624,
+        "31": 0.34278491139411926,
+        "20": 0.18558108806610107
+      },
+      "c2_probability": {
+        "19": 0.30217835307121277,
+        "31": 0.452721506357193,
+        "20": 0.24510014057159424
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:075",
+      "seeds": [
+        917108797719188817,
+        7767640852010851027
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_1",
+      "sample_id": "A:joint_43_1:C2:050",
+      "position": 114,
+      "reference": 171,
+      "alternatives": [
+        174
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+ycODDo",
+        "n": 20,
+        "edge_count": 29,
+        "coverage": 15,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "components": 6,
+        "partial": [
+          4,
+          15
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pending": [
+            4,
+            15
+          ]
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "P",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9699675440788269,
+      "entropy_norm": 0.04091673478943785,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_1.npz",
+      "tape_index": 1354,
+      "tiebreak": 1173416153224499336,
+      "original_probability": {
+        "171": 0.027687067165970802,
+        "174": 0.8942188620567322
+      },
+      "c2_probability": {
+        "171": 0.03003242053091526,
+        "174": 0.9699675440788269
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:076",
+      "seeds": [
+        9058104154721335477,
+        8157751383951541628
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_1",
+      "sample_id": "A:joint_43_1:C2:049",
+      "position": 406,
+      "reference": 171,
+      "alternatives": [
+        173,
+        10
+      ],
+      "state": {
+        "phase": "image",
+        "header": "ozo",
+        "n": 20,
+        "edge_count": 127,
+        "coverage": 17,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ],
+        "components": 4,
+        "partial": [
+          2,
+          13
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "pending": [
+            2,
+            13
+          ]
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Sb",
+          "Te",
+          "Te",
+          "Te",
+          "Te",
+          "Te",
+          "Te",
+          "Te",
+          "Te",
+          "Te",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.13049377501010895,
+      "entropy_norm": 0.8567424951809517,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_1.npz",
+      "tape_index": 1232,
+      "tiebreak": 7647553463634847472,
+      "original_probability": {
+        "171": 6.5689523580658715e-06,
+        "173": 1.5295516277546994e-05,
+        "10": 2.281613888044376e-06
+      },
+      "c2_probability": {
+        "171": 0.05604305863380432,
+        "173": 0.13049377501010895,
+        "10": 0.019465593621134758
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:077",
+      "seeds": [
+        751361095421619580,
+        7650430746414597479
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_0",
+      "sample_id": "A:joint_43_0:C2:039",
+      "position": 99,
+      "reference": 34,
+      "alternatives": [
+        39
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaECCnOOOkOOOo",
+        "n": 12,
+        "edge_count": 26,
+        "coverage": 12,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 12,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "Li",
+          "P",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N"
+        ]
+      },
+      "n_legal": 13,
+      "top1": 0.9411386847496033,
+      "entropy_norm": 0.08726206884083354,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_0.npz",
+      "tape_index": 1364,
+      "tiebreak": 6211576940309009076,
+      "original_probability": {
+        "34": 0.8977964520454407,
+        "39": 0.05615055561065674
+      },
+      "c2_probability": {
+        "34": 0.9411386847496033,
+        "39": 0.05886128917336464
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:078",
+      "seeds": [
+        1835940048109221199,
+        1919371927457577434
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_joint_seed43",
+      "block": "joint_43_0",
+      "sample_id": "A:joint_43_0:C2:037",
+      "position": 135,
+      "reference": 39,
+      "alternatives": [
+        33,
+        34
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaODDbOOOjOOOo",
+        "n": 12,
+        "edge_count": 38,
+        "coverage": 12,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 12,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "As",
+          "As",
+          "Se",
+          "Se",
+          "Se",
+          "Se",
+          "Se",
+          "Se"
+        ]
+      },
+      "n_legal": 13,
+      "top1": 0.436443567276001,
+      "entropy_norm": 0.3897702987837987,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "e674bde478800ae2d7b3e759826c60aa148763f72ddf32f6d1cd2ffdd98aa29e",
+      "tape": "runs/replay/C2/joint_43_0.npz",
+      "tape_index": 866,
+      "tiebreak": 7967869015911870832,
+      "original_probability": {
+        "39": 0.12846757471561432,
+        "33": 0.403687059879303,
+        "34": 0.3927919566631317
+      },
+      "c2_probability": {
+        "39": 0.1388920247554779,
+        "33": 0.436443567276001,
+        "34": 0.42466434836387634
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:079",
+      "seeds": [
+        5752733545406441382,
+        4251073036612729471
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_0",
+      "sample_id": "A:joint_44_0:C2:074",
+      "position": 20,
+      "reference": 46,
+      "alternatives": [
+        124
+      ],
+      "state": {
+        "phase": "atoms",
+        "header": "+waECCnOOOeOOOo",
+        "n": 11,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 11,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 11,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": [
+          "Al",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B",
+          "B"
+        ]
+      },
+      "n_legal": 97,
+      "top1": 0.9708957076072693,
+      "entropy_norm": 0.028770041664360337,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_0.npz",
+      "tape_index": 1682,
+      "tiebreak": 6291293324126320806,
+      "original_probability": {
+        "46": 0.8845981359481812,
+        "124": 0.0265173502266407
+      },
+      "c2_probability": {
+        "46": 0.9708957076072693,
+        "124": 0.029104268178343773
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:080",
+      "seeds": [
+        1049425383595651523,
+        6004819572993108131
+      ]
+    },
+    {
+      "category": "Node",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_0",
+      "sample_id": "A:joint_44_0:C2:072",
+      "position": 7,
+      "reference": 43,
+      "alternatives": [
+        87,
+        125
+      ],
+      "state": {
+        "phase": "header",
+        "header": "+xbDODcODOo",
+        "n": 0,
+        "edge_count": 0,
+        "coverage": 0,
+        "covered": [],
+        "components": 0,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 0,
+          "committed": [],
+          "pending": []
+        },
+        "declared_species": []
+      },
+      "n_legal": 86,
+      "top1": 0.1336420476436615,
+      "entropy_norm": 0.6439012988045469,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "orthorhombic",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_0.npz",
+      "tape_index": 1287,
+      "tiebreak": 3588842121639580633,
+      "original_probability": {
+        "43": 0.013046957552433014,
+        "87": 0.11901037395000458,
+        "125": 0.009315640665590763
+      },
+      "c2_probability": {
+        "43": 0.014651002362370491,
+        "87": 0.1336420476436615,
+        "125": 0.01046094298362732
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:081",
+      "seeds": [
+        5451740490024481122,
+        4693410274172042339
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_0",
+      "sample_id": "A:joint_44_0:C2:070",
+      "position": 95,
+      "reference": 21,
+      "alternatives": [
+        38
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "ozo",
+        "n": 17,
+        "edge_count": 25,
+        "coverage": 16,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16
+        ],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 17,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            16
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Co",
+          "Co",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "H",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "N",
+          "O"
+        ]
+      },
+      "n_legal": 17,
+      "top1": 0.9683836698532104,
+      "entropy_norm": 0.04952564203131056,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_0.npz",
+      "tape_index": 1162,
+      "tiebreak": 7159075877065463767,
+      "original_probability": {
+        "21": 0.09647481888532639,
+        "38": 0.0031497678719460964
+      },
+      "c2_probability": {
+        "21": 0.9683836698532104,
+        "38": 0.031616389751434326
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:082",
+      "seeds": [
+        7131704590259263816,
+        5272108258484719969
+      ]
+    },
+    {
+      "category": "U",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_2",
+      "sample_id": "A:joint_44_2:C2:094",
+      "position": 121,
+      "reference": 35,
+      "alternatives": [
+        36,
+        34
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "owaDDDbOOOmOOOo",
+        "n": 10,
+        "edge_count": 34,
+        "coverage": 9,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "components": 2,
+        "partial": [],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 10,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "In",
+          "Ga",
+          "Ag",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 10,
+      "top1": 0.38932931423187256,
+      "entropy_norm": 0.6150787194865113,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_2.npz",
+      "tape_index": 1157,
+      "tiebreak": 6953769478349635913,
+      "original_probability": {
+        "35": 5.064518700237386e-05,
+        "36": 4.021423228550702e-05,
+        "34": 9.340931683254894e-06
+      },
+      "c2_probability": {
+        "35": 0.38932931423187256,
+        "36": 0.30914250016212463,
+        "34": 0.07180734723806381
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:083",
+      "seeds": [
+        207001846314194940,
+        6274439468638060982
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_0",
+      "sample_id": "A:joint_44_0:C2:073",
+      "position": 101,
+      "reference": 32,
+      "alternatives": [
+        36
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+wbOOOgOOOcOOOo",
+        "n": 16,
+        "edge_count": 25,
+        "coverage": 13,
+        "covered": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "components": 4,
+        "partial": [
+          1
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 16,
+          "committed": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "pending": [
+            1
+          ]
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "Cu",
+          "Cu",
+          "Cu",
+          "Cu",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 16,
+      "top1": 0.9704697132110596,
+      "entropy_norm": 0.04800772623750779,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_0.npz",
+      "tape_index": 1479,
+      "tiebreak": 4339243312582634331,
+      "original_probability": {
+        "32": 0.8826159834861755,
+        "36": 0.02685702033340931
+      },
+      "c2_probability": {
+        "32": 0.9704697132110596,
+        "36": 0.029530322179198265
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:084",
+      "seeds": [
+        3975923335361462794,
+        3036195522548424435
+      ]
+    },
+    {
+      "category": "V",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_2",
+      "sample_id": "A:joint_44_2:C2:092",
+      "position": 74,
+      "reference": 31,
+      "alternatives": [
+        38,
+        35
+      ],
+      "state": {
+        "phase": "second",
+        "header": "+ycODOo",
+        "n": 14,
+        "edge_count": 18,
+        "coverage": 14,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "components": 1,
+        "partial": [
+          1
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 14,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "pending": [
+            1
+          ]
+        },
+        "declared_species": [
+          "Tl",
+          "Tl",
+          "Tl",
+          "Tl",
+          "B",
+          "B",
+          "B",
+          "B",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 14,
+      "top1": 0.11080373823642731,
+      "entropy_norm": 0.9009348766286478,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "monoclinic",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_2.npz",
+      "tape_index": 649,
+      "tiebreak": 3381853992724399607,
+      "original_probability": {
+        "31": 0.10211179405450821,
+        "38": 0.10396131128072739,
+        "35": 0.05407547950744629
+      },
+      "c2_probability": {
+        "31": 0.10883255302906036,
+        "38": 0.11080373823642731,
+        "35": 0.05763457342982292
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:085",
+      "seeds": [
+        2846005928382298889,
+        4846486891164159283
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_1",
+      "sample_id": "A:joint_44_1:C2:081",
+      "position": 31,
+      "reference": 170,
+      "alternatives": [
+        171
+      ],
+      "state": {
+        "phase": "image",
+        "header": "owaECCnOOOkOOOo",
+        "n": 5,
+        "edge_count": 5,
+        "coverage": 4,
+        "covered": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "components": 3,
+        "partial": [
+          1,
+          3
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 5,
+          "committed": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "pending": [
+            1,
+            3
+          ]
+        },
+        "declared_species": [
+          "Ag",
+          "Bi",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.9750030040740967,
+      "entropy_norm": 0.035467719420812345,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "trigonal",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_1.npz",
+      "tape_index": 859,
+      "tiebreak": 3170159274382946407,
+      "original_probability": {
+        "170": 0.893768310546875,
+        "171": 0.022914299741387367
+      },
+      "c2_probability": {
+        "170": 0.9750030040740967,
+        "171": 0.024996986612677574
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:086",
+      "seeds": [
+        5780398909253618474,
+        1077823068799984557
+      ]
+    },
+    {
+      "category": "Periodic",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_0",
+      "sample_id": "A:joint_44_0:C2:075",
+      "position": 397,
+      "reference": 2,
+      "alternatives": [
+        8,
+        3
+      ],
+      "state": {
+        "phase": "image",
+        "header": "+wnOOObOODeOOOo",
+        "n": 20,
+        "edge_count": 122,
+        "coverage": 18,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ],
+        "components": 3,
+        "partial": [
+          15,
+          17
+        ],
+        "eos_legal": false,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "pending": [
+            15,
+            17
+          ]
+        },
+        "declared_species": [
+          "Cs",
+          "Cs",
+          "Cs",
+          "Cs",
+          "Cs",
+          "Cs",
+          "As",
+          "As",
+          "As",
+          "As",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 27,
+      "top1": 0.3247082233428955,
+      "entropy_norm": 0.654328991621897,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "hexagonal",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_0.npz",
+      "tape_index": 2293,
+      "tiebreak": 153777119000076668,
+      "original_probability": {
+        "2": 0.005987513344734907,
+        "8": 0.0031930329278111458,
+        "3": 0.00032317201839759946
+      },
+      "c2_probability": {
+        "2": 0.3247082233428955,
+        "8": 0.17316101491451263,
+        "3": 0.01752590946853161
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:087",
+      "seeds": [
+        5042676105330491776,
+        2742468384923994735
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_1",
+      "sample_id": "A:joint_44_1:C2:077",
+      "position": 197,
+      "reference": 38,
+      "alternatives": [
+        39
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "+zo",
+        "n": 20,
+        "edge_count": 58,
+        "coverage": 20,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 20,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "K",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O",
+          "O"
+        ]
+      },
+      "n_legal": 21,
+      "top1": 0.8784098029136658,
+      "entropy_norm": 0.12155646820837525,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "triclinic",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_1.npz",
+      "tape_index": 197,
+      "tiebreak": 4115626465240627724,
+      "original_probability": {
+        "38": 0.8199406862258911,
+        "39": 0.11349672824144363
+      },
+      "c2_probability": {
+        "38": 0.8784098029136658,
+        "39": 0.12159017473459244
+      },
+      "stratum": "concentrated",
+      "prefix_id": "P38F:088",
+      "seeds": [
+        3655086848778375767,
+        4511604888866905402
+      ]
+    },
+    {
+      "category": "EOS",
+      "checkpoint": "baseline_joint_seed44",
+      "block": "joint_44_0",
+      "sample_id": "A:joint_44_0:C2:066",
+      "position": 118,
+      "reference": 39,
+      "alternatives": [
+        33,
+        34
+      ],
+      "state": {
+        "phase": "edge",
+        "header": "ovaDDDbOOOmOOOcDOFo",
+        "n": 8,
+        "edge_count": 33,
+        "coverage": 8,
+        "covered": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "components": 1,
+        "partial": [],
+        "eos_legal": true,
+        "references": {
+          "addressable": 20,
+          "declared_addressable": 8,
+          "committed": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "pending": []
+        },
+        "declared_species": [
+          "Tl",
+          "Tl",
+          "In",
+          "P",
+          "S",
+          "S",
+          "S",
+          "S"
+        ]
+      },
+      "n_legal": 9,
+      "top1": 0.5207666754722595,
+      "entropy_norm": 0.44834827370870617,
+      "condition": {
+        "formation_energy_per_atom": -1.0,
+        "band_gap": 2.0
+      },
+      "target_system": "tetragonal",
+      "weight_sha": "006e8c3d9bd48c9f2415039aa44a4a5af54c3f71e215481b6aa65c1a54254ee7",
+      "tape": "runs/replay/C2/joint_44_0.npz",
+      "tape_index": 118,
+      "tiebreak": 2940462511195355179,
+      "original_probability": {
+        "39": 0.5047652125358582,
+        "33": 0.3250516653060913,
+        "34": 0.1394563615322113
+      },
+      "c2_probability": {
+        "39": 0.5207666754722595,
+        "33": 0.33535608649253845,
+        "34": 0.14387723803520203
+      },
+      "stratum": "higher_relative_entropy",
+      "prefix_id": "P38F:089",
+      "seeds": [
+        5966329929542035457,
+        3304543152870100144
+      ]
+    }
+  ],
+  "support_checkpoints": {
+    "Node": [
+      "baseline_bandgap_seed42",
+      "baseline_bandgap_seed43",
+      "baseline_bandgap_seed44",
+      "baseline_eform_seed42",
+      "baseline_eform_seed43",
+      "baseline_eform_seed44",
+      "baseline_joint_seed42",
+      "baseline_joint_seed43",
+      "baseline_joint_seed44"
+    ],
+    "U": [
+      "baseline_bandgap_seed42",
+      "baseline_bandgap_seed43",
+      "baseline_bandgap_seed44",
+      "baseline_eform_seed42",
+      "baseline_eform_seed43",
+      "baseline_eform_seed44",
+      "baseline_joint_seed42",
+      "baseline_joint_seed43",
+      "baseline_joint_seed44"
+    ],
+    "V": [
+      "baseline_bandgap_seed42",
+      "baseline_bandgap_seed43",
+      "baseline_bandgap_seed44",
+      "baseline_eform_seed42",
+      "baseline_eform_seed43",
+      "baseline_eform_seed44",
+      "baseline_joint_seed42",
+      "baseline_joint_seed43",
+      "baseline_joint_seed44"
+    ],
+    "Periodic": [
+      "baseline_bandgap_seed42",
+      "baseline_bandgap_seed43",
+      "baseline_bandgap_seed44",
+      "baseline_eform_seed42",
+      "baseline_eform_seed43",
+      "baseline_eform_seed44",
+      "baseline_joint_seed42",
+      "baseline_joint_seed43",
+      "baseline_joint_seed44"
+    ],
+    "EOS": [
+      "baseline_bandgap_seed42",
+      "baseline_bandgap_seed43",
+      "baseline_bandgap_seed44",
+      "baseline_eform_seed42",
+      "baseline_eform_seed43",
+      "baseline_eform_seed44",
+      "baseline_joint_seed42",
+      "baseline_joint_seed43",
+      "baseline_joint_seed44"
+    ]
+  },
+  "eligibility": [
+    "EOS",
+    "Node",
+    "Periodic",
+    "U",
+    "V"
+  ],
+  "by_checkpoint": {
+    "baseline_bandgap_seed42": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_bandgap_seed43": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_bandgap_seed44": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_eform_seed42": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_eform_seed43": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_eform_seed44": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_joint_seed42": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_joint_seed43": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    },
+    "baseline_joint_seed44": {
+      "Node": 2,
+      "U": 2,
+      "V": 2,
+      "Periodic": 2,
+      "EOS": 2
+    }
+  },
+  "planned_branches": 442
+}

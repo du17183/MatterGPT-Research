@@ -1,0 +1,67 @@
+{
+  "study": "P407\u2013P410",
+  "generation": {
+    "model": "Frozen MatterGPT MLE",
+    "checkpoint_seeds": [
+      9301,
+      9302,
+      9303
+    ],
+    "checkpoint_sha256": {
+      "9301": "f3714a035ae043cdc678cd1d0579df5e3428f235eb08acc64dcdc170bb14d191",
+      "9302": "1b95d126190f9a5f8b417def2bcb6c4367aaffbaaef0caf708b0fee2bd4ab5aa",
+      "9303": "3cadb0e96d8c769139e777bc3e955784bce8b60dfb31bcf50eaa6ccbe33d877c"
+    },
+    "conditions": [
+      "formation_energy_per_atom",
+      "fixed composition",
+      "structure prompt"
+    ],
+    "tokenizer_sha256": "55027afe9651cf41aa0736e58649a942cd8147cde0ebe054c00b05650a281001",
+    "C2_sha256": "a5427f8aa303644e694ae98060387914dbd983a3689d2e793252608cd82b3e2f",
+    "precision": "FP32",
+    "temperature": 0.9,
+    "top_k": 50,
+    "top_p": 0.9,
+    "window_tokens": 415,
+    "endpoint_address_limit": 20,
+    "declared_baseline": "C0",
+    "constrained_policy": "C2",
+    "scheduler": "P116 B2 archive",
+    "missing_or_invalid_readout": "failed request in the denominator"
+  },
+  "reconstruction": {
+    "backend": "P96",
+    "sha256": "bdd391535bcf65fe0126e9c6fcf1e419b99200fbd66dbc4edd2406d623b56fa5",
+    "input": "ordered SLICES + reconstruction_seed + index 0",
+    "baseline": "D01 native_serial",
+    "contribution": "B3 native_original",
+    "time_window_s": 90,
+    "cuda": false,
+    "solver": "L-BFGS-B, SciPy 1.15.3",
+    "precision": "FP64 Stage 2",
+    "strict_limits_separate_protocol": true,
+    "stage2_driver_sha256": "86b02d5459bc400a26ef399dacf0c71ef39cc6d6b4b6fed0aec411149bd9737e",
+    "default_solver_stop": "native",
+    "extra_recovery": "disabled"
+  },
+  "selection": {
+    "algorithm": "D4",
+    "source_sha256": "913f17c1f8131f572552719cb5ef7f75e7696f525c99070dee378211c2055227",
+    "K": 8,
+    "R": 3,
+    "eligible_abs_P0_formation_energy_error_eV_per_atom": 0.35,
+    "method": "quality anchor, score-filtered MaxMin; stable fallback",
+    "geometry_class": "E3 bidirectional StructureMatcher within one target"
+  },
+  "evaluation": {
+    "geometry_P96_contract": "UNIQUE_CIF + readable coordinates + matching fixed composition",
+    "endpoints": "Reuse P116 labels only with authenticated exact CIF/structure identity",
+    "property_proxy": "Frozen ALIGNN; formation energy and reference band gap",
+    "proxy_abs_eform_threshold_eV_per_atom": 0.35,
+    "proxy_abs_gap_threshold_eV": 0.5
+  },
+  "source_seal": "P410_final_thesis_experiments/P410_Frozen_Component_Manifest.csv",
+  "stats": "Block by target, A/B-stratified paired resampling with frozen checkpoints",
+  "execution": "Measured CPU P96 and historical GPU/proxy replay; no online total wall proof"
+}
